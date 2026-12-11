@@ -2,35 +2,49 @@
 
 ## Status
 
-**BLOCKED: authentication failed.** No DeepSeek inference was run. No API tokens were
-consumed. No comparative results were produced or fabricated.
+**BLOCKED: no working inference credential.** No model-generated task run was
+performed. No API tokens were consumed. No comparative results were produced or
+fabricated.
 
-## Requested configuration (from the task)
+## Attempt 1 (first supplied key)
+
+* `https://api.deepseek.com/models` → **HTTP 401**.
+* Key format was `oc_sk_...`, not a DeepSeek `sk-...` key.
+
+## Attempt 2 (second supplied key, `sk-live-...`)
+
+| Endpoint | Header | Result |
+|---|---|---|
+| `https://api.deepseek.com/models` | `Authorization: Bearer` | **401** |
+| `https://api.deepseek.com/chat/completions` | `Authorization: Bearer` | **401** |
+| `https://opencode.ai/zen/go/v1/models` | `x-api-key` | 200 (public catalog) |
+| `https://opencode.ai/zen/go/v1/chat/completions` | `x-api-key` + `x-opencode-session` | **401 Invalid credential** |
+| `https://opencode.ai/zen/go/v1/chat/completions` | `Authorization: Bearer` + session | **401 Invalid credential** |
+
+The OpenCode Go model list includes `deepseek-v4.1-flash` and `deepseek-v4-pro`, and
+the documented base URL `https://opencode.ai/zen/go/v1` is reachable, but the supplied
+key is rejected for inference. The model list appears to be served without a valid
+inference credential, so its 200 response is not evidence that the key works.
+
+No 400/401 attempt generated billable tokens. The key was deleted from the local secret
+file. No credential is stored in the repository, reports, or Git.
+
+**Both keys were shared in plaintext and must be revoked/rotated**, even though
+inference was rejected.
+
+## Requested/available configuration
 
 | Item | Value |
 |---|---|
-| Endpoint | `https://api.deepseek.com` |
-| Model | `deepseek-v4-pro` |
-| Thinking | enabled |
-| Key source | `DEEPSEEK_API_KEY` |
+| DeepSeek direct endpoint | `https://api.deepseek.com` |
+| DeepSeek model | `deepseek-v4-pro` (task originally requested) |
+| User-selected model | `deepseek-flash` / OpenCode `deepseek-v4.1-flash` |
+| OpenCode Go base | `https://opencode.ai/zen/go/v1` (docs) |
+| Thinking/tool calls | Supported by these models per docs |
 
-## What was verified
-
-* `GET https://api.deepseek.com/models` with the supplied key returned
-  **HTTP 401 Unauthorized**.
-* No `DEEPSEEK_API_KEY` exists in the user/machine environment; no alternative
-  credential is configured.
-* The supplied credential has an `oc_sk_...` format, which is **not** the DeepSeek
-  key format (`sk-...`). It may belong to a different provider/gateway.
-* The local secret file created for the attempt was deleted. No credential is stored
-  in the repository, reports, or Git.
-* The exposed credential should be **revoked/rotated**, because it was shared in
-  plaintext and may be valid elsewhere even though DeepSeek rejects it.
-
-Official docs were checked: `deepseek-v4-pro` exists and supports thinking, tool calls,
-and a 1M-token context. Current listed pricing is $0.66/M input (cache miss, off-peak),
-$1.32/M peak, and $1.98/M output off-peak / $3.96/M peak. The $5 budget is plausible
-for a subset, but cannot be used without valid credentials.
+Official DeepSeek pricing checked: `deepseek-v4-pro` $0.66/$1.98 per 1M off-peak;
+OpenCode Go `deepseek-v4.1-flash` $0.15/$0.60 per 1M. A $5 budget is plausible once
+inference works.
 
 ## Baseline preserved
 
@@ -45,15 +59,21 @@ for a subset, but cannot be used without valid credentials.
 
 ## What is needed to continue
 
-Provide one of:
+Provide a credential that actually authorizes chat completion, plus the exact working
+base URL/model/header combination. Minimum verification (must return 200 and a
+completion, not 401):
 
-1. A valid DeepSeek API key (`sk-...`) for `https://api.deepseek.com` and model
-   `deepseek-v4-pro`; set it as `DEEPSEEK_API_KEY` (do not paste it into the repo), or
-2. Explicit authorization to use the **OpenCode** endpoint/model that matches the
-   supplied `oc_sk_...` credential, including the exact base URL and model ID.
+```bash
+curl -sS https://api.deepseek.com/chat/completions \
+  -H "Authorization: Bearer $DEEPSEEK_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"deepseek-v4-pro","messages":[{"role":"user","content":"Reply OK"}]}'
+```
 
-Do not silently substitute a model, endpoint, or provider. Once unblocked, the planned
-next steps are: small calibration call → freeze reasoning configuration → freeze 20
-tasks → run A/B/C/D/E + F/G → independent native verification → economics + reports.
+or the equivalent OpenCode Go call with a key from the OpenCode Go console. Do not
+silently substitute a provider/model. Once unblocked, the frozen plan is: calibration →
+freeze reasoning configuration → freeze 20 tasks → A/B/C/D/E + F/G → native
+verification → economics + reports.
 
 No external push or release was performed.
+
