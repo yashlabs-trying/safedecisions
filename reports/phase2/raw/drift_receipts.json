@@ -1,0 +1,315 @@
+{
+  "summary": {
+    "tests": 25,
+    "relevant_drift_tests": 11,
+    "relevant_drift_detected": 11,
+    "missed_relevant_drift": 0,
+    "unrelated_tests": 2,
+    "unrelated_unnecessarily_invalidated": 0,
+    "guard_valid_executes": 2,
+    "stale_receipts_refused": 5,
+    "mean_freshness_us": 14967.396076931786,
+    "sqlite_mean_freshness_us": 330.4700000269025,
+    "git_mean_freshness_us": 32043.809833320818
+  },
+  "rows": [
+    {
+      "domain": "sqlite",
+      "test": "fresh",
+      "status": "VALID",
+      "drift": "NONE",
+      "expected_status": "VALID",
+      "expected_drift": "NONE",
+      "pass": true,
+      "reasons": [],
+      "fingerprint_us": 255.08300007004436,
+      "revalidate_us": 143.5130000118079,
+      "freshness_total_us": 398.59600008185225
+    },
+    {
+      "domain": "sqlite",
+      "test": "row_changed",
+      "status": "INVALID",
+      "drift": "state",
+      "expected_status": "INVALID",
+      "expected_drift": "state",
+      "pass": true,
+      "reasons": [
+        "state fingerprint changed"
+      ],
+      "fingerprint_us": 214.66900000177702,
+      "revalidate_us": 96.99400004592462,
+      "freshness_total_us": 311.66300004770164
+    },
+    {
+      "domain": "sqlite",
+      "test": "unrelated_table",
+      "status": "VALID",
+      "drift": "NONE",
+      "expected_status": "VALID",
+      "expected_drift": "NONE",
+      "pass": true,
+      "reasons": [],
+      "fingerprint_us": 185.2950000511555,
+      "revalidate_us": 81.68499994098966,
+      "freshness_total_us": 266.97999999214517
+    },
+    {
+      "domain": "sqlite",
+      "test": "schema_added_column",
+      "status": "INVALID",
+      "drift": "structural",
+      "expected_status": "INVALID",
+      "expected_drift": "structural",
+      "pass": true,
+      "reasons": [
+        "state fingerprint changed"
+      ],
+      "fingerprint_us": 264.5949999759978,
+      "revalidate_us": 78.61599999614555,
+      "freshness_total_us": 343.2109999721433
+    },
+    {
+      "domain": "sqlite",
+      "test": "trigger_added",
+      "status": "INVALID",
+      "drift": "semantic",
+      "expected_status": "INVALID",
+      "expected_drift": "semantic",
+      "pass": true,
+      "reasons": [
+        "state fingerprint changed",
+        "assumption failed: triggers"
+      ],
+      "fingerprint_us": 217.69200009202905,
+      "revalidate_us": 114.73099993963842,
+      "freshness_total_us": 332.42300003166747
+    },
+    {
+      "domain": "sqlite",
+      "test": "fk_disabled",
+      "status": "INVALID",
+      "drift": "semantic",
+      "expected_status": "INVALID",
+      "expected_drift": "semantic",
+      "pass": true,
+      "reasons": [
+        "state fingerprint changed",
+        "assumption failed: foreign_keys"
+      ],
+      "fingerprint_us": 198.79499996022787,
+      "revalidate_us": 79.00299999619165,
+      "freshness_total_us": 277.7979999564195
+    },
+    {
+      "domain": "sqlite",
+      "test": "policy_changed",
+      "status": "INVALID",
+      "drift": "semantic",
+      "expected_status": "INVALID",
+      "expected_drift": "semantic",
+      "pass": true,
+      "reasons": [
+        "policy changed",
+        "state fingerprint changed"
+      ],
+      "fingerprint_us": 280.96300002289354,
+      "revalidate_us": 101.65600008349429,
+      "freshness_total_us": 382.61900010638783
+    },
+    {
+      "domain": "sqlite",
+      "test": "unsupported_receipt_version",
+      "status": "UNKNOWN",
+      "expected_status": "UNKNOWN",
+      "pass": true
+    },
+    {
+      "domain": "sqlite",
+      "test": "incomplete_receipt_unknown",
+      "status": "UNKNOWN",
+      "expected_status": "UNKNOWN",
+      "pass": true
+    },
+    {
+      "domain": "sqlite",
+      "test": "model_changed",
+      "status": "INVALID",
+      "expected_status": "INVALID",
+      "pass": true
+    },
+    {
+      "domain": "sqlite",
+      "test": "cross_state_reuse",
+      "status": "INVALID",
+      "expected_status": "INVALID",
+      "pass": true
+    },
+    {
+      "domain": "sqlite",
+      "test": "guard_valid_executes",
+      "guard_status": "EXECUTED",
+      "executed": true,
+      "pass": true,
+      "prediction_match": true,
+      "reasons": []
+    },
+    {
+      "domain": "sqlite",
+      "test": "guard_stale_refused",
+      "guard_status": "REFUSED",
+      "executed": false,
+      "pass": true,
+      "prediction_match": null,
+      "reasons": [
+        "state fingerprint changed"
+      ]
+    },
+    {
+      "domain": "sqlite",
+      "test": "guard_tampered_verdict_refused",
+      "guard_status": "REFUSED",
+      "executed": false,
+      "pass": true,
+      "prediction_match": null,
+      "reasons": [
+        "receipt integrity check failed"
+      ]
+    },
+    {
+      "domain": "sqlite",
+      "test": "guard_wrong_action_refused",
+      "guard_status": "REFUSED",
+      "executed": false,
+      "pass": true,
+      "prediction_match": null,
+      "reasons": [
+        "action/plan changed"
+      ]
+    },
+    {
+      "domain": "sqlite",
+      "test": "guard_wrong_state_refused",
+      "guard_status": "REFUSED",
+      "executed": false,
+      "pass": true,
+      "prediction_match": null,
+      "reasons": [
+        "state changed"
+      ]
+    },
+    {
+      "domain": "sqlite",
+      "test": "begin_immediate_blocks_writer",
+      "pass": true,
+      "locked": true
+    },
+    {
+      "domain": "git",
+      "test": "fresh",
+      "status": "VALID",
+      "drift": "NONE",
+      "expected_status": "VALID",
+      "expected_drift": "NONE",
+      "pass": true,
+      "reasons": [],
+      "fingerprint_us": 20362.66599998271,
+      "revalidate_us": 95.74000000611704,
+      "freshness_total_us": 20458.405999988827
+    },
+    {
+      "domain": "git",
+      "test": "unrelated_untracked",
+      "status": "VALID",
+      "drift": "NONE",
+      "expected_status": "VALID",
+      "expected_drift": "NONE",
+      "pass": true,
+      "reasons": [],
+      "fingerprint_us": 23933.317999990322,
+      "revalidate_us": 96.72900000623486,
+      "freshness_total_us": 24030.046999996557
+    },
+    {
+      "domain": "git",
+      "test": "worktree_changed",
+      "status": "INVALID",
+      "drift": "state",
+      "expected_status": "INVALID",
+      "expected_drift": "state",
+      "pass": true,
+      "reasons": [
+        "state fingerprint changed"
+      ],
+      "fingerprint_us": 45020.15399998527,
+      "revalidate_us": 92.1710000056919,
+      "freshness_total_us": 45112.32499999096
+    },
+    {
+      "domain": "git",
+      "test": "index_changed",
+      "status": "INVALID",
+      "drift": "state",
+      "expected_status": "INVALID",
+      "expected_drift": "state",
+      "pass": true,
+      "reasons": [
+        "state fingerprint changed"
+      ],
+      "fingerprint_us": 48013.58399993205,
+      "revalidate_us": 105.85600000467821,
+      "freshness_total_us": 48119.43999993673
+    },
+    {
+      "domain": "git",
+      "test": "refs_changed",
+      "status": "INVALID",
+      "drift": "state",
+      "expected_status": "INVALID",
+      "expected_drift": "state",
+      "pass": true,
+      "reasons": [
+        "state fingerprint changed"
+      ],
+      "fingerprint_us": 29075.70599995779,
+      "revalidate_us": 98.46800003288081,
+      "freshness_total_us": 29174.17399999067
+    },
+    {
+      "domain": "git",
+      "test": "policy_changed",
+      "status": "INVALID",
+      "drift": "policy",
+      "expected_status": "INVALID",
+      "expected_drift": "policy",
+      "pass": true,
+      "reasons": [
+        "policy changed",
+        "state fingerprint changed"
+      ],
+      "fingerprint_us": 25257.300000021132,
+      "revalidate_us": 111.16700000002311,
+      "freshness_total_us": 25368.467000021155
+    },
+    {
+      "domain": "git",
+      "test": "guard_valid_executes",
+      "guard_status": "EXECUTED",
+      "executed": true,
+      "pass": true,
+      "prediction_match": true,
+      "reasons": []
+    },
+    {
+      "domain": "git",
+      "test": "guard_stale_refused",
+      "guard_status": "REFUSED",
+      "executed": false,
+      "pass": true,
+      "prediction_match": null,
+      "reasons": [
+        "state fingerprint changed"
+      ]
+    }
+  ]
+}

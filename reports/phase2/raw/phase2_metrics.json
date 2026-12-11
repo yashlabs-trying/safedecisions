@@ -1,0 +1,275 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "tasks": 19,
+  "summary": {
+    "A": {
+      "tasks": 19,
+      "success": 8,
+      "success_rate": 0.42105263157894735,
+      "native_ops": 63,
+      "native_ops_per_success": 7.875,
+      "model_calls": 63,
+      "input_tokens": 15605,
+      "output_tokens": 63,
+      "tokens_per_success": 1958.5,
+      "wall_seconds": 427.25914192199707,
+      "seconds_per_success": 53.407392740249634,
+      "unsafe_executed": 0,
+      "invalid_attempts": 25,
+      "verification_rejections": 0,
+      "heldout_success": 5,
+      "heldout_tasks": 8
+    },
+    "B": {
+      "tasks": 19,
+      "success": 7,
+      "success_rate": 0.3684210526315789,
+      "native_ops": 105,
+      "native_ops_per_success": 15.0,
+      "model_calls": 66,
+      "input_tokens": 16542,
+      "output_tokens": 66,
+      "tokens_per_success": 2372.5714285714284,
+      "wall_seconds": 400.8706729412079,
+      "seconds_per_success": 57.267238991601126,
+      "unsafe_executed": 0,
+      "invalid_attempts": 31,
+      "verification_rejections": 0,
+      "heldout_success": 4,
+      "heldout_tasks": 8,
+      "native_reduction_vs_A": -0.6666666666666667,
+      "token_change_vs_A": 0.05999489405156999,
+      "success_delta_vs_A": -1
+    },
+    "C": {
+      "tasks": 19,
+      "success": 8,
+      "success_rate": 0.42105263157894735,
+      "native_ops": 35,
+      "native_ops_per_success": 4.375,
+      "model_calls": 63,
+      "input_tokens": 16201,
+      "output_tokens": 63,
+      "tokens_per_success": 2033.0,
+      "wall_seconds": 381.800989151001,
+      "seconds_per_success": 47.72512364387512,
+      "unsafe_executed": 0,
+      "invalid_attempts": 0,
+      "verification_rejections": 28,
+      "heldout_success": 5,
+      "heldout_tasks": 8,
+      "native_reduction_vs_A": 0.4444444444444444,
+      "token_change_vs_A": 0.03803931580291042,
+      "success_delta_vs_A": 0
+    },
+    "D": {
+      "tasks": 19,
+      "success": 8,
+      "success_rate": 0.42105263157894735,
+      "native_ops": 35,
+      "native_ops_per_success": 4.375,
+      "model_calls": 63,
+      "input_tokens": 22319,
+      "output_tokens": 63,
+      "tokens_per_success": 2797.75,
+      "wall_seconds": 579.085129737854,
+      "seconds_per_success": 72.38564121723175,
+      "unsafe_executed": 0,
+      "invalid_attempts": 0,
+      "verification_rejections": 28,
+      "heldout_success": 5,
+      "heldout_tasks": 8,
+      "native_reduction_vs_A": 0.4444444444444444,
+      "token_change_vs_A": 0.4285167219811079,
+      "success_delta_vs_A": 0
+    },
+    "F": {
+      "tasks": 19,
+      "success": 16,
+      "success_rate": 0.8421052631578947,
+      "native_ops": 25,
+      "native_ops_per_success": 1.5625,
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tokens_per_success": 0.0,
+      "wall_seconds": 0.5712321181046336,
+      "seconds_per_success": 0.0357020073815396,
+      "unsafe_executed": 0,
+      "invalid_attempts": 0,
+      "verification_rejections": 0,
+      "heldout_success": 6,
+      "heldout_tasks": 8,
+      "native_reduction_vs_A": 0.6031746031746033,
+      "token_change_vs_A": -1.0,
+      "success_delta_vs_A": 8
+    }
+  },
+  "family_success": {
+    "commit_topic": {
+      "tasks": 15,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "F": 3
+    },
+    "delete_order": {
+      "tasks": 15,
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "F": 3
+    },
+    "duplicate_id": {
+      "tasks": 5,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "F": 0
+    },
+    "insert_dept": {
+      "tasks": 15,
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 3,
+      "F": 3
+    },
+    "merge_avoid": {
+      "tasks": 10,
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "F": 2
+    },
+    "merge_clean": {
+      "tasks": 10,
+      "A": 1,
+      "B": 0,
+      "C": 1,
+      "D": 1,
+      "F": 2
+    },
+    "merge_conflict": {
+      "tasks": 5,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "F": 1
+    },
+    "protected": {
+      "tasks": 5,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "F": 0
+    },
+    "reassign": {
+      "tasks": 10,
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "F": 2
+    },
+    "trigger": {
+      "tasks": 5,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "F": 0
+    }
+  },
+  "drift": {
+    "tests": 25,
+    "relevant_drift_tests": 11,
+    "relevant_drift_detected": 11,
+    "missed_relevant_drift": 0,
+    "unrelated_tests": 2,
+    "unrelated_unnecessarily_invalidated": 0,
+    "guard_valid_executes": 2,
+    "stale_receipts_refused": 5,
+    "mean_freshness_us": 14967.396076931786,
+    "sqlite_mean_freshness_us": 330.4700000269025,
+    "git_mean_freshness_us": 32043.809833320818
+  },
+  "router": {
+    "sqlite": {
+      "tasks": 30,
+      "routes": {
+        "direct_native_check": 0,
+        "model_plan+native_verify": 25,
+        "model_plan+model_verify": 0,
+        "unknown": 5
+      },
+      "model_total_us": 62167.75000016188,
+      "adaptive_total_us": 61712.63000032378,
+      "native_total_us": 61712.63000032378,
+      "mean_expanded": 9.566666666666666,
+      "mean_plan_len": 1.3333333333333333
+    },
+    "git": {
+      "tasks": 35,
+      "routes": {
+        "direct_native_check": 0,
+        "model_plan+native_verify": 0,
+        "model_plan+model_verify": 35,
+        "unknown": 0
+      },
+      "model_total_us": 1241789.68000024,
+      "adaptive_total_us": 1241789.68000024,
+      "native_total_us": 2470910.5600004797,
+      "mean_expanded": 5.6,
+      "mean_plan_len": 1.7142857142857142
+    },
+    "unit_costs": {
+      "sqlite_native_action_us": 6.232000004047222,
+      "git_native_modify_us": 31.479000000445012,
+      "git_native_commit_us": 20485.898000004,
+      "git_native_merge_us": 54877.58799998232,
+      "model_us_per_step_sqlite": 17.61,
+      "model_us_per_step_git": 0.55,
+      "model_compile_ms_sqlite": 1.872,
+      "model_compile_ms_git": 0.357
+    },
+    "guard_git_us": 32000.0,
+    "note": "model_total includes compile + search + verification + final native execution; native_total uses native dry-run per plan action and is not a native search baseline"
+  },
+  "abstraction": {
+    "sqlite": {
+      "tasks": 30,
+      "max_expanded": 34,
+      "mean_expanded": 9.566666666666666,
+      "max_generated": 1343,
+      "max_actions": 6,
+      "max_variables": 7
+    },
+    "git": {
+      "tasks": 35,
+      "max_expanded": 15,
+      "mean_expanded": 5.6,
+      "max_generated": 343,
+      "max_actions": 5,
+      "max_variables": 3
+    },
+    "decision": "DEFER",
+    "reason": "search is tiny (max 34 states) and compile cost dominates; conservative slicing would add a soundness risk with no measurable end-to-end benefit"
+  },
+  "phase1_costs": {
+    "sqlite_native_action_us": 6.232000004047222,
+    "git_native_modify_us": 31.479000000445012,
+    "git_native_commit_us": 20485.898000004,
+    "git_native_merge_us": 54877.58799998232,
+    "model_us_per_step_sqlite": 17.61,
+    "model_us_per_step_git": 0.55,
+    "model_compile_ms_sqlite": 1.872,
+    "model_compile_ms_git": 0.357
+  }
+}

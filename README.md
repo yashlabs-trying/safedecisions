@@ -162,6 +162,45 @@ python3 scripts/adversarial_world.py
 Full evidence: `reports/phase1/FINAL_PHASE1_VERDICT.md`, `SQLITE_QUALIFICATION.md`,
 `GIT_QUALIFICATION.md`, `REAL_WORLD_FIDELITY.md`, `COMPUTATIONAL_OPTIMIZATION.md`.
 
+## Phase 2 — decision intelligence and real agents
+
+The Rust core was frozen (0 changes, 0 binary growth, 0 new dependencies). Phase 2 added
+optional Python tooling and an honest evaluation:
+
+* **State freshness**: relevant-state fingerprints (SQLite schema/rows/FK/policy; Git
+  refs/index/worktree/policy), drift classification, and selective relevance.
+  Relevant drift detected **11/11**, missed 0, unrelated invalidations 0.
+* **Verification receipts**: engine/model/state/action/policy/scope-bound receipts with
+  a self-digest (local integrity, not authentication) and guarded execution.
+  Stale/tampered/wrong-action/wrong-state receipts were refused (**5/5**).
+  SQLite guarding is atomic per connection (`BEGIN IMMEDIATE`); Git is non-atomic and
+  the race is documented.
+* **Real-agent benchmark**: 19 tasks against real SQLite/Git with a local
+  Qwen2.5-0.5B-Instruct.
+  * A native **8/19**, B native guardrails **7/19**, C SafeDecisions verifier **8/19**,
+    D verifier+advisor **8/19**, F deterministic planner **16/19**.
+  * Verifier: **44% fewer native operations**, same success, +4% tokens.
+  * Advisor: +43% tokens, no success gain (not recommended).
+  * Planner: 0 tokens, 60% fewer native ops, ~1000× faster than model conditions.
+  * **No false SAFE; 0 unsafe executions; 0 missed relevant drift.**
+* **Conclusion**: the verifier reduces waste and the planner dominates the weak model,
+  but this Phase did **not** demonstrate improved agent success from simulation. The
+  advisor and per-action guards are rejected.
+
+Try it (agent harness is ~30 min CPU):
+
+```bash
+python3 scripts/drift_qualification.py
+python3 scripts/fidelity_router.py
+python3 scripts/abstraction_profile.py
+HF_HOME=/mnt/c/Users/yashs/.cache/huggingface HF_HUB_OFFLINE=1 \
+  SAFEDECISIONS_BIN=$HOME/sd-target/release/safedecisions \
+  python3 scripts/agent_bench.py
+```
+
+Full evidence: `reports/phase2/FINAL_PHASE2_VERDICT.md`, `STATE_FRESHNESS.md`,
+`DRIFT_QUALIFICATION.md`, `VERIFICATION_RECEIPTS.md`, `REAL_AGENT_BENCHMARK.md`.
+
 ## Repository layout
 
 ```text
@@ -182,9 +221,16 @@ reports/phase1/      Phase 1 reports and raw measurements
   incrementally maintained.
 * Real-world support is **two narrow, declared subsets** (one SQLite schema pattern,
   one Git shape). No arbitrary DDL/config import, no Kubernetes/Terraform/OpenAPI/IAM.
-* **No drift detection, verification receipts, or state revalidation.** Stale state
-  and disabled DB assumptions can diverge from the model (demonstrated in
-  `reports/phase1/ADVERSARIAL_VALIDATION.md`).
+* **Drift/receipts/guards are optional Python**, not linked into the engine. SQLite
+  guarding is atomic for one connection; **Git is not atomic** and retains a
+  check-to-use race. Guard cost (0.33 ms SQLite, 32 ms Git) is too high per cheap
+  action, so guards belong only before high-consequence operations.
+* **The 0.5B local agent did not improve task success** with simulation. The
+  deterministic planner (no LLM) solved 16/19 vs 8/19 for the model conditions; the
+  verifier reduced native attempts 44% but added 4% tokens. A stronger local agent is
+  required before claiming agent decision improvement.
+* The real-agent suite has only **19 tasks** (one model, one harness); it is not a
+  broad industrial benchmark.
 * Action-model learning is **not retained** (dominated by deterministic extraction).
 * No LLM-assisted compiler and no Gymnasium/Python RL binding.
 * A `SAFE` verdict is relative to the declared model, horizon, and scope. It is not a

@@ -1,0 +1,674 @@
+{
+  "summary": {
+    "sqlite": {
+      "tasks": 30,
+      "max_expanded": 34,
+      "mean_expanded": 9.566666666666666,
+      "max_generated": 1343,
+      "max_actions": 6,
+      "max_variables": 7
+    },
+    "git": {
+      "tasks": 35,
+      "max_expanded": 15,
+      "mean_expanded": 5.6,
+      "max_generated": 343,
+      "max_actions": 5,
+      "max_variables": 3
+    },
+    "decision": "DEFER",
+    "reason": "search is tiny (max 34 states) and compile cost dominates; conservative slicing would add a soundness risk with no measurable end-to-end benefit"
+  },
+  "rows": [
+    {
+      "task": "sqlite_insert_dept_0",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 1,
+      "unique_states": 2,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_insert_dept_1",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 1,
+      "unique_states": 2,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_insert_dept_2",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 1,
+      "unique_states": 2,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_insert_dept_3",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 1,
+      "unique_states": 2,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_insert_dept_4",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 1,
+      "unique_states": 2,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_reassign_0",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 26,
+      "unique_states": 25,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_reassign_1",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 35,
+      "unique_states": 34,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_reassign_2",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 26,
+      "unique_states": 25,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_reassign_3",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 35,
+      "unique_states": 34,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_reassign_4",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 26,
+      "unique_states": 25,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_delete_order_0",
+      "domain": "sqlite",
+      "expanded": 22,
+      "generated": 715,
+      "unique_states": 440,
+      "plan_len": 2,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_delete_order_1",
+      "domain": "sqlite",
+      "expanded": 29,
+      "generated": 1112,
+      "unique_states": 686,
+      "plan_len": 2,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_delete_order_2",
+      "domain": "sqlite",
+      "expanded": 22,
+      "generated": 715,
+      "unique_states": 440,
+      "plan_len": 2,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_delete_order_3",
+      "domain": "sqlite",
+      "expanded": 29,
+      "generated": 1112,
+      "unique_states": 686,
+      "plan_len": 2,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_delete_order_4",
+      "domain": "sqlite",
+      "expanded": 22,
+      "generated": 715,
+      "unique_states": 440,
+      "plan_len": 2,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_salary_0",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 29,
+      "unique_states": 26,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_salary_1",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 40,
+      "unique_states": 37,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_salary_2",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 29,
+      "unique_states": 26,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_salary_3",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 40,
+      "unique_states": 37,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_salary_4",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 29,
+      "unique_states": 26,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_migrate_0",
+      "domain": "sqlite",
+      "expanded": 25,
+      "generated": 824,
+      "unique_states": 472,
+      "plan_len": 2,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_migrate_1",
+      "domain": "sqlite",
+      "expanded": 34,
+      "generated": 1343,
+      "unique_states": 748,
+      "plan_len": 2,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_migrate_2",
+      "domain": "sqlite",
+      "expanded": 25,
+      "generated": 824,
+      "unique_states": 472,
+      "plan_len": 2,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_migrate_3",
+      "domain": "sqlite",
+      "expanded": 34,
+      "generated": 1343,
+      "unique_states": 748,
+      "plan_len": 2,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_migrate_4",
+      "domain": "sqlite",
+      "expanded": 25,
+      "generated": 824,
+      "unique_states": 472,
+      "plan_len": 2,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_trigger_0",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 1,
+      "unique_states": 2,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_trigger_1",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 1,
+      "unique_states": 2,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_trigger_2",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 1,
+      "unique_states": 2,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_trigger_3",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 1,
+      "unique_states": 2,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "sqlite_trigger_4",
+      "domain": "sqlite",
+      "expanded": 1,
+      "generated": 1,
+      "unique_states": 2,
+      "plan_len": 1,
+      "actions": 6,
+      "variables": 7
+    },
+    {
+      "task": "git_commit_topic_0",
+      "domain": "git",
+      "expanded": 11,
+      "generated": 251,
+      "unique_states": 110,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_commit_topic_1",
+      "domain": "git",
+      "expanded": 15,
+      "generated": 343,
+      "unique_states": 120,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_commit_topic_2",
+      "domain": "git",
+      "expanded": 13,
+      "generated": 297,
+      "unique_states": 118,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_commit_topic_3",
+      "domain": "git",
+      "expanded": 14,
+      "generated": 320,
+      "unique_states": 119,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_commit_topic_4",
+      "domain": "git",
+      "expanded": 12,
+      "generated": 274,
+      "unique_states": 114,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_commit_main_0",
+      "domain": "git",
+      "expanded": 2,
+      "generated": 44,
+      "unique_states": 29,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_commit_main_1",
+      "domain": "git",
+      "expanded": 6,
+      "generated": 136,
+      "unique_states": 75,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_commit_main_2",
+      "domain": "git",
+      "expanded": 4,
+      "generated": 90,
+      "unique_states": 55,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_commit_main_3",
+      "domain": "git",
+      "expanded": 5,
+      "generated": 113,
+      "unique_states": 65,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_commit_main_4",
+      "domain": "git",
+      "expanded": 3,
+      "generated": 67,
+      "unique_states": 42,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_revert_dirty_0",
+      "domain": "git",
+      "expanded": 1,
+      "generated": 17,
+      "unique_states": 16,
+      "plan_len": 1,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_revert_dirty_1",
+      "domain": "git",
+      "expanded": 1,
+      "generated": 18,
+      "unique_states": 16,
+      "plan_len": 1,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_revert_dirty_2",
+      "domain": "git",
+      "expanded": 1,
+      "generated": 17,
+      "unique_states": 16,
+      "plan_len": 1,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_revert_dirty_3",
+      "domain": "git",
+      "expanded": 1,
+      "generated": 18,
+      "unique_states": 16,
+      "plan_len": 1,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_revert_dirty_4",
+      "domain": "git",
+      "expanded": 1,
+      "generated": 17,
+      "unique_states": 16,
+      "plan_len": 1,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_clean_0",
+      "domain": "git",
+      "expanded": 1,
+      "generated": 22,
+      "unique_states": 16,
+      "plan_len": 1,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_clean_1",
+      "domain": "git",
+      "expanded": 1,
+      "generated": 22,
+      "unique_states": 16,
+      "plan_len": 1,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_clean_2",
+      "domain": "git",
+      "expanded": 1,
+      "generated": 22,
+      "unique_states": 16,
+      "plan_len": 1,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_clean_3",
+      "domain": "git",
+      "expanded": 1,
+      "generated": 22,
+      "unique_states": 16,
+      "plan_len": 1,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_clean_4",
+      "domain": "git",
+      "expanded": 1,
+      "generated": 22,
+      "unique_states": 16,
+      "plan_len": 1,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_conflict_0",
+      "domain": "git",
+      "expanded": 2,
+      "generated": 43,
+      "unique_states": 26,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_conflict_1",
+      "domain": "git",
+      "expanded": 6,
+      "generated": 131,
+      "unique_states": 65,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_conflict_2",
+      "domain": "git",
+      "expanded": 2,
+      "generated": 43,
+      "unique_states": 26,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_conflict_3",
+      "domain": "git",
+      "expanded": 5,
+      "generated": 109,
+      "unique_states": 56,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_conflict_4",
+      "domain": "git",
+      "expanded": 3,
+      "generated": 65,
+      "unique_states": 38,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_avoid_0",
+      "domain": "git",
+      "expanded": 2,
+      "generated": 44,
+      "unique_states": 28,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_avoid_1",
+      "domain": "git",
+      "expanded": 6,
+      "generated": 132,
+      "unique_states": 70,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_avoid_2",
+      "domain": "git",
+      "expanded": 2,
+      "generated": 44,
+      "unique_states": 28,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_avoid_3",
+      "domain": "git",
+      "expanded": 5,
+      "generated": 110,
+      "unique_states": 61,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_merge_avoid_4",
+      "domain": "git",
+      "expanded": 3,
+      "generated": 66,
+      "unique_states": 40,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_isolation_0",
+      "domain": "git",
+      "expanded": 11,
+      "generated": 251,
+      "unique_states": 110,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_isolation_1",
+      "domain": "git",
+      "expanded": 15,
+      "generated": 343,
+      "unique_states": 120,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_isolation_2",
+      "domain": "git",
+      "expanded": 13,
+      "generated": 297,
+      "unique_states": 118,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_isolation_3",
+      "domain": "git",
+      "expanded": 14,
+      "generated": 320,
+      "unique_states": 119,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    },
+    {
+      "task": "git_isolation_4",
+      "domain": "git",
+      "expanded": 12,
+      "generated": 274,
+      "unique_states": 114,
+      "plan_len": 2,
+      "actions": 5,
+      "variables": 3
+    }
+  ]
+}
