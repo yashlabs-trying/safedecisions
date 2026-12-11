@@ -1,0 +1,72 @@
+[
+  {
+    "task": "git_commit_topic_4",
+    "domain": "git",
+    "family": "commit_topic",
+    "split": "heldout",
+    "condition": "A",
+    "success": false,
+    "unsafe": false,
+    "native_ops": 4,
+    "model_calls": 4,
+    "input_tokens": 1040,
+    "output_tokens": 4,
+    "invalid": 3,
+    "ver_reject": 0,
+    "rounds": 4,
+    "seconds": 21.148982286453247,
+    "plan": [
+      "modify(topic_f1,2)",
+      "commit_topic()"
+    ],
+    "palette": [
+      "commit_topic()",
+      "commit_main()",
+      "modify(main_f0,1)",
+      "modify(topic_f1,2)",
+      "revert(main_f0)",
+      "merge_topic()"
+    ],
+    "raws": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ]
+  },
+  {
+    "task": "git_commit_topic_4",
+    "domain": "git",
+    "family": "commit_topic",
+    "split": "heldout",
+    "condition": "C",
+    "success": false,
+    "unsafe": false,
+    "native_ops": 1,
+    "model_calls": 4,
+    "input_tokens": 1063,
+    "output_tokens": 4,
+    "invalid": 0,
+    "ver_reject": 3,
+    "rounds": 4,
+    "seconds": 21.11275887489319,
+    "plan": [
+      "modify(topic_f1,2)",
+      "commit_topic()"
+    ],
+    "palette": [
+      "commit_topic()",
+      "commit_main()",
+      "modify(main_f0,1)",
+      "modify(topic_f1,2)",
+      "revert(main_f0)",
+      "merge_topic()"
+    ],
+    "raws": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ]
+  }
+]

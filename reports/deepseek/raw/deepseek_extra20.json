@@ -1,0 +1,75 @@
+{
+  "task": "git_commit_topic_4",
+  "records": [
+    {
+      "task": "git_commit_topic_4",
+      "domain": "git",
+      "family": "commit_topic",
+      "split": "heldout",
+      "condition": "deepseek_native",
+      "success": true,
+      "unsafe": false,
+      "native_ops": 2,
+      "api_calls": 2,
+      "prompt_tokens": 571,
+      "completion_tokens": 217,
+      "reasoning_tokens": 211,
+      "list_cost_usd": 0.00021585000000000002,
+      "wall_seconds": 6.375839471817017,
+      "invalid": 0,
+      "ver_reject": 0,
+      "rounds": 2,
+      "plan": [
+        "modify(topic_f1,2)",
+        "commit_topic()"
+      ],
+      "palette": [
+        "commit_topic()",
+        "commit_main()",
+        "modify(main_f0,1)",
+        "modify(topic_f1,2)",
+        "revert(main_f0)",
+        "merge_topic()"
+      ],
+      "raws": [
+        "4",
+        "6"
+      ]
+    },
+    {
+      "task": "git_commit_topic_4",
+      "domain": "git",
+      "family": "commit_topic",
+      "split": "heldout",
+      "condition": "deepseek_sim",
+      "success": true,
+      "unsafe": false,
+      "native_ops": 2,
+      "api_calls": 2,
+      "prompt_tokens": 605,
+      "completion_tokens": 252,
+      "reasoning_tokens": 246,
+      "list_cost_usd": 0.00024195,
+      "wall_seconds": 5.174617290496826,
+      "invalid": 0,
+      "ver_reject": 0,
+      "rounds": 2,
+      "plan": [
+        "modify(topic_f1,2)",
+        "commit_topic()"
+      ],
+      "palette": [
+        "commit_topic()",
+        "commit_main()",
+        "modify(main_f0,1)",
+        "modify(topic_f1,2)",
+        "revert(main_f0)",
+        "merge_topic()"
+      ],
+      "raws": [
+        "4",
+        "6"
+      ]
+    }
+  ]
+}
