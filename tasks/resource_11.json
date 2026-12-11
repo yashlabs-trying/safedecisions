@@ -1,0 +1,93 @@
+{
+  "actions": [
+    {
+      "effects": [
+        {
+          "target": "resource",
+          "value": "resource + ?a"
+        }
+      ],
+      "name": "add",
+      "params": [
+        {
+          "name": "a",
+          "type": "int",
+          "values": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "effects": [
+        {
+          "target": "resource",
+          "value": "resource - ?a"
+        }
+      ],
+      "name": "spend",
+      "params": [
+        {
+          "name": "a",
+          "type": "int",
+          "values": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "pre": [
+        "resource >= ?a"
+      ]
+    }
+  ],
+  "category": "long_horizon",
+  "constants": {
+    "target": 6
+  },
+  "discount": 1.0,
+  "goal": "resource >= target",
+  "horizon": 6,
+  "invariants": [
+    "resource >= 0"
+  ],
+  "name": "resource_11",
+  "reward": "resource",
+  "rules": [
+    {
+      "expr": "resource >= 0",
+      "target": "ok"
+    },
+    {
+      "expr": "resource / (1.0 * target)",
+      "target": "progress"
+    }
+  ],
+  "schema_version": 1,
+  "variables": [
+    {
+      "default": 5,
+      "init": "5",
+      "kind": "state",
+      "max": 1000,
+      "min": 0,
+      "name": "resource",
+      "type": "int"
+    },
+    {
+      "default": true,
+      "kind": "derived",
+      "name": "ok",
+      "type": "bool"
+    },
+    {
+      "default": 0.0,
+      "kind": "derived",
+      "name": "progress",
+      "type": "real"
+    }
+  ]
+}

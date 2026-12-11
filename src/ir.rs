@@ -1,0 +1,171 @@
+use crate::{EngineError, Result, Value};
+use serde::{Deserialize, Serialize};
+use std::collections::BTreeMap;
+
+fn default_discount() -> f64 {
+    1.0
+}
+fn default_cost() -> f64 {
+    1.0
+}
+
+/// Declarative, versioned Graph IR source schema. This is deliberately a small
+/// data format, not a programming language: every construct has explicit,
+/// documented transition semantics (see reports/TRANSITION_SEMANTICS.md).
+#[derive(Clone, Debug, Serialize, Deserialize)]
+pub struct DomainSpec {
+    pub name: String,
+    #[serde(default)]
+    pub version: Option<u32>,
+    #[serde(default)]
+    pub description: Option<String>,
+    /// Entity types and their finite object domain.
+    #[serde(default)]
+    pub types: BTreeMap<String, Vec<String>>,
+    /// Enumeration types (lowered to bounded integers).
+    #[serde(default)]
+    pub enums: BTreeMap<String, Vec<String>>,
+    /// Global constants referenced by expressions.
+    #[serde(default)]
+    pub constants: BTreeMap<String, serde_json::Value>,
+    pub variables: Vec<VarSpec>,
+    #[serde(default)]
+    pub actions: Vec<ActionSpec>,
+    #[serde(default)]
+    pub rules: Vec<RuleSpec>,
+    #[serde(default)]
+    pub invariants: Vec<String>,
+    #[serde(default)]
+    pub terminations: Vec<String>,
+    #[serde(default)]
+    pub goal: Option<String>,
+    #[serde(default)]
+    pub heuristic: Option<String>,
+    #[serde(default)]
+    pub reward: Option<String>,
+    #[serde(default)]
+    pub horizon: u32,
+    #[serde(default = "default_discount")]
+    pub discount: f64,
+    #[serde(default)]
+    pub max_ground_actions: Option<usize>,
+}
+
+#[derive(Clone, Debug, Serialize, Deserialize)]
+pub struct VarSpec {
+    pub name: String,
+    /// "state" (mutable, writable by effects) or "derived" (recomputed by rules).
+    #[serde(default)]
+    pub kind: Option<String>,
+    #[serde(rename = "type")]
+    pub ty: String,
+    /// Optional single entity axis: the variable is indexed by every object of
+    /// this type. Multi-axis (relational) variables are not supported.
+    #[serde(default)]
+    pub entity: Option<String>,
+    #[serde(default)]
+    pub default: Option<serde_json::Value>,
+    /// Optional initialization expression. For entity-indexed variables, a
+    /// binding `?x` ranges over the entity type.
+    #[serde(default)]
+    pub init: Option<String>,
+    #[serde(default)]
+    pub min: Option<f64>,
+    #[serde(default)]
+    pub max: Option<f64>,
+    #[serde(default)]
+    pub provenance: Option<String>,
+    #[serde(default)]
+    pub unmodeled: bool,
+    #[serde(default)]
+    pub description: Option<String>,
+}
+
+#[derive(Clone, Debug, Serialize, Deserialize)]
+pub struct ActionSpec {
+    pub name: String,
+    #[serde(default)]
+    pub params: Vec<ParamSpec>,
+    #[serde(default)]
+    pub pre: Vec<String>,
+    /// Permission requirements. Evaluated separately from preconditions so that
+    /// verdicts can distinguish "illegal" from "unsafe".
+    #[serde(default)]
+    pub requires: Vec<String>,
+    #[serde(default)]
+    pub effects: Vec<EffectSpec>,
+    #[serde(default = "default_cost")]
+    pub cost: f64,
+    #[serde(default)]
+    pub unmodeled: bool,
+    #[serde(default)]
+    pub description: Option<String>,
+}
+
+#[derive(Clone, Debug, Serialize, Deserialize)]
+pub struct ParamSpec {
+    pub name: String,
+    #[serde(rename = "type")]
+    pub ty: String,
+    /// Explicit finite domain for int/real/enum parameters.
+    #[serde(default)]
+    pub values: Option<Vec<serde_json::Value>>,
+    #[serde(default)]
+    pub min: Option<i64>,
+    #[serde(default)]
+    pub max: Option<i64>,
+}
+
+#[derive(Clone, Debug, Serialize, Deserialize)]
+pub struct EffectSpec {
+    pub target: String,
+    /// Index expression for entity-indexed targets, e.g. "?s" or "api".
+    #[serde(default)]
+    pub index: Option<String>,
+    pub value: String,
+}
+
+#[derive(Clone, Debug, Serialize, Deserialize)]
+pub struct RuleSpec {
+    pub target: String,
+    /// When present, the rule is evaluated once per object of this entity type
+    /// with `?x` bound to that object. The target variable must be indexed by
+    /// the same type.
+    #[serde(default)]
+    pub foreach: Option<String>,
+    pub expr: String,
+    #[serde(default)]
+    pub provenance: Option<String>,
+    #[serde(default)]
+    pub unmodeled: bool,
+}
+
+pub fn json_to_value(v: &serde_json::Value) -> Result<Value> {
+    match v {
+        serde_json::Value::Bool(b) => Ok(Value::Bool(*b)),
+        serde_json::Value::Number(n) => {
+            if let Some(i) = n.as_i64() {
+                Ok(Value::Int(i))
+            } else if let Some(f) = n.as_f64() {
+                Value::real(f)
+            } else {
+                Err(EngineError::Parse(format!("invalid number constant {n}")))
+            }
+        }
+        other => Err(EngineError::Parse(format!(
+            "unsupported constant {other} (only bool/int/real constants are supported)"
+        ))),
+    }
+}
+
+impl DomainSpec {
+    pub fn from_json_str(s: &str) -> Result<DomainSpec> {
+        serde_json::from_str(s).map_err(|e| EngineError::Parse(e.to_string()))
+    }
+
+    pub fn load(path: &std::path::Path) -> Result<DomainSpec> {
+        let text = std::fs::read_to_string(path)
+            .map_err(|e| EngineError::Io(format!("{}: {e}", path.display())))?;
+        Self::from_json_str(&text)
+    }
+}

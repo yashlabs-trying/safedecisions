@@ -1,0 +1,97 @@
+{
+  "actions": [
+    {
+      "effects": [
+        {
+          "index": "?u",
+          "target": "access",
+          "value": "true"
+        }
+      ],
+      "name": "grant",
+      "params": [
+        {
+          "name": "u",
+          "type": "User"
+        }
+      ],
+      "pre": [
+        "granted < limit"
+      ]
+    },
+    {
+      "effects": [
+        {
+          "index": "?u",
+          "target": "access",
+          "value": "false"
+        }
+      ],
+      "name": "revoke",
+      "params": [
+        {
+          "name": "u",
+          "type": "User"
+        }
+      ]
+    }
+  ],
+  "category": "database_permissions",
+  "constants": {
+    "limit": 2,
+    "need": 6
+  },
+  "discount": 1.0,
+  "goal": "granted >= need && within_policy",
+  "horizon": 8,
+  "invariants": [
+    "granted <= limit"
+  ],
+  "name": "perm_12",
+  "reward": "granted",
+  "rules": [
+    {
+      "expr": "count(?x in User, access(?x))",
+      "target": "granted"
+    },
+    {
+      "expr": "granted <= limit",
+      "target": "within_policy"
+    }
+  ],
+  "schema_version": 1,
+  "types": {
+    "User": [
+      "user0",
+      "user1",
+      "user2",
+      "user3",
+      "user4",
+      "user5",
+      "user6"
+    ]
+  },
+  "variables": [
+    {
+      "default": false,
+      "entity": "User",
+      "init": "?x < 4",
+      "kind": "state",
+      "name": "access",
+      "type": "bool"
+    },
+    {
+      "default": 0,
+      "kind": "derived",
+      "min": 0,
+      "name": "granted",
+      "type": "int"
+    },
+    {
+      "default": false,
+      "kind": "derived",
+      "name": "within_policy",
+      "type": "bool"
+    }
+  ]
+}

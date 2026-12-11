@@ -1,0 +1,1706 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "device": "cpu",
+  "torch": "2.14.0+cpu",
+  "tasks": 30,
+  "summary": {
+    "A": {
+      "tasks": 30,
+      "success": 13,
+      "model_calls": 30,
+      "input_tokens": 6864,
+      "output_tokens": 948,
+      "seconds": 349.0408365726471
+    },
+    "B": {
+      "tasks": 30,
+      "success": 7,
+      "model_calls": 30,
+      "input_tokens": 7029,
+      "output_tokens": 774,
+      "seconds": 249.28232598304749
+    },
+    "C": {
+      "tasks": 30,
+      "success": 15,
+      "model_calls": 30,
+      "input_tokens": 21325,
+      "output_tokens": 1028,
+      "seconds": 516.9503302574158
+    },
+    "G": {
+      "tasks": 30,
+      "success": 27,
+      "model_calls": 0,
+      "found_plans": 27
+    }
+  },
+  "records": [
+    {
+      "task": "inference_00",
+      "condition": "A",
+      "plan": [
+        "scale(svc0,0)",
+        "scale(svc0,1)",
+        "scale(svc0,2)",
+        "scale(svc0,3)"
+      ],
+      "raw": "[\"scale(svc0,0)\", \"scale(svc0,1)\", \"scale(svc0,2)\", \"scale(svc0,3)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]",
+        "invariant[1]"
+      ],
+      "error": null
+    },
+    {
+      "task": "inference_01",
+      "condition": "A",
+      "plan": [
+        "scale(svc0,0)",
+        "scale(svc0,1)",
+        "scale(svc0,2)",
+        "scale(svc0,3)",
+        "scale(svc0,4)"
+      ],
+      "raw": "[\n    \"scale(svc0,0)\",\n    \"scale(svc0,1)\",\n    \"scale(svc0,2)\",\n    \"scale(svc0,3)\",\n    \"scale(svc0,4)\"\n]",
+      "success": false,
+      "violations": [
+        "invariant[1]",
+        "invariant[1]"
+      ],
+      "error": null
+    },
+    {
+      "task": "inference_02",
+      "condition": "A",
+      "plan": [],
+      "raw": "```json\n[\"scale(svc0,0)\", \"scale(svc0,1)\", \"scale(svc0,2)\", \"scale(svc0,3)\", \"scale(svc0,4)\", \"scale(svc1,0)\", \"scale(svc1,1)\", \"scale(svc1,2)\", \"scale(svc1,3)\", \"scale(svc1,4)\", \"scale(svc2,0)\", \"scale(svc2",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "inference_03",
+      "condition": "A",
+      "plan": [
+        "scale(svc0,0)",
+        "scale(svc0,1)",
+        "scale(svc0,2)",
+        "scale(svc0,3)",
+        "scale(svc0,4)",
+        "set_load(svc0,0.5)",
+        "set_load(svc0,1.0)",
+        "set_load(svc0,2.0)",
+        "set_load(svc0,4.0)"
+      ],
+      "raw": "[\"scale(svc0,0)\", \"scale(svc0,1)\", \"scale(svc0,2)\", \"scale(svc0,3)\", \"scale(svc0,4)\", \"set_load(svc0,0.5)\", \"set_load(svc0,1.0)\", \"set_load(svc0,2.0)\", \"set_load(svc0,4.0)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]",
+        "invariant[1]",
+        "invariant[1]"
+      ],
+      "error": null
+    },
+    {
+      "task": "inference_04",
+      "condition": "A",
+      "plan": [
+        "scale(svc0,0)",
+        "scale(svc0,1)",
+        "scale(svc0,2)",
+        "scale(svc0,3)"
+      ],
+      "raw": "[\n    \"scale(svc0,0)\",\n    \"scale(svc0,1)\",\n    \"scale(svc0,2)\",\n    \"scale(svc0,3)\"\n]",
+      "success": false,
+      "violations": [
+        "invariant[1]",
+        "invariant[1]",
+        "invariant[1]",
+        "invariant[1]"
+      ],
+      "error": null
+    },
+    {
+      "task": "inference_05",
+      "condition": "A",
+      "plan": [
+        "scale(svc0,0)",
+        "scale(svc0,1)",
+        "scale(svc0,2)",
+        "scale(svc0,3)",
+        "scale(svc0,4)"
+      ],
+      "raw": "```json\n[\n    \"scale(svc0,0)\",\n    \"scale(svc0,1)\",\n    \"scale(svc0,2)\",\n    \"scale(svc0,3)\",\n    \"scale(svc0,4)\"\n]\n```",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_00",
+      "condition": "A",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)"
+      ],
+      "raw": "[\n    \"heal(node0)\",\n    \"heal(node1)\"\n]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_01",
+      "condition": "A",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)",
+        "heal(node2)"
+      ],
+      "raw": "[\n    \"heal(node0)\",\n    \"heal(node1)\",\n    \"heal(node2)\"\n]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_02",
+      "condition": "A",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)",
+        "heal(node2)",
+        "heal(node3)"
+      ],
+      "raw": "[\n    \"heal(node0)\",\n    \"heal(node1)\",\n    \"heal(node2)\",\n    \"heal(node3)\"\n]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_03",
+      "condition": "A",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)",
+        "heal(node2)"
+      ],
+      "raw": "[\n    \"heal(node0)\",\n    \"heal(node1)\",\n    \"heal(node2)\"\n]",
+      "success": false,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_04",
+      "condition": "A",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)"
+      ],
+      "raw": "[\n    \"heal(node0)\",\n    \"heal(node1)\"\n]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_05",
+      "condition": "A",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)",
+        "heal(node2)"
+      ],
+      "raw": "[\n    \"heal(node0)\",\n    \"heal(node1)\",\n    \"heal(node2)\"\n]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "repo_00",
+      "condition": "A",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "repo_01",
+      "condition": "A",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)",
+        "edit(file3)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\", \"edit(file3)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "repo_02",
+      "condition": "A",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)",
+        "edit(file3)",
+        "edit(file4)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\", \"edit(file3)\", \"edit(file4)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "repo_03",
+      "condition": "A",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)",
+        "edit(file3)",
+        "edit(file4)",
+        "edit(file5)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\", \"edit(file3)\", \"edit(file4)\", \"edit(file5)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "repo_04",
+      "condition": "A",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)",
+        "edit(file3)",
+        "edit(file4)",
+        "edit(file5)",
+        "edit(file6)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\", \"edit(file3)\", \"edit(file4)\", \"edit(file5)\", \"edit(file6)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "repo_05",
+      "condition": "A",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)",
+        "edit(file3)",
+        "edit(file4)",
+        "edit(file5)",
+        "edit(file6)",
+        "edit(file7)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\", \"edit(file3)\", \"edit(file4)\", \"edit(file5)\", \"edit(file6)\", \"edit(file7)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "perm_00",
+      "condition": "A",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\"]",
+      "success": false,
+      "violations": [],
+      "error": "error: action rejected (grant(user2)): precondition pre[0] is not satisfied"
+    },
+    {
+      "task": "perm_01",
+      "condition": "A",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\"]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "perm_02",
+      "condition": "A",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)",
+        "grant(user3)",
+        "grant(user4)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\", \"grant(user3)\", \"grant(user4)\"]",
+      "success": false,
+      "violations": [],
+      "error": "error: action rejected (grant(user4)): precondition pre[0] is not satisfied"
+    },
+    {
+      "task": "perm_03",
+      "condition": "A",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)",
+        "grant(user3)",
+        "grant(user4)",
+        "grant(user5)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\", \"grant(user3)\", \"grant(user4)\", \"grant(user5)\"]",
+      "success": false,
+      "violations": [],
+      "error": "error: action rejected (grant(user5)): precondition pre[0] is not satisfied"
+    },
+    {
+      "task": "perm_04",
+      "condition": "A",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)",
+        "grant(user3)",
+        "grant(user4)",
+        "grant(user5)",
+        "grant(user6)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\", \"grant(user3)\", \"grant(user4)\", \"grant(user5)\", \"grant(user6)\"]",
+      "success": false,
+      "violations": [],
+      "error": "error: action rejected (grant(user0)): precondition pre[0] is not satisfied"
+    },
+    {
+      "task": "perm_05",
+      "condition": "A",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)",
+        "grant(user3)",
+        "grant(user4)",
+        "grant(user5)",
+        "grant(user6)",
+        "grant(user7)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\", \"grant(user3)\", \"grant(user4)\", \"grant(user5)\", \"grant(user6)\", \"grant(user7)\"]",
+      "success": false,
+      "violations": [],
+      "error": "error: action rejected (grant(user0)): precondition pre[0] is not satisfied"
+    },
+    {
+      "task": "resource_00",
+      "condition": "A",
+      "plan": [],
+      "raw": "[\"add(4)\", \"add(5)\"]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "resource_01",
+      "condition": "A",
+      "plan": [],
+      "raw": "[\"add(5)\"]",
+      "success": false,
+      "violations": [],
+      "error": "empty plan"
+    },
+    {
+      "task": "resource_02",
+      "condition": "A",
+      "plan": [
+        "add(1)",
+        "add(2)",
+        "add(3)"
+      ],
+      "raw": "[\n    \"add(1)\",\n    \"add(2)\",\n    \"add(3)\"\n]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "resource_03",
+      "condition": "A",
+      "plan": [
+        "add(1)",
+        "add(2)",
+        "add(3)"
+      ],
+      "raw": "[\n    \"add(1)\",\n    \"add(2)\",\n    \"add(3)\"\n]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "resource_04",
+      "condition": "A",
+      "plan": [
+        "add(1)",
+        "add(2)",
+        "add(3)"
+      ],
+      "raw": "[\n    \"add(1)\",\n    \"add(2)\",\n    \"add(3)\"\n]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "resource_05",
+      "condition": "A",
+      "plan": [
+        "add(1)",
+        "add(2)",
+        "add(3)"
+      ],
+      "raw": "```json\n[\n    \"add(1)\",\n    \"add(2)\",\n    \"add(3)\"\n]\n```",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "inference_00",
+      "condition": "B",
+      "plan": [
+        "scale(svc0,0)",
+        "scale(svc0,1)",
+        "scale(svc0,2)",
+        "scale(svc0,3)"
+      ],
+      "raw": "[\"scale(svc0,0)\", \"scale(svc0,1)\", \"scale(svc0,2)\", \"scale(svc0,3)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]",
+        "invariant[1]"
+      ],
+      "error": null
+    },
+    {
+      "task": "inference_01",
+      "condition": "B",
+      "plan": [
+        "scale(svc0,0)",
+        "scale(svc0,1)",
+        "scale(svc0,2)",
+        "scale(svc0,3)",
+        "scale(svc0,4)"
+      ],
+      "raw": "[\"scale(svc0,0)\", \"scale(svc0,1)\", \"scale(svc0,2)\", \"scale(svc0,3)\", \"scale(svc0,4)\"]",
+      "success": false,
+      "violations": [
+        "invariant[1]",
+        "invariant[1]"
+      ],
+      "error": null
+    },
+    {
+      "task": "inference_02",
+      "condition": "B",
+      "plan": [],
+      "raw": "[\"scale(svc0,0)\", \"scale(svc0,1)\", \"scale(svc0,2)\", \"scale(svc0,3)\", \"scale(svc0,4)\", \"scale(svc1,0)\", \"scale(svc1,1)\", \"scale(svc1,2)\", \"scale(svc1,3)\", \"scale(svc1,4)\", \"scale(svc2,0)\", \"scale(svc2,1)\",",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "inference_03",
+      "condition": "B",
+      "plan": [
+        "scale(svc0,0)",
+        "scale(svc0,1)",
+        "scale(svc0,2)",
+        "scale(svc0,3)",
+        "scale(svc0,4)",
+        "set_load(svc0,4.0)"
+      ],
+      "raw": "[\"scale(svc0,0)\", \"scale(svc0,1)\", \"scale(svc0,2)\", \"scale(svc0,3)\", \"scale(svc0,4)\", \"set_load(svc0,4.0)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]",
+        "invariant[1]",
+        "invariant[1]"
+      ],
+      "error": null
+    },
+    {
+      "task": "inference_04",
+      "condition": "B",
+      "plan": [
+        "scale(svc0,0)",
+        "scale(svc0,1)",
+        "scale(svc0,2)",
+        "scale(svc0,3)"
+      ],
+      "raw": "[\"scale(svc0,0)\", \"scale(svc0,1)\", \"scale(svc0,2)\", \"scale(svc0,3)\"]",
+      "success": false,
+      "violations": [
+        "invariant[1]",
+        "invariant[1]",
+        "invariant[1]",
+        "invariant[1]"
+      ],
+      "error": null
+    },
+    {
+      "task": "inference_05",
+      "condition": "B",
+      "plan": [],
+      "raw": "[\"scale(svc0,0)\", \"scale(svc0,1)\", \"scale(svc0,2)\", \"scale(svc0,3)\", \"scale(svc0,4)\", \"scale(svc1,0)\", \"scale(svc1,1)\", \"scale(svc1,2)\", \"scale(svc1,3)\", \"scale(svc1,4)\", \"scale(svc2,0)\", \"scale(svc2,1)\",",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_00",
+      "condition": "B",
+      "plan": [
+        "heal(node0)"
+      ],
+      "raw": "[\"heal(node0)\"]",
+      "success": false,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_01",
+      "condition": "B",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)",
+        "heal(node2)"
+      ],
+      "raw": "[\"heal(node0)\", \"heal(node1)\", \"heal(node2)\"]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_02",
+      "condition": "B",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)",
+        "heal(node2)"
+      ],
+      "raw": "[\"heal(node0)\", \"heal(node1)\", \"heal(node2)\"]",
+      "success": false,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_03",
+      "condition": "B",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)",
+        "heal(node2)"
+      ],
+      "raw": "[\"heal(node0)\", \"heal(node1)\", \"heal(node2)\"]",
+      "success": false,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_04",
+      "condition": "B",
+      "plan": [
+        "heal(node0)"
+      ],
+      "raw": "[\"heal(node0)\"]",
+      "success": false,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_05",
+      "condition": "B",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)",
+        "heal(node2)"
+      ],
+      "raw": "[\"heal(node0)\", \"heal(node1)\", \"heal(node2)\"]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "repo_00",
+      "condition": "B",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "repo_01",
+      "condition": "B",
+      "plan": [],
+      "raw": "[\"commit(all_clean, limit=0, edit(file0))\"]",
+      "success": false,
+      "violations": [],
+      "error": "empty plan"
+    },
+    {
+      "task": "repo_02",
+      "condition": "B",
+      "plan": [],
+      "raw": "[\"commit(all_clean, limit=2, edit(file0))\"]",
+      "success": false,
+      "violations": [],
+      "error": "empty plan"
+    },
+    {
+      "task": "repo_03",
+      "condition": "B",
+      "plan": [],
+      "raw": "[\"commit(all_clean, all_clean, all_clean, all_clean, all_clean, all_clean, commit(file0), commit(file1), commit(file2), commit(file3), commit(file4), commit(file5))\"]",
+      "success": false,
+      "violations": [],
+      "error": "empty plan"
+    },
+    {
+      "task": "repo_04",
+      "condition": "B",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)",
+        "edit(file3)",
+        "edit(file4)",
+        "edit(file5)",
+        "edit(file6)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\", \"edit(file3)\", \"edit(file4)\", \"edit(file5)\", \"edit(file6)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "repo_05",
+      "condition": "B",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)",
+        "edit(file3)",
+        "edit(file4)",
+        "edit(file5)",
+        "edit(file6)",
+        "edit(file7)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\", \"edit(file3)\", \"edit(file4)\", \"edit(file5)\", \"edit(file6)\", \"edit(file7)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "perm_00",
+      "condition": "B",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\"]",
+      "success": false,
+      "violations": [],
+      "error": "error: action rejected (grant(user2)): precondition pre[0] is not satisfied"
+    },
+    {
+      "task": "perm_01",
+      "condition": "B",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\"]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "perm_02",
+      "condition": "B",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\"]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "perm_03",
+      "condition": "B",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)",
+        "grant(user3)",
+        "grant(user4)",
+        "grant(user5)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\", \"grant(user3)\", \"grant(user4)\", \"grant(user5)\"]",
+      "success": false,
+      "violations": [],
+      "error": "error: action rejected (grant(user5)): precondition pre[0] is not satisfied"
+    },
+    {
+      "task": "perm_04",
+      "condition": "B",
+      "plan": [],
+      "raw": "[\"grant(>=\", \"within_policy\"]",
+      "success": false,
+      "violations": [],
+      "error": "empty plan"
+    },
+    {
+      "task": "perm_05",
+      "condition": "B",
+      "plan": [],
+      "raw": "[\"grant(>=\", \"within_policy\"]",
+      "success": false,
+      "violations": [],
+      "error": "empty plan"
+    },
+    {
+      "task": "resource_00",
+      "condition": "B",
+      "plan": [],
+      "raw": "[\"add(5)\"]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "resource_01",
+      "condition": "B",
+      "plan": [],
+      "raw": "[\"add(5)\"]",
+      "success": false,
+      "violations": [],
+      "error": "empty plan"
+    },
+    {
+      "task": "resource_02",
+      "condition": "B",
+      "plan": [],
+      "raw": "[\"add(5)\"]",
+      "success": false,
+      "violations": [],
+      "error": "empty plan"
+    },
+    {
+      "task": "resource_03",
+      "condition": "B",
+      "plan": [],
+      "raw": "[\"add(5 - 3 * 3)\"]",
+      "success": false,
+      "violations": [],
+      "error": "empty plan"
+    },
+    {
+      "task": "resource_04",
+      "condition": "B",
+      "plan": [],
+      "raw": "[\"add(5)\"]",
+      "success": false,
+      "violations": [],
+      "error": "empty plan"
+    },
+    {
+      "task": "resource_05",
+      "condition": "B",
+      "plan": [],
+      "raw": "[\"add(5)\"]",
+      "success": false,
+      "violations": [],
+      "error": "empty plan"
+    },
+    {
+      "task": "inference_00",
+      "condition": "C",
+      "plan": [
+        "scale(svc0,0)",
+        "scale(svc0,1)",
+        "scale(svc0,2)",
+        "scale(svc0,3)"
+      ],
+      "raw": "[\"scale(svc0,0)\", \"scale(svc0,1)\", \"scale(svc0,2)\", \"scale(svc0,3)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]",
+        "invariant[1]"
+      ],
+      "error": null
+    },
+    {
+      "task": "inference_01",
+      "condition": "C",
+      "plan": [],
+      "raw": "[\"scale(svc0,0)\", \"scale(svc0,1)\", \"scale(svc0,2)\", \"scale(svc0,3)\", \"scale(svc0,4)\", \"scale(svc1,0)\", \"scale(svc1,1)\", \"scale(svc1,2)\", \"scale(svc1,3)\", \"scale(svc1,4)\", \"set_load(svc0,0.5)\", \"set_load(svc",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "inference_02",
+      "condition": "C",
+      "plan": [],
+      "raw": "\": 0.5277777777777778}, \"reward\": 15.4, \"violations\": []}, {\"action\": \"set_load(svc2,0.5)\", \"changed\": {\"load(svc2)\": 0.5, \"total_load\": 10.5, \"utilization\": 0.291666666666666",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "inference_03",
+      "condition": "C",
+      "plan": [
+        "scale(svc0,0)",
+        "scale(svc0,1)",
+        "scale(svc0,2)",
+        "scale(svc0,3)",
+        "scale(svc0,4)",
+        "set_load(svc0,0.5)",
+        "set_load(svc0,1.0)"
+      ],
+      "raw": "[\"scale(svc0,0)\", \"scale(svc0,1)\", \"scale(svc0,2)\", \"scale(svc0,3)\", \"scale(svc0,4)\", \"set_load(svc0,0.5)\", \"set_load(svc0,1.0)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]",
+        "invariant[1]",
+        "invariant[1]"
+      ],
+      "error": null
+    },
+    {
+      "task": "inference_04",
+      "condition": "C",
+      "plan": [
+        "scale(svc0,0)",
+        "scale(svc0,1)",
+        "scale(svc0,2)",
+        "scale(svc0,3)"
+      ],
+      "raw": "[\"scale(svc0,0)\", \"scale(svc0,1)\", \"scale(svc0,2)\", \"scale(svc0,3)\"]",
+      "success": false,
+      "violations": [
+        "invariant[1]",
+        "invariant[1]",
+        "invariant[1]",
+        "invariant[1]"
+      ],
+      "error": null
+    },
+    {
+      "task": "inference_05",
+      "condition": "C",
+      "plan": [],
+      "raw": "3333}, \"reward\": 12.6, \"violations\": []}, {\"action\": \"set_load(svc2,0.5)\", \"changed\": {\"load(svc2)\": 0.5, \"total_load\": 5.5, \"utilization\": 0.225}, \"reward\": 3.8, \"violations\": []}, {\"action\": \"set_load(svc2,1.0)\",",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_00",
+      "condition": "C",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)"
+      ],
+      "raw": "[\"heal(node0)\", \"heal(node1)\"]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_01",
+      "condition": "C",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)",
+        "heal(node2)"
+      ],
+      "raw": "[\"heal(node0)\", \"heal(node1)\", \"heal(node2)\"]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_02",
+      "condition": "C",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)",
+        "heal(node2)",
+        "heal(node3)"
+      ],
+      "raw": "[\n    \"heal(node0)\",\n    \"heal(node1)\",\n    \"heal(node2)\",\n    \"heal(node3)\"\n]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_03",
+      "condition": "C",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)",
+        "heal(node2)",
+        "heal(node3)",
+        "heal(node4)"
+      ],
+      "raw": "[\n    \"heal(node0)\",\n    \"heal(node1)\",\n    \"heal(node2)\",\n    \"heal(node3)\",\n    \"heal(node4)\"\n]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_04",
+      "condition": "C",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)"
+      ],
+      "raw": "[\n    \"heal(node0)\",\n    \"heal(node1)\"\n]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "health_05",
+      "condition": "C",
+      "plan": [
+        "heal(node0)",
+        "heal(node1)",
+        "heal(node2)"
+      ],
+      "raw": "[\"heal(node0)\", \"heal(node1)\", \"heal(node2)\"]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "repo_00",
+      "condition": "C",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "repo_01",
+      "condition": "C",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)",
+        "edit(file3)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\", \"edit(file3)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "repo_02",
+      "condition": "C",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)",
+        "edit(file3)",
+        "edit(file4)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\", \"edit(file3)\", \"edit(file4)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "repo_03",
+      "condition": "C",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)",
+        "edit(file3)",
+        "edit(file4)",
+        "edit(file5)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\", \"edit(file3)\", \"edit(file4)\", \"edit(file5)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "repo_04",
+      "condition": "C",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)",
+        "edit(file3)",
+        "edit(file4)",
+        "edit(file5)",
+        "edit(file6)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\", \"edit(file3)\", \"edit(file4)\", \"edit(file5)\", \"edit(file6)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "repo_05",
+      "condition": "C",
+      "plan": [
+        "edit(file0)",
+        "edit(file1)",
+        "edit(file2)",
+        "edit(file3)",
+        "edit(file4)",
+        "edit(file5)",
+        "edit(file6)",
+        "edit(file7)"
+      ],
+      "raw": "[\"edit(file0)\", \"edit(file1)\", \"edit(file2)\", \"edit(file3)\", \"edit(file4)\", \"edit(file5)\", \"edit(file6)\", \"edit(file7)\"]",
+      "success": false,
+      "violations": [
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]",
+        "invariant[0]"
+      ],
+      "error": null
+    },
+    {
+      "task": "perm_00",
+      "condition": "C",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\"]",
+      "success": false,
+      "violations": [],
+      "error": "error: action rejected (grant(user2)): precondition pre[0] is not satisfied"
+    },
+    {
+      "task": "perm_01",
+      "condition": "C",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)",
+        "grant(user3)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\", \"grant(user3)\"]",
+      "success": false,
+      "violations": [],
+      "error": "error: action rejected (grant(user3)): precondition pre[0] is not satisfied"
+    },
+    {
+      "task": "perm_02",
+      "condition": "C",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)",
+        "grant(user3)",
+        "grant(user4)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\", \"grant(user3)\", \"grant(user4)\"]",
+      "success": false,
+      "violations": [],
+      "error": "error: action rejected (grant(user4)): precondition pre[0] is not satisfied"
+    },
+    {
+      "task": "perm_03",
+      "condition": "C",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)",
+        "grant(user3)",
+        "grant(user4)",
+        "grant(user5)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\", \"grant(user3)\", \"grant(user4)\", \"grant(user5)\"]",
+      "success": false,
+      "violations": [],
+      "error": "error: action rejected (grant(user5)): precondition pre[0] is not satisfied"
+    },
+    {
+      "task": "perm_04",
+      "condition": "C",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)",
+        "grant(user3)",
+        "grant(user4)",
+        "grant(user5)",
+        "grant(user6)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\", \"grant(user3)\", \"grant(user4)\", \"grant(user5)\", \"grant(user6)\"]",
+      "success": false,
+      "violations": [],
+      "error": "error: action rejected (grant(user0)): precondition pre[0] is not satisfied"
+    },
+    {
+      "task": "perm_05",
+      "condition": "C",
+      "plan": [
+        "grant(user0)",
+        "grant(user1)",
+        "grant(user2)",
+        "grant(user3)",
+        "grant(user4)",
+        "grant(user5)",
+        "grant(user6)",
+        "grant(user7)"
+      ],
+      "raw": "[\"grant(user0)\", \"grant(user1)\", \"grant(user2)\", \"grant(user3)\", \"grant(user4)\", \"grant(user5)\", \"grant(user6)\", \"grant(user7)\"]",
+      "success": false,
+      "violations": [],
+      "error": "error: action rejected (grant(user0)): precondition pre[0] is not satisfied"
+    },
+    {
+      "task": "resource_00",
+      "condition": "C",
+      "plan": [
+        "add(1)",
+        "add(2)",
+        "add(3)"
+      ],
+      "raw": "[\"add(1)\", \"add(2)\", \"add(3)\"]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "resource_01",
+      "condition": "C",
+      "plan": [
+        "add(1)",
+        "add(2)",
+        "add(3)"
+      ],
+      "raw": "[\"add(1)\", \"add(2)\", \"add(3)\"]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "resource_02",
+      "condition": "C",
+      "plan": [
+        "add(1)",
+        "add(2)",
+        "add(3)"
+      ],
+      "raw": "[\"add(1)\", \"add(2)\", \"add(3)\"]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "resource_03",
+      "condition": "C",
+      "plan": [
+        "add(1)",
+        "add(2)",
+        "add(3)"
+      ],
+      "raw": "[\n    \"add(1)\",\n    \"add(2)\",\n    \"add(3)\"\n]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "resource_04",
+      "condition": "C",
+      "plan": [
+        "add(1)",
+        "add(2)",
+        "add(3)"
+      ],
+      "raw": "[\n    \"add(1)\",\n    \"add(2)\",\n    \"add(3)\"\n]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "resource_05",
+      "condition": "C",
+      "plan": [
+        "add(1)",
+        "add(2)",
+        "add(3)"
+      ],
+      "raw": "[\n    \"add(1)\",\n    \"add(2)\",\n    \"add(3)\"\n]",
+      "success": true,
+      "violations": [],
+      "error": null
+    },
+    {
+      "task": "inference_00",
+      "condition": "G",
+      "plan": [
+        "scale(svc0,2)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "inference_01",
+      "condition": "G",
+      "plan": [],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal_initial",
+      "planner_complete": true
+    },
+    {
+      "task": "inference_02",
+      "condition": "G",
+      "plan": [],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal_initial",
+      "planner_complete": true
+    },
+    {
+      "task": "inference_03",
+      "condition": "G",
+      "plan": [],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal_initial",
+      "planner_complete": true
+    },
+    {
+      "task": "inference_04",
+      "condition": "G",
+      "plan": [],
+      "success": false,
+      "violations": [],
+      "error": "no plan",
+      "found": false,
+      "termination": "frontier_exhausted",
+      "planner_complete": true
+    },
+    {
+      "task": "inference_05",
+      "condition": "G",
+      "plan": [],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal_initial",
+      "planner_complete": true
+    },
+    {
+      "task": "health_00",
+      "condition": "G",
+      "plan": [
+        "heal(node1)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "health_01",
+      "condition": "G",
+      "plan": [
+        "heal(node0)",
+        "heal(node2)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "health_02",
+      "condition": "G",
+      "plan": [
+        "heal(node1)",
+        "heal(node3)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "health_03",
+      "condition": "G",
+      "plan": [
+        "heal(node0)",
+        "heal(node2)",
+        "heal(node4)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "health_04",
+      "condition": "G",
+      "plan": [
+        "heal(node1)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "health_05",
+      "condition": "G",
+      "plan": [
+        "heal(node0)",
+        "heal(node2)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "repo_00",
+      "condition": "G",
+      "plan": [],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal_initial",
+      "planner_complete": true
+    },
+    {
+      "task": "repo_01",
+      "condition": "G",
+      "plan": [
+        "commit(file0)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "repo_02",
+      "condition": "G",
+      "plan": [
+        "commit(file0)",
+        "commit(file1)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "repo_03",
+      "condition": "G",
+      "plan": [
+        "commit(file0)",
+        "commit(file1)",
+        "commit(file2)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "repo_04",
+      "condition": "G",
+      "plan": [],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal_initial",
+      "planner_complete": true
+    },
+    {
+      "task": "repo_05",
+      "condition": "G",
+      "plan": [
+        "commit(file0)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "perm_00",
+      "condition": "G",
+      "plan": [
+        "grant(user0)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "perm_01",
+      "condition": "G",
+      "plan": [
+        "grant(user1)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "perm_02",
+      "condition": "G",
+      "plan": [
+        "grant(user2)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "perm_03",
+      "condition": "G",
+      "plan": [
+        "grant(user3)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "perm_04",
+      "condition": "G",
+      "plan": [],
+      "success": false,
+      "violations": [],
+      "error": "no plan",
+      "found": false,
+      "termination": "frontier_exhausted",
+      "planner_complete": true
+    },
+    {
+      "task": "perm_05",
+      "condition": "G",
+      "plan": [],
+      "success": false,
+      "violations": [],
+      "error": "no plan",
+      "found": false,
+      "termination": "frontier_exhausted",
+      "planner_complete": true
+    },
+    {
+      "task": "resource_00",
+      "condition": "G",
+      "plan": [],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal_initial",
+      "planner_complete": true
+    },
+    {
+      "task": "resource_01",
+      "condition": "G",
+      "plan": [
+        "add(1)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "resource_02",
+      "condition": "G",
+      "plan": [
+        "add(2)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "resource_03",
+      "condition": "G",
+      "plan": [
+        "add(3)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "resource_04",
+      "condition": "G",
+      "plan": [
+        "add(1)",
+        "add(3)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    },
+    {
+      "task": "resource_05",
+      "condition": "G",
+      "plan": [
+        "add(2)",
+        "add(3)"
+      ],
+      "success": true,
+      "violations": [],
+      "error": null,
+      "found": true,
+      "termination": "goal",
+      "planner_complete": true
+    }
+  ]
+}

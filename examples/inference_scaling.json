@@ -1,0 +1,127 @@
+{
+  "name": "inference_scaling",
+  "version": 1,
+  "description": "AI inference capacity planning: replicas, per-replica capacity, modeled load; utilization derived; safety invariants on utilization and availability.",
+  "types": {
+    "Service": ["api", "worker"]
+  },
+  "constants": {
+    "target_util": 0.7,
+    "max_util": 0.9
+  },
+  "variables": [
+    {
+      "name": "replicas",
+      "kind": "state",
+      "type": "int",
+      "entity": "Service",
+      "default": 2,
+      "min": 0,
+      "max": 8,
+      "provenance": "configured"
+    },
+    {
+      "name": "capacity",
+      "kind": "state",
+      "type": "real",
+      "entity": "Service",
+      "default": 4.0,
+      "min": 0.0,
+      "provenance": "modeled-estimate"
+    },
+    {
+      "name": "load",
+      "kind": "state",
+      "type": "real",
+      "entity": "Service",
+      "default": 5.0,
+      "min": 0.0,
+      "provenance": "modeled-estimate"
+    },
+    {
+      "name": "total_capacity",
+      "kind": "derived",
+      "type": "real",
+      "default": 0.0,
+      "min": 0.0,
+      "provenance": "derived"
+    },
+    {
+      "name": "total_load",
+      "kind": "derived",
+      "type": "real",
+      "default": 0.0,
+      "min": 0.0,
+      "provenance": "derived"
+    },
+    {
+      "name": "utilization",
+      "kind": "derived",
+      "type": "real",
+      "default": 0.0,
+      "provenance": "derived"
+    },
+    {
+      "name": "healthy",
+      "kind": "derived",
+      "type": "bool",
+      "default": false,
+      "provenance": "derived"
+    }
+  ],
+  "rules": [
+    {
+      "target": "total_capacity",
+      "expr": "sum(?s in Service, capacity(?s) * replicas(?s))"
+    },
+    {
+      "target": "total_load",
+      "expr": "sum(?s in Service, load(?s))"
+    },
+    {
+      "target": "utilization",
+      "expr": "if total_capacity > 0.0 then total_load / total_capacity else 0.0"
+    },
+    {
+      "target": "healthy",
+      "expr": "utilization <= max_util && total_capacity >= 1.0"
+    }
+  ],
+  "actions": [
+    {
+      "name": "scale",
+      "params": [
+        { "name": "s", "type": "Service" },
+        { "name": "n", "type": "int", "min": 0, "max": 8 }
+      ],
+      "pre": ["?n >= 0"],
+      "requires": ["true"],
+      "effects": [
+        { "target": "replicas", "index": "?s", "value": "?n" }
+      ],
+      "cost": 1.0
+    },
+    {
+      "name": "set_load",
+      "params": [
+        { "name": "s", "type": "Service" },
+        { "name": "v", "type": "real", "values": [0.0, 2.0, 5.0, 9.0] }
+      ],
+      "pre": [],
+      "requires": ["true"],
+      "effects": [
+        { "target": "load", "index": "?s", "value": "?v" }
+      ],
+      "cost": 1.0
+    }
+  ],
+  "invariants": [
+    "total_capacity >= 1.0",
+    "utilization <= max_util"
+  ],
+  "terminations": [],
+  "goal": "healthy && utilization >= 0.5 && utilization <= 0.8",
+  "reward": "total_load - 0.05 * total_capacity",
+  "horizon": 20,
+  "discount": 0.95
+}

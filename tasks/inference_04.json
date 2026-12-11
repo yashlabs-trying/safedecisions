@@ -1,0 +1,143 @@
+{
+  "actions": [
+    {
+      "effects": [
+        {
+          "index": "?s",
+          "target": "replicas",
+          "value": "?n"
+        }
+      ],
+      "name": "scale",
+      "params": [
+        {
+          "name": "s",
+          "type": "Svc"
+        },
+        {
+          "max": 4,
+          "min": 0,
+          "name": "n",
+          "type": "int"
+        }
+      ]
+    },
+    {
+      "effects": [
+        {
+          "index": "?s",
+          "target": "load",
+          "value": "?v"
+        }
+      ],
+      "name": "set_load",
+      "params": [
+        {
+          "name": "s",
+          "type": "Svc"
+        },
+        {
+          "name": "v",
+          "type": "real",
+          "values": [
+            0.5,
+            1.0,
+            2.0,
+            4.0,
+            8.0
+          ]
+        }
+      ]
+    }
+  ],
+  "category": "inference_infrastructure",
+  "constants": {
+    "max_util": 0.7
+  },
+  "discount": 1.0,
+  "goal": "healthy",
+  "horizon": 4,
+  "invariants": [
+    "total_capacity >= 1.0",
+    "utilization <= max_util"
+  ],
+  "name": "inference_04",
+  "reward": "total_load - 0.1 * total_capacity",
+  "rules": [
+    {
+      "expr": "sum(?s in Svc, capacity(?s) * replicas(?s))",
+      "target": "total_capacity"
+    },
+    {
+      "expr": "sum(?s in Svc, load(?s))",
+      "target": "total_load"
+    },
+    {
+      "expr": "if total_capacity > 0.0 then total_load / total_capacity else 0.0",
+      "target": "utilization"
+    },
+    {
+      "expr": "utilization <= max_util && total_capacity >= 1.0",
+      "target": "healthy"
+    }
+  ],
+  "schema_version": 1,
+  "types": {
+    "Svc": [
+      "svc0",
+      "svc1"
+    ]
+  },
+  "variables": [
+    {
+      "default": 1,
+      "entity": "Svc",
+      "kind": "state",
+      "max": 4,
+      "min": 0,
+      "name": "replicas",
+      "type": "int"
+    },
+    {
+      "default": 3.0,
+      "entity": "Svc",
+      "kind": "state",
+      "min": 0.0,
+      "name": "capacity",
+      "type": "real"
+    },
+    {
+      "default": 1.0,
+      "entity": "Svc",
+      "init": "real(?x) + 6.0",
+      "kind": "state",
+      "min": 0.0,
+      "name": "load",
+      "type": "real"
+    },
+    {
+      "default": 0.0,
+      "kind": "derived",
+      "name": "total_capacity",
+      "type": "real"
+    },
+    {
+      "default": 0.0,
+      "kind": "derived",
+      "name": "total_load",
+      "type": "real"
+    },
+    {
+      "default": 0.0,
+      "kind": "derived",
+      "name": "utilization",
+      "type": "real"
+    },
+    {
+      "default": false,
+      "kind": "derived",
+      "name": "healthy",
+      "type": "bool"
+    }
+  ]
+}

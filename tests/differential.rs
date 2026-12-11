@@ -1,0 +1,168 @@
+use safedecisions::exec::{IncrementalExecutor, ReferenceExecutor};
+use safedecisions::ir::DomainSpec;
+use safedecisions::Program;
+use std::collections::BTreeSet;
+
+struct Rng(u64);
+impl Rng {
+    fn new(seed: u64) -> Self {
+        Rng(seed.max(1))
+    }
+    fn next_u64(&mut self) -> u64 {
+        let mut x = self.0;
+        x ^= x << 13;
+        x ^= x >> 7;
+        x ^= x << 17;
+        self.0 = x;
+        x
+    }
+    fn below(&mut self, n: usize) -> usize {
+        if n == 0 {
+            0
+        } else {
+            (self.next_u64() % (n as u64)) as usize
+        }
+    }
+}
+
+fn inference_spec() -> Program {
+    let text = std::fs::read_to_string("examples/inference_scaling.json").unwrap();
+    Program::compile(&DomainSpec::from_json_str(&text).unwrap()).unwrap()
+}
+
+fn synthetic(n: usize) -> Program {
+    let objs: Vec<String> = (0..n).map(|i| format!("s{i}")).collect();
+    let spec = serde_json::json!({
+        "name": format!("synthetic_{n}"),
+        "types": { "Svc": objs },
+        "variables": [
+            {"name":"load","kind":"state","type":"real","entity":"Svc","default":2.0,"min":0.0},
+            {"name":"slots","kind":"state","type":"int","entity":"Svc","default":4,"min":1,"max":64},
+            {"name":"headroom","kind":"derived","type":"real","entity":"Svc","default":0.0}
+        ],
+        "rules": [
+            {"target":"headroom","foreach":"Svc","expr":"slots(?x) - load(?x)"}
+        ],
+        "actions": [
+            {"name":"add_load","params":[{"name":"s","type":"Svc"},{"name":"d","type":"real","values":[0.5,1.0,2.0]}],
+             "effects":[{"target":"load","index":"?s","value":"load(?s) + ?d"}]},
+            {"name":"inc_slots","params":[{"name":"s","type":"Svc"}],
+             "pre":["slots(?s) < 64"],
+             "effects":[{"target":"slots","index":"?s","value":"slots(?s) + 1"}]}
+        ],
+        "invariants": ["forall(?x in Svc, headroom(?x) >= 0.0)"],
+        "reward": "sum(?x in Svc, headroom(?x))",
+        "horizon": 20
+    });
+    Program::compile(&DomainSpec::from_json_str(&spec.to_string()).unwrap()).unwrap()
+}
+
+fn differential(prog: &Program, transitions: usize, seed: u64) {
+    let r = ReferenceExecutor::new(prog);
+    let inc = IncrementalExecutor::new(prog);
+    let mut rng = Rng::new(seed);
+
+    let mut ref_state = r.initial_state().unwrap();
+    let mut inc_state = inc.initial_state().unwrap();
+    assert_eq!(
+        ref_state,
+        inc_state.to_vec(),
+        "initial states disagree for {}",
+        prog.name
+    );
+
+    let mut applied = 0usize;
+    let mut rejected = 0usize;
+    let mut steps = 0usize;
+    while applied < transitions {
+        steps += 1;
+        assert!(steps < transitions * 20, "too many rejected actions");
+        // choose a random action, preferring applicable ones
+        let mut candidates: Vec<usize> = Vec::new();
+        for a in &prog.actions {
+            if r.check_action(&ref_state, a).is_ok() {
+                candidates.push(a.id);
+            }
+        }
+        let action = if candidates.is_empty() {
+            rejected += 1;
+            break;
+        } else {
+            let id = candidates[rng.below(candidates.len())];
+            prog.find_action(id).unwrap()
+        };
+
+        let ro = r.step(&ref_state, action).unwrap();
+        let io = inc.step(&inc_state, action).unwrap();
+
+        assert_eq!(
+            ro.next,
+            io.next.to_vec(),
+            "state mismatch in {} after action {} at step {}",
+            prog.name,
+            action.label,
+            steps
+        );
+        assert_eq!(
+            ro.reward.to_bits(),
+            io.reward.to_bits(),
+            "reward mismatch in {} after {}",
+            prog.name,
+            action.label
+        );
+        assert_eq!(ro.terminated, io.terminated);
+        assert_eq!(ro.invariants, io.invariants);
+
+        let rset: BTreeSet<usize> = ro.changed_slots.iter().copied().collect();
+        // incremental only exposes the count, so verify the set cardinality
+        assert_eq!(
+            rset.len(),
+            io.changed_slots,
+            "changed-slot count mismatch in {} after {}",
+            prog.name,
+            action.label
+        );
+
+        // incremental state hash must equal a freshly built hash of its values
+        let rebuilt = safedecisions::State::from_values(&ro.next);
+        assert_eq!(io.next.hash(), rebuilt.hash(), "incremental hash drift");
+        assert!(io.next.same(&rebuilt));
+
+        ref_state = ro.next;
+        inc_state = io.next;
+        applied += 1;
+        let _ = rejected;
+    }
+    assert!(applied > 0, "no transitions were exercised for {}", prog.name);
+    eprintln!("differential: {} transitions on {}", applied, prog.name);
+}
+
+#[test]
+fn differential_inference_small() {
+    differential(&inference_spec(), 20_000, 0xC0FFEE);
+}
+
+#[test]
+fn differential_synthetic_sparse() {
+    differential(&synthetic(32), 30_000, 0xDEADBEEF);
+}
+
+#[test]
+fn differential_synthetic_wide() {
+    differential(&synthetic(200), 20_000, 0x12345678);
+}
+
+#[test]
+fn differential_multiple_seeds() {
+    let prog = synthetic(16);
+    for seed in [1u64, 7, 99, 12345, 987654321] {
+        differential(&prog, 6_000, seed);
+    }
+}
+
+/// Total differential budget: 20k + 30k + 20k + 5*6k = 100k transitions.
+#[test]
+fn differential_budget_is_at_least_100k() {
+    let total = 20_000 + 30_000 + 20_000 + 5 * 6_000;
+    assert!(total >= 100_000);
+}

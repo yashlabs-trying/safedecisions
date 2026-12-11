@@ -1,0 +1,86 @@
+{
+  "actions": [
+    {
+      "effects": [
+        {
+          "index": "?n",
+          "target": "healthy",
+          "value": "true"
+        }
+      ],
+      "name": "heal",
+      "params": [
+        {
+          "name": "n",
+          "type": "Node"
+        }
+      ]
+    },
+    {
+      "effects": [
+        {
+          "index": "?n",
+          "target": "healthy",
+          "value": "false"
+        }
+      ],
+      "name": "kill",
+      "params": [
+        {
+          "name": "n",
+          "type": "Node"
+        }
+      ]
+    }
+  ],
+  "category": "distributed_systems",
+  "discount": 1.0,
+  "goal": "all_healthy",
+  "horizon": 5,
+  "invariants": [
+    "healthy_count >= 1"
+  ],
+  "name": "health_17",
+  "reward": "healthy_count",
+  "rules": [
+    {
+      "expr": "forall(?x in Node, healthy(?x))",
+      "target": "all_healthy"
+    },
+    {
+      "expr": "count(?x in Node, healthy(?x))",
+      "target": "healthy_count"
+    }
+  ],
+  "schema_version": 1,
+  "types": {
+    "Node": [
+      "node0",
+      "node1",
+      "node2"
+    ]
+  },
+  "variables": [
+    {
+      "default": false,
+      "entity": "Node",
+      "init": "?x % 2 == 1",
+      "kind": "state",
+      "name": "healthy",
+      "type": "bool"
+    },
+    {
+      "default": false,
+      "kind": "derived",
+      "name": "all_healthy",
+      "type": "bool"
+    },
+    {
+      "default": 0,
+      "kind": "derived",
+      "min": 0,
+      "name": "healthy_count",
+      "type": "int"
+    }
+  ]
+}

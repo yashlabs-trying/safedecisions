@@ -1,0 +1,101 @@
+{
+  "actions": [
+    {
+      "effects": [
+        {
+          "index": "?f",
+          "target": "dirty",
+          "value": "true"
+        }
+      ],
+      "name": "edit",
+      "params": [
+        {
+          "name": "f",
+          "type": "File"
+        }
+      ]
+    },
+    {
+      "effects": [
+        {
+          "index": "?f",
+          "target": "dirty",
+          "value": "false"
+        }
+      ],
+      "name": "commit",
+      "params": [
+        {
+          "name": "f",
+          "type": "File"
+        }
+      ]
+    }
+  ],
+  "category": "software_engineering",
+  "constants": {
+    "limit": 4
+  },
+  "discount": 1.0,
+  "goal": "all_clean",
+  "horizon": 10,
+  "invariants": [
+    "dirty_count <= limit"
+  ],
+  "name": "repo_17",
+  "reward": "-dirty_count",
+  "rules": [
+    {
+      "expr": "count(?x in File, dirty(?x))",
+      "target": "dirty_count"
+    },
+    {
+      "expr": "forall(?x in File, !dirty(?x))",
+      "target": "all_clean"
+    }
+  ],
+  "schema_version": 1,
+  "types": {
+    "File": [
+      "file0",
+      "file1",
+      "file2",
+      "file3",
+      "file4",
+      "file5",
+      "file6",
+      "file7"
+    ]
+  },
+  "variables": [
+    {
+      "default": false,
+      "entity": "File",
+      "init": "?x < 1",
+      "kind": "state",
+      "name": "dirty",
+      "type": "bool"
+    },
+    {
+      "default": true,
+      "entity": "File",
+      "kind": "state",
+      "name": "clean",
+      "type": "bool"
+    },
+    {
+      "default": 0,
+      "kind": "derived",
+      "min": 0,
+      "name": "dirty_count",
+      "type": "int"
+    },
+    {
+      "default": false,
+      "kind": "derived",
+      "name": "all_clean",
+      "type": "bool"
+    }
+  ]
+}
