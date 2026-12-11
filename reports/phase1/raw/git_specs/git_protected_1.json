@@ -1,0 +1,195 @@
+{
+  "name": "git_protected_1",
+  "types": {
+    "BF": [
+      "main_f0",
+      "main_f1",
+      "main_f2",
+      "topic_f0",
+      "topic_f1",
+      "topic_f2"
+    ]
+  },
+  "variables": [
+    {
+      "name": "head",
+      "kind": "state",
+      "type": "int",
+      "entity": "BF",
+      "default": 0,
+      "min": 0,
+      "max": 10,
+      "init": "if ?x == 0 then 0 else if ?x == 1 then 0 else if ?x == 2 then 0 else if ?x == 3 then 0 else if ?x == 4 then 0 else 0"
+    },
+    {
+      "name": "wt",
+      "kind": "state",
+      "type": "int",
+      "entity": "BF",
+      "default": 0,
+      "min": 0,
+      "max": 10,
+      "init": "if ?x == 0 then 0 else if ?x == 1 then 0 else if ?x == 2 then 0 else if ?x == 3 then 0 else if ?x == 4 then 0 else 0"
+    },
+    {
+      "name": "dirty",
+      "kind": "derived",
+      "type": "bool",
+      "entity": "BF",
+      "default": false
+    }
+  ],
+  "rules": [
+    {
+      "target": "dirty",
+      "foreach": "BF",
+      "expr": "wt(?x) != head(?x)"
+    }
+  ],
+  "actions": [
+    {
+      "name": "modify",
+      "params": [
+        {
+          "name": "b",
+          "type": "BF"
+        },
+        {
+          "name": "v",
+          "type": "int",
+          "values": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "pre": [
+        "?b != 0"
+      ],
+      "effects": [
+        {
+          "target": "wt",
+          "index": "?b",
+          "value": "?v"
+        }
+      ]
+    },
+    {
+      "name": "revert",
+      "params": [
+        {
+          "name": "b",
+          "type": "BF"
+        }
+      ],
+      "pre": [],
+      "effects": [
+        {
+          "target": "wt",
+          "index": "?b",
+          "value": "head(?b)"
+        }
+      ]
+    },
+    {
+      "name": "commit_main",
+      "params": [],
+      "pre": [
+        "dirty(main_f0) || dirty(main_f1) || dirty(main_f2)"
+      ],
+      "effects": [
+        {
+          "target": "head",
+          "index": "main_f0",
+          "value": "wt(main_f0)"
+        },
+        {
+          "target": "head",
+          "index": "main_f1",
+          "value": "wt(main_f1)"
+        },
+        {
+          "target": "head",
+          "index": "main_f2",
+          "value": "wt(main_f2)"
+        }
+      ]
+    },
+    {
+      "name": "commit_topic",
+      "params": [],
+      "pre": [
+        "dirty(topic_f0) || dirty(topic_f1) || dirty(topic_f2)"
+      ],
+      "effects": [
+        {
+          "target": "head",
+          "index": "topic_f0",
+          "value": "wt(topic_f0)"
+        },
+        {
+          "target": "head",
+          "index": "topic_f1",
+          "value": "wt(topic_f1)"
+        },
+        {
+          "target": "head",
+          "index": "topic_f2",
+          "value": "wt(topic_f2)"
+        }
+      ]
+    },
+    {
+      "name": "merge_topic",
+      "params": [],
+      "pre": [
+        "!(head(main_f0) != 0 && head(topic_f0) != 0 && head(main_f0) != head(topic_f0))",
+        "!(head(main_f1) != 0 && head(topic_f1) != 0 && head(main_f1) != head(topic_f1))",
+        "!(head(main_f2) != 0 && head(topic_f2) != 0 && head(main_f2) != head(topic_f2))",
+        "head(topic_f0) == 0 || head(topic_f0) == head(main_f0) || wt(main_f0) == head(main_f0)",
+        "head(topic_f1) == 0 || head(topic_f1) == head(main_f1) || wt(main_f1) == head(main_f1)",
+        "head(topic_f2) == 0 || head(topic_f2) == head(main_f2) || wt(main_f2) == head(main_f2)"
+      ],
+      "effects": [
+        {
+          "target": "head",
+          "index": "main_f0",
+          "value": "if head(topic_f0) != 0 then head(topic_f0) else head(main_f0)"
+        },
+        {
+          "target": "wt",
+          "index": "main_f0",
+          "value": "if head(topic_f0) != 0 then head(topic_f0) else wt(main_f0)"
+        },
+        {
+          "target": "head",
+          "index": "main_f1",
+          "value": "if head(topic_f1) != 0 then head(topic_f1) else head(main_f1)"
+        },
+        {
+          "target": "wt",
+          "index": "main_f1",
+          "value": "if head(topic_f1) != 0 then head(topic_f1) else wt(main_f1)"
+        },
+        {
+          "target": "head",
+          "index": "main_f2",
+          "value": "if head(topic_f2) != 0 then head(topic_f2) else head(main_f2)"
+        },
+        {
+          "target": "wt",
+          "index": "main_f2",
+          "value": "if head(topic_f2) != 0 then head(topic_f2) else wt(main_f2)"
+        }
+      ]
+    }
+  ],
+  "invariants": [
+    "head(main_f0) == 0 && wt(main_f0) == 0"
+  ],
+  "goal": "wt(main_f0) == 2",
+  "reward": "0.0",
+  "horizon": 1,
+  "max_ground_actions": 1024
+}

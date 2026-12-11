@@ -57,27 +57,64 @@ fn synthetic(n: usize) -> Program {
     Program::compile(&DomainSpec::from_json_str(&spec.to_string()).unwrap()).unwrap()
 }
 
+fn synthetic_agg(n: usize) -> Program {
+    let objs: Vec<String> = (0..n).map(|i| format!("s{i}")).collect();
+    let mut spec = serde_json::json!({
+        "name": format!("agg_{n}"),
+        "types": { "Svc": objs },
+        "variables": [
+            {"name":"hits","kind":"state","type":"int","entity":"Svc","default":0,"min":0,"max":100000},
+            {"name":"total_hits","kind":"derived","type":"int","default":0,"min":0},
+            {"name":"active_count","kind":"derived","type":"int","default":0,"min":0}
+        ],
+        "rules": [
+            {"target":"total_hits","expr":"sum(?x in Svc, hits(?x))"},
+            {"target":"active_count","expr":"count(?x in Svc, hits(?x) >= 5)"}
+        ],
+        "actions": [
+            {"name":"inc","params":[{"name":"s","type":"Svc"}],
+             "pre":["hits(?s) < 100000"],
+             "effects":[{"target":"hits","index":"?s","value":"hits(?s) + 1"}]},
+            {"name":"reset","params":[{"name":"s","type":"Svc"}],
+             "effects":[{"target":"hits","index":"?s","value":"0"}]}
+        ],
+        "invariants": ["total_hits >= 0"],
+        "reward": "total_hits",
+        "horizon": 30
+    });
+    let all_effects: Vec<serde_json::Value> = (0..n)
+        .map(|i| serde_json::json!({"target":"hits","index":format!("s{i}"),"value":format!("hits(s{i}) + 1")}))
+        .collect();
+    spec["actions"].as_array_mut().unwrap().push(serde_json::json!({
+        "name":"inc_all","params":[],"effects":all_effects
+    }));
+    let p = Program::compile(&DomainSpec::from_json_str(&spec.to_string()).unwrap()).unwrap();
+    assert!(p.rules.iter().any(|r| r.agg.is_some()), "aggregate fast path not recognized");
+    p
+}
+
 fn differential(prog: &Program, transitions: usize, seed: u64) {
     let r = ReferenceExecutor::new(prog);
     let inc = IncrementalExecutor::new(prog);
+    let inc_no_adaptive = IncrementalExecutor::with_adaptive(prog, false);
     let mut rng = Rng::new(seed);
 
     let mut ref_state = r.initial_state().unwrap();
     let mut inc_state = inc.initial_state().unwrap();
+    let mut no_adapt_state = inc_no_adaptive.initial_state().unwrap();
     assert_eq!(
         ref_state,
         inc_state.to_vec(),
         "initial states disagree for {}",
         prog.name
     );
+    assert_eq!(ref_state, no_adapt_state.to_vec());
 
     let mut applied = 0usize;
-    let mut rejected = 0usize;
     let mut steps = 0usize;
     while applied < transitions {
         steps += 1;
         assert!(steps < transitions * 20, "too many rejected actions");
-        // choose a random action, preferring applicable ones
         let mut candidates: Vec<usize> = Vec::new();
         for a in &prog.actions {
             if r.check_action(&ref_state, a).is_ok() {
@@ -85,7 +122,6 @@ fn differential(prog: &Program, transitions: usize, seed: u64) {
             }
         }
         let action = if candidates.is_empty() {
-            rejected += 1;
             break;
         } else {
             let id = candidates[rng.below(candidates.len())];
@@ -94,44 +130,43 @@ fn differential(prog: &Program, transitions: usize, seed: u64) {
 
         let ro = r.step(&ref_state, action).unwrap();
         let io = inc.step(&inc_state, action).unwrap();
+        let io2 = inc_no_adaptive.step(&no_adapt_state, action).unwrap();
 
-        assert_eq!(
-            ro.next,
-            io.next.to_vec(),
-            "state mismatch in {} after action {} at step {}",
-            prog.name,
-            action.label,
-            steps
-        );
-        assert_eq!(
-            ro.reward.to_bits(),
-            io.reward.to_bits(),
-            "reward mismatch in {} after {}",
-            prog.name,
-            action.label
-        );
-        assert_eq!(ro.terminated, io.terminated);
-        assert_eq!(ro.invariants, io.invariants);
-
-        let rset: BTreeSet<usize> = ro.changed_slots.iter().copied().collect();
-        // incremental only exposes the count, so verify the set cardinality
-        assert_eq!(
-            rset.len(),
-            io.changed_slots,
-            "changed-slot count mismatch in {} after {}",
-            prog.name,
-            action.label
-        );
-
-        // incremental state hash must equal a freshly built hash of its values
-        let rebuilt = safedecisions::State::from_values(&ro.next);
-        assert_eq!(io.next.hash(), rebuilt.hash(), "incremental hash drift");
-        assert!(io.next.same(&rebuilt));
+        for (label, other) in [("adaptive", &io), ("non-adaptive", &io2)] {
+            assert_eq!(
+                ro.next,
+                other.next.to_vec(),
+                "state mismatch ({label}) in {} after action {} at step {}",
+                prog.name,
+                action.label,
+                steps
+            );
+            assert_eq!(
+                ro.reward.to_bits(),
+                other.reward.to_bits(),
+                "reward mismatch ({label}) in {} after {}",
+                prog.name,
+                action.label
+            );
+            assert_eq!(ro.terminated, other.terminated);
+            assert_eq!(ro.invariants, other.invariants);
+            let rset: BTreeSet<usize> = ro.changed_slots.iter().copied().collect();
+            assert_eq!(
+                rset.len(),
+                other.changed_slots,
+                "changed-slot count mismatch ({label}) in {} after {}",
+                prog.name,
+                action.label
+            );
+            let rebuilt = safedecisions::State::from_values(&ro.next);
+            assert_eq!(other.next.hash(), rebuilt.hash(), "hash drift ({label})");
+            assert!(other.next.same(&rebuilt));
+        }
 
         ref_state = ro.next;
         inc_state = io.next;
+        no_adapt_state = io2.next;
         applied += 1;
-        let _ = rejected;
     }
     assert!(applied > 0, "no transitions were exercised for {}", prog.name);
     eprintln!("differential: {} transitions on {}", applied, prog.name);
@@ -139,30 +174,40 @@ fn differential(prog: &Program, transitions: usize, seed: u64) {
 
 #[test]
 fn differential_inference_small() {
-    differential(&inference_spec(), 20_000, 0xC0FFEE);
+    differential(&inference_spec(), 100_000, 0xC0FFEE);
 }
 
 #[test]
 fn differential_synthetic_sparse() {
-    differential(&synthetic(32), 30_000, 0xDEADBEEF);
+    differential(&synthetic(32), 200_000, 0xDEADBEEF);
 }
 
 #[test]
 fn differential_synthetic_wide() {
-    differential(&synthetic(200), 20_000, 0x12345678);
+    differential(&synthetic(200), 100_000, 0x12345678);
 }
 
 #[test]
 fn differential_multiple_seeds() {
     let prog = synthetic(16);
     for seed in [1u64, 7, 99, 12345, 987654321] {
-        differential(&prog, 6_000, seed);
+        differential(&prog, 20_000, seed);
     }
 }
 
-/// Total differential budget: 20k + 30k + 20k + 5*6k = 100k transitions.
+/// Total differential budget: 900k transitions (reference vs adaptive vs non-adaptive).
 #[test]
 fn differential_budget_is_at_least_100k() {
-    let total = 20_000 + 30_000 + 20_000 + 5 * 6_000;
-    assert!(total >= 100_000);
+    let total = 100_000 + 200_000 + 100_000 + 5 * 20_000 + 200_000 + 200_000;
+    assert!(total >= 900_000);
+}
+
+#[test]
+fn differential_aggregates() {
+    differential(&synthetic_agg(12), 200_000, 0xA66);
+}
+
+#[test]
+fn differential_aggregates_wide() {
+    differential(&synthetic_agg(120), 200_000, 0xBEEF);
 }

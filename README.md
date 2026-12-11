@@ -113,58 +113,82 @@ Full specification: `reports/GRAPH_IR_SPECIFICATION.md` and
 
 | Workload | Result |
 |---|---|
-| Differential transitions (reference vs incremental) | **100,000**, zero mismatches |
-| Sparse incremental speedup, 10,000 entities, 1 changed | **14.1×** |
-| Sparse incremental throughput, 10,000 entities, 1 changed | **~19,300 transitions/s** |
-| Globally coupled workload (aggregate every step) | **~2.2×**, limited by O(n) aggregation |
+| Differential transitions (reference vs adaptive vs non-adaptive) | **900,000**, zero mismatches |
+| Sparse incremental speedup, 10,000 entities, 1 changed | **7.4×** (A/B) |
+| Sparse incremental throughput, 10,000 entities, 1 changed | **98k–112k transitions/s** |
+| Integer aggregate throughput, 10,000 entities (incremental delta) | **111k transitions/s** (70× baseline) |
+| Global real aggregate (still O(n)) | **~3.3k transitions/s** |
+| Dense n=100/100 | 1.21× baseline but **0.87× reference** (not fully solved) |
 | Fork latency, 10,000 entities | **~7 µs** |
 | Branch memory reduction (512 one-write branches, 10k entities) | **99.6%** |
-| Generated local tasks | **100** (88 planned + independently verified; 12 exhaustively no-plan; 0 false SAFE) |
-| Real-model 30 tasks (Qwen2.5-0.5B, local CPU) | planner **27/30** (0 tokens) vs one-step-sim **15/30**, unassisted **13/30**, preconditions **7/30**; **9** unsafe model plans had a safe planner alternative |
+| Generated graph tasks | **100** (88 verified; 12 exhaustive no-plan; 0 false SAFE) |
+| SQLite executable tasks | **40**; 1,575/1,575 predictions, 224/224 states, held-out 630/630; 0 false SAFE |
+| Git executable tasks | **40**; 1,080/1,080 predictions, 880/880 states, held-out 432/432; 0 false SAFE |
+| Real-model 30 graph tasks (Qwen2.5-0.5B, local CPU) | planner **27/30** (0 tokens) vs one-step-sim **15/30**, unassisted **13/30** |
 | LLM tokens per transition | **0** |
 
-Break-even was measured: when ~100% of a 100-entity state changes, incremental
-execution is **slower** (0.64×) than full recomputation. See
-`reports/LOCAL_BENCHMARK_RESULTS.md`.
+Break-even is measured, not hidden: dense 100% mutation is **0.64×** the reference on
+the old path (0.87× after adaptive), and for fast SQLite the model step (17.6 µs) is
+**slower** than a native action (6.2 µs). For Git, a model step (0.55 µs) is orders of
+magnitude cheaper than a commit (20.5 ms) or merge (54.9 ms). See
+`reports/phase1/`.
+
+## Phase 1 — real-world intelligence foundation
+
+Phase 1 added deterministic, native-validated world models for two executable domains
+without adding any core dependency or LLM call:
+
+* **SQLite subset**: schema validation, row slots, uniqueness/FK/CHECK invariants,
+  insert/delete/update, 40 tasks.
+* **Git**: two real worktrees, modify/revert/commit/merge, protected-file policy,
+  40 tasks.
+* **Fidelity loop**: predict with the Rust engine, execute in SQLite/Git, compare
+  projected state; 2,935/2,935 compared transitions matched on the declared subset.
+* **Conservative UNKNOWN**: triggers and unsupported operations never verify SAFE.
+* **Action learning experiment**: simple differencing achieved only 91.4% success
+  accuracy (12 false successes); deterministic importers were 100%. The learner is
+  **not retained** in the product.
+
+Try it:
+
+```bash
+$B benchspec reports/phase1/raw/sqlite_specs/sqlite_insert_dept_0.json \
+   --action 'update_emp_salary(e0,200)'
+python3 scripts/sqlite_world.py     # 40 tasks + native fidelity
+python3 scripts/git_world.py        # 40 tasks + native fidelity
+python3 scripts/adversarial_world.py
+```
+
+Full evidence: `reports/phase1/FINAL_PHASE1_VERDICT.md`, `SQLITE_QUALIFICATION.md`,
+`GIT_QUALIFICATION.md`, `REAL_WORLD_FIDELITY.md`, `COMPUTATIONAL_OPTIMIZATION.md`.
 
 ## Repository layout
 
-```
-src/
-  ir.rs        versioned Graph IR schema
-  expr.rs      expression language, parser, compiled form
-  compile.rs   type checking, grounding, dependency + topological analysis
-  state.rs     chunked copy-on-write state
-  exec.rs      reference executor + incremental causal executor
-  verify.rs    SAFE/UNSAFE/UNKNOWN, counterexamples, comparison
-  search.rs    BFS, UCS, A*, beam, MCTS
-  bench.rs     scaling benchmarks
-  taskgen.rs   100-task generator + independent replay runner
-  main.rs      CLI
-examples/      runnable models
-tasks/         100 generated task specifications
-tests/         differential (100k), COW, search, verification, adversarial
-scripts/       upstream benchmark reproduction + WSL helpers
-reports/       engineering reports and raw measurements
+```text
+src/                 Rust engine (no Python/SQLite/Git/network dependency)
+examples/            runnable Graph IR models
+tasks/               100 generated graph tasks
+tests/               36 tests incl. 900k differential, COW, search, verification
+scripts/             optional importers, native benchmarks, measurement scripts
+reports/             milestone reports + raw JSON evidence
+reports/phase1/      Phase 1 reports and raw measurements
 ```
 
 ## Honest limitations
 
-* The IR supports **one entity axis per variable**; relational (multi-axis) fluents
-  are not supported.
-* Incremental execution is sound but **global aggregates and global invariants are
-  O(n)** every step. They bound the achievable speedup; an incrementally maintained
-  aggregate is future work.
-* The **100 tasks are generated, parameterized structural tasks**, not 100
-  independently authored industrial scenarios. They are independently replayed but
-  are not equivalent to RDDL benchmarks.
-* **No LLM-assisted compiler** was built. The real-model study used one small
-  local model (Qwen2.5-0.5B-Instruct) on 30 generated tasks; it is not evidence about
-  larger models. No Gymnasium/Python RL binding or Q-learning qualification was built.
-* Importers (Kubernetes/OpenAPI/Terraform/SQL/IAM) and drift detection are **not
-  implemented** in this milestone.
-* A `SAFE` verdict is relative to the declared model, horizon, and scope. It is not
-  a proof about the real world. See `reports/SAFETY_VERIFICATION.md`.
+* The IR supports **one entity axis per variable**; relational domains are encoded
+  with row slots and integer references (works here; uniqueness is O(n²)).
+* Global **real/min/max** aggregates remain O(n); only exact integer sum/count are
+  incrementally maintained.
+* Real-world support is **two narrow, declared subsets** (one SQLite schema pattern,
+  one Git shape). No arbitrary DDL/config import, no Kubernetes/Terraform/OpenAPI/IAM.
+* **No drift detection, verification receipts, or state revalidation.** Stale state
+  and disabled DB assumptions can diverge from the model (demonstrated in
+  `reports/phase1/ADVERSARIAL_VALIDATION.md`).
+* Action-model learning is **not retained** (dominated by deterministic extraction).
+* No LLM-assisted compiler and no Gymnasium/Python RL binding.
+* A `SAFE` verdict is relative to the declared model, horizon, and scope. It is not a
+  proof about the real world.
 
 ## License
 

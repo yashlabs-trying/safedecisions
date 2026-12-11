@@ -779,12 +779,13 @@ impl CExpr {
         match self {
             CExpr::Unary(op, a) => {
                 let a = a.fold();
-                if a.is_const() {
-                    if let Ok(v) = a.eval(EMPTY, &mut []) {
+                let e = CExpr::Unary(op, Box::new(a));
+                if e.is_const() {
+                    if let Ok(v) = e.eval(EMPTY, &mut []) {
                         return CExpr::Const(v);
                     }
                 }
-                CExpr::Unary(op, Box::new(a))
+                e
             }
             CExpr::Binary(op, a, b) => {
                 let a = a.fold();

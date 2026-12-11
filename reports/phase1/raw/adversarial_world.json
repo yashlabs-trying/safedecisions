@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "name": "unsupported_trigger_is_unknown",
+      "verdict": "UNKNOWN",
+      "pass": true
+    },
+    {
+      "name": "disabled_fk_enforcement",
+      "model": "UNSAFE",
+      "native_ok": true,
+      "native_error": null,
+      "diverged": false,
+      "pass": true,
+      "note": "model assumes PRAGMA foreign_keys=ON; importer must verify this"
+    },
+    {
+      "name": "stale_state_divergence",
+      "model": "UNSAFE",
+      "native_ok": true,
+      "diverged": true,
+      "pass": true,
+      "note": "receipts/state revalidation are required before acting on a stale observation"
+    },
+    {
+      "name": "unknown_action_rejected",
+      "pass": true,
+      "error": "error: action rejected (not_an_action()): no grounded action matches"
+    }
+  ],
+  "all_expected": true
+}

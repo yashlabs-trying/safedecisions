@@ -60,6 +60,17 @@ pub struct Action {
     pub unmodeled: bool,
 }
 
+/// Analysis for the restricted incremental-aggregate fast path.
+#[derive(Clone, Debug)]
+pub struct AggInfo {
+    pub kind: AggKind,
+    pub bind: u32,
+    pub n: usize,
+    pub body: CExpr,
+    /// Variable bases referenced per object through the aggregate binding.
+    pub local_bases: Vec<usize>,
+}
+
 #[derive(Clone, Debug)]
 pub struct Rule {
     pub target_var: usize,
@@ -72,6 +83,8 @@ pub struct Rule {
     pub dep_slots: Vec<usize>,
     /// per-object dependencies: (slot base, bind id, object count)
     pub dep_bound: Vec<(usize, u32, usize)>,
+    /// Present only for `sum`/`count` aggregates that can be maintained by delta.
+    pub agg: Option<AggInfo>,
     pub unmodeled: bool,
     pub source: String,
 }
@@ -429,6 +442,8 @@ impl Program {
                 )));
             }
             target_rule.insert(target, rule_idx);
+            let agg = analyze_agg(&cexpr, foreach_bind, &slot_var, &vars)
+                .filter(|_| tvar.ty == Ty::Int);
             rules.push(Rule {
                 target_var: target,
                 foreach_bind,
@@ -437,6 +452,7 @@ impl Program {
                 dep_vars: dep_vars.into_iter().collect(),
                 dep_slots: dep_slots.into_iter().collect(),
                 dep_bound: dep_bound.into_iter().collect(),
+                agg,
                 unmodeled: rs.unmodeled || tvar.unmodeled,
                 source: rs.expr.clone(),
             });
@@ -1160,6 +1176,132 @@ fn compile_func(
 }
 
 // ------------------------------ dependencies --------------------------------
+
+// ------------------------ incremental aggregate analysis --------------------
+
+fn infer_ty(e: &CExpr, slot_var: &[usize], vars: &[VarInfo]) -> Ty {
+    match e {
+        CExpr::Const(v) => type_of_value(v),
+        CExpr::Slot(s) => vars[slot_var[*s]].ty,
+        CExpr::BoundSlot { base, .. } => vars[slot_var[*base]].ty,
+        CExpr::BoundIndex { .. } => Ty::Int,
+        CExpr::Unary(UnOp::Neg, a) => infer_ty(a, slot_var, vars),
+        CExpr::Unary(UnOp::Not, _) => Ty::Bool,
+        CExpr::Binary(op, a, b) => match op {
+            BinOp::Add | BinOp::Sub | BinOp::Mul => {
+                let ta = infer_ty(a, slot_var, vars);
+                let tb = infer_ty(b, slot_var, vars);
+                if ta == Ty::Real || tb == Ty::Real {
+                    Ty::Real
+                } else {
+                    Ty::Int
+                }
+            }
+            BinOp::Div => Ty::Real,
+            BinOp::Mod => Ty::Int,
+            _ => Ty::Bool,
+        },
+        CExpr::If(_, a, b) => {
+            let ta = infer_ty(a, slot_var, vars);
+            let tb = infer_ty(b, slot_var, vars);
+            if ta == Ty::Real || tb == Ty::Real {
+                Ty::Real
+            } else {
+                ta
+            }
+        }
+        CExpr::Agg { kind, body, .. } => match kind {
+            AggKind::Count => Ty::Int,
+            AggKind::Forall | AggKind::Exists => Ty::Bool,
+            AggKind::Sum | AggKind::Min | AggKind::Max => infer_ty(body, slot_var, vars),
+        },
+        CExpr::Call(f, xs) => match f {
+            Func::Abs => xs
+                .first()
+                .map(|x| infer_ty(x, slot_var, vars))
+                .unwrap_or(Ty::Int),
+            Func::Floor | Func::Ceil | Func::Round | Func::ToInt => Ty::Int,
+            Func::Min | Func::Max => xs
+                .first()
+                .map(|x| infer_ty(x, slot_var, vars))
+                .unwrap_or(Ty::Int),
+            Func::Sqrt | Func::Pow | Func::Clamp | Func::ToReal => Ty::Real,
+        },
+    }
+}
+
+fn collect_local_bases(
+    e: &CExpr,
+    bind: u32,
+    slot_var: &[usize],
+    out: &mut BTreeSet<usize>,
+) -> bool {
+    match e {
+        CExpr::Const(_) => true,
+        CExpr::BoundIndex { bind: b } => *b == bind,
+        CExpr::Slot(_) => false,
+        CExpr::BoundSlot { base, bind: b, .. } => {
+            if *b != bind {
+                return false;
+            }
+            out.insert(slot_var[*base]);
+            true
+        }
+        CExpr::Unary(_, a) => collect_local_bases(a, bind, slot_var, out),
+        CExpr::Binary(_, a, b) => {
+            collect_local_bases(a, bind, slot_var, out)
+                && collect_local_bases(b, bind, slot_var, out)
+        }
+        CExpr::If(a, b, c) => {
+            collect_local_bases(a, bind, slot_var, out)
+                && collect_local_bases(b, bind, slot_var, out)
+                && collect_local_bases(c, bind, slot_var, out)
+        }
+        CExpr::Agg { .. } => false,
+        CExpr::Call(_, xs) => xs
+            .iter()
+            .all(|x| collect_local_bases(x, bind, slot_var, out)),
+    }
+}
+
+fn analyze_agg(
+    e: &CExpr,
+    rule_bind: Option<u32>,
+    slot_var: &[usize],
+    vars: &[VarInfo],
+) -> Option<AggInfo> {
+    if rule_bind.is_some() {
+        return None;
+    }
+    let (kind, bind, n, body) = match e {
+        CExpr::Agg { kind, bind, n, body } if matches!(kind, AggKind::Sum | AggKind::Count) => {
+            (*kind, *bind, *n, body.as_ref())
+        }
+        _ => return None,
+    };
+    let mut bases = BTreeSet::new();
+    if !collect_local_bases(body, bind, slot_var, &mut bases) {
+        return None;
+    }
+    for &b in &bases {
+        if vars[slot_var[b]].n != n {
+            return None;
+        }
+    }
+    let bt = infer_ty(body, slot_var, vars);
+    match kind {
+        AggKind::Sum if bt == Ty::Int => {}
+        AggKind::Count if bt == Ty::Bool => {}
+        _ => return None,
+    }
+    Some(AggInfo {
+        kind,
+        bind,
+        n,
+        body: body.clone(),
+        local_bases: bases.into_iter().collect(),
+    })
+}
 
 fn collect_deps(
     e: &CExpr,

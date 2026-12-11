@@ -25,6 +25,8 @@ fn usage() -> ! {
            safedecisions actions   <spec.json> [--simulate]\n\
            safedecisions branch    <spec.json> [--actions 'a;b']\n\
            safedecisions bench     [--sizes 100,1000,10000] [--batch 1,10,100] [--steps N] [--reps N]\n\
+           safedecisions ablate    [--sizes N] [--batch N] [--reps N]\n\
+           safedecisions benchspec <spec.json> [--action label] [--steps N] [--reps N]\n\
            safedecisions taskgen   [--out DIR]\n\
            safedecisions tasks     [--dir DIR] [--budget N]\n\
          \n\
@@ -379,7 +381,8 @@ fn cmd_bench(args: &Args) -> Result<J> {
     let reps = args.num("reps", 5);
     let local = bench::run_suite(&sizes, &batches, false, reps)?;
     let global = bench::run_suite(&sizes, &batches, true, reps)?;
-    Ok(json!({"local": local, "global": global}))
+    let global_int = bench::run_suite_int(&sizes, &batches, reps)?;
+    Ok(json!({"local": local, "global": global, "global_int": global_int}))
 }
 
 fn cmd_tasks(args: &Args) -> Result<J> {
@@ -421,6 +424,57 @@ fn cmd_actions(prog: &Program, args: &Args) -> Result<J> {
         rows.push(row);
     }
     Ok(json!({"available": rows.len(), "actions": rows}))
+}
+
+fn cmd_ablate(args: &Args) -> Result<J> {
+    let sizes = args
+        .get("sizes")
+        .map(parse_csv)
+        .unwrap_or_else(|| vec!["100".into(), "1000".into(), "10000".into()])
+        .iter()
+        .map(|s| s.parse::<usize>())
+        .collect::<std::result::Result<Vec<_>, _>>()
+        .map_err(|_| EngineError::Io("invalid --sizes".into()))?;
+    let batches = args
+        .get("batch")
+        .map(parse_csv)
+        .unwrap_or_else(|| vec!["1".into(), "10".into(), "100".into()])
+        .iter()
+        .map(|s| s.parse::<usize>())
+        .collect::<std::result::Result<Vec<_>, _>>()
+        .map_err(|_| EngineError::Io("invalid --batch".into()))?;
+    let reps = args.num("reps", 5);
+    Ok(json!({"ablation": bench::run_ablation(&sizes, &batches, reps)?}))
+}
+
+fn cmd_benchspec(args: &Args) -> Result<J> {
+    let path = args
+        .positional
+        .get(1)
+        .ok_or_else(|| EngineError::Io("missing spec path".into()))?;
+    let spec = DomainSpec::load(Path::new(path))?;
+    let t0 = std::time::Instant::now();
+    let prog = Program::compile(&spec)?;
+    let compile_ms = t0.elapsed().as_secs_f64() * 1000.0;
+    let exec = IncrementalExecutor::new(&prog);
+    let init = exec.initial_state()?;
+    let label = match args.get("action") {
+        Some(l) => l.to_string(),
+        None => {
+            let avail = exec.available_actions(&init)?;
+            let id = *avail
+                .first()
+                .ok_or_else(|| EngineError::Internal("no applicable action".into()))?;
+            prog.find_action(id)?.label.clone()
+        }
+    };
+    let steps = args.num("steps", 2000);
+    let reps = args.num("reps", 5);
+    let mut out = bench::run_spec_transition(&prog, &label, steps, reps)?;
+    out["name"] = json!(prog.name);
+    out["slots"] = json!(prog.slots);
+    out["compile_ms"] = json!(compile_ms);
+    Ok(out)
 }
 
 fn run() -> Result<i32> {
@@ -495,6 +549,8 @@ fn run() -> Result<i32> {
             cmd_branch(&prog, &args)?
         }
         "bench" => cmd_bench(&args)?,
+        "ablate" => cmd_ablate(&args)?,
+        "benchspec" => cmd_benchspec(&args)?,
         "taskgen" => {
             let dir = args.get("out").unwrap_or("tasks");
             let files = taskgen::generate(Path::new(dir))?;

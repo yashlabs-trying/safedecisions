@@ -1,0 +1,136 @@
+{
+  "sqlite": {
+    "tasks": 40,
+    "planned": 30,
+    "task_success": 25,
+    "no_plan": 10,
+    "no_plan_complete": 10,
+    "native_validations_on_success": 35,
+    "safe_plans": 25,
+    "unknown_plans": 5,
+    "false_safe": 0,
+    "greedy_success": 20
+  },
+  "git": {
+    "tasks": 40,
+    "planned": 35,
+    "task_success": 35,
+    "no_plan": 5,
+    "no_plan_complete": 5,
+    "native_validations_on_success": 60,
+    "safe_plans": 35,
+    "unknown_plans": 0,
+    "false_safe": 0,
+    "greedy_success": 10
+  },
+  "sqlite_summary": {
+    "tasks": 40,
+    "initial_projection_match": 40,
+    "planned": 30,
+    "plan_safe": 25,
+    "task_success": 25,
+    "native_goal_reached": 30,
+    "expected_unknown": 5,
+    "greedy_success": 20,
+    "fid_transitions": 1800,
+    "fid_success_compared": 1575,
+    "fid_success_matches": 1575,
+    "fid_state_compared": 224,
+    "fid_state_matches": 224,
+    "fid_unknown": 225
+  },
+  "git_summary": {
+    "tasks": 40,
+    "initial_projection_match": 40,
+    "planned": 35,
+    "plan_safe": 35,
+    "task_success": 35,
+    "native_goal_reached": 35,
+    "greedy_success": 10,
+    "fid_transitions": 1080,
+    "fid_success_compared": 1080,
+    "fid_success_matches": 1080,
+    "fid_state_compared": 880,
+    "fid_state_matches": 880,
+    "fid_unknown": 0
+  },
+  "sqlite_heldout": {
+    "tasks": 16,
+    "initial_projection_match": 16,
+    "planned": 12,
+    "plan_safe": 10,
+    "task_success": 10,
+    "native_goal_reached": 12,
+    "expected_unknown": 2,
+    "greedy_success": 8,
+    "fid_transitions": 720,
+    "fid_success_compared": 630,
+    "fid_success_matches": 630,
+    "fid_state_compared": 91,
+    "fid_state_matches": 91,
+    "fid_unknown": 90
+  },
+  "git_heldout": {
+    "tasks": 16,
+    "initial_projection_match": 16,
+    "planned": 14,
+    "plan_safe": 14,
+    "task_success": 14,
+    "native_goal_reached": 14,
+    "greedy_success": 4,
+    "fid_transitions": 432,
+    "fid_success_compared": 432,
+    "fid_success_matches": 432,
+    "fid_state_compared": 352,
+    "fid_state_matches": 352,
+    "fid_unknown": 0
+  },
+  "action_learning_all": {
+    "known": 280,
+    "success_matches": 280,
+    "state_checked": 65,
+    "state_matches": 65
+  },
+  "action_learning_test": {
+    "importer": {
+      "coverage": 1.0,
+      "success_accuracy_on_covered": 1.0,
+      "state_accuracy_on_success": 1.0,
+      "wrong_success_predictions": 0,
+      "covered": 140,
+      "total": 140
+    },
+    "c1": {
+      "coverage": 1.0,
+      "success_accuracy_on_covered": 0.9142857142857143,
+      "state_accuracy_on_success": 1.0,
+      "wrong_success_predictions": 12,
+      "covered": 140,
+      "total": 140
+    },
+    "c2": {
+      "coverage": 0.0,
+      "success_accuracy_on_covered": 0.0,
+      "state_accuracy_on_success": 0.0,
+      "wrong_success_predictions": 0,
+      "covered": 0,
+      "total": 140
+    }
+  },
+  "plan_stats": {
+    "sqlite_mean_expanded": 9.566666666666666,
+    "git_mean_expanded": 5.6,
+    "sqlite_mean_plan_len": 1.3333333333333333,
+    "git_mean_plan_len": 1.7142857142857142
+  },
+  "cost": {
+    "sqlite_native_action_us": 6.232000004047222,
+    "git_native_modify_us": 31.479000000445012,
+    "git_native_commit_us": 20485.898000004,
+    "git_native_merge_us": 54877.58799998232,
+    "model_us_per_step_sqlite": 17.61,
+    "model_us_per_step_git": 0.55,
+    "model_compile_ms_sqlite": 1.872,
+    "model_compile_ms_git": 0.357
+  }
+}
