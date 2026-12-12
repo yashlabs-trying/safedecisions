@@ -251,7 +251,9 @@ pub struct Parser {
     depth: usize,
 }
 
-const MAX_DEPTH: usize = 512;
+// Parentheses recurse through all precedence levels. Leave room for those
+// frames on the default test thread stack, including in debug builds.
+const MAX_DEPTH: usize = 128;
 const MAX_TOKENS: usize = 200_000;
 
 impl Parser {

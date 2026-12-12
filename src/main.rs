@@ -200,13 +200,14 @@ fn cmd_simulate(prog: &Program, args: &Args) -> Result<J> {
     }))
 }
 
-fn cmd_plan(prog: &Program, spec: &DomainSpec, args: &Args) -> Result<J> {
-    let start = IncrementalExecutor::new(prog).initial_state()?;
+fn cmd_plan(mut spec: DomainSpec, args: &Args) -> Result<J> {
+    use std::time::Instant;
+    let begin = Instant::now();
     let algo = args
         .get("algo")
         .and_then(SearchAlgorithm::parse)
         .unwrap_or(SearchAlgorithm::Bfs);
-    let horizon = args.num("horizon", prog.horizon.max(1) as usize);
+    let horizon = args.num("horizon", spec.horizon.max(1) as usize);
     let budget = args.num("budget", 100_000);
     let cfg = SearchConfig {
         algorithm: algo,
@@ -217,11 +218,24 @@ fn cmd_plan(prog: &Program, spec: &DomainSpec, args: &Args) -> Result<J> {
         goal: args.get("goal").map(|s| s.to_string()),
         avoid_unsafe: !args.has("allow-unsafe"),
     };
-    let res = match assign::try_plan(prog, spec, &cfg)? {
-        Some(r) => r,
-        None => plan(prog, &start, &cfg)?,
+    let selected = assign::select(&spec, &cfg)?;
+    let selection_ms = begin.elapsed().as_secs_f64()*1000.0;
+    let compile = Instant::now();
+    if let Some(res) = &selected {
+        spec.actions = res.actions.iter().map(|&id| spec.actions[id].clone()).collect();
+    }
+    let prog = Program::compile(&spec)?;
+    let compile_ms = compile.elapsed().as_secs_f64()*1000.0;
+    let start = IncrementalExecutor::new(&prog).initial_state()?;
+    let (res, replay) = if let Some(res) = selected {
+        (res, (0..prog.actions.len()).collect())
+    } else {
+        let res = plan(&prog, &start, &cfg)?;
+        let replay = res.actions.clone();
+        (res, replay)
     };
     let mut out = json!({
+        "timings": {"selection_ms":selection_ms,"compile_ms":compile_ms,"grounded":prog.actions.len()},
         "found": res.found,
         "algorithm": format!("{:?}", res.algorithm).to_lowercase(),
         "plan": res.labels,
@@ -239,7 +253,7 @@ fn cmd_plan(prog: &Program, spec: &DomainSpec, args: &Args) -> Result<J> {
         "elapsed_ms": res.elapsed_ms,
     });
     if res.found {
-        let v = verify::check_plan(prog, &start, &res.actions)?;
+        let v = verify::check_plan(&prog, &start, &replay)?;
         out["plan_verification"] = verdict_json(&v);
         out["final_state"] = json!(res.final_state);
     }
@@ -519,8 +533,12 @@ fn run() -> Result<i32> {
         }
         "plan" => {
             let path = args.positional.get(1).ok_or_else(|| EngineError::Io("missing spec path".into()))?;
-            let (s, prog) = load(path)?;
-            cmd_plan(&prog, &s, &args)?
+            let t = std::time::Instant::now();
+            let spec = DomainSpec::load(Path::new(path))?;
+            let load_ms = t.elapsed().as_secs_f64()*1000.0;
+            let mut result = cmd_plan(spec, &args)?;
+            result["timings"]["load_ms"] = json!(load_ms);
+            result
         }
         "verify" => {
             let path = args.positional.get(1).ok_or_else(|| EngineError::Io("missing spec path".into()))?;
