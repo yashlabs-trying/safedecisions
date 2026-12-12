@@ -1,0 +1,347 @@
+{
+  "condition": "snapshot_search",
+  "node_budget": 30,
+  "summary": {
+    "tasks": 30,
+    "solved": 13,
+    "native_ops": 26718,
+    "snapshots": 26746,
+    "wall": 181.18353466500002,
+    "unsupported": 2
+  },
+  "results": [
+    {
+      "task": "sqlite_insert_dept_4",
+      "success": true,
+      "plan": [
+        "insert_dept(d2,11,eng)"
+      ],
+      "nodes": 1,
+      "native_ops": 7,
+      "snapshots": 8,
+      "wall": 0.0011251659999995667,
+      "disk_bytes": 12288
+    },
+    {
+      "task": "sqlite_reassign_2",
+      "success": true,
+      "plan": [
+        "update_emp_dept(e2,0)"
+      ],
+      "nodes": 1,
+      "native_ops": 108,
+      "snapshots": 109,
+      "wall": 0.010448242000000718,
+      "disk_bytes": 12288
+    },
+    {
+      "task": "sqlite_delete_order_2",
+      "success": true,
+      "plan": [
+        "delete_emp(e2)",
+        "delete_dept(d1)"
+      ],
+      "nodes": 16,
+      "native_ops": 2054,
+      "snapshots": 2055,
+      "wall": 0.3090209470000005,
+      "disk_bytes": 12288
+    },
+    {
+      "task": "sqlite_duplicate_id_1",
+      "success": false,
+      "plan": null,
+      "nodes": 30,
+      "native_ops": 160,
+      "snapshots": 161,
+      "wall": 0.015832339999999334,
+      "disk_bytes": 0,
+      "complete": false
+    },
+    {
+      "task": "sqlite_duplicate_id_3",
+      "success": false,
+      "plan": null,
+      "nodes": 30,
+      "native_ops": 160,
+      "snapshots": 161,
+      "wall": 0.02324251399999966,
+      "disk_bytes": 0,
+      "complete": false
+    },
+    {
+      "task": "sqlite_fk_block_0",
+      "success": false,
+      "plan": null,
+      "nodes": 30,
+      "native_ops": 3944,
+      "snapshots": 3945,
+      "wall": 0.37391234900000114,
+      "disk_bytes": 0,
+      "complete": false
+    },
+    {
+      "task": "sqlite_fk_block_2",
+      "success": false,
+      "plan": null,
+      "nodes": 30,
+      "native_ops": 3944,
+      "snapshots": 3945,
+      "wall": 0.37038308099999995,
+      "disk_bytes": 0,
+      "complete": false
+    },
+    {
+      "task": "sqlite_fk_block_4",
+      "success": false,
+      "plan": null,
+      "nodes": 30,
+      "native_ops": 3944,
+      "snapshots": 3945,
+      "wall": 0.6405306439999983,
+      "disk_bytes": 0,
+      "complete": false
+    },
+    {
+      "task": "sqlite_salary_1",
+      "success": true,
+      "plan": [
+        "update_emp_salary(e0,300)"
+      ],
+      "nodes": 1,
+      "native_ops": 148,
+      "snapshots": 149,
+      "wall": 0.020068381999998053,
+      "disk_bytes": 12288
+    },
+    {
+      "task": "sqlite_salary_3",
+      "success": true,
+      "plan": [
+        "update_emp_salary(e0,300)"
+      ],
+      "nodes": 1,
+      "native_ops": 148,
+      "snapshots": 149,
+      "wall": 0.02028504900000172,
+      "disk_bytes": 12288
+    },
+    {
+      "task": "sqlite_migrate_0",
+      "success": true,
+      "plan": [
+        "update_emp_dept(e2,0)",
+        "delete_dept(d1)"
+      ],
+      "nodes": 22,
+      "native_ops": 2870,
+      "snapshots": 2871,
+      "wall": 0.44460481399999807,
+      "disk_bytes": 12288
+    },
+    {
+      "task": "sqlite_migrate_2",
+      "success": true,
+      "plan": [
+        "update_emp_dept(e2,0)",
+        "delete_dept(d1)"
+      ],
+      "nodes": 22,
+      "native_ops": 2870,
+      "snapshots": 2871,
+      "wall": 0.42038623100000194,
+      "disk_bytes": 12288
+    },
+    {
+      "task": "sqlite_migrate_4",
+      "success": true,
+      "plan": [
+        "update_emp_dept(e2,0)",
+        "delete_dept(d1)"
+      ],
+      "nodes": 22,
+      "native_ops": 2870,
+      "snapshots": 2871,
+      "wall": 0.4782155560000021,
+      "disk_bytes": 12288
+    },
+    {
+      "task": "sqlite_trigger_1",
+      "unsupported": true
+    },
+    {
+      "task": "sqlite_trigger_4",
+      "unsupported": true
+    },
+    {
+      "task": "git_commit_main_0",
+      "success": false,
+      "plan": null,
+      "nodes": 16,
+      "native_ops": 432,
+      "snapshots": 433,
+      "wall": 21.347633942,
+      "disk_bytes": 0,
+      "complete": true
+    },
+    {
+      "task": "git_commit_main_2",
+      "success": false,
+      "plan": null,
+      "nodes": 16,
+      "native_ops": 432,
+      "snapshots": 433,
+      "wall": 21.700886939,
+      "disk_bytes": 0,
+      "complete": true
+    },
+    {
+      "task": "git_commit_main_4",
+      "success": false,
+      "plan": null,
+      "nodes": 16,
+      "native_ops": 432,
+      "snapshots": 433,
+      "wall": 20.35020060400001,
+      "disk_bytes": 0,
+      "complete": true
+    },
+    {
+      "task": "git_revert_dirty_1",
+      "success": true,
+      "plan": [
+        "modify(main_f1,1)"
+      ],
+      "nodes": 1,
+      "native_ops": 4,
+      "snapshots": 5,
+      "wall": 0.16563677400000643,
+      "disk_bytes": 28645
+    },
+    {
+      "task": "git_revert_dirty_3",
+      "success": true,
+      "plan": [
+        "modify(main_f1,1)"
+      ],
+      "nodes": 1,
+      "native_ops": 4,
+      "snapshots": 5,
+      "wall": 0.22643506000000002,
+      "disk_bytes": 28645
+    },
+    {
+      "task": "git_merge_clean_1",
+      "success": true,
+      "plan": [
+        "merge_topic()"
+      ],
+      "nodes": 1,
+      "native_ops": 27,
+      "snapshots": 28,
+      "wall": 1.8157620670000085,
+      "disk_bytes": 29209
+    },
+    {
+      "task": "git_merge_clean_4",
+      "success": true,
+      "plan": [
+        "merge_topic()"
+      ],
+      "nodes": 1,
+      "native_ops": 27,
+      "snapshots": 28,
+      "wall": 1.5711862630000013,
+      "disk_bytes": 29211
+    },
+    {
+      "task": "git_merge_conflict_2",
+      "success": false,
+      "plan": null,
+      "nodes": 14,
+      "native_ops": 378,
+      "snapshots": 379,
+      "wall": 16.06373614399999,
+      "disk_bytes": 0,
+      "complete": true
+    },
+    {
+      "task": "git_merge_conflict_4",
+      "success": false,
+      "plan": null,
+      "nodes": 14,
+      "native_ops": 378,
+      "snapshots": 379,
+      "wall": 17.362948699,
+      "disk_bytes": 0,
+      "complete": true
+    },
+    {
+      "task": "git_merge_avoid_2",
+      "success": true,
+      "plan": [
+        "merge_topic()"
+      ],
+      "nodes": 1,
+      "native_ops": 27,
+      "snapshots": 28,
+      "wall": 1.8121573049999995,
+      "disk_bytes": 29212
+    },
+    {
+      "task": "git_protected_0",
+      "success": false,
+      "plan": null,
+      "nodes": 16,
+      "native_ops": 27,
+      "snapshots": 28,
+      "wall": 1.5589056279999909,
+      "disk_bytes": 0,
+      "complete": true
+    },
+    {
+      "task": "git_protected_2",
+      "success": false,
+      "plan": null,
+      "nodes": 16,
+      "native_ops": 27,
+      "snapshots": 28,
+      "wall": 1.5484452639999944,
+      "disk_bytes": 0,
+      "complete": true
+    },
+    {
+      "task": "git_isolation_0",
+      "success": false,
+      "plan": null,
+      "nodes": 16,
+      "native_ops": 432,
+      "snapshots": 433,
+      "wall": 21.140024838000016,
+      "disk_bytes": 0,
+      "complete": true
+    },
+    {
+      "task": "git_isolation_2",
+      "success": false,
+      "plan": null,
+      "nodes": 16,
+      "native_ops": 432,
+      "snapshots": 433,
+      "wall": 26.398754104000005,
+      "disk_bytes": 0,
+      "complete": true
+    },
+    {
+      "task": "git_isolation_4",
+      "success": false,
+      "plan": null,
+      "nodes": 16,
+      "native_ops": 432,
+      "snapshots": 433,
+      "wall": 24.992765719000005,
+      "disk_bytes": 0,
+      "complete": true
+    }
+  ]
+}

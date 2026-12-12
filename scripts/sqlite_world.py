@@ -395,8 +395,9 @@ def native_goal(cfg, conn):
         # PK constraint makes duplicate ids impossible; goal is unsatisfiable.
         return bool(one("SELECT 1 FROM (SELECT id FROM dept GROUP BY id HAVING COUNT(*)>1)"))
     if k == "fk_block":
+        r = one("SELECT dept_id FROM emp WHERE id=?", (cfg["e_ids"][2],))
         return (not one("SELECT 1 FROM dept WHERE id=?", (cfg["d_ids"][1],))) and \
-               bool(one("SELECT 1 FROM emp WHERE id=?", (cfg["e_ids"][2],)))
+               bool(r) and r[0] == cfg["d_ids"][1]
     if k == "salary":
         r = one("SELECT salary FROM emp WHERE id=?", (cfg["e_ids"][0],))
         return bool(r) and r[0] == cfg["salary_val"]
