@@ -132,53 +132,53 @@ fn shape(spec: &DomainSpec) -> Option<AssignShape> {
 }
 
 fn matching(n: usize, allowed: &[Vec<Edge>]) -> Option<Vec<usize>> {
-    let mut owner: Vec<Option<usize>> = vec![None; 0];
-    for e in allowed {
-        for (s, _) in e {
-            if *s >= owner.len() {
-                owner.resize(*s + 1, None);
-            }
-        }
+    let slots = allowed
+        .iter()
+        .flatten()
+        .map(|&(s, _)| s + 1)
+        .max()
+        .unwrap_or(0);
+    if slots < n {
+        return None;
     }
-    fn dfs(
-        w: usize,
-        allowed: &[Vec<Edge>],
-        owner: &mut [Option<usize>],
-        seen: &mut [bool],
-    ) -> bool {
-        for (s, _) in &allowed[w] {
-            if seen[*s] {
-                continue;
-            }
-            seen[*s] = true;
-            if owner[*s].is_none() || dfs(owner[*s].unwrap(), allowed, owner, seen) {
-                owner[*s] = Some(w);
-                return true;
-            }
-        }
-        false
-    }
-    for w in 0..n {
-        if let Some((s, _)) = allowed[w].iter().find(|(s, _)| owner[*s].is_none()) {
-            owner[*s] = Some(w);
+    let mut owner: Vec<Option<usize>> = vec![None; slots];
+    let mut choice = vec![usize::MAX; n];
+    let mut via = vec![None; slots];
+    let mut pending = Vec::new();
+    for root in 0..n {
+        if let Some(&(s, _)) = allowed[root].iter().find(|(s, _)| owner[*s].is_none()) {
+            owner[s] = Some(root);
+            choice[root] = s;
             continue;
         }
-        let mut seen = vec![false; owner.len()];
-        if !dfs(w, allowed, &mut owner, &mut seen) {
-            return None;
+        // Follow alternating edges without recursion. Each occupied slot has
+        // exactly one owner, so the predecessor for a slot suffices for replay.
+        via.fill(None);
+        pending.clear();
+        pending.push(root);
+        let mut free = 'search: loop {
+            let job = pending.pop()?;
+            for &(slot, _) in &allowed[job] {
+                if via[slot].is_some() {
+                    continue;
+                }
+                via[slot] = Some(job);
+                match owner[slot] {
+                    None => break 'search slot,
+                    Some(next) => pending.push(next),
+                }
+            }
+        };
+        loop {
+            let job = via[free]?;
+            owner[free] = Some(job);
+            free = std::mem::replace(&mut choice[job], free);
+            if job == root {
+                break;
+            }
         }
     }
-    let mut choice = vec![usize::MAX; n];
-    for (s, o) in owner.iter().enumerate() {
-        if let Some(w) = o {
-            choice[*w] = s;
-        }
-    }
-    if choice.iter().any(|x| *x == usize::MAX) {
-        None
-    } else {
-        Some(choice)
-    }
+    Some(choice)
 }
 
 fn order(
@@ -187,42 +187,23 @@ fn order(
     choice: &[usize],
     allowed: &[Vec<Edge>],
 ) -> Option<Vec<usize>> {
-    let mut seen = vec![false; n];
-    let mut visiting = vec![false; n];
+    // Explicit postorder stack keeps long prerequisite chains off the call stack.
+    let mut color = vec![0u8; n];
     let mut out = Vec::with_capacity(n);
-    fn visit(
-        w: usize,
-        deps: &[Vec<usize>],
-        choice: &[usize],
-        allowed: &[Vec<Edge>],
-        seen: &mut [bool],
-        visiting: &mut [bool],
-        out: &mut Vec<usize>,
-    ) -> bool {
-        if seen[w] {
-            return true;
-        }
-        if visiting[w] {
-            return false;
-        }
-        visiting[w] = true;
-        for p in &deps[w] {
-            if !visit(*p, deps, choice, allowed, seen, visiting, out) {
-                return false;
+    let mut stack = Vec::new();
+    for root in 0..n {
+        stack.push((root, false));
+        while let Some((w, exit)) = stack.pop() {
+            if exit {
+                color[w] = 2;
+                out.push(allowed[w].iter().find(|e| e.0 == choice[w])?.1);
+            } else if color[w] == 1 {
+                return None;
+            } else if color[w] == 0 {
+                color[w] = 1;
+                stack.push((w, true));
+                stack.extend(deps[w].iter().rev().map(|&p| (p, false)));
             }
-        }
-        let s = choice[w];
-        let Some((_, id)) = allowed[w].iter().find(|(x, _)| *x == s) else {
-            return false;
-        };
-        out.push(*id);
-        visiting[w] = false;
-        seen[w] = true;
-        true
-    }
-    for w in 0..n {
-        if !visit(w, deps, choice, allowed, &mut seen, &mut visiting, &mut out) {
-            return None;
         }
     }
     Some(out)
@@ -260,52 +241,25 @@ pub fn select(spec: &DomainSpec, cfg: &SearchConfig) -> Result<Option<PlanResult
         return Ok(None);
     }
     let t0 = Instant::now();
-    let Some(choice) = matching(sh.allowed.len(), &sh.allowed) else {
-        return Ok(Some(PlanResult {
-            found: false,
-            algorithm: SearchAlgorithm::Assign,
-            actions: vec![],
-            labels: vec![],
-            rewards: vec![],
-            total_reward: 0.0,
-            depth: 0,
-            expanded: 0,
-            generated: 0,
-            unique_states: 0,
-            unsafe_successors: 0,
-            step_errors: 0,
-            complete: true,
-            termination: "infeasible".to_string(),
-            final_state: None,
-            elapsed_ms: t0.elapsed().as_secs_f64() * 1000.0,
-        }));
-    };
-    let Some(ordered) = order(sh.allowed.len(), &sh.deps, &choice, &sh.allowed) else {
-        return Ok(None);
-    };
-    let actions = ordered;
-    let labels = actions
-        .iter()
-        .map(|&i| spec.actions[i].name.clone())
-        .collect();
-    Ok(Some(PlanResult {
-        found: true,
-        algorithm: SearchAlgorithm::Assign,
-        actions,
-        labels,
-        rewards: vec![],
-        total_reward: 0.0,
-        depth: sh.allowed.len(),
-        expanded: 0,
-        generated: 0,
-        unique_states: 0,
-        unsafe_successors: 0,
-        step_errors: 0,
-        complete: true,
-        termination: "goal".to_string(),
-        final_state: None,
-        elapsed_ms: t0.elapsed().as_secs_f64() * 1000.0,
-    }))
+    let n = sh.allowed.len();
+    let mut result = PlanResult::empty(SearchAlgorithm::Assign, "infeasible", t0);
+    result.complete = true;
+    if let Some(choice) = matching(n, &sh.allowed) {
+        if let Some(actions) = order(n, &sh.deps, &choice, &sh.allowed) {
+            result.labels = actions
+                .iter()
+                .map(|&i| spec.actions[i].name.clone())
+                .collect();
+            result.actions = actions;
+            result.depth = n;
+            result.found = true;
+            result.termination = "goal".into();
+        }
+        // Every job is mandatory and every edge for a job has identical
+        // prerequisites. A dependency cycle rules out all orderings.
+    }
+    result.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
+    Ok(Some(result))
 }
 
 #[cfg(test)]
@@ -338,5 +292,47 @@ mod tests {
         let out = order(2, &deps, &choice, &allowed).expect("order");
         assert_eq!(out[0], 0);
         assert_eq!(out[1], 1);
+    }
+
+    #[test]
+    fn exhaustive_three_by_three() {
+        for bits in 0..512 {
+            let edges: Vec<Vec<Edge>> = (0..3)
+                .map(|i| {
+                    (0..3)
+                        .filter(|j| bits & (1 << (3 * i + j)) != 0)
+                        .map(edge)
+                        .collect()
+                })
+                .collect();
+            let ok = edges[0].iter().any(|a| {
+                edges[1]
+                    .iter()
+                    .any(|b| edges[2].iter().any(|c| a != b && b != c && a != c))
+            });
+            let selected = matching(3, &edges);
+            assert_eq!(selected.is_some(), ok);
+            if let Some(mut slots) = selected {
+                assert!(slots
+                    .iter()
+                    .enumerate()
+                    .all(|(i, &s)| edges[i].contains(&edge(s))));
+                slots.sort();
+                assert_eq!(slots, [0, 1, 2]);
+            }
+        }
+    }
+
+    #[test]
+    fn long_alternating_path_and_dependencies() {
+        let n = 10000;
+        let mut edges: Vec<Vec<_>> = (0..n - 1).map(|i| vec![edge(i), edge(i + 1)]).collect();
+        edges.push(vec![edge(0)]);
+        let choice = matching(n, &edges).unwrap();
+        let mut deps: Vec<_> = (1..n).map(|i| vec![i]).collect();
+        deps.push(vec![]);
+        assert_eq!(order(n, &deps, &choice, &edges).unwrap().len(), n);
+        deps[n - 1].push(0);
+        assert!(order(n, &deps, &choice, &edges).is_none());
     }
 }

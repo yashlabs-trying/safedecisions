@@ -31,6 +31,40 @@ fn dedup(mut v: Vec<usize>) -> Vec<usize> {
     v
 }
 
+impl Program {
+    fn permit<S: crate::value::ReadSlot + ?Sized>(&self, state: &S, a: &Action) -> Result<()> {
+        for r in &a.requires {
+            if !self.eval_bool_read(&r.expr, state)? {
+                return Err(EngineError::ActionRejected {
+                    which: a.label.clone(),
+                    reason: format!("permission requirement {} is not satisfied", r.name),
+                });
+            }
+        }
+        for p in &a.pre {
+            if !self.eval_bool_read(&p.expr, state)? {
+                return Err(EngineError::ActionRejected {
+                    which: a.label.clone(),
+                    reason: format!("precondition {} is not satisfied", p.name),
+                });
+            }
+        }
+        Ok(())
+    }
+
+    fn available<S: crate::value::ReadSlot + ?Sized>(&self, state: &S) -> Result<Vec<usize>> {
+        let mut out = Vec::new();
+        for a in &self.actions {
+            match self.permit(state, a) {
+                Ok(()) => out.push(a.id),
+                Err(EngineError::ActionRejected { .. }) => {}
+                Err(e) => return Err(e),
+            }
+        }
+        Ok(out)
+    }
+}
+
 /// Reference executor: after applying effects, every rule is evaluated over
 /// every object on every step. It is deliberately simple and independent of
 /// the incremental scheduler.
@@ -48,35 +82,11 @@ impl<'a> ReferenceExecutor<'a> {
     }
 
     pub fn check_action(&self, state: &[Value], a: &Action) -> Result<()> {
-        for r in &a.requires {
-            if !self.prog.eval_bool_read(&r.expr, state)? {
-                return Err(EngineError::ActionRejected {
-                    which: a.label.clone(),
-                    reason: format!("permission requirement {} is not satisfied", r.name),
-                });
-            }
-        }
-        for p in &a.pre {
-            if !self.prog.eval_bool_read(&p.expr, state)? {
-                return Err(EngineError::ActionRejected {
-                    which: a.label.clone(),
-                    reason: format!("precondition {} is not satisfied", p.name),
-                });
-            }
-        }
-        Ok(())
+        self.prog.permit(state, a)
     }
 
     pub fn available_actions(&self, state: &[Value]) -> Result<Vec<usize>> {
-        let mut out = Vec::new();
-        for a in &self.prog.actions {
-            match self.check_action(state, a) {
-                Ok(()) => out.push(a.id),
-                Err(EngineError::ActionRejected { .. }) => {}
-                Err(e) => return Err(e),
-            }
-        }
-        Ok(out)
+        self.prog.available(state)
     }
 
     pub fn step(&self, state: &[Value], a: &Action) -> Result<StepOutcome> {
@@ -275,35 +285,11 @@ impl<'a> IncrementalExecutor<'a> {
     }
 
     pub fn check_action(&self, state: &State, a: &Action) -> Result<()> {
-        for r in &a.requires {
-            if !self.prog.eval_bool_read(&r.expr, state)? {
-                return Err(EngineError::ActionRejected {
-                    which: a.label.clone(),
-                    reason: format!("permission requirement {} is not satisfied", r.name),
-                });
-            }
-        }
-        for p in &a.pre {
-            if !self.prog.eval_bool_read(&p.expr, state)? {
-                return Err(EngineError::ActionRejected {
-                    which: a.label.clone(),
-                    reason: format!("precondition {} is not satisfied", p.name),
-                });
-            }
-        }
-        Ok(())
+        self.prog.permit(state, a)
     }
 
     pub fn available_actions(&self, state: &State) -> Result<Vec<usize>> {
-        let mut out = Vec::new();
-        for a in &self.prog.actions {
-            match self.check_action(state, a) {
-                Ok(()) => out.push(a.id),
-                Err(EngineError::ActionRejected { .. }) => {}
-                Err(e) => return Err(e),
-            }
-        }
-        Ok(out)
+        self.prog.available(state)
     }
 
     pub fn step(&self, state: &State, a: &Action) -> Result<StateStep> {

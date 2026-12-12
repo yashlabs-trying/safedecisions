@@ -1,0 +1,184 @@
+{
+  "examples": [
+    {
+      "version": 1,
+      "status": "VERIFIED_SUCCESS",
+      "plan": [
+        "library()",
+        "contract()",
+        "api()"
+      ],
+      "cost": 3,
+      "algorithm": "ucs",
+      "assumptions": [
+        "disposable local fixture",
+        "exclusive writer",
+        "loopback only"
+      ],
+      "preconditions": [
+        "guarded plan",
+        "current fingerprint",
+        "per-step observation"
+      ],
+      "evidence": {
+        "head": "1007e585065576da8e0dda84a82040d7e8cafdfc",
+        "commits": 54,
+        "branches": 11
+      },
+      "stale": false,
+      "planning_ms": 20.0741199996628,
+      "elapsed_ms": 317.1202930002437
+    },
+    {
+      "version": 1,
+      "status": "VERIFIED_SUCCESS",
+      "plan": [
+        "repair()",
+        "publish()"
+      ],
+      "cost": 2,
+      "algorithm": "ucs",
+      "assumptions": [
+        "disposable local fixture",
+        "exclusive writer",
+        "loopback only"
+      ],
+      "preconditions": [
+        "guarded plan",
+        "current fingerprint",
+        "per-step observation"
+      ],
+      "evidence": {
+        "records": 3,
+        "schema": 2
+      },
+      "stale": false,
+      "planning_ms": 21.653861999766377,
+      "elapsed_ms": 34.17000799981906
+    },
+    {
+      "version": 1,
+      "status": "VERIFIED_SUCCESS",
+      "plan": [
+        "clear()",
+        "settings_0()",
+        "manifest_1()",
+        "generated_1()"
+      ],
+      "cost": 7,
+      "algorithm": "ucs",
+      "assumptions": [
+        "disposable local fixture",
+        "exclusive writer",
+        "loopback only"
+      ],
+      "preconditions": [
+        "guarded plan",
+        "current fingerprint",
+        "per-step observation"
+      ],
+      "evidence": {
+        "artifact": "api-2"
+      },
+      "stale": false,
+      "planning_ms": 20.450000999971962,
+      "elapsed_ms": 66.52689400016243
+    },
+    {
+      "version": 1,
+      "status": "VERIFIED_SUCCESS",
+      "plan": [
+        "reserve()",
+        "start0()",
+        "start1()",
+        "start2()",
+        "start3()",
+        "start4()",
+        "start5()"
+      ],
+      "cost": 8,
+      "algorithm": "ucs",
+      "assumptions": [
+        "disposable local fixture",
+        "exclusive writer",
+        "loopback only"
+      ],
+      "preconditions": [
+        "guarded plan",
+        "current fingerprint",
+        "per-step observation"
+      ],
+      "evidence": {
+        "records": 11,
+        "schema": 2,
+        "artifact": "api-2",
+        "ports": [
+          52461,
+          45695,
+          47155,
+          51877,
+          52645,
+          53019
+        ]
+      },
+      "stale": false,
+      "planning_ms": 20.410716999776923,
+      "elapsed_ms": 1006.9713650000267
+    },
+    {
+      "version": 1,
+      "status": "VERIFIED_SUCCESS",
+      "plan": [
+        "library()",
+        "contract()",
+        "api()",
+        "publish()",
+        "settings_0()",
+        "manifest_1()",
+        "generated_1()",
+        "start0()",
+        "start1()",
+        "start2()",
+        "start3()",
+        "start4()",
+        "start5()"
+      ],
+      "cost": 13,
+      "algorithm": "ucs",
+      "assumptions": [
+        "disposable local fixture",
+        "exclusive writer",
+        "loopback only"
+      ],
+      "preconditions": [
+        "guarded plan",
+        "current fingerprint",
+        "per-step observation"
+      ],
+      "evidence": {
+        "head": "1007e585065576da8e0dda84a82040d7e8cafdfc",
+        "commits": 54,
+        "branches": 11,
+        "records": 12,
+        "schema": 2,
+        "artifact": "api-2",
+        "ports": [
+          40717,
+          33599,
+          49215,
+          57821,
+          55849,
+          48509
+        ]
+      },
+      "stale": true,
+      "planning_ms": 27.889168999990943,
+      "elapsed_ms": 1546.3631650000025
+    }
+  ],
+  "fabricated_fields_rejected": 8,
+  "concurrent_plans": 50,
+  "malformed_rejected": 100,
+  "zero_budget": "budget",
+  "cancel_exit": -15
+}

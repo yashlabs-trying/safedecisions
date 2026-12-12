@@ -219,6 +219,9 @@ fn parse_var_type(
 
 impl Program {
     pub fn compile(spec: &DomainSpec) -> Result<Program> {
+        if spec.version.unwrap_or(1) != 1 || spec.schema_version.unwrap_or(1) != 1 {
+            return Err(EngineError::Unsupported("expected domain schema version 1".into()));
+        }
         if spec.name.trim().is_empty() {
             return Err(EngineError::Type("domain name must be non-empty".into()));
         }
@@ -239,14 +242,12 @@ impl Program {
             }
             entities.insert(name.clone(), objs.clone());
         }
-        let mut enums = spec.enums.clone();
+        let enums = spec.enums.clone();
         for (name, objs) in &enums {
             if objs.is_empty() {
                 return Err(EngineError::Type(format!("enum '{name}' has no values")));
             }
         }
-        // allow `enum:Foo` declarations where Foo is only listed under enums
-        enums.retain(|_, v| !v.is_empty());
 
         let mut object_index: HashMap<(String, String), usize> = HashMap::new();
         for (ty, objs) in &entities {
@@ -324,7 +325,7 @@ impl Program {
                     )));
                 }
             }
-            if default_value(ty, None, &enums, None).is_ok() && ty == Ty::Bool && default.as_bool().is_err() {
+            if ty == Ty::Bool && default.as_bool().is_err() {
                 return Err(EngineError::Type(format!(
                     "default of bool variable '{}' must be bool",
                     vs.name
@@ -778,23 +779,12 @@ impl Program {
     }
 
     pub fn find_action_by_label(&self, needle: &str) -> Result<&Action> {
-        if let Some(a) = self.actions.iter().find(|a| a.label == needle) {
-            return Ok(a);
-        }
-        let matches: Vec<&Action> = self
-            .actions
-            .iter()
-            .filter(|a| a.schema == needle || a.label.starts_with(&format!("{needle}(")))
-            .collect();
-        match matches.len() {
-            1 => Ok(matches[0]),
-            0 => Err(EngineError::ActionRejected {
+        let mut matches = self.actions.iter().filter(|a| a.label == needle || a.schema == needle);
+        match (matches.next(), matches.next()) {
+            (Some(a), None) => Ok(a),
+            (first, _) => Err(EngineError::ActionRejected {
                 which: needle.to_string(),
-                reason: "no grounded action matches".into(),
-            }),
-            _ => Err(EngineError::ActionRejected {
-                which: needle.to_string(),
-                reason: format!("ambiguous: {} grounded actions match", matches.len()),
+                reason: if first.is_none() { "no grounded action matches" } else { "ambiguous action label" }.into(),
             }),
         }
     }
@@ -1501,7 +1491,7 @@ fn param_domain(
                         p.name
                     )));
                 }
-                if (hi - lo) as usize > 100_000 {
+                if hi.abs_diff(lo) > 100_000 {
                     return Err(EngineError::Unsupported(format!(
                         "parameter '{}' domain is too large ({lo}..={hi}); bound it explicitly",
                         p.name
@@ -1586,6 +1576,9 @@ fn compile_action(
     max_ground: usize,
     next_bind: &mut u32,
 ) -> Result<()> {
+    if !aspec.cost.is_finite() || aspec.cost < 0.0 {
+        return Err(EngineError::Type("action costs must be finite and nonnegative".into()));
+    }
     if aspec.name.trim().is_empty() {
         return Err(EngineError::Type("action name must be non-empty".into()));
     }

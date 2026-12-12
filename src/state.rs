@@ -30,9 +30,13 @@ pub fn slot_key(i: usize, v: &Value) -> u64 {
 
 impl State {
     pub fn from_vec(values: Vec<Value>, chunk_size: usize) -> State {
+        Self::from_slice(&values, chunk_size)
+    }
+
+    fn from_slice(values: &[Value], chunk_size: usize) -> State {
         assert!(chunk_size > 0);
         let n = values.len();
-        let mut chunks = Vec::with_capacity((n + chunk_size - 1) / chunk_size.max(1));
+        let mut chunks = Vec::with_capacity(n.div_ceil(chunk_size));
         let mut hash = 0u64;
         let mut i = 0usize;
         while i < n {
@@ -52,7 +56,7 @@ impl State {
     }
 
     pub fn from_values(values: &[Value]) -> State {
-        State::from_vec(values.to_vec(), DEFAULT_CHUNK)
+        State::from_slice(values, DEFAULT_CHUNK)
     }
 
     pub fn len(&self) -> usize {

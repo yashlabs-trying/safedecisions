@@ -107,86 +107,32 @@ fn is_unmodeled(prog: &Program) -> bool {
 
 /// Atomic pre-flight verification of one action in the current state.
 pub fn check_action(prog: &Program, start: &State, action_id: usize) -> Result<Verdict> {
-    let t0 = Instant::now();
-    let mut stats = VerifyStats::default();
-    let action = prog.find_action(action_id)?;
-    let exec = IncrementalExecutor::new(prog);
-    if action.unmodeled {
-        stats.complete = false;
-        stats.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
-        return Ok(Verdict::unknown(
-            "action",
-            "action is declared unmodeled; its real-world effect cannot be verified",
-            stats,
-        ));
-    }
-    if let Err(EngineError::ActionRejected { reason, .. }) = exec.check_action(start, action) {
-        stats.complete = true;
-        stats.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
-        let cex = vec![CounterStep {
-            step: 0,
-            action: action.label.clone(),
-            reward: 0.0,
-            state_hash: start.hash(),
-            violations: vec![format!("not permitted: {reason}")],
-        }];
-        return Ok(Verdict::unsafe_(
-            "action",
-            "action is not permitted in the current state",
-            cex,
-            stats,
-        ));
-    }
-    let outcome = match exec.step(start, action) {
-        Ok(o) => o,
-        Err(e) => {
-            stats.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
-            return Ok(Verdict::unknown(
-                "action",
-                &format!("transition could not be evaluated: {e}"),
-                stats,
-            ));
+    let mut verdict = check_plan(prog, start, &[action_id])?;
+    verdict.scope = "action".into();
+    Ok(verdict)
+}
+
+fn initial_violation(prog: &Program, start: &State, scope: &str) -> Result<Option<Verdict>> {
+    for inv in &prog.invariants {
+        if !prog.eval_bool_read(&inv.expr, start)? {
+            let step = CounterStep {
+                step: 0, action: "<initial>".into(), reward: 0.0,
+                state_hash: start.hash(), violations: vec![inv.name.clone()],
+            };
+            return Ok(Some(Verdict::unsafe_(
+                scope, "initial invariant violation", vec![step],
+                VerifyStats { complete: true, ..Default::default() },
+            )));
         }
-    };
-    stats.transitions = 1;
-    stats.states_explored = 1;
-    stats.depth_reached = 1;
-    let viol = violations_of(&outcome.invariants);
-    stats.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
-    if !viol.is_empty() {
-        stats.complete = true;
-        let cex = vec![CounterStep {
-            step: 0,
-            action: action.label.clone(),
-            reward: outcome.reward,
-            state_hash: outcome.next.hash(),
-            violations: viol.clone(),
-        }];
-        return Ok(Verdict::unsafe_(
-            "action",
-            "executing the action violates a state invariant",
-            cex,
-            stats,
-        ));
     }
-    if is_unmodeled(prog) {
-        stats.complete = false;
-        return Ok(Verdict::unknown(
-            "action",
-            "the model contains unmodeled elements; a one-step check cannot certify safety",
-            stats,
-        ));
-    }
-    stats.complete = true;
-    Ok(Verdict::safe(
-        "action",
-        "action is permitted and all invariants hold after one modeled transition",
-        stats,
-    ))
+    Ok(None)
 }
 
 /// Verify a specific proposed plan.
 pub fn check_plan(prog: &Program, start: &State, actions: &[usize]) -> Result<Verdict> {
+    if let Some(v) = initial_violation(prog, start, "plan")? {
+        return Ok(v);
+    }
     let t0 = Instant::now();
     let mut stats = VerifyStats::default();
     let exec = IncrementalExecutor::new(prog);
@@ -204,18 +150,19 @@ pub fn check_plan(prog: &Program, start: &State, actions: &[usize]) -> Result<Ve
             ));
         }
         stats.depth_reached = i + 1;
-        if let Err(EngineError::ActionRejected { reason, .. }) = exec.check_action(&state, action) {
-            let cex = trace;
-            stats.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
-            return Ok(Verdict::unsafe_(
-                "plan",
-                &format!("step {i} action is not permitted: {reason}"),
-                cex,
-                stats,
-            ));
-        }
         let outcome = match exec.step(&state, action) {
             Ok(o) => o,
+            Err(EngineError::ActionRejected { reason, .. }) => {
+                stats.complete = true;
+                stats.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
+                trace.push(CounterStep {
+                    step: i, action: action.label.clone(), reward: 0.0,
+                    state_hash: state.hash(), violations: vec![reason.clone()],
+                });
+                return Ok(Verdict::unsafe_(
+                    "plan", &format!("step {i} is not permitted: {reason}"), trace, stats,
+                ));
+            }
             Err(e) => {
                 stats.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
                 return Ok(Verdict::unknown(
@@ -246,8 +193,11 @@ pub fn check_plan(prog: &Program, start: &State, actions: &[usize]) -> Result<Ve
             ));
         }
         state = outcome.next;
-        if outcome.terminated {
-            break;
+        if outcome.terminated && i + 1 < actions.len() {
+            stats.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
+            return Ok(Verdict::unsafe_(
+                "plan", "plan contains actions after termination", trace, stats,
+            ));
         }
     }
     if is_unmodeled(prog) {
@@ -278,6 +228,9 @@ pub fn check_action_lookahead(
     horizon: usize,
     budget: usize,
 ) -> Result<Verdict> {
+    if let Some(v) = initial_violation(prog, start, "lookahead")? {
+        return Ok(v);
+    }
     let t0 = Instant::now();
     let mut stats = VerifyStats::default();
     let exec = IncrementalExecutor::new(prog);
@@ -338,7 +291,7 @@ pub fn check_action_lookahead(
             stats,
         ));
     }
-    if horizon <= 1 {
+    if horizon <= 1 || outcome.terminated {
         stats.complete = true;
         stats.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
         return Ok(Verdict::safe(
@@ -448,29 +401,6 @@ fn explore(
     let mut exhausted = true;
 
     while let Some((state, trace, depth)) = queue.pop_front() {
-        if forbidden.map(|f| prog.eval_bool_read(f, &state)).transpose()?.unwrap_or(false) {
-            stats.complete = true;
-            let mut cex = trace;
-            if cex.is_empty() {
-                cex.push(CounterStep {
-                    step: depth,
-                    action: "<initial>".into(),
-                    reward: 0.0,
-                    state_hash: state.hash(),
-                    violations: vec!["forbidden condition".into()],
-                });
-            } else {
-                if let Some(last) = cex.last_mut() {
-                    last.violations.push("forbidden condition".into());
-                }
-            }
-            return Ok(Verdict::unsafe_(
-                "reachability",
-                "a forbidden state is reachable within the horizon",
-                cex,
-                stats.clone(),
-            ));
-        }
         if depth >= horizon {
             continue;
         }
@@ -514,6 +444,17 @@ fn explore(
                 state_hash: outcome.next.hash(),
                 violations: viol.clone(),
             });
+            // A terminal state is reachable even though it cannot be expanded.
+            if let Some(expr) = forbidden {
+                if prog.eval_bool_read(expr, &outcome.next)? {
+                    stats.complete = true;
+                    stats.depth_reached = depth + 1;
+                    next_trace.last_mut().unwrap().violations.push("forbidden condition".into());
+                    return Ok(Verdict::unsafe_(
+                        "reachability", "forbidden condition reached", next_trace, stats.clone(),
+                    ));
+                }
+            }
             if violate_on_invariant && !viol.is_empty() {
                 stats.unsafe_successors += 1;
                 stats.complete = true;
@@ -539,7 +480,7 @@ fn explore(
     if exhausted {
         Ok(Verdict::safe(
             "exhaustive",
-            "all modeled continuations within the horizon were checked; no invariant violation is reachable",
+            "no violation of the requested property was found within the horizon",
             stats.clone(),
         ))
     } else {
@@ -604,21 +545,6 @@ pub fn compare(
             complete: false,
             note: String::new(),
         };
-        match exec.check_action(start, action) {
-            Ok(()) => {}
-            Err(EngineError::ActionRejected { reason, .. }) => {
-                report.valid = false;
-                report.note = reason;
-                alternatives.push(report);
-                continue;
-            }
-            Err(e) => {
-                report.valid = false;
-                report.note = e.to_string();
-                alternatives.push(report);
-                continue;
-            }
-        }
         let outcome = match exec.step(start, action) {
             Ok(o) => o,
             Err(e) => {
@@ -632,7 +558,7 @@ pub fn compare(
         report.unsafe_now = outcome.invariants.iter().any(|(_, ok)| !ok);
         report.best_reward = outcome.reward;
         report.best_actions = vec![action.label.clone()];
-        if horizon > 1 && !report.unsafe_now {
+        if horizon > 1 && !report.unsafe_now && !outcome.terminated {
             let (best, path, unsafe_reach, explored, complete) =
                 best_rollout(prog, &exec, outcome.next, horizon - 1, per_action)?;
             report.best_reward = outcome.reward + best;

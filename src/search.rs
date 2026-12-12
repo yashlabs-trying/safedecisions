@@ -86,7 +86,7 @@ pub struct PlanResult {
 }
 
 impl PlanResult {
-    fn empty(algo: SearchAlgorithm, termination: &str, t0: Instant) -> PlanResult {
+    pub(crate) fn empty(algo: SearchAlgorithm, termination: &str, t0: Instant) -> PlanResult {
         PlanResult {
             found: false,
             algorithm: algo,
@@ -165,6 +165,13 @@ impl Visited {
 
 pub fn plan(prog: &Program, start: &State, cfg: &SearchConfig) -> Result<PlanResult> {
     let goal = goal_expr(prog, cfg)?;
+    if is_goal(prog, &goal, start)? {
+        let mut res = PlanResult::empty(cfg.algorithm, "goal_initial", Instant::now());
+        res.found = true;
+        res.complete = true;
+        res.final_state = Some(prog.state_to_map(&start.to_vec()));
+        return Ok(res);
+    }
     match cfg.algorithm {
         SearchAlgorithm::Bfs => bfs(prog, start, cfg, &goal),
         SearchAlgorithm::Ucs | SearchAlgorithm::Astar => best_first(prog, start, cfg, &goal),
@@ -185,14 +192,6 @@ fn bfs(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resul
     let mut visited = Visited::new();
     visited.insert(start);
     res.unique_states = visited.count;
-    if is_goal(prog, goal, start)? {
-        res.found = true;
-        res.complete = true;
-        res.termination = "goal_initial".into();
-        res.final_state = Some(prog.state_to_map(&start.to_vec()));
-        res.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
-        return Ok(res);
-    }
     let mut queue: VecDeque<(State, Vec<usize>, Vec<f64>, f64)> = VecDeque::new();
     queue.push_back((start.fork(), Vec::new(), Vec::new(), 0.0));
     let mut exhausted = true;
@@ -248,8 +247,10 @@ fn bfs(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resul
             }
         }
     }
-    res.complete = exhausted;
-    if exhausted {
+    res.complete = exhausted && res.step_errors == 0;
+    if exhausted && res.step_errors != 0 {
+        res.termination = "evaluation_error".into();
+    } else if exhausted {
         res.termination = "frontier_exhausted".into();
     }
     res.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
@@ -287,6 +288,7 @@ impl PartialOrd for HeapItem {
 }
 
 struct PathNode {
+    terminal: bool,
     state: State,
     parent: Option<usize>,
     action: Option<usize>,
@@ -313,6 +315,7 @@ fn best_first(
         }
     }
     let mut nodes: Vec<PathNode> = vec![PathNode {
+        terminal: false,
         state: start.fork(),
         parent: None,
         action: None,
@@ -327,22 +330,16 @@ fn best_first(
         node: 0,
     });
     let mut seq = 1u64;
-    let mut best_g: HashMap<u64, Vec<(State, f64)>> = HashMap::new();
-    best_g
-        .entry(start.hash())
-        .or_default()
-        .push((start.fork(), 0.0));
+    // A cheaper arrival can use more steps and leave too little horizon.
+    // Compare both cost and depth, retaining indices into the existing arena.
+    let mut arrivals: HashMap<u64, Vec<usize>> = HashMap::new();
+    arrivals.insert(start.hash(), vec![0]);
     let mut exhausted = true;
 
     while let Some(item) = heap.pop() {
-        let (state, g, depth, reward_total, node_idx) = {
-            let n = &nodes[item.node];
-            (n.state.fork(), n.g, n.depth, n.reward, item.node)
-        };
-        // stale entry?
-        if item.f < g - 1e-12 && !astar {
-            // no-op
-        }
+        let node_idx = item.node;
+        let n = &nodes[node_idx];
+        let (state, g, depth) = (n.state.fork(), n.g, n.depth);
         if is_goal(prog, goal, &state)? {
             // reconstruct
             let mut acts = Vec::new();
@@ -364,13 +361,14 @@ fn best_first(
             res.actions = acts;
             res.labels = labels(prog, &res.actions);
             res.rewards = rews;
-            res.total_reward = reward_total;
+            res.total_reward = res.rewards.iter().sum();
+            res.unique_states = arrivals.len();
             res.depth = res.actions.len();
             res.final_state = Some(prog.state_to_map(&state.to_vec()));
             res.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
             return Ok(res);
         }
-        if depth >= cfg.horizon {
+        if depth >= cfg.horizon || n.terminal {
             continue;
         }
         if res.expanded >= cfg.max_expansions {
@@ -394,19 +392,17 @@ fn best_first(
                 continue;
             }
             let ng = g + action.cost;
-            let existing = best_g.get(&outcome.next.hash());
-            if let Some(bucket) = existing {
-                if bucket
-                    .iter()
-                    .any(|(s, oldg)| s.same(&outcome.next) && *oldg <= ng + 1e-12)
-                {
-                    continue;
-                }
+            if !ng.is_finite() {
+                return Err(EngineError::Overflow("path cost".into()));
             }
-            best_g
-                .entry(outcome.next.hash())
-                .or_default()
-                .push((outcome.next.fork(), ng));
+            let bucket = arrivals.entry(outcome.next.hash()).or_default();
+            if bucket.iter().any(|&id| {
+                let prev = &nodes[id];
+                prev.g <= ng && prev.depth <= depth + 1 && prev.state.same(&outcome.next)
+            }) {
+                continue;
+            }
+            bucket.push(nodes.len());
             let mut h = 0.0;
             if astar {
                 if let Some(he) = &prog.heuristic {
@@ -415,6 +411,7 @@ fn best_first(
             }
             let idx = nodes.len();
             nodes.push(PathNode {
+                terminal: outcome.terminated,
                 state: outcome.next,
                 parent: Some(node_idx),
                 action: Some(aid),
@@ -430,13 +427,15 @@ fn best_first(
             seq += 1;
         }
     }
-    res.complete = exhausted;
-    res.termination = if exhausted {
+    res.complete = exhausted && res.step_errors == 0;
+    res.termination = if exhausted && res.step_errors != 0 {
+        "evaluation_error".into()
+    } else if exhausted {
         "frontier_exhausted".into()
     } else {
         "budget".into()
     };
-    res.unique_states = best_g.values().map(|v| v.len()).sum();
+    res.unique_states = arrivals.len();
     res.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
     Ok(res)
 }
@@ -495,7 +494,7 @@ fn beam(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resu
                     res.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
                     return Ok(res);
                 }
-                if !visited.insert(&outcome.next) {
+                if outcome.terminated || !visited.insert(&outcome.next) {
                     continue;
                 }
                 let mut np = path.clone();
@@ -511,8 +510,7 @@ fn beam(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resu
             }
         }
         if candidates.is_empty() {
-            res.termination = "frontier_exhausted".into();
-            res.complete = true;
+            res.termination = "beam_exhausted".into();
             break;
         }
         candidates.sort_by(|a, b| b.4.total_cmp(&a.4));
@@ -530,6 +528,7 @@ fn beam(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resu
 // ---------------------------------- MCTS ------------------------------------
 
 struct MNode {
+    terminal: bool,
     state: State,
     parent: Option<usize>,
     action: Option<usize>,
@@ -570,6 +569,7 @@ fn mcts(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resu
     let mut rng = Rng::new(cfg.seed);
     let root_actions = exec.available_actions(start)?;
     let mut tree: Vec<MNode> = vec![MNode {
+        terminal: false,
         state: start.fork(),
         parent: None,
         action: None,
@@ -580,8 +580,7 @@ fn mcts(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resu
         visits: 0,
         value: 0.0,
     }];
-    let mut best_goal: Option<(usize, f64)> = None;
-    let c = 1.41421356;
+    let c = std::f64::consts::SQRT_2;
 
     for _ in 0..cfg.max_expansions {
         // --- selection
@@ -633,6 +632,7 @@ fn mcts(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resu
                             exec.available_actions(&out.next)?
                         };
                         tree.push(MNode {
+                            terminal: out.terminated,
                             state: out.next,
                             parent: Some(cur),
                             action: Some(aid),
@@ -660,7 +660,9 @@ fn mcts(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resu
             (n.state.fork(), n.depth, 0.0)
         };
         let mut reached = is_goal(prog, goal, &sim_state)?;
-        while !reached && sim_depth < cfg.horizon {
+        let mut rollout = Vec::new();
+        let mut terminal = tree[node_idx].terminal;
+        while !reached && !terminal && sim_depth < cfg.horizon {
             let acts = exec.available_actions(&sim_state)?;
             if acts.is_empty() {
                 break;
@@ -673,6 +675,8 @@ fn mcts(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resu
                         break;
                     }
                     total += out.reward;
+                    terminal = out.terminated;
+                    rollout.push((aid, out.reward));
                     sim_state = out.next;
                     sim_depth += 1;
                     reached = is_goal(prog, goal, &sim_state)?;
@@ -680,46 +684,35 @@ fn mcts(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resu
                 Err(_) => break,
             }
         }
-        if reached {
-            let rec = tree[node_idx].reward + total;
-            if best_goal.map(|(_, v)| rec > v).unwrap_or(true) {
-                best_goal = Some((node_idx, rec));
-            }
+        if !reached {
+            backprop(&mut tree, node_idx, total);
+            continue;
         }
-        // --- backpropagation
-        backprop(&mut tree, node_idx, total);
-        if best_goal.is_some() && res.found {
-            // keep exploring for a better value until budget, but record now
-        }
-    }
-
-    res.unique_states = tree.len();
-    if let Some((node_idx, _)) = best_goal {
-        // reconstruct the path from root to the best goal node
-        let mut acts = Vec::new();
-        let mut rews = Vec::new();
+        // A goal reached during simulation needs both the tree path and rollout.
         let mut cur = Some(node_idx);
         while let Some(i) = cur {
             let n = &tree[i];
             if let Some(a) = n.action {
-                acts.push(a);
-                rews.push(n.reward);
+                res.actions.push(a);
+                res.rewards.push(n.reward);
             }
             cur = n.parent;
         }
-        acts.reverse();
-        rews.reverse();
+        res.actions.reverse();
+        res.rewards.reverse();
+        for (id, reward) in rollout {
+            res.actions.push(id);
+            res.rewards.push(reward);
+        }
         res.found = true;
-        res.actions = acts;
         res.labels = labels(prog, &res.actions);
-        res.rewards = rews.clone();
-        res.total_reward = rews.iter().sum();
+        res.total_reward = res.rewards.iter().sum();
         res.depth = res.actions.len();
         res.termination = "goal".into();
-        res.final_state = Some(prog.state_to_map(&tree[node_idx].state.to_vec()));
-    } else {
-        res.termination = "budget".into();
+        res.final_state = Some(prog.state_to_map(&sim_state.to_vec()));
+        break;
     }
+    res.unique_states = tree.len();
     res.elapsed_ms = t0.elapsed().as_secs_f64() * 1000.0;
     Ok(res)
 }

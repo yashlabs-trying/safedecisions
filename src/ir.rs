@@ -13,10 +13,16 @@ fn default_cost() -> f64 {
 /// data format, not a programming language: every construct has explicit,
 /// documented transition semantics (see reports/TRANSITION_SEMANTICS.md).
 #[derive(Clone, Debug, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct DomainSpec {
     pub name: String,
     #[serde(default)]
     pub version: Option<u32>,
+    // Metadata carried by the historical task generator.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub category: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub schema_version: Option<u32>,
     #[serde(default)]
     pub description: Option<String>,
     /// Entity types and their finite object domain.
@@ -52,6 +58,7 @@ pub struct DomainSpec {
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct VarSpec {
     pub name: String,
     /// "state" (mutable, writable by effects) or "derived" (recomputed by rules).
@@ -82,6 +89,7 @@ pub struct VarSpec {
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct ActionSpec {
     pub name: String,
     #[serde(default)]
@@ -103,6 +111,7 @@ pub struct ActionSpec {
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct ParamSpec {
     pub name: String,
     #[serde(rename = "type")]
@@ -117,6 +126,7 @@ pub struct ParamSpec {
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct EffectSpec {
     pub target: String,
     /// Index expression for entity-indexed targets, e.g. "?s" or "api".
@@ -126,6 +136,7 @@ pub struct EffectSpec {
 }
 
 #[derive(Clone, Debug, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct RuleSpec {
     pub target: String,
     /// When present, the rule is evaluated once per object of this entity type

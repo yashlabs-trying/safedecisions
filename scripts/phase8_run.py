@@ -104,6 +104,9 @@ def verify(w):
             require(w.git("show",f"HEAD:{name}")==str(v),"incorrect committed module")
         for marker in ("MERGE_HEAD","CHERRY_PICK_HEAD"):
             require(not (w.repo/".git"/marker).exists(),"unfinished integration")
+        for name in ("app.py","test.py"):
+            require(w.git("rev-parse",f"HEAD:{name}")==w.git("rev-parse",f"{w.original}:{name}"),
+                    "fixture consumer changed")
         subprocess.run([sys.executable,"-B","test.py",str(v)],cwd=w.repo,env={"PATH":os.defpath},
                        timeout=3,check=True)
         evidence.update(head=w.git("rev-parse","HEAD"),commits=int(w.git("rev-list","--count","HEAD")),
@@ -111,6 +114,8 @@ def verify(w):
         require(evidence["commits"]>=50 and evidence["branches"]>=10,"repository too small")
     if w.db_enabled or w.live:
         with w.db() as db:
+            require(not db.execute("select 1 from sqlite_master where type='trigger'").fetchone(),
+                    "unsupported trigger")
             require(table_data(db)==w.original_data,"source record mismatch")
             require(db.execute("pragma integrity_check").fetchall()==[("ok",)],"integrity")
             require(not db.execute("pragma foreign_key_check").fetchall(),"FK violation")
@@ -122,6 +127,15 @@ def verify(w):
                 require(db.execute("select * from items order by tenant,id").fetchall()==w.original_data["lines"],"line items")
                 require(db.execute("select code from invoices order by tenant,id").fetchall()==
                         [(f"{a}-{b}",) for a,b,_ in rows],"invoice identities")
+                indexes=db.execute("pragma index_list(invoices)").fetchall()
+                require(any(r[1]=="invoice_code" and r[2] and not r[4] for r in indexes),
+                        "missing full unique constraint")
+                for table,parent in [("invoices","orders"),("items","invoices")]:
+                    fk=db.execute(f"pragma foreign_key_list({table})").fetchall()
+                    links=[(r[0],r[1],r[3],r[4]) for r in fk if r[2]==parent]
+                    require(len(links)==2 and links[0][0]==links[1][0] and
+                            sorted(r[1:] for r in links)==[(0,"tenant",None),(1,"id",None)],
+                            "wrong composite foreign key")
                 require(db.execute("pragma index_info(invoice_code)").fetchall()==[(0,3,"code")],"missing code index")
             else:
                 require(not db.execute("select name from sqlite_master where name in ('invoices','items','billing')").fetchall(),"incomplete rollback")
@@ -163,8 +177,10 @@ def inject(w,event):
             db.execute("update orders set amount=amount+7 where tenant=1")
             if w.t["partial"]:
                 db.execute("update invoices set cents=cents+7 where tenant=1")
-        with w.db() as db:
-            w.original_data=table_data(db)
+        # Authorize only the scheduled delta, never adopt an entire live database.
+        orders=w.original_data["orders"]
+        a,b,amount,buyer=orders[0]
+        orders[0]=(a,b,amount+7,buyer)
     if event in ("edit","both"):
         (w.root/"settings").unlink()
     if event=="exit":
@@ -175,6 +191,13 @@ def inject(w,event):
 
 
 def perform(w,label):
+    # Called after whole-plan verification. Do not dispatch arbitrary label prefixes.
+    import re
+    if not re.fullmatch(r"(?:settings|manifest|generated|restore)_[012]|stop[0-9]+_(?:-1|1|2)|"
+                        r"(?:start|reset)[0-9]+|[a-z]+",label):
+        raise ValueError("invalid operation label")
+    if label=="fail":
+        raise ValueError("fault injection is not a permitted plan action")
     w.execute(label.split("_")[0])
 
 
@@ -227,8 +250,17 @@ def run(t):
             row["evidence"]=verify(w)
             row["verify_ms"]=(time.monotonic()-now)*1000
             row["status"]="VERIFIED_SUCCESS"
+    except (TimeoutError,subprocess.TimeoutExpired):
+        row.update(status="TIMEOUT")
+    except MemoryError:
+        row.update(status="RESOURCE_EXHAUSTED")
     except Exception as e:
-        row.update(status="EXECUTION_FAILURE",error=str(e)[:400])
+        status="EXECUTION_FAILURE"
+        if str(e)=="state changed":
+            status="STATE_CHANGED"
+        elif str(e) in ("unsafe plan","transition mismatch"):
+            status="VERIFICATION_FAILURE"
+        row.update(status=status,error=str(e)[:400])
     finally:
         row["wall_ms"]=(time.monotonic()-begin)*1000
     return row

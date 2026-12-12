@@ -32,8 +32,8 @@ pub enum Value {
 
 impl Value {
     pub fn real(x: f64) -> Result<Value> {
-        if x.is_nan() {
-            return Err(EngineError::Eval("NaN is not a legal state value".into()));
+        if !x.is_finite() {
+            return Err(EngineError::Eval("non-finite state value".into()));
         }
         // normalize -0.0 so that hashing/equality are well-defined
         Ok(Value::Real(if x == 0.0 { 0.0 } else { x }))
@@ -50,7 +50,7 @@ impl Value {
         match self {
             Value::Int(i) => Ok(*i),
             Value::Bool(b) => Ok(*b as i64),
-            Value::Real(r) if r.fract() == 0.0 => Ok(*r as i64),
+            Value::Real(r) if r.fract() == 0.0 && *r >= i64::MIN as f64 && *r < -(i64::MIN as f64) => Ok(*r as i64),
             other => Err(EngineError::Type(format!("expected integer, got {other:?}"))),
         }
     }
@@ -99,7 +99,7 @@ impl PartialEq for Value {
 impl Value {
     /// Exact state-identity equality: representation-sensitive.
     pub fn identical(&self, other: &Value) -> bool {
-        self.key() == other.key()
+        std::mem::discriminant(self) == std::mem::discriminant(other) && self == other
     }
 }
 
@@ -165,7 +165,7 @@ pub fn int_div(a: Value, b: Value) -> Result<Value> {
     if y == 0 {
         return Err(EngineError::DivisionByZero(format!("{x} div {y}")));
     }
-    Ok(Value::Int(x.div_euclid(y)))
+    x.checked_div_euclid(y).map(Value::Int).ok_or_else(|| EngineError::Overflow("integer div".into()))
 }
 
 pub fn int_mod(a: Value, b: Value) -> Result<Value> {
@@ -174,7 +174,7 @@ pub fn int_mod(a: Value, b: Value) -> Result<Value> {
     if y == 0 {
         return Err(EngineError::DivisionByZero(format!("{x} % {y}")));
     }
-    Ok(Value::Int(x.rem_euclid(y)))
+    x.checked_rem_euclid(y).map(Value::Int).ok_or_else(|| EngineError::Overflow("integer rem".into()))
 }
 
 pub fn neg(a: Value) -> Result<Value> {

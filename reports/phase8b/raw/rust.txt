@@ -1,0 +1,130 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling serde_core v1.0.230
+   Compiling zmij v1.0.23
+   Compiling serde_json v1.0.157
+   Compiling serde v1.0.230
+   Compiling memchr v2.8.4
+   Compiling itoa v1.0.19
+   Compiling syn v3.0.10
+   Compiling serde_derive v1.0.230
+   Compiling safedecisions v0.1.0 (/mnt/c/Users/yashs/OneDrive/Documents/ChatGPT/simulation)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 34.52s
+     Running unittests src/lib.rs (/tmp/tmp.j29WT5B6P4/debug/build/safedecisions/8bfc5db91320954b/out/safedecisions-8bfc5db91320954b)
+
+running 3 tests
+test assign::tests::matching_finds_complete_assignment ... ok
+test assign::tests::matching_reports_deficiency ... ok
+test assign::tests::order_respects_dependencies ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/tmp/tmp.j29WT5B6P4/debug/build/safedecisions/313260060f5c4005/out/safedecisions-313260060f5c4005)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/adversarial.rs (/tmp/tmp.j29WT5B6P4/debug/build/safedecisions/c24113fb4248ed4b/out/adversarial-c24113fb4248ed4b)
+
+running 8 tests
+test division_by_zero_is_an_explicit_error ... ok
+test deep_nesting_fails_gracefully ... ok
+test derived_target_cannot_be_written_by_an_action ... ok
+test malformed_json_is_rejected ... ok
+test integer_overflow_is_an_explicit_error ... ok
+test invalid_object_reference_is_rejected ... ok
+test out_of_bounds_state_value_is_rejected ... ok
+test grounding_explosion_is_rejected ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running tests/assignment_contract.rs (/tmp/tmp.j29WT5B6P4/debug/build/safedecisions/9382b7e252226ab9/out/assignment_contract-9382b7e252226ab9)
+
+running 1 test
+test matching_requires_exact_semantics ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cow.rs (/tmp/tmp.j29WT5B6P4/debug/build/safedecisions/f6b6d9d1366e8bb5/out/cow-f6b6d9d1366e8bb5)
+
+running 5 tests
+test hash_tracks_mutations_and_roundtrips ... ok
+test fork_isolates_writes ... ok
+test nested_branches_are_independent ... ok
+test same_detects_value_differences ... ok
+test cow_memory_sharing_is_real ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+
+     Running tests/differential.rs (/tmp/tmp.j29WT5B6P4/debug/build/safedecisions/5b911eec2dd3ce08/out/differential-5b911eec2dd3ce08)
+
+running 7 tests
+test differential_budget_is_at_least_100k ... ok
+test differential_inference_small ... ok
+test differential_multiple_seeds ... ok
+test differential_aggregates ... ok
+test differential_aggregates_wide has been running for over 60 seconds
+test differential_synthetic_sparse has been running for over 60 seconds
+test differential_synthetic_wide has been running for over 60 seconds
+test differential_synthetic_sparse ... ok
+test differential_aggregates_wide ... ok
+test differential_synthetic_wide ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 125.20s
+
+     Running tests/expr_semantics.rs (/tmp/tmp.j29WT5B6P4/debug/build/safedecisions/bcc6f042c4cc871a/out/expr_semantics-bcc6f042c4cc871a)
+
+running 3 tests
+test boolean_not_is_folded_correctly ... ok
+test double_negation_and_real_literals ... ok
+test negative_literal_precondition_is_folded_correctly ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/hardening.rs (/tmp/tmp.j29WT5B6P4/debug/build/safedecisions/492f985afdeeabb6/out/hardening-492f985afdeeabb6)
+
+running 7 tests
+test numeric_boundaries_are_explicit ... ok
+test invalid_initial_state_cannot_be_certified ... ok
+test cost_dominance_also_requires_depth_dominance ... ok
+test unicode_and_long_input_are_rejected_without_panics ... ok
+test rollout_returns_the_complete_witness ... ok
+test unknown_fields_negative_cost_and_extreme_ranges_fail_closed ... ok
+test terminal_is_checked_but_never_extended ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/search.rs (/tmp/tmp.j29WT5B6P4/debug/build/safedecisions/1881caf29e025152/out/search-1881caf29e025152)
+
+running 6 tests
+test budget_zero_is_incomplete ... ok
+test astar_runs_and_finds_plan ... ok
+test ucs_respects_costs ... ok
+test unsafe_successors_are_pruned ... ok
+test beam_and_mcts_run ... ok
+test bfs_finds_shortest_plan ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/verification.rs (/tmp/tmp.j29WT5B6P4/debug/build/safedecisions/a2e44916d6c017e6/out/verification-a2e44916d6c017e6)
+
+running 9 tests
+test compile_rejects_aggregate_self_reference ... ok
+test compile_rejects_dependency_cycle ... ok
+test compile_rejects_unknown_reference_and_duplicate_writes ... ok
+test budget_exhaustion_is_unknown_not_safe ... ok
+test immediate_safe_but_future_unsafe ... ok
+test plan_check_returns_counterexample ... ok
+test selected_action_counterexample_replays_to_violation ... ok
+test unmodeled_action_is_unknown ... ok
+test reachability_finds_forbidden_state ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+   Doc-tests safedecisions
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

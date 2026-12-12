@@ -32,7 +32,7 @@ def isolation():
 
 def checks():
     results={"git_snapshot_isolated":isolation(),"mutations":[]}
-    for i in (1,11,31,21,41):
+    for i in (1,11,13,14,31,21,41):
         with fixture(case(i,4070+i)) as w:
             spec=domain(w,w.observe())
             answer=invoke(spec,"plan","--algo","ucs")
@@ -53,6 +53,14 @@ def checks():
             if i==11:
                 with w.db() as db:
                     db.execute("update orders set amount=amount+1 where tenant=1")
+            if i==13:
+                with w.db() as db:
+                    db.execute("drop index invoice_code")
+                    db.execute("create index invoice_code on invoices(code)")
+            if i==14:
+                with w.db() as db:
+                    db.execute("alter table items rename to prior")
+                    db.execute("create table items as select * from prior")
             if i==31:
                 w.write("generated","api-99")
             if i==21:

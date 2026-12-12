@@ -107,6 +107,9 @@ fn tokenize(src: &str) -> Result<Vec<Tok>> {
     let mut i = 0usize;
     let mut out = Vec::new();
     while i < bytes.len() {
+        if out.len() >= MAX_TOKENS {
+            return Err(EngineError::Parse("expression token limit exceeded".into()));
+        }
         let c = bytes[i] as char;
         if c.is_whitespace() {
             i += 1;
@@ -191,11 +194,7 @@ fn tokenize(src: &str) -> Result<Vec<Tok>> {
             continue;
         }
         // operators, longest match first
-        let two = if i + 1 < bytes.len() {
-            &src[i..i + 2]
-        } else {
-            ""
-        };
+        let two = src.get(i..i + 2).unwrap_or("");
         let op2: Option<&'static str> = match two {
             "==" => Some("=="),
             "!=" => Some("!="),
@@ -254,7 +253,8 @@ pub struct Parser {
 // Parentheses recurse through all precedence levels. Leave room for those
 // frames on the default test thread stack, including in debug builds.
 const MAX_DEPTH: usize = 128;
-const MAX_TOKENS: usize = 200_000;
+// A flat operator chain also builds a recursive tree, independent of nesting.
+const MAX_TOKENS: usize = 512;
 
 impl Parser {
     pub fn new(src: &str) -> Result<Parser> {
@@ -854,10 +854,22 @@ fn eval_binary(op: BinOp, a: Value, b: Value) -> Result<Value> {
         BinOp::Mod => value::int_mod(a, b),
         BinOp::Eq => Ok(Value::Bool(a == b)),
         BinOp::Ne => Ok(Value::Bool(!(a == b))),
-        BinOp::Lt => Ok(Value::Bool(a.as_f64()? < b.as_f64()?)),
-        BinOp::Le => Ok(Value::Bool(a.as_f64()? <= b.as_f64()?)),
-        BinOp::Gt => Ok(Value::Bool(a.as_f64()? > b.as_f64()?)),
-        BinOp::Ge => Ok(Value::Bool(a.as_f64()? >= b.as_f64()?)),
+        BinOp::Lt => Ok(Value::Bool(match (a, b) {
+            (Value::Int(x), Value::Int(y)) => x < y,
+            _ => a.as_f64()? < b.as_f64()?,
+        })),
+        BinOp::Le => Ok(Value::Bool(match (a, b) {
+            (Value::Int(x), Value::Int(y)) => x <= y,
+            _ => a.as_f64()? <= b.as_f64()?,
+        })),
+        BinOp::Gt => Ok(Value::Bool(match (a, b) {
+            (Value::Int(x), Value::Int(y)) => x > y,
+            _ => a.as_f64()? > b.as_f64()?,
+        })),
+        BinOp::Ge => Ok(Value::Bool(match (a, b) {
+            (Value::Int(x), Value::Int(y)) => x >= y,
+            _ => a.as_f64()? >= b.as_f64()?,
+        })),
         BinOp::And => Ok(Value::Bool(a.as_bool()? && b.as_bool()?)),
         BinOp::Or => Ok(Value::Bool(a.as_bool()? || b.as_bool()?)),
         BinOp::Implies => Ok(Value::Bool(!a.as_bool()? || b.as_bool()?)),
@@ -896,15 +908,24 @@ fn eval_func(f: Func, args: &[Value]) -> Result<Value> {
         }
         Func::Floor => {
             arity(1)?;
-            Ok(Value::Int(args[0].as_f64()?.floor() as i64))
+            match args[0] {
+                Value::Int(_) => Ok(args[0]),
+                v => Value::Real(v.as_f64()?.floor()).as_int().map(Value::Int),
+            }
         }
         Func::Ceil => {
             arity(1)?;
-            Ok(Value::Int(args[0].as_f64()?.ceil() as i64))
+            match args[0] {
+                Value::Int(_) => Ok(args[0]),
+                v => Value::Real(v.as_f64()?.ceil()).as_int().map(Value::Int),
+            }
         }
         Func::Round => {
             arity(1)?;
-            Ok(Value::Int(args[0].as_f64()?.round() as i64))
+            match args[0] {
+                Value::Int(_) => Ok(args[0]),
+                v => Value::Real(v.as_f64()?.round()).as_int().map(Value::Int),
+            }
         }
         Func::Pow => {
             arity(2)?;

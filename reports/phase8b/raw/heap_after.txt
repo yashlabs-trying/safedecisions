@@ -1,0 +1,43 @@
+Current metrics: i+heapallocbytes:i+heapalloccnt:name
+Current Sort Metric: Inclusive Bytes Allocated ( i+heapallocbytes )
+Current Sort Metric: Inclusive Allocations ( i+heapalloccnt )
+Functions sorted by metric: Inclusive Allocations
+
+Incl.      Incl.         Name
+Bytes      Allocations
+Allocated
+4099466    36731         <Total>
+4099370    36730         <static>@0x2a575 (<libc.so.6>)
+4099370    36730         main
+4096846    36722         safedecisions::run
+4096625    36717         safedecisions::main
+2563088    35898         malloc
+3563993    30890         <safedecisions::ir::DomainSpec>::load
+2503272    30889         <&mut serde_json::de::Deserializer<serde_json::read::StrRead> as serde_core::de::Deserializer>::deserialize_struct::<<safedecisions::ir::DomainSpec as serde_core::de::Deserialize>::deserialize::__Visitor>
+2503272    30889         <safedecisions::ir::DomainSpec>::from_json_str
+2495430    30761         <core::marker::PhantomData<alloc::vec::Vec<safedecisions::ir::ActionSpec>> as serde_core::de::DeserializeSeed>::deserialize::<&mut serde_json::de::Deserializer<serde_json::read::StrRead>>
+ 196934    25714         <alloc::string::String as serde_core::de::Deserialize>::deserialize::<&mut serde_json::de::Deserializer<serde_json::read::StrRead>>
+ 784000    17500         <core::marker::PhantomData<alloc::vec::Vec<safedecisions::ir::EffectSpec>> as serde_core::de::DeserializeSeed>::deserialize::<&mut serde_json::de::Deserializer<serde_json::read::StrRead>>
+ 373582    10860         <core::marker::PhantomData<alloc::vec::Vec<alloc::string::String>> as serde_core::de::DeserializeSeed>::deserialize::<&mut serde_json::de::Deserializer<serde_json::read::StrRead>>
+ 523530     5818         safedecisions::cmd_plan
+  14071     5009         <core::marker::PhantomData<core::option::Option<alloc::string::String>> as serde_core::de::DeserializeSeed>::deserialize::<&mut serde_json::de::Deserializer<serde_json::read::StrRead>>
+ 281492     4239         <safedecisions::compile::Program>::compile
+ 251318     3764         safedecisions::compile::compile_action
+2320736     3617         <alloc::raw_vec::RawVecInner>::finish_grow
+ 274848     2661         <alloc::raw_vec::RawVec<alloc::vec::Vec<u8>>>::grow_one
+ 274848     2661         <alloc::raw_vec::RawVecInner>::finish_grow
+ 728928     2505         <alloc::raw_vec::RawVec<safedecisions::ir::EffectSpec>>::grow_one
+  91344     1062         <safedecisions::expr::Parser>::new
+  50446      795         <safedecisions::expr::Parser>::parse
+  50446      795         <safedecisions::expr::Parser>::parse_and
+  50446      795         <safedecisions::expr::Parser>::parse_implies
+  50446      795         <safedecisions::expr::Parser>::parse_not_inner
+  44046      695         <safedecisions::expr::Parser>::parse_add
+  44046      695         <safedecisions::expr::Parser>::parse_mul
+  44046      695         <safedecisions::expr::Parser>::parse_unary_inner
+  49699      686         safedecisions::compile::substitute
+1526976      607         realloc
+  89088      530         <alloc::raw_vec::RawVec<safedecisions::expr::Tok>>::grow_one
+  93022      498         safedecisions::verify::check_plan
+   2234      469         <alloc::string::String as core::clone::Clone>::clone
+  81264      434         <safedecisions::exec::IncrementalExecutor>::step
