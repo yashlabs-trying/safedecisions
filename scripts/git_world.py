@@ -17,7 +17,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-ROOT = Path("/mnt/c/Users/yashs/safedecisions")
+ROOT = Path(__file__).resolve().parents[1]
 BIN = os.environ.get("SAFEDECISIONS_BIN", os.path.expanduser("~/sd-target/release/safedecisions"))
 RAWDIR = ROOT / "reports/phase1/raw"
 SPECDIR = RAWDIR / "git_specs"

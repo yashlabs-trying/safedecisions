@@ -12,7 +12,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import agent_bench as ab
 
-ROOT = Path("/mnt/c/Users/yashs/safedecisions")
+ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "reports/phase7/raw"
 ENV = ROOT / "reports/phase7/env"
 

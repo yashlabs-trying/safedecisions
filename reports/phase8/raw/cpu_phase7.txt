@@ -1,0 +1,41 @@
+Functions sorted by metric: Exclusive Total CPU Time
+
+Excl. Total   Incl. Total    Name
+CPU           CPU
+ sec.      %   sec.      %
+0.044 100.00  0.044 100.00   <Total>
+0.012  27.27  0.012  27.27   <static>@0xb1cdb (<libc.so.6>)
+0.003   6.82  0.004   9.09   <serde_json::read::StrRead as serde_json::read::Read>::parse_str
+0.003   6.82  0.003   6.82   free
+0.003   6.82  0.025  56.82   safedecisions::compile::compile_action
+0.003   6.82  0.004   9.09   safedecisions::compile::substitute
+0.002   4.55  0.002   4.55   <core::hash::sip::Hasher<core::hash::sip::Sip13Rounds> as core::hash::Hasher>::write
+0.002   4.55  0.004   9.09   <safedecisions::expr::Parser>::parse_add
+0.002   4.55  0.002   4.55   <static>@0x1971b0 (<libc.so.6>)
+0.001   2.27  0.022  50.00   <safedecisions::compile::Program>::compile
+0.001   2.27  0.001   2.27   <safedecisions::expr::Parser>::new
+0.001   2.27  0.006  13.64   <safedecisions::expr::Parser>::parse_and
+0.001   2.27  0.005  11.36   <safedecisions::expr::Parser>::parse_not_inner
+0.001   2.27  0.003   6.82   <safedecisions::expr::Parser>::parse_unary_inner
+0.001   2.27  0.001   2.27   <serde_json::de::Deserializer<serde_json::read::StrRead>>::end_seq
+0.001   2.27  0.001   2.27   <serde_json::de::MapAccess<_> as serde_core::de::MapAccess>::next_key_seed::has_next_key::<serde_json::read::StrRead>
+0.001   2.27  0.001   2.27   <serde_json::read::SliceRead>::skip_to_escape
+0.001   2.27  0.001   2.27   <static>@0xa031f (<libc.so.6>)
+0.001   2.27  0.001   2.27   <std::hash::random::RandomState as core::hash::BuildHasher>::hash_one::<&(alloc::string::String, alloc::string::String)>
+0.001   2.27  0.002   4.55   <std::hash::random::RandomState as core::hash::BuildHasher>::hash_one::<&str>
+0.001   2.27  0.003   6.82   core::ptr::drop_glue::<safedecisions::ir::ActionSpec>
+0.001   2.27  0.001   2.27   malloc
+0.001   2.27  0.002   4.55   safedecisions::assign::try_plan
+0.      0.    0.004   9.09   <alloc::raw_vec::RawVec<safedecisions::compile::Binding>>::grow_one
+0.      0.    0.003   6.82   <alloc::raw_vec::RawVec<safedecisions::ir::EffectSpec>>::grow_one
+0.      0.    0.001   2.27   <alloc::raw_vec::RawVec<safedecisions::state::State>>::grow_one
+0.      0.    0.008  18.18   <alloc::raw_vec::RawVecInner>::finish_grow
+0.      0.    0.002   4.55   <alloc::string::String as serde_core::de::Deserialize>::deserialize::<&mut serde_json::de::Deserializer<serde_json::read::StrRead>>
+0.      0.    0.001   2.27   <alloc::vec::Vec<safedecisions::compile::Action>>::push_mut
+0.      0.    0.009  20.45   <core::marker::PhantomData<alloc::vec::Vec<safedecisions::ir::ActionSpec>> as serde_core::de::DeserializeSeed>::deserialize::<&mut serde_json::de::Deserializer<serde_json::read::StrRead>>
+0.      0.    0.009  20.45   <core::marker::PhantomData<alloc::vec::Vec<safedecisions::ir::EffectSpec>> as serde_core::de::DeserializeSeed>::deserialize::<&mut serde_json::de::Deserializer<serde_json::read::StrRead>>
+0.      0.    0.001   2.27   <core::marker::PhantomData<core::option::Option<alloc::string::String>> as serde_core::de::DeserializeSeed>::deserialize::<&mut serde_json::de::Deserializer<serde_json::read::StrRead>>
+0.      0.    0.001   2.27   <hashbrown::map::HashMap<(alloc::string::String, alloc::string::String), usize, std::hash::random::RandomState>>::get::<(alloc::string::String, alloc::string::String)>
+0.      0.    0.006  13.64   <safedecisions::expr::Parser>::parse
+0.      0.    0.006  13.64   <safedecisions::expr::Parser>::parse_implies
+

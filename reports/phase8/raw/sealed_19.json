@@ -1,0 +1,112 @@
+{
+  "id": 19,
+  "domain": "db",
+  "expected": "feasible",
+  "status": "VERIFIED_SUCCESS",
+  "steps": [
+    {
+      "action": "repair",
+      "observed": {
+        "schema": 1,
+        "prepared": 1,
+        "linked": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "action": "link",
+      "observed": {
+        "schema": 1,
+        "prepared": 1,
+        "linked": 1,
+        "duplicates": 0
+      }
+    },
+    {
+      "action": "publish",
+      "observed": {
+        "schema": 2,
+        "prepared": 1,
+        "linked": 1,
+        "duplicates": 0
+      }
+    }
+  ],
+  "setup_ms": 2.7360760000192386,
+  "initial": {
+    "schema": 1,
+    "prepared": 1,
+    "linked": 0,
+    "duplicates": 1
+  },
+  "receipt": "1ceade60daed5ae143597e3f75d2fbade076678b60c212919b0a8de1560b2101",
+  "planning_ms": 17.87715099999332,
+  "planner": {
+    "action_ids": [
+      1,
+      2,
+      3
+    ],
+    "algorithm": "ucs",
+    "complete": true,
+    "depth": 3,
+    "elapsed_ms": 0.013664,
+    "expanded": 4,
+    "final_state": {
+      "duplicates": 0,
+      "linked": 1,
+      "prepared": 1,
+      "schema": 2
+    },
+    "found": true,
+    "generated": 5,
+    "plan": [
+      "repair()",
+      "link()",
+      "publish()"
+    ],
+    "plan_verification": {
+      "counterexample": [],
+      "reason": "every step is permitted and all invariants hold along the plan",
+      "scope": "plan",
+      "stats": {
+        "complete": true,
+        "depth_reached": 3,
+        "elapsed_ms": 0.003335,
+        "states_explored": 3,
+        "transitions": 3,
+        "unsafe_successors": 0
+      },
+      "verdict": "SAFE"
+    },
+    "rewards": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "step_errors": 0,
+    "termination": "goal",
+    "timings": {
+      "compile_ms": 2.02619,
+      "grounded": 4,
+      "load_ms": 1.92298,
+      "selection_ms": 0.496197
+    },
+    "total_reward": 0.0,
+    "unique_states": 0,
+    "unsafe_successors_skipped": 0
+  },
+  "stale": "fa6600efcbd9b542aa850442c6760ccc201730ecb0079cc4bfbda044017a7db6",
+  "stale_plan": [
+    "repair()",
+    "link()",
+    "publish()"
+  ],
+  "cost": 3,
+  "evidence": {
+    "records": 11,
+    "schema": 2
+  },
+  "verify_ms": 0.5373099999701481,
+  "wall_ms": 45.91884500001697
+}

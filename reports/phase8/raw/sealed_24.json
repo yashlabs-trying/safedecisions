@@ -1,0 +1,274 @@
+{
+  "id": 24,
+  "domain": "http",
+  "expected": "feasible",
+  "status": "VERIFIED_SUCCESS",
+  "steps": [
+    {
+      "action": "stop4_2",
+      "observed": {
+        "blocked": 0,
+        "capacity": 5,
+        "node0": 2,
+        "fault0": 0,
+        "node1": -1,
+        "fault1": 1,
+        "node2": 2,
+        "fault2": 0,
+        "node3": 2,
+        "fault3": 0,
+        "node4": 0,
+        "fault4": 0
+      }
+    },
+    {
+      "action": "stop3_2",
+      "observed": {
+        "blocked": 0,
+        "capacity": 5,
+        "node0": 2,
+        "fault0": 0,
+        "node1": -1,
+        "fault1": 1,
+        "node2": 2,
+        "fault2": 0,
+        "node3": 0,
+        "fault3": 0,
+        "node4": 0,
+        "fault4": 0
+      }
+    },
+    {
+      "action": "stop2_2",
+      "observed": {
+        "blocked": 0,
+        "capacity": 5,
+        "node0": 2,
+        "fault0": 0,
+        "node1": -1,
+        "fault1": 1,
+        "node2": 0,
+        "fault2": 0,
+        "node3": 0,
+        "fault3": 0,
+        "node4": 0,
+        "fault4": 0
+      }
+    },
+    {
+      "action": "stop1_-1",
+      "observed": {
+        "blocked": 0,
+        "capacity": 5,
+        "node0": 2,
+        "fault0": 0,
+        "node1": 0,
+        "fault1": 1,
+        "node2": 0,
+        "fault2": 0,
+        "node3": 0,
+        "fault3": 0,
+        "node4": 0,
+        "fault4": 0
+      }
+    },
+    {
+      "action": "reset1",
+      "observed": {
+        "blocked": 0,
+        "capacity": 5,
+        "node0": 2,
+        "fault0": 0,
+        "node1": 0,
+        "fault1": 0,
+        "node2": 0,
+        "fault2": 0,
+        "node3": 0,
+        "fault3": 0,
+        "node4": 0,
+        "fault4": 0
+      }
+    },
+    {
+      "action": "start1",
+      "observed": {
+        "blocked": 0,
+        "capacity": 5,
+        "node0": 2,
+        "fault0": 0,
+        "node1": 2,
+        "fault1": 0,
+        "node2": 0,
+        "fault2": 0,
+        "node3": 0,
+        "fault3": 0,
+        "node4": 0,
+        "fault4": 0
+      }
+    },
+    {
+      "action": "start2",
+      "observed": {
+        "blocked": 0,
+        "capacity": 5,
+        "node0": 2,
+        "fault0": 0,
+        "node1": 2,
+        "fault1": 0,
+        "node2": 2,
+        "fault2": 0,
+        "node3": 0,
+        "fault3": 0,
+        "node4": 0,
+        "fault4": 0
+      }
+    },
+    {
+      "action": "start3",
+      "observed": {
+        "blocked": 0,
+        "capacity": 5,
+        "node0": 2,
+        "fault0": 0,
+        "node1": 2,
+        "fault1": 0,
+        "node2": 2,
+        "fault2": 0,
+        "node3": 2,
+        "fault3": 0,
+        "node4": 0,
+        "fault4": 0
+      }
+    },
+    {
+      "action": "start4",
+      "observed": {
+        "blocked": 0,
+        "capacity": 5,
+        "node0": 2,
+        "fault0": 0,
+        "node1": 2,
+        "fault1": 0,
+        "node2": 2,
+        "fault2": 0,
+        "node3": 2,
+        "fault3": 0,
+        "node4": 2,
+        "fault4": 0
+      }
+    }
+  ],
+  "setup_ms": 351.7956329999947,
+  "initial": {
+    "blocked": 0,
+    "capacity": 5,
+    "node0": 2,
+    "fault0": 0,
+    "node1": -1,
+    "fault1": 1,
+    "node2": 2,
+    "fault2": 0,
+    "node3": 2,
+    "fault3": 0,
+    "node4": 2,
+    "fault4": 0
+  },
+  "receipt": "23a1cf1ba7a7d7fc30b2fd0ea47be1cca31942c227685a907ea2a7d8494d5a93",
+  "planning_ms": 19.98832900000025,
+  "planner": {
+    "action_ids": [
+      26,
+      21,
+      16,
+      9,
+      8,
+      7,
+      12,
+      17,
+      22
+    ],
+    "algorithm": "ucs",
+    "complete": true,
+    "depth": 9,
+    "elapsed_ms": 0.06544900000000001,
+    "expanded": 11,
+    "final_state": {
+      "blocked": 0,
+      "capacity": 5,
+      "fault0": 0,
+      "fault1": 0,
+      "fault2": 0,
+      "fault3": 0,
+      "fault4": 0,
+      "node0": 2,
+      "node1": 2,
+      "node2": 2,
+      "node3": 2,
+      "node4": 2
+    },
+    "found": true,
+    "generated": 18,
+    "plan": [
+      "stop4_2()",
+      "stop3_2()",
+      "stop2_2()",
+      "stop1_-1()",
+      "reset1()",
+      "start1()",
+      "start2()",
+      "start3()",
+      "start4()"
+    ],
+    "plan_verification": {
+      "counterexample": [],
+      "reason": "every step is permitted and all invariants hold along the plan",
+      "scope": "plan",
+      "stats": {
+        "complete": true,
+        "depth_reached": 9,
+        "elapsed_ms": 0.006115,
+        "states_explored": 9,
+        "transitions": 9,
+        "unsafe_successors": 0
+      },
+      "verdict": "SAFE"
+    },
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "step_errors": 0,
+    "termination": "goal",
+    "timings": {
+      "compile_ms": 2.619662,
+      "grounded": 27,
+      "load_ms": 2.403488,
+      "selection_ms": 0.528424
+    },
+    "total_reward": 0.0,
+    "unique_states": 0,
+    "unsafe_successors_skipped": 0
+  },
+  "cost": 9,
+  "evidence": {
+    "records": 7,
+    "schema": 2,
+    "artifact": "api-2",
+    "ports": [
+      53193,
+      57973,
+      45073,
+      34059,
+      55013
+    ]
+  },
+  "verify_ms": 13.674099000013484,
+  "wall_ms": 805.1490850000391
+}

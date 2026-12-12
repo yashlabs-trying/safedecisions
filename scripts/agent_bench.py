@@ -19,20 +19,17 @@ import time
 from collections import OrderedDict
 from pathlib import Path
 
-import torch
-from transformers import AutoModelForCausalLM, AutoTokenizer
 
 import freshness as fr
 import git_world as gw
 import sqlite_world as sw
 
-ROOT = Path("/mnt/c/Users/yashs/safedecisions")
+ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "reports/phase2/raw"
 BIN = os.environ.get("SAFEDECISIONS_BIN", os.path.expanduser("~/sd-target/release/safedecisions"))
 MODEL = "Qwen/Qwen2.5-0.5B-Instruct"
 BATCH = 10
 MAX_NEW = 8
-torch.set_num_threads(4)
 
 
 def cli(*args):
@@ -523,6 +520,10 @@ def summarize(records, cond):
 
 
 def main():
+    global torch
+    import torch
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+    torch.set_num_threads(4)
     tasks = select_tasks()
     lim = int(os.environ.get("AGENT_LIMIT", "0"))
     if lim > 0:

@@ -19,7 +19,7 @@ import git_world as gw
 import sqlite_world as sw
 import phase4_suite as p4
 
-ROOT = Path("/mnt/c/Users/yashs/safedecisions")
+ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "reports/phase4/raw"
 NODE_BUDGET = 30
 
@@ -107,7 +107,19 @@ class GitSnap:
         shutil.copytree(self.tmp, tmp, dirs_exist_ok=True)
         (topic / ".git").write_text("gitdir: " + str(main / ".git" / "worktrees" / "topic") + "\n")
         (main / ".git" / "worktrees" / "topic" / "gitdir").write_text(str(topic / ".git") + "\n")
-        return GitSnap(self.cfg, tmp, main, topic)
+        child = GitSnap(self.cfg, tmp, main, topic)
+        # Refuse copies still tied to the original repository, including
+        # installations with a different linked-worktree metadata layout.
+        try:
+            for checkout in (main, topic):
+                for flag in ("--absolute-git-dir", "--git-common-dir"):
+                    resolved = Path(gw.sh(checkout, "rev-parse", "--path-format=absolute", flag).stdout.strip())
+                    if not resolved.resolve().is_relative_to(main.resolve()):
+                        raise RuntimeError("snapshot refers to an external gitdir")
+            return child
+        except Exception:
+            child.close()
+            raise
 
     def apply(self, label):
         ok, _ = gw.native_apply(self.main, self.topic, {}, label)

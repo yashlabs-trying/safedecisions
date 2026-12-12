@@ -7,7 +7,7 @@ import git_world as gw
 import sqlite_world as sw
 import phase3_suite as p3
 
-ROOT = Path("/mnt/c/Users/yashs/safedecisions")
+ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "reports/phase4/raw"
 OUT.mkdir(parents=True, exist_ok=True)
 

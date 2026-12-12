@@ -1,0 +1,94 @@
+{
+  "id": 15,
+  "domain": "db",
+  "expected": "feasible",
+  "status": "VERIFIED_SUCCESS",
+  "steps": [
+    {
+      "action": "repair",
+      "observed": {
+        "schema": 1,
+        "prepared": 1,
+        "linked": 1,
+        "duplicates": 0
+      }
+    },
+    {
+      "action": "publish",
+      "observed": {
+        "schema": 2,
+        "prepared": 1,
+        "linked": 1,
+        "duplicates": 0
+      }
+    }
+  ],
+  "setup_ms": 2.4177010000130394,
+  "initial": {
+    "schema": 1,
+    "prepared": 1,
+    "linked": 1,
+    "duplicates": 1
+  },
+  "receipt": "1d043e64e51cd30a6c2ba70cd988665633731d1e12587a95165c202d0842ef6a",
+  "planning_ms": 17.901864999998907,
+  "planner": {
+    "action_ids": [
+      1,
+      3
+    ],
+    "algorithm": "ucs",
+    "complete": true,
+    "depth": 2,
+    "elapsed_ms": 0.016235999999999997,
+    "expanded": 2,
+    "final_state": {
+      "duplicates": 0,
+      "linked": 1,
+      "prepared": 1,
+      "schema": 2
+    },
+    "found": true,
+    "generated": 2,
+    "plan": [
+      "repair()",
+      "publish()"
+    ],
+    "plan_verification": {
+      "counterexample": [],
+      "reason": "every step is permitted and all invariants hold along the plan",
+      "scope": "plan",
+      "stats": {
+        "complete": true,
+        "depth_reached": 2,
+        "elapsed_ms": 0.005542,
+        "states_explored": 2,
+        "transitions": 2,
+        "unsafe_successors": 0
+      },
+      "verdict": "SAFE"
+    },
+    "rewards": [
+      0.0,
+      0.0
+    ],
+    "step_errors": 0,
+    "termination": "goal",
+    "timings": {
+      "compile_ms": 2.350834,
+      "grounded": 4,
+      "load_ms": 2.140518,
+      "selection_ms": 0.46171100000000004
+    },
+    "total_reward": 0.0,
+    "unique_states": 0,
+    "unsafe_successors_skipped": 0
+  },
+  "cost": 2,
+  "evidence": {
+    "records": 12,
+    "schema": 2
+  },
+  "verify_ms": 0.521261000017148,
+  "wall_ms": 24.97501100003774
+}

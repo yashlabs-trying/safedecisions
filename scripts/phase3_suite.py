@@ -11,7 +11,7 @@ import agent_bench as ab
 import git_world as gw
 import sqlite_world as sw
 
-ROOT = Path("/mnt/c/Users/yashs/safedecisions")
+ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "reports/phase3/raw"
 OUT.mkdir(parents=True, exist_ok=True)
 

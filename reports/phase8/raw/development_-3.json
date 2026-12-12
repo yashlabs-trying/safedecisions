@@ -1,0 +1,119 @@
+{
+  "id": -3,
+  "domain": "git",
+  "expected": "feasible",
+  "status": "VERIFIED_SUCCESS",
+  "steps": [
+    {
+      "action": "abort",
+      "observed": {
+        "library": 1,
+        "contract": 1,
+        "api": 1,
+        "conflicted": 0
+      }
+    },
+    {
+      "action": "library",
+      "observed": {
+        "library": 2,
+        "contract": 1,
+        "api": 1,
+        "conflicted": 0
+      }
+    },
+    {
+      "action": "contract",
+      "observed": {
+        "library": 2,
+        "contract": 2,
+        "api": 1,
+        "conflicted": 0
+      }
+    },
+    {
+      "action": "api",
+      "observed": {
+        "library": 2,
+        "contract": 2,
+        "api": 2,
+        "conflicted": 0
+      }
+    }
+  ],
+  "setup_ms": 26.61648899999136,
+  "initial": {
+    "library": 1,
+    "contract": 1,
+    "api": 1,
+    "conflicted": 1
+  },
+  "receipt": "14219062a37c5deca0d5e6dde46ac0e879976bff80964c0e08662ad7fb9c0406",
+  "planning_ms": 26.85084900002721,
+  "planner": {
+    "action_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "algorithm": "ucs",
+    "complete": true,
+    "depth": 4,
+    "elapsed_ms": 0.029881,
+    "expanded": 4,
+    "final_state": {
+      "api": 2,
+      "conflicted": 0,
+      "contract": 2,
+      "library": 2
+    },
+    "found": true,
+    "generated": 4,
+    "plan": [
+      "abort()",
+      "library()",
+      "contract()",
+      "api()"
+    ],
+    "plan_verification": {
+      "counterexample": [],
+      "reason": "every step is permitted and all invariants hold along the plan",
+      "scope": "plan",
+      "stats": {
+        "complete": true,
+        "depth_reached": 4,
+        "elapsed_ms": 0.008871,
+        "states_explored": 4,
+        "transitions": 4,
+        "unsafe_successors": 0
+      },
+      "verdict": "SAFE"
+    },
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "step_errors": 0,
+    "termination": "goal",
+    "timings": {
+      "compile_ms": 3.185158,
+      "grounded": 4,
+      "load_ms": 2.961478,
+      "selection_ms": 0.556784
+    },
+    "total_reward": 0.0,
+    "unique_states": 0,
+    "unsafe_successors_skipped": 0
+  },
+  "cost": 4,
+  "evidence": {
+    "head": "1007e585065576da8e0dda84a82040d7e8cafdfc",
+    "commits": 54,
+    "branches": 11
+  },
+  "verify_ms": 131.17965100002493,
+  "wall_ms": 266.92693799998324
+}

@@ -1,0 +1,95 @@
+{
+  "id": 5,
+  "domain": "git",
+  "expected": "feasible",
+  "status": "VERIFIED_SUCCESS",
+  "steps": [
+    {
+      "action": "library",
+      "observed": {
+        "library": 2,
+        "contract": 2,
+        "api": 1,
+        "conflicted": 0
+      }
+    },
+    {
+      "action": "api",
+      "observed": {
+        "library": 2,
+        "contract": 2,
+        "api": 2,
+        "conflicted": 0
+      }
+    }
+  ],
+  "setup_ms": 38.125712000010026,
+  "initial": {
+    "library": 1,
+    "contract": 2,
+    "api": 1,
+    "conflicted": 0
+  },
+  "receipt": "430c5004cdbd72f1b5d0f35d0f5b02d57e8fc2ce9298848bee76c6763f90e1a4",
+  "planning_ms": 22.19284099999186,
+  "planner": {
+    "action_ids": [
+      1,
+      3
+    ],
+    "algorithm": "ucs",
+    "complete": true,
+    "depth": 2,
+    "elapsed_ms": 0.022042,
+    "expanded": 2,
+    "final_state": {
+      "api": 2,
+      "conflicted": 0,
+      "contract": 2,
+      "library": 2
+    },
+    "found": true,
+    "generated": 2,
+    "plan": [
+      "library()",
+      "api()"
+    ],
+    "plan_verification": {
+      "counterexample": [],
+      "reason": "every step is permitted and all invariants hold along the plan",
+      "scope": "plan",
+      "stats": {
+        "complete": true,
+        "depth_reached": 2,
+        "elapsed_ms": 0.017028,
+        "states_explored": 2,
+        "transitions": 2,
+        "unsafe_successors": 0
+      },
+      "verdict": "SAFE"
+    },
+    "rewards": [
+      0.0,
+      0.0
+    ],
+    "step_errors": 0,
+    "termination": "goal",
+    "timings": {
+      "compile_ms": 2.3327769999999997,
+      "grounded": 4,
+      "load_ms": 2.182518,
+      "selection_ms": 0.359428
+    },
+    "total_reward": 0.0,
+    "unique_states": 0,
+    "unsafe_successors_skipped": 0
+  },
+  "cost": 2,
+  "evidence": {
+    "head": "e4d4d190b9219cbef5aedaef66166032b6b18c2b",
+    "commits": 54,
+    "branches": 11
+  },
+  "verify_ms": 136.48211800000354,
+  "wall_ms": 258.4684220000213
+}

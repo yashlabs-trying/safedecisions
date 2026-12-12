@@ -1,0 +1,106 @@
+{
+  "id": 17,
+  "domain": "db",
+  "expected": "feasible",
+  "status": "VERIFIED_SUCCESS",
+  "steps": [
+    {
+      "action": "repair",
+      "observed": {
+        "schema": 1,
+        "prepared": 1,
+        "linked": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "action": "link",
+      "observed": {
+        "schema": 1,
+        "prepared": 1,
+        "linked": 1,
+        "duplicates": 0
+      }
+    },
+    {
+      "action": "publish",
+      "observed": {
+        "schema": 2,
+        "prepared": 1,
+        "linked": 1,
+        "duplicates": 0
+      }
+    }
+  ],
+  "setup_ms": 2.264356000011958,
+  "initial": {
+    "schema": 1,
+    "prepared": 1,
+    "linked": 0,
+    "duplicates": 1
+  },
+  "receipt": "e271c3d753cafdd92b6e9382208a4b13d7c213b5ab021581999653d40709cede",
+  "planning_ms": 17.83184200002097,
+  "planner": {
+    "action_ids": [
+      1,
+      2,
+      3
+    ],
+    "algorithm": "ucs",
+    "complete": true,
+    "depth": 3,
+    "elapsed_ms": 0.019219,
+    "expanded": 4,
+    "final_state": {
+      "duplicates": 0,
+      "linked": 1,
+      "prepared": 1,
+      "schema": 2
+    },
+    "found": true,
+    "generated": 5,
+    "plan": [
+      "repair()",
+      "link()",
+      "publish()"
+    ],
+    "plan_verification": {
+      "counterexample": [],
+      "reason": "every step is permitted and all invariants hold along the plan",
+      "scope": "plan",
+      "stats": {
+        "complete": true,
+        "depth_reached": 3,
+        "elapsed_ms": 0.00532,
+        "states_explored": 3,
+        "transitions": 3,
+        "unsafe_successors": 0
+      },
+      "verdict": "SAFE"
+    },
+    "rewards": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "step_errors": 0,
+    "termination": "goal",
+    "timings": {
+      "compile_ms": 2.432512,
+      "grounded": 4,
+      "load_ms": 1.6789489999999998,
+      "selection_ms": 0.43907199999999996
+    },
+    "total_reward": 0.0,
+    "unique_states": 0,
+    "unsafe_successors_skipped": 0
+  },
+  "cost": 3,
+  "evidence": {
+    "records": 6,
+    "schema": 2
+  },
+  "verify_ms": 0.533897000025263,
+  "wall_ms": 25.88425700002972
+}

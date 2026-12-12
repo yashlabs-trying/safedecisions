@@ -1,0 +1,105 @@
+{
+  "id": 32,
+  "domain": "fs",
+  "expected": "feasible",
+  "status": "VERIFIED_SUCCESS",
+  "steps": [
+    {
+      "action": "settings_1",
+      "observed": {
+        "settings": 2,
+        "manifest": 0,
+        "generated": 1,
+        "pending": 0
+      }
+    },
+    {
+      "action": "manifest_0",
+      "observed": {
+        "settings": 2,
+        "manifest": 2,
+        "generated": 1,
+        "pending": 0
+      }
+    },
+    {
+      "action": "generated_1",
+      "observed": {
+        "settings": 2,
+        "manifest": 2,
+        "generated": 2,
+        "pending": 0
+      }
+    }
+  ],
+  "setup_ms": 0.5064229999902636,
+  "initial": {
+    "settings": 1,
+    "manifest": 0,
+    "generated": 1,
+    "pending": 0
+  },
+  "receipt": "209563c50ca33ea6471b6358d4867a44e85629709fe045ee54019ce858c62d62",
+  "planning_ms": 18.397445000005064,
+  "planner": {
+    "action_ids": [
+      3,
+      5,
+      8
+    ],
+    "algorithm": "ucs",
+    "complete": true,
+    "depth": 3,
+    "elapsed_ms": 0.026431000000000003,
+    "expanded": 3,
+    "final_state": {
+      "generated": 2,
+      "manifest": 2,
+      "pending": 0,
+      "settings": 2
+    },
+    "found": true,
+    "generated": 4,
+    "plan": [
+      "settings_1()",
+      "manifest_0()",
+      "generated_1()"
+    ],
+    "plan_verification": {
+      "counterexample": [],
+      "reason": "every step is permitted and all invariants hold along the plan",
+      "scope": "plan",
+      "stats": {
+        "complete": true,
+        "depth_reached": 3,
+        "elapsed_ms": 0.008202999999999998,
+        "states_explored": 3,
+        "transitions": 3,
+        "unsafe_successors": 0
+      },
+      "verdict": "SAFE"
+    },
+    "rewards": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "step_errors": 0,
+    "termination": "goal",
+    "timings": {
+      "compile_ms": 2.787256,
+      "grounded": 9,
+      "load_ms": 2.1852,
+      "selection_ms": 0.719553
+    },
+    "total_reward": 0.0,
+    "unique_states": 0,
+    "unsafe_successors_skipped": 0
+  },
+  "cost": 4,
+  "evidence": {
+    "artifact": "api-2"
+  },
+  "verify_ms": 21.987720999959492,
+  "wall_ms": 42.93371199997864
+}

@@ -1,0 +1,117 @@
+{
+  "id": 35,
+  "domain": "fs",
+  "expected": "feasible",
+  "status": "VERIFIED_SUCCESS",
+  "steps": [
+    {
+      "action": "clear",
+      "observed": {
+        "settings": 0,
+        "manifest": 1,
+        "generated": 1,
+        "pending": 0
+      }
+    },
+    {
+      "action": "settings_0",
+      "observed": {
+        "settings": 2,
+        "manifest": 1,
+        "generated": 1,
+        "pending": 0
+      }
+    },
+    {
+      "action": "manifest_1",
+      "observed": {
+        "settings": 2,
+        "manifest": 2,
+        "generated": 1,
+        "pending": 0
+      }
+    },
+    {
+      "action": "generated_1",
+      "observed": {
+        "settings": 2,
+        "manifest": 2,
+        "generated": 2,
+        "pending": 0
+      }
+    }
+  ],
+  "setup_ms": 0.5008429999975306,
+  "initial": {
+    "settings": 0,
+    "manifest": 1,
+    "generated": 1,
+    "pending": 1
+  },
+  "receipt": "d4d637b711e045141a481dedb69f7049c90808216aa6bab7ac584a248fc3e2a5",
+  "planning_ms": 20.309741000005488,
+  "planner": {
+    "action_ids": [
+      0,
+      1,
+      4,
+      6
+    ],
+    "algorithm": "ucs",
+    "complete": true,
+    "depth": 4,
+    "elapsed_ms": 0.027248,
+    "expanded": 4,
+    "final_state": {
+      "generated": 2,
+      "manifest": 2,
+      "pending": 0,
+      "settings": 2
+    },
+    "found": true,
+    "generated": 4,
+    "plan": [
+      "clear()",
+      "settings_0()",
+      "manifest_1()",
+      "generated_1()"
+    ],
+    "plan_verification": {
+      "counterexample": [],
+      "reason": "every step is permitted and all invariants hold along the plan",
+      "scope": "plan",
+      "stats": {
+        "complete": true,
+        "depth_reached": 4,
+        "elapsed_ms": 0.0066370000000000005,
+        "states_explored": 4,
+        "transitions": 4,
+        "unsafe_successors": 0
+      },
+      "verdict": "SAFE"
+    },
+    "rewards": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "step_errors": 0,
+    "termination": "goal",
+    "timings": {
+      "compile_ms": 1.8575359999999999,
+      "grounded": 7,
+      "load_ms": 4.134373,
+      "selection_ms": 0.438645
+    },
+    "total_reward": 0.0,
+    "unique_states": 0,
+    "unsafe_successors_skipped": 0
+  },
+  "cost": 4,
+  "evidence": {
+    "artifact": "api-2"
+  },
+  "verify_ms": 31.37363300004381,
+  "wall_ms": 55.23195000000669
+}

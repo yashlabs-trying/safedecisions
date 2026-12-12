@@ -1,0 +1,134 @@
+{
+  "id": 27,
+  "domain": "http",
+  "expected": "feasible",
+  "status": "VERIFIED_SUCCESS",
+  "steps": [
+    {
+      "action": "start3",
+      "observed": {
+        "blocked": 0,
+        "capacity": 5,
+        "node0": 2,
+        "fault0": 0,
+        "node1": 2,
+        "fault1": 0,
+        "node2": 2,
+        "fault2": 0,
+        "node3": 2,
+        "fault3": 0,
+        "node4": 0,
+        "fault4": 0
+      }
+    },
+    {
+      "action": "start4",
+      "observed": {
+        "blocked": 0,
+        "capacity": 5,
+        "node0": 2,
+        "fault0": 0,
+        "node1": 2,
+        "fault1": 0,
+        "node2": 2,
+        "fault2": 0,
+        "node3": 2,
+        "fault3": 0,
+        "node4": 2,
+        "fault4": 0
+      }
+    }
+  ],
+  "setup_ms": 196.99495399999023,
+  "initial": {
+    "blocked": 0,
+    "capacity": 5,
+    "node0": 2,
+    "fault0": 0,
+    "node1": 2,
+    "fault1": 0,
+    "node2": 2,
+    "fault2": 0,
+    "node3": 0,
+    "fault3": 0,
+    "node4": 0,
+    "fault4": 0
+  },
+  "receipt": "c1fe21b53dd4edfa88aca460b69408706958c125fce94db0a2150076813876b1",
+  "planning_ms": 19.26630100001603,
+  "planner": {
+    "action_ids": [
+      17,
+      22
+    ],
+    "algorithm": "ucs",
+    "complete": true,
+    "depth": 2,
+    "elapsed_ms": 0.034225,
+    "expanded": 4,
+    "final_state": {
+      "blocked": 0,
+      "capacity": 5,
+      "fault0": 0,
+      "fault1": 0,
+      "fault2": 0,
+      "fault3": 0,
+      "fault4": 0,
+      "node0": 2,
+      "node1": 2,
+      "node2": 2,
+      "node3": 2,
+      "node4": 2
+    },
+    "found": true,
+    "generated": 8,
+    "plan": [
+      "start3()",
+      "start4()"
+    ],
+    "plan_verification": {
+      "counterexample": [],
+      "reason": "every step is permitted and all invariants hold along the plan",
+      "scope": "plan",
+      "stats": {
+        "complete": true,
+        "depth_reached": 2,
+        "elapsed_ms": 0.0019879999999999997,
+        "states_explored": 2,
+        "transitions": 2,
+        "unsafe_successors": 0
+      },
+      "verdict": "SAFE"
+    },
+    "rewards": [
+      0.0,
+      0.0
+    ],
+    "step_errors": 0,
+    "termination": "goal",
+    "timings": {
+      "compile_ms": 2.5803290000000003,
+      "grounded": 27,
+      "load_ms": 2.281141,
+      "selection_ms": 0.595149
+    },
+    "total_reward": 0.0,
+    "unique_states": 0,
+    "unsafe_successors_skipped": 0
+  },
+  "cost": 2,
+  "evidence": {
+    "records": 6,
+    "schema": 2,
+    "artifact": "api-2",
+    "ports": [
+      39439,
+      35969,
+      38003,
+      42541,
+      37751
+    ]
+  },
+  "verify_ms": 54.579809000017576,
+  "wall_ms": 592.2540710000135
+}

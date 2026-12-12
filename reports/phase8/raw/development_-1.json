@@ -1,0 +1,107 @@
+{
+  "id": -1,
+  "domain": "git",
+  "expected": "feasible",
+  "status": "VERIFIED_SUCCESS",
+  "steps": [
+    {
+      "action": "library",
+      "observed": {
+        "library": 2,
+        "contract": 1,
+        "api": 1,
+        "conflicted": 0
+      }
+    },
+    {
+      "action": "contract",
+      "observed": {
+        "library": 2,
+        "contract": 2,
+        "api": 1,
+        "conflicted": 0
+      }
+    },
+    {
+      "action": "api",
+      "observed": {
+        "library": 2,
+        "contract": 2,
+        "api": 2,
+        "conflicted": 0
+      }
+    }
+  ],
+  "setup_ms": 11.277428999960648,
+  "initial": {
+    "library": 1,
+    "contract": 1,
+    "api": 1,
+    "conflicted": 0
+  },
+  "receipt": "d900c7f23bd85995cfc0cc88a1db02bba67755175ded0a74b1787852beb700e2",
+  "planning_ms": 20.653336000009404,
+  "planner": {
+    "action_ids": [
+      1,
+      2,
+      3
+    ],
+    "algorithm": "ucs",
+    "complete": true,
+    "depth": 3,
+    "elapsed_ms": 0.028839999999999998,
+    "expanded": 4,
+    "final_state": {
+      "api": 2,
+      "conflicted": 0,
+      "contract": 2,
+      "library": 2
+    },
+    "found": true,
+    "generated": 6,
+    "plan": [
+      "library()",
+      "contract()",
+      "api()"
+    ],
+    "plan_verification": {
+      "counterexample": [],
+      "reason": "every step is permitted and all invariants hold along the plan",
+      "scope": "plan",
+      "stats": {
+        "complete": true,
+        "depth_reached": 3,
+        "elapsed_ms": 0.014745,
+        "states_explored": 3,
+        "transitions": 3,
+        "unsafe_successors": 0
+      },
+      "verdict": "SAFE"
+    },
+    "rewards": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "step_errors": 0,
+    "termination": "goal",
+    "timings": {
+      "compile_ms": 3.460124,
+      "grounded": 5,
+      "load_ms": 1.927967,
+      "selection_ms": 0.654147
+    },
+    "total_reward": 0.0,
+    "unique_states": 0,
+    "unsafe_successors_skipped": 0
+  },
+  "cost": 3,
+  "evidence": {
+    "head": "1007e585065576da8e0dda84a82040d7e8cafdfc",
+    "commits": 54,
+    "branches": 11
+  },
+  "verify_ms": 184.46578499998623,
+  "wall_ms": 265.3439599999956
+}

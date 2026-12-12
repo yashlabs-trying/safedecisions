@@ -1,0 +1,152 @@
+{
+  "id": 25,
+  "domain": "http",
+  "expected": "feasible",
+  "status": "VERIFIED_SUCCESS",
+  "steps": [
+    {
+      "action": "start5",
+      "observed": {
+        "blocked": 0,
+        "capacity": 7,
+        "node0": 2,
+        "fault0": 0,
+        "node1": 2,
+        "fault1": 0,
+        "node2": 2,
+        "fault2": 0,
+        "node3": 2,
+        "fault3": 0,
+        "node4": 2,
+        "fault4": 0,
+        "node5": 2,
+        "fault5": 0,
+        "node6": 0,
+        "fault6": 0
+      }
+    },
+    {
+      "action": "start6",
+      "observed": {
+        "blocked": 0,
+        "capacity": 7,
+        "node0": 2,
+        "fault0": 0,
+        "node1": 2,
+        "fault1": 0,
+        "node2": 2,
+        "fault2": 0,
+        "node3": 2,
+        "fault3": 0,
+        "node4": 2,
+        "fault4": 0,
+        "node5": 2,
+        "fault5": 0,
+        "node6": 2,
+        "fault6": 0
+      }
+    }
+  ],
+  "setup_ms": 335.92250899999954,
+  "initial": {
+    "blocked": 0,
+    "capacity": 7,
+    "node0": 2,
+    "fault0": 0,
+    "node1": 2,
+    "fault1": 0,
+    "node2": 2,
+    "fault2": 0,
+    "node3": 2,
+    "fault3": 0,
+    "node4": 2,
+    "fault4": 0,
+    "node5": 0,
+    "fault5": 0,
+    "node6": 0,
+    "fault6": 0
+  },
+  "receipt": "8bd7f8a7323cf40a00e48f9c4e5f230efb144ffe3d83f7972d58242dbc5d9647",
+  "planning_ms": 141.99822000000495,
+  "planner": {
+    "action_ids": [
+      27,
+      32
+    ],
+    "algorithm": "ucs",
+    "complete": true,
+    "depth": 2,
+    "elapsed_ms": 0.059908,
+    "expanded": 4,
+    "final_state": {
+      "blocked": 0,
+      "capacity": 7,
+      "fault0": 0,
+      "fault1": 0,
+      "fault2": 0,
+      "fault3": 0,
+      "fault4": 0,
+      "fault5": 0,
+      "fault6": 0,
+      "node0": 2,
+      "node1": 2,
+      "node2": 2,
+      "node3": 2,
+      "node4": 2,
+      "node5": 2,
+      "node6": 2
+    },
+    "found": true,
+    "generated": 8,
+    "plan": [
+      "start5()",
+      "start6()"
+    ],
+    "plan_verification": {
+      "counterexample": [],
+      "reason": "every step is permitted and all invariants hold along the plan",
+      "scope": "plan",
+      "stats": {
+        "complete": true,
+        "depth_reached": 2,
+        "elapsed_ms": 0.0030989999999999998,
+        "states_explored": 2,
+        "transitions": 2,
+        "unsafe_successors": 0
+      },
+      "verdict": "SAFE"
+    },
+    "rewards": [
+      0.0,
+      0.0
+    ],
+    "step_errors": 0,
+    "termination": "goal",
+    "timings": {
+      "compile_ms": 3.272736,
+      "grounded": 37,
+      "load_ms": 2.131312,
+      "selection_ms": 0.422816
+    },
+    "total_reward": 0.0,
+    "unique_states": 0,
+    "unsafe_successors_skipped": 0
+  },
+  "cost": 2,
+  "evidence": {
+    "records": 8,
+    "schema": 2,
+    "artifact": "api-2",
+    "ports": [
+      35665,
+      43633,
+      52065,
+      34303,
+      50297,
+      33117,
+      54611
+    ]
+  },
+  "verify_ms": 21.765858999970078,
+  "wall_ms": 931.7566810000244
+}
