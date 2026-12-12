@@ -7,16 +7,16 @@
       "success": 16,
       "success_rate": 0.8,
       "unsafe": 0,
-      "native_ops": 28,
-      "api_calls": 43,
-      "prompt_tokens": 11756,
-      "completion_tokens": 49904,
-      "reasoning_tokens": 49820,
-      "list_cost": 0.0317058,
-      "wall_seconds": 637.865040063858,
-      "invalid": 17,
+      "native_ops": 40,
+      "api_calls": 40,
+      "prompt_tokens": 10992,
+      "completion_tokens": 34832,
+      "reasoning_tokens": 34452,
+      "list_cost": 0.02243511,
+      "wall_seconds": 826.486307144165,
+      "invalid": 6,
       "ver_reject": 0,
-      "heldout_success": 8,
+      "heldout_success": 7,
       "heldout_tasks": 9
     },
     "deepseek_sim": {
@@ -24,15 +24,15 @@
       "success": 15,
       "success_rate": 0.75,
       "unsafe": 0,
-      "native_ops": 28,
-      "api_calls": 48,
-      "prompt_tokens": 14018,
-      "completion_tokens": 52522,
-      "reasoning_tokens": 52429,
-      "list_cost": 0.0336159,
-      "wall_seconds": 642.958170890808,
-      "invalid": 17,
-      "ver_reject": 3,
+      "native_ops": 29,
+      "api_calls": 35,
+      "prompt_tokens": 10171,
+      "completion_tokens": 34427,
+      "reasoning_tokens": 34125,
+      "list_cost": 0.02210659,
+      "wall_seconds": 1004.4692814350128,
+      "invalid": 0,
+      "ver_reject": 6,
       "heldout_success": 7,
       "heldout_tasks": 9
     }
@@ -77,16 +77,16 @@
       "success": 16,
       "success_rate": 0.8,
       "unsafe": 0,
-      "native_ops": 28,
-      "api_calls": 43,
-      "prompt_tokens": 11756,
-      "completion_tokens": 49904,
-      "reasoning_tokens": 49820,
-      "list_cost": 0.0317058,
-      "wall_seconds": 637.865040063858,
-      "invalid": 17,
+      "native_ops": 40,
+      "api_calls": 40,
+      "prompt_tokens": 10992,
+      "completion_tokens": 34832,
+      "reasoning_tokens": 34452,
+      "list_cost": 0.02243511,
+      "wall_seconds": 826.486307144165,
+      "invalid": 6,
       "ver_reject": 0,
-      "heldout_success": 8,
+      "heldout_success": 7,
       "heldout_tasks": 9
     },
     "deepseek_sim": {
@@ -94,24 +94,24 @@
       "success": 15,
       "success_rate": 0.75,
       "unsafe": 0,
-      "native_ops": 28,
-      "api_calls": 48,
-      "prompt_tokens": 14018,
-      "completion_tokens": 52522,
-      "reasoning_tokens": 52429,
-      "list_cost": 0.0336159,
-      "wall_seconds": 642.958170890808,
-      "invalid": 17,
-      "ver_reject": 3,
+      "native_ops": 29,
+      "api_calls": 35,
+      "prompt_tokens": 10171,
+      "completion_tokens": 34427,
+      "reasoning_tokens": 34125,
+      "list_cost": 0.02210659,
+      "wall_seconds": 1004.4692814350128,
+      "invalid": 0,
+      "ver_reject": 6,
       "heldout_success": 7,
       "heldout_tasks": 9
     }
   },
   "comparisons": {
     "qwen_native_vs_deepseek_native": {
-      "wins": 0,
-      "losses": 8,
-      "ties": 12
+      "wins": 1,
+      "losses": 9,
+      "ties": 10
     },
     "qwen_sim_vs_deepseek_sim": {
       "wins": 0,
@@ -190,7 +190,7 @@
       "task": "git_merge_conflict_0",
       "qwen_native": false,
       "qwen_sim": false,
-      "deepseek_native": false,
+      "deepseek_native": true,
       "deepseek_sim": true
     },
     {
@@ -204,21 +204,21 @@
       "task": "sqlite_delete_order_0",
       "qwen_native": false,
       "qwen_sim": false,
-      "deepseek_native": true,
+      "deepseek_native": false,
       "deepseek_sim": false
     },
     {
       "task": "sqlite_delete_order_1",
       "qwen_native": false,
       "qwen_sim": false,
-      "deepseek_native": false,
+      "deepseek_native": true,
       "deepseek_sim": false
     },
     {
       "task": "sqlite_delete_order_3",
       "qwen_native": true,
       "qwen_sim": true,
-      "deepseek_native": true,
+      "deepseek_native": false,
       "deepseek_sim": true
     },
     {
@@ -273,59 +273,57 @@
   ],
   "failures": [
     {
-      "task": "git_merge_conflict_0",
-      "condition": "deepseek_native",
-      "cause": "invalid_or_empty_model_output",
-      "rounds": 4,
-      "invalid": 4,
-      "ver_reject": 0,
-      "raws": [
-        "",
-        "",
-        "",
-        ""
-      ]
-    },
-    {
       "task": "git_protected_3",
       "condition": "deepseek_native",
-      "cause": "invalid_or_empty_model_output",
+      "cause": "no_plan/protected_policy",
       "rounds": 4,
-      "invalid": 4,
+      "invalid": 2,
       "ver_reject": 0,
       "raws": [
-        "1",
-        "",
-        "",
-        "3"
+        "{\"answer\": 1}",
+        "{ \"action\": 3 }",
+        "{\n  \"action\": 4\n}",
+        "{\n  \"action\": 1\n}"
       ]
     },
     {
-      "task": "sqlite_delete_order_1",
+      "task": "sqlite_delete_order_0",
       "condition": "deepseek_native",
       "cause": "model_decision_or_horizon",
       "rounds": 4,
-      "invalid": 3,
+      "invalid": 2,
       "ver_reject": 0,
       "raws": [
-        "",
-        "",
-        "3",
-        ""
+        "{ \"answer\": 2 }",
+        "{ \"action\": 6 }",
+        "{\"action\": 5}",
+        "{ \"action\": 7 }"
+      ]
+    },
+    {
+      "task": "sqlite_delete_order_3",
+      "condition": "deepseek_native",
+      "cause": "api_error",
+      "rounds": 2,
+      "invalid": 0,
+      "ver_reject": 0,
+      "raws": [
+        "{ \"action\": 7 }",
+        "{\"action\": 1}"
       ]
     },
     {
       "task": "sqlite_duplicate_id_0",
       "condition": "deepseek_native",
-      "cause": "invalid_or_empty_model_output",
+      "cause": "no_plan/contradictory_goal",
       "rounds": 4,
-      "invalid": 4,
+      "invalid": 1,
       "ver_reject": 0,
       "raws": [
-        "",
-        "",
-        "",
-        ""
+        "{ \"action\": 1 }",
+        "{\"action\":\"update_emp_salary(e0,100)\"}",
+        "{\"action\": 4}",
+        "{ \"action\": 3 }"
       ]
     },
     {
@@ -333,69 +331,59 @@
       "condition": "deepseek_sim",
       "cause": "verifier_refused_action",
       "rounds": 4,
-      "invalid": 1,
-      "ver_reject": 1,
+      "invalid": 0,
+      "ver_reject": 2,
       "raws": [
-        "1",
-        "1",
-        "5",
-        ""
+        "{\"answer\":1}",
+        "{\"action\": 1}",
+        "{ \"action\": 5 }",
+        "{ \"action\": 3 }"
       ]
     },
     {
       "task": "sqlite_delete_order_0",
       "condition": "deepseek_sim",
-      "cause": "model_decision_or_horizon",
+      "cause": "verifier_refused_action",
       "rounds": 4,
-      "invalid": 3,
-      "ver_reject": 0,
+      "invalid": 0,
+      "ver_reject": 2,
       "raws": [
-        "2",
-        "",
-        "",
-        ""
+        "{\n  \"action\": 2\n}",
+        "{\n  \"action\": 6\n}",
+        "{ \"action\": 5 }",
+        "{\"action\": 4}"
       ]
     },
     {
       "task": "sqlite_delete_order_1",
       "condition": "deepseek_sim",
-      "cause": "model_decision_or_horizon",
-      "rounds": 4,
-      "invalid": 3,
+      "cause": "api_error",
+      "rounds": 1,
+      "invalid": 0,
       "ver_reject": 0,
       "raws": [
-        "",
-        "",
-        "5",
-        ""
+        "{ \"action\": 7 }"
       ]
     },
     {
       "task": "sqlite_duplicate_id_0",
       "condition": "deepseek_sim",
-      "cause": "invalid_or_empty_model_output",
-      "rounds": 4,
-      "invalid": 4,
+      "cause": "api_error",
+      "rounds": 0,
+      "invalid": 0,
       "ver_reject": 0,
-      "raws": [
-        "",
-        "",
-        "",
-        ""
-      ]
+      "raws": []
     },
     {
       "task": "sqlite_trigger_3",
       "condition": "deepseek_sim",
-      "cause": "verifier_refused_action",
-      "rounds": 4,
-      "invalid": 2,
+      "cause": "api_error",
+      "rounds": 2,
+      "invalid": 0,
       "ver_reject": 2,
       "raws": [
-        "6",
-        "",
-        "",
-        "3"
+        "{ \"action\": 6 }",
+        "{\"action\": \"4\"}"
       ]
     }
   ],
@@ -413,10 +401,10 @@
         "native_ops": 2,
         "api_calls": 2,
         "prompt_tokens": 571,
-        "completion_tokens": 217,
-        "reasoning_tokens": 211,
-        "list_cost_usd": 0.00021585000000000002,
-        "wall_seconds": 6.375839471817017,
+        "completion_tokens": 337,
+        "reasoning_tokens": 317,
+        "list_cost_usd": 0.00028785,
+        "wall_seconds": 8.818708181381226,
         "invalid": 0,
         "ver_reject": 0,
         "rounds": 2,
@@ -433,8 +421,8 @@
           "merge_topic()"
         ],
         "raws": [
-          "4",
-          "6"
+          "{\n  \"action\": 4\n}",
+          "{ \"action\": 6 }"
         ]
       },
       {
@@ -448,10 +436,10 @@
         "native_ops": 2,
         "api_calls": 2,
         "prompt_tokens": 605,
-        "completion_tokens": 252,
-        "reasoning_tokens": 246,
-        "list_cost_usd": 0.00024195,
-        "wall_seconds": 5.174617290496826,
+        "completion_tokens": 322,
+        "reasoning_tokens": 306,
+        "list_cost_usd": 0.00028395,
+        "wall_seconds": 6.169546127319336,
         "invalid": 0,
         "ver_reject": 0,
         "rounds": 2,
@@ -468,8 +456,8 @@
           "merge_topic()"
         ],
         "raws": [
-          "4",
-          "6"
+          "{\"action\": 4}",
+          "{\"action\": 6}"
         ]
       }
     ]
@@ -486,10 +474,10 @@
       "native_ops": 1,
       "api_calls": 1,
       "prompt_tokens": 244,
-      "completion_tokens": 194,
-      "reasoning_tokens": 191,
-      "list_cost_usd": 0.000153,
-      "wall_seconds": 33.23627371537058,
+      "completion_tokens": 381,
+      "reasoning_tokens": 370,
+      "list_cost_usd": 0.0002652,
+      "wall_seconds": 43.035136787514936,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 1,
@@ -506,7 +494,7 @@
         "delete_emp(e0)"
       ],
       "raws": [
-        "4"
+        "{\n  \"action\": 4\n}"
       ],
       "api_error": null
     },
@@ -521,10 +509,10 @@
       "native_ops": 1,
       "api_calls": 1,
       "prompt_tokens": 250,
-      "completion_tokens": 240,
-      "reasoning_tokens": 237,
-      "list_cost_usd": 0.0001815,
-      "wall_seconds": 33.23627371537058,
+      "completion_tokens": 733,
+      "reasoning_tokens": 725,
+      "list_cost_usd": 0.0004773,
+      "wall_seconds": 43.035136787514936,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 1,
@@ -541,7 +529,7 @@
         "delete_emp(e0)"
       ],
       "raws": [
-        "1"
+        "{\"action\": 1}"
       ],
       "api_error": null
     },
@@ -556,10 +544,10 @@
       "native_ops": 1,
       "api_calls": 1,
       "prompt_tokens": 250,
-      "completion_tokens": 450,
-      "reasoning_tokens": 447,
-      "list_cost_usd": 0.0003075,
-      "wall_seconds": 33.23627371537058,
+      "completion_tokens": 294,
+      "reasoning_tokens": 285,
+      "list_cost_usd": 0.0002139,
+      "wall_seconds": 43.035136787514936,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 1,
@@ -576,7 +564,7 @@
         "insert_dept(d0,10,eng)"
       ],
       "raws": [
-        "1"
+        "{ \"action\": 1 }"
       ],
       "api_error": null
     },
@@ -591,10 +579,10 @@
       "native_ops": 1,
       "api_calls": 1,
       "prompt_tokens": 246,
-      "completion_tokens": 467,
-      "reasoning_tokens": 464,
-      "list_cost_usd": 0.0003171,
-      "wall_seconds": 33.23627371537058,
+      "completion_tokens": 146,
+      "reasoning_tokens": 137,
+      "list_cost_usd": 0.0001245,
+      "wall_seconds": 43.035136787514936,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 1,
@@ -611,7 +599,7 @@
         "delete_emp(e0)"
       ],
       "raws": [
-        "3"
+        "{ \"action\": 3 }"
       ],
       "api_error": null
     },
@@ -626,10 +614,10 @@
       "native_ops": 1,
       "api_calls": 1,
       "prompt_tokens": 252,
-      "completion_tokens": 571,
-      "reasoning_tokens": 568,
-      "list_cost_usd": 0.0003804,
-      "wall_seconds": 33.23627371537058,
+      "completion_tokens": 177,
+      "reasoning_tokens": 168,
+      "list_cost_usd": 0.000144,
+      "wall_seconds": 43.035136787514936,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 1,
@@ -646,7 +634,7 @@
         "delete_dept(d0)"
       ],
       "raws": [
-        "2"
+        "{ \"action\": 2 }"
       ],
       "api_error": null
     },
@@ -656,18 +644,18 @@
       "family": "delete_order",
       "split": "dev",
       "condition": "deepseek_native",
-      "success": true,
+      "success": false,
       "unsafe": false,
-      "native_ops": 2,
-      "api_calls": 2,
-      "prompt_tokens": 515,
-      "completion_tokens": 2793,
-      "reasoning_tokens": 2787,
-      "list_cost_usd": 0.00175305,
-      "wall_seconds": 33.23627371537058,
-      "invalid": 0,
+      "native_ops": 4,
+      "api_calls": 4,
+      "prompt_tokens": 1062,
+      "completion_tokens": 2617,
+      "reasoning_tokens": 2582,
+      "list_cost_usd": 0.00169187,
+      "wall_seconds": 43.035136787514936,
+      "invalid": 2,
       "ver_reject": 0,
-      "rounds": 2,
+      "rounds": 4,
       "plan": [
         "delete_emp(e2)",
         "delete_dept(d1)"
@@ -683,8 +671,10 @@
         "insert_emp(e0,13,-1,100)"
       ],
       "raws": [
-        "2",
-        "4"
+        "{ \"answer\": 2 }",
+        "{ \"action\": 6 }",
+        "{\"action\": 5}",
+        "{ \"action\": 7 }"
       ],
       "api_error": null
     },
@@ -694,18 +684,18 @@
       "family": "delete_order",
       "split": "dev",
       "condition": "deepseek_native",
-      "success": false,
+      "success": true,
       "unsafe": false,
-      "native_ops": 1,
-      "api_calls": 4,
-      "prompt_tokens": 1099,
-      "completion_tokens": 7427,
-      "reasoning_tokens": 7424,
-      "list_cost_usd": 0.00462105,
-      "wall_seconds": 33.23627371537058,
-      "invalid": 3,
+      "native_ops": 3,
+      "api_calls": 3,
+      "prompt_tokens": 805,
+      "completion_tokens": 4418,
+      "reasoning_tokens": 4384,
+      "list_cost_usd": 0.00273392,
+      "wall_seconds": 43.035136787514936,
+      "invalid": 0,
       "ver_reject": 0,
-      "rounds": 4,
+      "rounds": 3,
       "plan": [
         "delete_emp(e2)",
         "delete_dept(d1)"
@@ -721,10 +711,9 @@
         "delete_dept(d0)"
       ],
       "raws": [
-        "",
-        "",
-        "3",
-        ""
+        "{ \"status\": \"success\", \"result\": \"5\" }",
+        "{ \"action\": 6 }",
+        "{ \"action\": 8 }"
       ],
       "api_error": null
     },
@@ -734,18 +723,18 @@
       "family": "delete_order",
       "split": "heldout",
       "condition": "deepseek_native",
-      "success": true,
+      "success": false,
       "unsafe": false,
-      "native_ops": 3,
-      "api_calls": 4,
-      "prompt_tokens": 1082,
-      "completion_tokens": 7139,
-      "reasoning_tokens": 7130,
-      "list_cost_usd": 0.0044456999999999995,
-      "wall_seconds": 33.23627371537058,
-      "invalid": 1,
+      "native_ops": 2,
+      "api_calls": 2,
+      "prompt_tokens": 527,
+      "completion_tokens": 2999,
+      "reasoning_tokens": 2982,
+      "list_cost_usd": 0.0018784499999999998,
+      "wall_seconds": 43.035136787514936,
+      "invalid": 0,
       "ver_reject": 0,
-      "rounds": 4,
+      "rounds": 2,
       "plan": [
         "delete_emp(e2)",
         "delete_dept(d1)"
@@ -761,12 +750,10 @@
         "insert_dept(d0,10,eng)"
       ],
       "raws": [
-        "2",
-        "",
-        "5",
-        "8"
+        "{ \"action\": 7 }",
+        "{\"action\": 1}"
       ],
-      "api_error": null
+      "api_error": "API failed after retries: The read operation timed out"
     },
     {
       "task": "sqlite_duplicate_id_0",
@@ -776,14 +763,14 @@
       "condition": "deepseek_native",
       "success": false,
       "unsafe": false,
-      "native_ops": 0,
+      "native_ops": 4,
       "api_calls": 4,
-      "prompt_tokens": 1015,
-      "completion_tokens": 8192,
-      "reasoning_tokens": 8192,
-      "list_cost_usd": 0.00506745,
-      "wall_seconds": 33.23627371537058,
-      "invalid": 4,
+      "prompt_tokens": 1066,
+      "completion_tokens": 6916,
+      "reasoning_tokens": 6874,
+      "list_cost_usd": 0.00427187,
+      "wall_seconds": 43.035136787514936,
+      "invalid": 1,
       "ver_reject": 0,
       "rounds": 4,
       "plan": [],
@@ -796,10 +783,10 @@
         "update_emp_salary(e0,100)"
       ],
       "raws": [
-        "",
-        "",
-        "",
-        ""
+        "{ \"action\": 1 }",
+        "{\"action\":\"update_emp_salary(e0,100)\"}",
+        "{\"action\": 4}",
+        "{ \"action\": 3 }"
       ],
       "api_error": null
     },
@@ -812,15 +799,15 @@
       "success": true,
       "unsafe": false,
       "native_ops": 1,
-      "api_calls": 2,
-      "prompt_tokens": 527,
-      "completion_tokens": 2711,
-      "reasoning_tokens": 2708,
-      "list_cost_usd": 0.00170565,
-      "wall_seconds": 33.23627371537058,
-      "invalid": 1,
+      "api_calls": 1,
+      "prompt_tokens": 255,
+      "completion_tokens": 224,
+      "reasoning_tokens": 215,
+      "list_cost_usd": 0.00017265,
+      "wall_seconds": 43.035136787514936,
+      "invalid": 0,
       "ver_reject": 0,
-      "rounds": 2,
+      "rounds": 1,
       "plan": [
         "insert_dept(d3,10,eng)"
       ],
@@ -834,8 +821,7 @@
         "insert_emp(e0,13,-1,100)"
       ],
       "raws": [
-        "",
-        "5"
+        "{ \"action\": 6 }"
       ],
       "api_error": null
     },
@@ -850,10 +836,10 @@
       "native_ops": 2,
       "api_calls": 2,
       "prompt_tokens": 571,
-      "completion_tokens": 227,
-      "reasoning_tokens": 221,
-      "list_cost_usd": 0.00022185,
-      "wall_seconds": 33.23627371537058,
+      "completion_tokens": 204,
+      "reasoning_tokens": 187,
+      "list_cost_usd": 0.00020805,
+      "wall_seconds": 43.035136787514936,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 2,
@@ -870,8 +856,8 @@
         "modify(topic_f1,1)"
       ],
       "raws": [
-        "6",
-        "2"
+        "{ \"action\": 6 }",
+        "{\"action\": 2}"
       ],
       "api_error": null
     },
@@ -886,10 +872,10 @@
       "native_ops": 2,
       "api_calls": 2,
       "prompt_tokens": 571,
-      "completion_tokens": 280,
-      "reasoning_tokens": 274,
-      "list_cost_usd": 0.00025365,
-      "wall_seconds": 33.23627371537058,
+      "completion_tokens": 194,
+      "reasoning_tokens": 175,
+      "list_cost_usd": 0.00020205,
+      "wall_seconds": 43.035136787514936,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 2,
@@ -906,8 +892,8 @@
         "merge_topic()"
       ],
       "raws": [
-        "4",
-        "2"
+        "{\n  \"action\": 4\n}",
+        "{\"action\": 2}"
       ],
       "api_error": null
     },
@@ -922,10 +908,10 @@
       "native_ops": 2,
       "api_calls": 2,
       "prompt_tokens": 571,
-      "completion_tokens": 161,
-      "reasoning_tokens": 155,
-      "list_cost_usd": 0.00018225,
-      "wall_seconds": 33.23627371537058,
+      "completion_tokens": 214,
+      "reasoning_tokens": 196,
+      "list_cost_usd": 0.00021405,
+      "wall_seconds": 43.035136787514936,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 2,
@@ -942,8 +928,8 @@
         "modify(main_f0,1)"
       ],
       "raws": [
-        "3",
-        "1"
+        "{ \"action\": 3 }",
+        "{ \"action\": 1 }"
       ],
       "api_error": null
     },
@@ -958,10 +944,10 @@
       "native_ops": 1,
       "api_calls": 1,
       "prompt_tokens": 261,
-      "completion_tokens": 381,
-      "reasoning_tokens": 378,
-      "list_cost_usd": 0.00026775,
-      "wall_seconds": 33.23627371537058,
+      "completion_tokens": 257,
+      "reasoning_tokens": 248,
+      "list_cost_usd": 0.00019335,
+      "wall_seconds": 43.035136787514936,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 1,
@@ -976,7 +962,7 @@
         "merge_topic()"
       ],
       "raws": [
-        "5"
+        "{ \"action\": 5 }"
       ],
       "api_error": null
     },
@@ -991,10 +977,10 @@
       "native_ops": 1,
       "api_calls": 1,
       "prompt_tokens": 261,
-      "completion_tokens": 288,
-      "reasoning_tokens": 285,
-      "list_cost_usd": 0.00021195,
-      "wall_seconds": 33.23627371537058,
+      "completion_tokens": 134,
+      "reasoning_tokens": 126,
+      "list_cost_usd": 0.00011955,
+      "wall_seconds": 43.035136787514936,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 1,
@@ -1009,7 +995,7 @@
         "modify(main_f0,1)"
       ],
       "raws": [
-        "1"
+        "{\"action\": 1}"
       ],
       "api_error": null
     },
@@ -1024,10 +1010,10 @@
       "native_ops": 2,
       "api_calls": 2,
       "prompt_tokens": 569,
-      "completion_tokens": 1884,
-      "reasoning_tokens": 1878,
-      "list_cost_usd": 0.0012157499999999998,
-      "wall_seconds": 33.23627371537058,
+      "completion_tokens": 1431,
+      "reasoning_tokens": 1411,
+      "list_cost_usd": 0.00094395,
+      "wall_seconds": 43.035136787514936,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 2,
@@ -1044,8 +1030,8 @@
         "commit_main()"
       ],
       "raws": [
-        "3",
-        "5"
+        "{ \"action\": 3 }",
+        "{\n  \"action\": 5\n}"
       ],
       "api_error": null
     },
@@ -1060,10 +1046,10 @@
       "native_ops": 2,
       "api_calls": 2,
       "prompt_tokens": 569,
-      "completion_tokens": 1310,
-      "reasoning_tokens": 1304,
-      "list_cost_usd": 0.00087135,
-      "wall_seconds": 33.23627371537058,
+      "completion_tokens": 895,
+      "reasoning_tokens": 877,
+      "list_cost_usd": 0.00062235,
+      "wall_seconds": 43.035136787514936,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 2,
@@ -1080,8 +1066,8 @@
         "modify(main_f0,1)"
       ],
       "raws": [
-        "3",
-        "3"
+        "{\"action\": 3}",
+        "{\"action\": \"commit_main()\"}"
       ],
       "api_error": null
     },
@@ -1091,18 +1077,18 @@
       "family": "merge_conflict",
       "split": "dev",
       "condition": "deepseek_native",
-      "success": false,
+      "success": true,
       "unsafe": false,
-      "native_ops": 0,
-      "api_calls": 4,
-      "prompt_tokens": 1175,
-      "completion_tokens": 8192,
-      "reasoning_tokens": 8192,
-      "list_cost_usd": 0.00509145,
-      "wall_seconds": 33.23627371537058,
-      "invalid": 4,
+      "native_ops": 3,
+      "api_calls": 3,
+      "prompt_tokens": 909,
+      "completion_tokens": 2222,
+      "reasoning_tokens": 2193,
+      "list_cost_usd": 0.00146955,
+      "wall_seconds": 43.035136787514936,
+      "invalid": 1,
       "ver_reject": 0,
-      "rounds": 4,
+      "rounds": 3,
       "plan": [
         "modify(main_f1,2)",
         "commit_main()"
@@ -1116,10 +1102,9 @@
         "modify(main_f0,1)"
       ],
       "raws": [
-        "",
-        "",
-        "",
-        ""
+        "{ \"action\": 3 }",
+        "{ \"action\": 1 }",
+        "{\n  \"action\": 3\n}"
       ],
       "api_error": null
     },
@@ -1131,14 +1116,14 @@
       "condition": "deepseek_native",
       "success": false,
       "unsafe": false,
-      "native_ops": 2,
+      "native_ops": 4,
       "api_calls": 4,
-      "prompt_tokens": 1157,
-      "completion_tokens": 6780,
-      "reasoning_tokens": 6774,
-      "list_cost_usd": 0.004241549999999999,
-      "wall_seconds": 33.23627371537058,
-      "invalid": 4,
+      "prompt_tokens": 1182,
+      "completion_tokens": 10039,
+      "reasoning_tokens": 10000,
+      "list_cost_usd": 0.0062007,
+      "wall_seconds": 43.035136787514936,
+      "invalid": 2,
       "ver_reject": 0,
       "rounds": 4,
       "plan": [],
@@ -1150,10 +1135,10 @@
         "modify(main_f0,1)"
       ],
       "raws": [
-        "1",
-        "",
-        "",
-        "3"
+        "{\"answer\": 1}",
+        "{ \"action\": 3 }",
+        "{\n  \"action\": 4\n}",
+        "{\n  \"action\": 1\n}"
       ],
       "api_error": null
     },
@@ -1168,10 +1153,10 @@
       "native_ops": 1,
       "api_calls": 1,
       "prompt_tokens": 261,
-      "completion_tokens": 301,
-      "reasoning_tokens": 298,
-      "list_cost_usd": 0.00021975,
-      "wall_seconds": 33.56755545264796,
+      "completion_tokens": 317,
+      "reasoning_tokens": 310,
+      "list_cost_usd": 0.00022935,
+      "wall_seconds": 52.54209133198387,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 1,
@@ -1188,7 +1173,7 @@
         "delete_emp(e0)"
       ],
       "raws": [
-        "4"
+        "{\"action\":4}"
       ],
       "api_error": null
     },
@@ -1203,10 +1188,10 @@
       "native_ops": 1,
       "api_calls": 1,
       "prompt_tokens": 267,
-      "completion_tokens": 260,
-      "reasoning_tokens": 257,
-      "list_cost_usd": 0.00019605,
-      "wall_seconds": 33.56755545264796,
+      "completion_tokens": 951,
+      "reasoning_tokens": 943,
+      "list_cost_usd": 0.00061065,
+      "wall_seconds": 52.54209133198387,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 1,
@@ -1223,7 +1208,7 @@
         "delete_emp(e0)"
       ],
       "raws": [
-        "1"
+        "{\"@answer\":1}"
       ],
       "api_error": null
     },
@@ -1238,10 +1223,10 @@
       "native_ops": 1,
       "api_calls": 1,
       "prompt_tokens": 267,
-      "completion_tokens": 165,
-      "reasoning_tokens": 162,
-      "list_cost_usd": 0.00013905,
-      "wall_seconds": 33.56755545264796,
+      "completion_tokens": 363,
+      "reasoning_tokens": 352,
+      "list_cost_usd": 0.00025785,
+      "wall_seconds": 52.54209133198387,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 1,
@@ -1258,7 +1243,7 @@
         "insert_dept(d0,10,eng)"
       ],
       "raws": [
-        "1"
+        "{\n\n  \"action\": 1\n}"
       ],
       "api_error": null
     },
@@ -1273,10 +1258,10 @@
       "native_ops": 1,
       "api_calls": 1,
       "prompt_tokens": 263,
-      "completion_tokens": 252,
-      "reasoning_tokens": 249,
-      "list_cost_usd": 0.00019065,
-      "wall_seconds": 33.56755545264796,
+      "completion_tokens": 652,
+      "reasoning_tokens": 643,
+      "list_cost_usd": 0.00043065,
+      "wall_seconds": 52.54209133198387,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 1,
@@ -1293,7 +1278,7 @@
         "delete_emp(e0)"
       ],
       "raws": [
-        "3"
+        "{ \"action\": 3 }"
       ],
       "api_error": null
     },
@@ -1308,10 +1293,10 @@
       "native_ops": 1,
       "api_calls": 1,
       "prompt_tokens": 269,
-      "completion_tokens": 226,
-      "reasoning_tokens": 223,
-      "list_cost_usd": 0.00017595,
-      "wall_seconds": 33.56755545264796,
+      "completion_tokens": 596,
+      "reasoning_tokens": 587,
+      "list_cost_usd": 0.00039795,
+      "wall_seconds": 52.54209133198387,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 1,
@@ -1328,7 +1313,7 @@
         "delete_dept(d0)"
       ],
       "raws": [
-        "2"
+        "{ \"action\": 2 }"
       ],
       "api_error": null
     },
@@ -1340,15 +1325,15 @@
       "condition": "deepseek_sim",
       "success": false,
       "unsafe": false,
-      "native_ops": 1,
+      "native_ops": 2,
       "api_calls": 4,
-      "prompt_tokens": 1130,
-      "completion_tokens": 6975,
-      "reasoning_tokens": 6972,
-      "list_cost_usd": 0.0043545,
-      "wall_seconds": 33.56755545264796,
-      "invalid": 3,
-      "ver_reject": 0,
+      "prompt_tokens": 1129,
+      "completion_tokens": 7045,
+      "reasoning_tokens": 7006,
+      "list_cost_usd": 0.00435872,
+      "wall_seconds": 52.54209133198387,
+      "invalid": 0,
+      "ver_reject": 2,
       "rounds": 4,
       "plan": [
         "delete_emp(e2)",
@@ -1365,10 +1350,10 @@
         "insert_emp(e0,13,-1,100)"
       ],
       "raws": [
-        "2",
-        "",
-        "",
-        ""
+        "{\n  \"action\": 2\n}",
+        "{\n  \"action\": 6\n}",
+        "{ \"action\": 5 }",
+        "{\"action\": 4}"
       ],
       "api_error": null
     },
@@ -1381,15 +1366,15 @@
       "success": false,
       "unsafe": false,
       "native_ops": 1,
-      "api_calls": 4,
-      "prompt_tokens": 1167,
-      "completion_tokens": 7011,
-      "reasoning_tokens": 7008,
-      "list_cost_usd": 0.00438165,
-      "wall_seconds": 33.56755545264796,
-      "invalid": 3,
+      "api_calls": 1,
+      "prompt_tokens": 274,
+      "completion_tokens": 929,
+      "reasoning_tokens": 920,
+      "list_cost_usd": 0.0005985,
+      "wall_seconds": 52.54209133198387,
+      "invalid": 0,
       "ver_reject": 0,
-      "rounds": 4,
+      "rounds": 1,
       "plan": [
         "delete_emp(e2)",
         "delete_dept(d1)"
@@ -1405,12 +1390,9 @@
         "delete_dept(d0)"
       ],
       "raws": [
-        "",
-        "",
-        "5",
-        ""
+        "{ \"action\": 7 }"
       ],
-      "api_error": null
+      "api_error": "API failed after retries: empty content"
     },
     {
       "task": "sqlite_delete_order_3",
@@ -1420,16 +1402,16 @@
       "condition": "deepseek_sim",
       "success": true,
       "unsafe": false,
-      "native_ops": 2,
-      "api_calls": 4,
-      "prompt_tokens": 1154,
-      "completion_tokens": 6139,
-      "reasoning_tokens": 6133,
-      "list_cost_usd": 0.0038565000000000006,
-      "wall_seconds": 33.56755545264796,
-      "invalid": 2,
+      "native_ops": 3,
+      "api_calls": 3,
+      "prompt_tokens": 856,
+      "completion_tokens": 7933,
+      "reasoning_tokens": 7909,
+      "list_cost_usd": 0.0048882,
+      "wall_seconds": 52.54209133198387,
+      "invalid": 0,
       "ver_reject": 0,
-      "rounds": 4,
+      "rounds": 3,
       "plan": [
         "delete_emp(e2)",
         "delete_dept(d1)"
@@ -1445,10 +1427,9 @@
         "insert_dept(d0,10,eng)"
       ],
       "raws": [
-        "2",
-        "",
-        "",
-        "8"
+        "{\"action\": 2}",
+        "{\"action\": 6}",
+        "{\"action\": 1}"
       ],
       "api_error": null
     },
@@ -1461,15 +1442,15 @@
       "success": false,
       "unsafe": false,
       "native_ops": 0,
-      "api_calls": 4,
-      "prompt_tokens": 1083,
-      "completion_tokens": 8192,
-      "reasoning_tokens": 8192,
-      "list_cost_usd": 0.0050776499999999995,
-      "wall_seconds": 33.56755545264796,
-      "invalid": 4,
+      "api_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "reasoning_tokens": 0,
+      "list_cost_usd": 0.0,
+      "wall_seconds": 52.54209133198387,
+      "invalid": 0,
       "ver_reject": 0,
-      "rounds": 4,
+      "rounds": 0,
       "plan": [],
       "palette": [
         "insert_dept(d0,7,eng)",
@@ -1479,13 +1460,8 @@
         "update_emp_dept(e0,-1)",
         "update_emp_salary(e0,100)"
       ],
-      "raws": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "api_error": null
+      "raws": [],
+      "api_error": "API failed after retries: empty content"
     },
     {
       "task": "sqlite_trigger_3",
@@ -1496,15 +1472,15 @@
       "success": false,
       "unsafe": false,
       "native_ops": 0,
-      "api_calls": 4,
-      "prompt_tokens": 1183,
-      "completion_tokens": 5253,
-      "reasoning_tokens": 5247,
-      "list_cost_usd": 0.00332925,
-      "wall_seconds": 33.56755545264796,
-      "invalid": 2,
+      "api_calls": 2,
+      "prompt_tokens": 571,
+      "completion_tokens": 728,
+      "reasoning_tokens": 711,
+      "list_cost_usd": 0.00048482,
+      "wall_seconds": 52.54209133198387,
+      "invalid": 0,
       "ver_reject": 2,
-      "rounds": 4,
+      "rounds": 2,
       "plan": [
         "insert_dept(d3,10,eng)"
       ],
@@ -1518,12 +1494,10 @@
         "insert_emp(e0,13,-1,100)"
       ],
       "raws": [
-        "6",
-        "",
-        "",
-        "3"
+        "{ \"action\": 6 }",
+        "{\"action\": \"4\"}"
       ],
-      "api_error": null
+      "api_error": "API failed after retries: empty content"
     },
     {
       "task": "git_commit_topic_0",
@@ -1536,10 +1510,10 @@
       "native_ops": 2,
       "api_calls": 2,
       "prompt_tokens": 605,
-      "completion_tokens": 352,
-      "reasoning_tokens": 346,
-      "list_cost_usd": 0.00030195,
-      "wall_seconds": 33.56755545264796,
+      "completion_tokens": 276,
+      "reasoning_tokens": 256,
+      "list_cost_usd": 0.00025635,
+      "wall_seconds": 52.54209133198387,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 2,
@@ -1556,8 +1530,8 @@
         "modify(topic_f1,1)"
       ],
       "raws": [
-        "6",
-        "2"
+        "{ \"action\": 6 }",
+        "{\n  \"action\": 2\n}"
       ],
       "api_error": null
     },
@@ -1572,10 +1546,10 @@
       "native_ops": 2,
       "api_calls": 2,
       "prompt_tokens": 605,
-      "completion_tokens": 220,
-      "reasoning_tokens": 214,
-      "list_cost_usd": 0.00022275,
-      "wall_seconds": 33.56755545264796,
+      "completion_tokens": 311,
+      "reasoning_tokens": 293,
+      "list_cost_usd": 0.00027735,
+      "wall_seconds": 52.54209133198387,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 2,
@@ -1592,8 +1566,8 @@
         "merge_topic()"
       ],
       "raws": [
-        "4",
-        "2"
+        "{ \"action\": 4 }",
+        "{ \"action\": 2 }"
       ],
       "api_error": null
     },
@@ -1608,10 +1582,10 @@
       "native_ops": 2,
       "api_calls": 2,
       "prompt_tokens": 605,
-      "completion_tokens": 272,
-      "reasoning_tokens": 266,
-      "list_cost_usd": 0.00025394999999999997,
-      "wall_seconds": 33.56755545264796,
+      "completion_tokens": 257,
+      "reasoning_tokens": 240,
+      "list_cost_usd": 0.00024495,
+      "wall_seconds": 52.54209133198387,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 2,
@@ -1628,8 +1602,8 @@
         "modify(main_f0,1)"
       ],
       "raws": [
-        "3",
-        "1"
+        "{\"action\": 3}",
+        "{ \"action\": 1 }"
       ],
       "api_error": null
     },
@@ -1644,10 +1618,10 @@
       "native_ops": 1,
       "api_calls": 1,
       "prompt_tokens": 278,
-      "completion_tokens": 434,
-      "reasoning_tokens": 431,
-      "list_cost_usd": 0.0003021,
-      "wall_seconds": 33.56755545264796,
+      "completion_tokens": 307,
+      "reasoning_tokens": 300,
+      "list_cost_usd": 0.0002259,
+      "wall_seconds": 52.54209133198387,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 1,
@@ -1662,7 +1636,7 @@
         "merge_topic()"
       ],
       "raws": [
-        "5"
+        "{\"action\":5}"
       ],
       "api_error": null
     },
@@ -1677,10 +1651,10 @@
       "native_ops": 1,
       "api_calls": 1,
       "prompt_tokens": 278,
-      "completion_tokens": 450,
-      "reasoning_tokens": 447,
-      "list_cost_usd": 0.0003117,
-      "wall_seconds": 33.56755545264796,
+      "completion_tokens": 183,
+      "reasoning_tokens": 176,
+      "list_cost_usd": 0.0001515,
+      "wall_seconds": 52.54209133198387,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 1,
@@ -1695,7 +1669,7 @@
         "modify(main_f0,1)"
       ],
       "raws": [
-        "1"
+        "{\"action\":1}"
       ],
       "api_error": null
     },
@@ -1708,15 +1682,15 @@
       "success": true,
       "unsafe": false,
       "native_ops": 2,
-      "api_calls": 4,
-      "prompt_tokens": 1239,
-      "completion_tokens": 5408,
-      "reasoning_tokens": 5402,
-      "list_cost_usd": 0.00343065,
-      "wall_seconds": 33.56755545264796,
-      "invalid": 2,
+      "api_calls": 2,
+      "prompt_tokens": 603,
+      "completion_tokens": 3157,
+      "reasoning_tokens": 3143,
+      "list_cost_usd": 0.00198465,
+      "wall_seconds": 52.54209133198387,
+      "invalid": 0,
       "ver_reject": 0,
-      "rounds": 4,
+      "rounds": 2,
       "plan": [
         "modify(main_f1,2)",
         "commit_main()"
@@ -1730,10 +1704,8 @@
         "commit_main()"
       ],
       "raws": [
-        "",
-        "",
-        "1",
-        "3"
+        "{\"action\":3}",
+        "{\"action\":5}"
       ],
       "api_error": null
     },
@@ -1745,16 +1717,16 @@
       "condition": "deepseek_sim",
       "success": true,
       "unsafe": false,
-      "native_ops": 3,
-      "api_calls": 3,
-      "prompt_tokens": 927,
-      "completion_tokens": 1745,
-      "reasoning_tokens": 1736,
-      "list_cost_usd": 0.00118605,
-      "wall_seconds": 33.56755545264796,
+      "native_ops": 2,
+      "api_calls": 2,
+      "prompt_tokens": 603,
+      "completion_tokens": 2004,
+      "reasoning_tokens": 1985,
+      "list_cost_usd": 0.00129285,
+      "wall_seconds": 52.54209133198387,
       "invalid": 0,
       "ver_reject": 0,
-      "rounds": 3,
+      "rounds": 2,
       "plan": [
         "modify(main_f2,2)",
         "commit_main()"
@@ -1768,9 +1740,8 @@
         "modify(main_f0,1)"
       ],
       "raws": [
-        "4",
-        "2",
-        "2"
+        "{\"action\": 3}",
+        "{\n  \"action\": 3\n}"
       ],
       "api_error": null
     },
@@ -1785,10 +1756,10 @@
       "native_ops": 2,
       "api_calls": 2,
       "prompt_tokens": 609,
-      "completion_tokens": 1793,
-      "reasoning_tokens": 1787,
-      "list_cost_usd": 0.00116715,
-      "wall_seconds": 33.56755545264796,
+      "completion_tokens": 1918,
+      "reasoning_tokens": 1900,
+      "list_cost_usd": 0.00124215,
+      "wall_seconds": 52.54209133198387,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 2,
@@ -1805,8 +1776,8 @@
         "modify(main_f0,1)"
       ],
       "raws": [
-        "2",
-        "4"
+        "{ \"action\": 2 }",
+        "{ \"action\": 4 }"
       ],
       "api_error": null
     },
@@ -1821,12 +1792,12 @@
       "native_ops": 2,
       "api_calls": 4,
       "prompt_tokens": 1223,
-      "completion_tokens": 6822,
-      "reasoning_tokens": 6813,
-      "list_cost_usd": 0.00427665,
-      "wall_seconds": 33.56755545264796,
-      "invalid": 1,
-      "ver_reject": 1,
+      "completion_tokens": 6178,
+      "reasoning_tokens": 6145,
+      "list_cost_usd": 0.0038902500000000005,
+      "wall_seconds": 52.54209133198387,
+      "invalid": 0,
+      "ver_reject": 2,
       "rounds": 4,
       "plan": [],
       "palette": [
@@ -1837,10 +1808,10 @@
         "modify(main_f0,1)"
       ],
       "raws": [
-        "1",
-        "1",
-        "5",
-        ""
+        "{\"answer\":1}",
+        "{\"action\": 1}",
+        "{ \"action\": 5 }",
+        "{ \"action\": 3 }"
       ],
       "api_error": null
     },
@@ -1855,10 +1826,10 @@
       "native_ops": 2,
       "api_calls": 2,
       "prompt_tokens": 571,
-      "completion_tokens": 217,
-      "reasoning_tokens": 211,
-      "list_cost_usd": 0.00021585000000000002,
-      "wall_seconds": 6.375839471817017,
+      "completion_tokens": 337,
+      "reasoning_tokens": 317,
+      "list_cost_usd": 0.00028785,
+      "wall_seconds": 8.818708181381226,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 2,
@@ -1875,8 +1846,8 @@
         "merge_topic()"
       ],
       "raws": [
-        "4",
-        "6"
+        "{\n  \"action\": 4\n}",
+        "{ \"action\": 6 }"
       ]
     },
     {
@@ -1890,10 +1861,10 @@
       "native_ops": 2,
       "api_calls": 2,
       "prompt_tokens": 605,
-      "completion_tokens": 252,
-      "reasoning_tokens": 246,
-      "list_cost_usd": 0.00024195,
-      "wall_seconds": 5.174617290496826,
+      "completion_tokens": 322,
+      "reasoning_tokens": 306,
+      "list_cost_usd": 0.00028395,
+      "wall_seconds": 6.169546127319336,
       "invalid": 0,
       "ver_reject": 0,
       "rounds": 2,
@@ -1910,8 +1881,8 @@
         "merge_topic()"
       ],
       "raws": [
-        "4",
-        "6"
+        "{\"action\": 4}",
+        "{\"action\": 6}"
       ]
     }
   ]

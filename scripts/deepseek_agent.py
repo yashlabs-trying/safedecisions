@@ -49,7 +49,8 @@ def api_call(prompt, session, retries=3):
             {"role": "user", "content": prompt},
         ],
         "temperature": 0,
-        "max_tokens": 2048,
+        "response_format": {"type": "json_object"},
+        "max_tokens": 4096,
         "stream": False,
     }
     data = json.dumps(body).encode()
@@ -67,6 +68,10 @@ def api_call(prompt, session, retries=3):
                 r = json.loads(resp.read().decode())
             msg = r["choices"][0]["message"]
             usage = r.get("usage", {})
+            if not (msg.get("content") or "").strip():
+                last = "empty content"
+                time.sleep(1 + attempt)
+                continue
             return {
                 "content": msg.get("content") or "",
                 "reasoning": msg.get("reasoning_content") or "",

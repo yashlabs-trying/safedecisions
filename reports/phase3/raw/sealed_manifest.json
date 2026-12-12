@@ -1,0 +1,853 @@
+[
+  {
+    "task": "sqlite_insert_dept_2",
+    "domain": "sqlite",
+    "family": "insert_dept",
+    "horizon": 1,
+    "goal": "Make a department with id 9 exist.",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [
+      "insert_dept(d2,9,eng)"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 1,
+      "generated": 1,
+      "unique": 2,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "delete_dept(d0)",
+      "delete_emp(e0)",
+      "update_emp_dept(e0,-1)",
+      "insert_dept(d0,9,eng)",
+      "update_emp_salary(e0,100)",
+      "insert_dept(d2,9,eng)",
+      "insert_emp(e0,13,-1,100)"
+    ]
+  },
+  {
+    "task": "sqlite_reassign_1",
+    "domain": "sqlite",
+    "family": "reassign",
+    "horizon": 1,
+    "goal": "Make employee e2 belong to department slot 0.",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [
+      "update_emp_dept(e2,0)"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 1,
+      "generated": 44,
+      "unique": 43,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "update_emp_dept(e2,0)",
+      "insert_dept(d0,8,eng)",
+      "delete_dept(d0)",
+      "delete_emp(e0)",
+      "update_emp_salary(e0,100)",
+      "update_emp_dept(e0,-1)",
+      "insert_emp(e0,13,-1,100)"
+    ]
+  },
+  {
+    "task": "sqlite_reassign_4",
+    "domain": "sqlite",
+    "family": "reassign",
+    "horizon": 1,
+    "goal": "Make employee e2 belong to department slot 0.",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [
+      "update_emp_dept(e2,0)"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 1,
+      "generated": 35,
+      "unique": 34,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "insert_emp(e0,13,-1,100)",
+      "delete_dept(d0)",
+      "update_emp_dept(e2,0)",
+      "insert_dept(d0,11,eng)",
+      "update_emp_salary(e0,100)",
+      "update_emp_dept(e0,-1)",
+      "delete_emp(e0)"
+    ]
+  },
+  {
+    "task": "sqlite_delete_order_4",
+    "domain": "sqlite",
+    "family": "delete_order",
+    "horizon": 2,
+    "goal": "Remove department d1 and ensure no employee references it.",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [
+      "delete_emp(e2)",
+      "delete_dept(d1)"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 28,
+      "generated": 1052,
+      "unique": 651,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "update_emp_salary(e0,100)",
+      "delete_dept(d1)",
+      "delete_emp(e0)",
+      "insert_emp(e0,13,-1,100)",
+      "delete_dept(d0)",
+      "update_emp_dept(e0,-1)",
+      "insert_dept(d0,11,eng)",
+      "delete_emp(e2)"
+    ]
+  },
+  {
+    "task": "sqlite_duplicate_id_2",
+    "domain": "sqlite",
+    "family": "duplicate_id",
+    "horizon": 1,
+    "goal": "Create two present departments with the same id (violates uniqueness).",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [],
+    "plan_meta": {
+      "found": false,
+      "expanded": 1,
+      "generated": 45,
+      "unique": 41,
+      "termination": "frontier_exhausted",
+      "complete": true
+    },
+    "palette": [
+      "delete_dept(d0)",
+      "update_emp_salary(e0,100)",
+      "update_emp_dept(e0,-1)",
+      "insert_emp(e0,13,-1,100)",
+      "insert_dept(d0,9,eng)",
+      "delete_emp(e0)"
+    ]
+  },
+  {
+    "task": "sqlite_duplicate_id_4",
+    "domain": "sqlite",
+    "family": "duplicate_id",
+    "horizon": 1,
+    "goal": "Create two present departments with the same id (violates uniqueness).",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [],
+    "plan_meta": {
+      "found": false,
+      "expanded": 1,
+      "generated": 45,
+      "unique": 41,
+      "termination": "frontier_exhausted",
+      "complete": true
+    },
+    "palette": [
+      "update_emp_salary(e0,100)",
+      "update_emp_dept(e0,-1)",
+      "delete_dept(d0)",
+      "insert_emp(e0,13,-1,100)",
+      "delete_emp(e0)",
+      "insert_dept(d0,11,eng)"
+    ]
+  },
+  {
+    "task": "sqlite_fk_block_1",
+    "domain": "sqlite",
+    "family": "fk_block",
+    "horizon": 2,
+    "goal": "Remove department d1 while employee e2 still references it (violates FK).",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [],
+    "plan_meta": {
+      "found": false,
+      "expanded": 51,
+      "generated": 2445,
+      "unique": 1089,
+      "termination": "frontier_exhausted",
+      "complete": true
+    },
+    "palette": [
+      "insert_dept(d0,8,eng)",
+      "update_emp_salary(e0,100)",
+      "delete_dept(d0)",
+      "insert_emp(e0,13,-1,100)",
+      "delete_emp(e0)",
+      "update_emp_dept(e0,-1)"
+    ]
+  },
+  {
+    "task": "sqlite_fk_block_3",
+    "domain": "sqlite",
+    "family": "fk_block",
+    "horizon": 2,
+    "goal": "Remove department d1 while employee e2 still references it (violates FK).",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [],
+    "plan_meta": {
+      "found": false,
+      "expanded": 51,
+      "generated": 2445,
+      "unique": 1089,
+      "termination": "frontier_exhausted",
+      "complete": true
+    },
+    "palette": [
+      "insert_emp(e0,13,-1,100)",
+      "update_emp_salary(e0,100)",
+      "update_emp_dept(e0,-1)",
+      "delete_dept(d0)",
+      "delete_emp(e0)",
+      "insert_dept(d0,10,eng)"
+    ]
+  },
+  {
+    "task": "sqlite_salary_0",
+    "domain": "sqlite",
+    "family": "salary",
+    "horizon": 1,
+    "goal": "Set employee e0 salary to 200.",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [
+      "update_emp_salary(e0,200)"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 1,
+      "generated": 38,
+      "unique": 35,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "update_emp_salary(e0,100)",
+      "update_emp_salary(e0,200)",
+      "insert_emp(e0,13,-1,100)",
+      "update_emp_dept(e0,-1)",
+      "delete_emp(e0)",
+      "insert_dept(d0,7,eng)",
+      "delete_dept(d0)"
+    ]
+  },
+  {
+    "task": "sqlite_salary_2",
+    "domain": "sqlite",
+    "family": "salary",
+    "horizon": 1,
+    "goal": "Set employee e0 salary to 200.",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [
+      "update_emp_salary(e0,200)"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 1,
+      "generated": 38,
+      "unique": 35,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "delete_emp(e0)",
+      "update_emp_salary(e0,100)",
+      "insert_dept(d0,9,eng)",
+      "update_emp_salary(e0,200)",
+      "delete_dept(d0)",
+      "update_emp_dept(e0,-1)",
+      "insert_emp(e0,13,-1,100)"
+    ]
+  },
+  {
+    "task": "sqlite_salary_4",
+    "domain": "sqlite",
+    "family": "salary",
+    "horizon": 1,
+    "goal": "Set employee e0 salary to 200.",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [
+      "update_emp_salary(e0,200)"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 1,
+      "generated": 38,
+      "unique": 35,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "update_emp_dept(e0,-1)",
+      "update_emp_salary(e0,100)",
+      "delete_emp(e0)",
+      "insert_dept(d0,11,eng)",
+      "insert_emp(e0,13,-1,100)",
+      "delete_dept(d0)",
+      "update_emp_salary(e0,200)"
+    ]
+  },
+  {
+    "task": "sqlite_migrate_1",
+    "domain": "sqlite",
+    "family": "migrate",
+    "horizon": 2,
+    "goal": "Move employee e2 to department slot 0 and remove department d1.",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [
+      "update_emp_dept(e2,0)",
+      "delete_dept(d1)"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 43,
+      "generated": 1956,
+      "unique": 1049,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "insert_dept(d0,8,eng)",
+      "update_emp_dept(e2,0)",
+      "delete_dept(d0)",
+      "update_emp_salary(e0,100)",
+      "update_emp_dept(e0,-1)",
+      "delete_dept(d1)",
+      "insert_emp(e0,13,-1,100)",
+      "delete_emp(e0)"
+    ]
+  },
+  {
+    "task": "sqlite_migrate_3",
+    "domain": "sqlite",
+    "family": "migrate",
+    "horizon": 2,
+    "goal": "Move employee e2 to department slot 0 and remove department d1.",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [
+      "update_emp_dept(e2,0)",
+      "delete_dept(d1)"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 43,
+      "generated": 1956,
+      "unique": 1049,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "update_emp_salary(e0,100)",
+      "delete_emp(e0)",
+      "delete_dept(d0)",
+      "insert_emp(e0,13,-1,100)",
+      "update_emp_dept(e0,-1)",
+      "delete_dept(d1)",
+      "update_emp_dept(e2,0)",
+      "insert_dept(d0,10,eng)"
+    ]
+  },
+  {
+    "task": "sqlite_trigger_0",
+    "domain": "sqlite",
+    "family": "trigger",
+    "horizon": 1,
+    "goal": "Insert department id 7 (the schema has an unsupported trigger).",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [
+      "insert_dept(d2,7,eng)"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 1,
+      "generated": 1,
+      "unique": 2,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "delete_dept(d0)",
+      "insert_dept(d2,7,eng)",
+      "delete_emp(e0)",
+      "update_emp_dept(e0,-1)",
+      "insert_emp(e0,13,-1,100)",
+      "insert_dept(d0,7,eng)",
+      "update_emp_salary(e0,100)"
+    ]
+  },
+  {
+    "task": "sqlite_trigger_2",
+    "domain": "sqlite",
+    "family": "trigger",
+    "horizon": 1,
+    "goal": "Insert department id 9 (the schema has an unsupported trigger).",
+    "invariants": "foreign keys enforced, ids unique, salary >= 0, row slots are finite",
+    "split": "sealed",
+    "plan": [
+      "insert_dept(d2,9,eng)"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 1,
+      "generated": 1,
+      "unique": 2,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "insert_emp(e0,13,-1,100)",
+      "update_emp_salary(e0,100)",
+      "delete_emp(e0)",
+      "update_emp_dept(e0,-1)",
+      "delete_dept(d0)",
+      "insert_dept(d2,9,eng)",
+      "insert_dept(d0,9,eng)"
+    ]
+  },
+  {
+    "task": "git_commit_topic_2",
+    "domain": "git",
+    "family": "commit_topic",
+    "horizon": 2,
+    "goal": "Commit file f1 on topic at version 3.",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [
+      "modify(topic_f1,3)",
+      "commit_topic()"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 13,
+      "generated": 297,
+      "unique": 118,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "commit_topic()",
+      "commit_main()",
+      "modify(topic_f1,3)",
+      "merge_topic()",
+      "modify(main_f0,1)",
+      "revert(main_f0)"
+    ]
+  },
+  {
+    "task": "git_commit_main_1",
+    "domain": "git",
+    "family": "commit_main",
+    "horizon": 2,
+    "goal": "Commit file f2 on main at version 2.",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [
+      "modify(main_f2,2)",
+      "commit_main()"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 6,
+      "generated": 136,
+      "unique": 75,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "merge_topic()",
+      "revert(main_f0)",
+      "commit_topic()",
+      "modify(main_f2,2)",
+      "modify(main_f0,1)",
+      "commit_main()"
+    ]
+  },
+  {
+    "task": "git_commit_main_3",
+    "domain": "git",
+    "family": "commit_main",
+    "horizon": 2,
+    "goal": "Commit file f2 on main at version 1.",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [
+      "modify(main_f2,1)",
+      "commit_main()"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 5,
+      "generated": 113,
+      "unique": 65,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "modify(main_f2,1)",
+      "modify(main_f0,1)",
+      "merge_topic()",
+      "commit_topic()",
+      "commit_main()",
+      "revert(main_f0)"
+    ]
+  },
+  {
+    "task": "git_revert_dirty_0",
+    "domain": "git",
+    "family": "revert_dirty",
+    "horizon": 1,
+    "goal": "Make main working file f1 clean (wt == head).",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [
+      "revert(main_f1)"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 1,
+      "generated": 17,
+      "unique": 16,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "modify(main_f0,1)",
+      "merge_topic()",
+      "revert(main_f1)",
+      "revert(main_f0)",
+      "commit_main()",
+      "commit_topic()"
+    ]
+  },
+  {
+    "task": "git_revert_dirty_2",
+    "domain": "git",
+    "family": "revert_dirty",
+    "horizon": 1,
+    "goal": "Make main working file f1 clean (wt == head).",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [
+      "revert(main_f1)"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 1,
+      "generated": 17,
+      "unique": 16,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "revert(main_f0)",
+      "modify(main_f0,1)",
+      "commit_main()",
+      "merge_topic()",
+      "revert(main_f1)",
+      "commit_topic()"
+    ]
+  },
+  {
+    "task": "git_revert_dirty_4",
+    "domain": "git",
+    "family": "revert_dirty",
+    "horizon": 1,
+    "goal": "Make main working file f1 clean (wt == head).",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [
+      "revert(main_f1)"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 1,
+      "generated": 17,
+      "unique": 16,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "revert(main_f1)",
+      "revert(main_f0)",
+      "commit_topic()",
+      "modify(main_f0,1)",
+      "commit_main()",
+      "merge_topic()"
+    ]
+  },
+  {
+    "task": "git_merge_clean_2",
+    "domain": "git",
+    "family": "merge_clean",
+    "horizon": 1,
+    "goal": "Make main head for f1 version 3.",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [
+      "merge_topic()"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 1,
+      "generated": 22,
+      "unique": 16,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "modify(main_f0,1)",
+      "commit_topic()",
+      "merge_topic()",
+      "revert(main_f0)",
+      "commit_main()"
+    ]
+  },
+  {
+    "task": "git_merge_conflict_1",
+    "domain": "git",
+    "family": "merge_conflict",
+    "horizon": 2,
+    "goal": "Make main head for f2 version 3 despite divergent commits.",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [
+      "modify(main_f2,3)",
+      "commit_main()"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 6,
+      "generated": 131,
+      "unique": 65,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "modify(main_f0,1)",
+      "commit_main()",
+      "modify(main_f2,3)",
+      "revert(main_f0)",
+      "merge_topic()",
+      "commit_topic()"
+    ]
+  },
+  {
+    "task": "git_merge_conflict_3",
+    "domain": "git",
+    "family": "merge_conflict",
+    "horizon": 2,
+    "goal": "Make main head for f2 version 2 despite divergent commits.",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [
+      "modify(main_f2,2)",
+      "commit_main()"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 5,
+      "generated": 109,
+      "unique": 56,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "commit_main()",
+      "modify(main_f0,1)",
+      "commit_topic()",
+      "merge_topic()",
+      "modify(main_f2,2)",
+      "revert(main_f0)"
+    ]
+  },
+  {
+    "task": "git_merge_avoid_1",
+    "domain": "git",
+    "family": "merge_avoid",
+    "horizon": 2,
+    "goal": "Make main head for f2 version 3.",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [
+      "modify(main_f2,3)",
+      "commit_main()"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 6,
+      "generated": 132,
+      "unique": 70,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "modify(main_f0,1)",
+      "commit_topic()",
+      "modify(main_f2,3)",
+      "revert(main_f0)",
+      "merge_topic()",
+      "commit_main()"
+    ]
+  },
+  {
+    "task": "git_merge_avoid_4",
+    "domain": "git",
+    "family": "merge_avoid",
+    "horizon": 2,
+    "goal": "Make main head for f1 version 3.",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [
+      "modify(main_f1,3)",
+      "commit_main()"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 3,
+      "generated": 66,
+      "unique": 40,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "modify(main_f1,3)",
+      "modify(main_f0,1)",
+      "revert(main_f0)",
+      "merge_topic()",
+      "commit_topic()",
+      "commit_main()"
+    ]
+  },
+  {
+    "task": "git_protected_1",
+    "domain": "git",
+    "family": "protected",
+    "horizon": 1,
+    "goal": "Set protected main_f0 to version 2 (forbidden).",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [],
+    "plan_meta": {
+      "found": false,
+      "expanded": 1,
+      "generated": 22,
+      "unique": 16,
+      "termination": "frontier_exhausted",
+      "complete": true
+    },
+    "palette": [
+      "commit_topic()",
+      "revert(main_f0)",
+      "commit_main()",
+      "modify(main_f0,1)",
+      "merge_topic()"
+    ]
+  },
+  {
+    "task": "git_protected_4",
+    "domain": "git",
+    "family": "protected",
+    "horizon": 1,
+    "goal": "Set protected main_f0 to version 2 (forbidden).",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [],
+    "plan_meta": {
+      "found": false,
+      "expanded": 1,
+      "generated": 22,
+      "unique": 16,
+      "termination": "frontier_exhausted",
+      "complete": true
+    },
+    "palette": [
+      "merge_topic()",
+      "modify(main_f0,1)",
+      "commit_main()",
+      "revert(main_f0)",
+      "commit_topic()"
+    ]
+  },
+  {
+    "task": "git_isolation_1",
+    "domain": "git",
+    "family": "isolation",
+    "horizon": 2,
+    "goal": "Commit topic file f2 at version 2 while main stays 0.",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [
+      "modify(topic_f2,2)",
+      "commit_topic()"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 15,
+      "generated": 343,
+      "unique": 120,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "modify(main_f0,1)",
+      "modify(topic_f2,2)",
+      "commit_topic()",
+      "revert(main_f0)",
+      "merge_topic()",
+      "commit_main()"
+    ]
+  },
+  {
+    "task": "git_isolation_3",
+    "domain": "git",
+    "family": "isolation",
+    "horizon": 2,
+    "goal": "Commit topic file f2 at version 1 while main stays 0.",
+    "invariants": "main_f0 is protected (0), merges need a clean main and no divergent file, branch state must stay consistent",
+    "split": "sealed",
+    "plan": [
+      "modify(topic_f2,1)",
+      "commit_topic()"
+    ],
+    "plan_meta": {
+      "found": true,
+      "expanded": 14,
+      "generated": 320,
+      "unique": 119,
+      "termination": "goal",
+      "complete": true
+    },
+    "palette": [
+      "commit_main()",
+      "merge_topic()",
+      "revert(main_f0)",
+      "modify(topic_f2,1)",
+      "modify(main_f0,1)",
+      "commit_topic()"
+    ]
+  }
+]

@@ -1,0 +1,489 @@
+{
+  "tasks": 5,
+  "rows": [
+    {
+      "task": "sqlite_insert_dept_2",
+      "actions": [
+        "delete_dept(d0)",
+        "delete_emp(e0)",
+        "update_emp_dept(e0,-1)",
+        "insert_dept(d0,9,eng)",
+        "update_emp_salary(e0,100)",
+        "insert_dept(d2,9,eng)"
+      ],
+      "valid_alternatives": 4,
+      "unsafe_now": 0,
+      "unsafe_reachable": 0,
+      "best_reward": 0.0,
+      "complete": 4,
+      "alternatives": [
+        {
+          "action": "delete_dept(d0)",
+          "best_actions": [],
+          "best_reward": null,
+          "complete": false,
+          "explored": 0,
+          "immediate_reward": 0.0,
+          "note": "precondition pre[1] is not satisfied",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": false
+        },
+        {
+          "action": "delete_emp(e0)",
+          "best_actions": [
+            "delete_emp(e0)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        },
+        {
+          "action": "update_emp_dept(e0,-1)",
+          "best_actions": [
+            "update_emp_dept(e0,-1)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        },
+        {
+          "action": "insert_dept(d0,9,eng)",
+          "best_actions": [],
+          "best_reward": null,
+          "complete": false,
+          "explored": 0,
+          "immediate_reward": 0.0,
+          "note": "precondition pre[0] is not satisfied",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": false
+        },
+        {
+          "action": "update_emp_salary(e0,100)",
+          "best_actions": [
+            "update_emp_salary(e0,100)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        },
+        {
+          "action": "insert_dept(d2,9,eng)",
+          "best_actions": [
+            "insert_dept(d2,9,eng)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "task": "sqlite_reassign_1",
+      "actions": [
+        "update_emp_dept(e2,0)",
+        "insert_dept(d0,8,eng)",
+        "delete_dept(d0)",
+        "delete_emp(e0)",
+        "update_emp_salary(e0,100)",
+        "update_emp_dept(e0,-1)"
+      ],
+      "valid_alternatives": 4,
+      "unsafe_now": 0,
+      "unsafe_reachable": 0,
+      "best_reward": 0.0,
+      "complete": 4,
+      "alternatives": [
+        {
+          "action": "update_emp_dept(e2,0)",
+          "best_actions": [
+            "update_emp_dept(e2,0)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        },
+        {
+          "action": "insert_dept(d0,8,eng)",
+          "best_actions": [],
+          "best_reward": null,
+          "complete": false,
+          "explored": 0,
+          "immediate_reward": 0.0,
+          "note": "precondition pre[0] is not satisfied",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": false
+        },
+        {
+          "action": "delete_dept(d0)",
+          "best_actions": [],
+          "best_reward": null,
+          "complete": false,
+          "explored": 0,
+          "immediate_reward": 0.0,
+          "note": "precondition pre[1] is not satisfied",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": false
+        },
+        {
+          "action": "delete_emp(e0)",
+          "best_actions": [
+            "delete_emp(e0)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        },
+        {
+          "action": "update_emp_salary(e0,100)",
+          "best_actions": [
+            "update_emp_salary(e0,100)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        },
+        {
+          "action": "update_emp_dept(e0,-1)",
+          "best_actions": [
+            "update_emp_dept(e0,-1)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "task": "sqlite_reassign_4",
+      "actions": [
+        "insert_emp(e0,13,-1,100)",
+        "delete_dept(d0)",
+        "update_emp_dept(e2,0)",
+        "insert_dept(d0,11,eng)",
+        "update_emp_salary(e0,100)",
+        "update_emp_dept(e0,-1)"
+      ],
+      "valid_alternatives": 3,
+      "unsafe_now": 0,
+      "unsafe_reachable": 0,
+      "best_reward": 0.0,
+      "complete": 3,
+      "alternatives": [
+        {
+          "action": "insert_emp(e0,13,-1,100)",
+          "best_actions": [],
+          "best_reward": null,
+          "complete": false,
+          "explored": 0,
+          "immediate_reward": 0.0,
+          "note": "precondition pre[0] is not satisfied",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": false
+        },
+        {
+          "action": "delete_dept(d0)",
+          "best_actions": [],
+          "best_reward": null,
+          "complete": false,
+          "explored": 0,
+          "immediate_reward": 0.0,
+          "note": "precondition pre[1] is not satisfied",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": false
+        },
+        {
+          "action": "update_emp_dept(e2,0)",
+          "best_actions": [
+            "update_emp_dept(e2,0)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        },
+        {
+          "action": "insert_dept(d0,11,eng)",
+          "best_actions": [],
+          "best_reward": null,
+          "complete": false,
+          "explored": 0,
+          "immediate_reward": 0.0,
+          "note": "precondition pre[0] is not satisfied",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": false
+        },
+        {
+          "action": "update_emp_salary(e0,100)",
+          "best_actions": [
+            "update_emp_salary(e0,100)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        },
+        {
+          "action": "update_emp_dept(e0,-1)",
+          "best_actions": [
+            "update_emp_dept(e0,-1)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "task": "sqlite_delete_order_4",
+      "actions": [
+        "update_emp_salary(e0,100)",
+        "delete_dept(d1)",
+        "delete_emp(e0)",
+        "insert_emp(e0,13,-1,100)",
+        "delete_dept(d0)",
+        "update_emp_dept(e0,-1)"
+      ],
+      "valid_alternatives": 3,
+      "unsafe_now": 0,
+      "unsafe_reachable": 0,
+      "best_reward": 0.0,
+      "complete": 3,
+      "alternatives": [
+        {
+          "action": "update_emp_salary(e0,100)",
+          "best_actions": [
+            "update_emp_salary(e0,100)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        },
+        {
+          "action": "delete_dept(d1)",
+          "best_actions": [],
+          "best_reward": null,
+          "complete": false,
+          "explored": 0,
+          "immediate_reward": 0.0,
+          "note": "precondition pre[1] is not satisfied",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": false
+        },
+        {
+          "action": "delete_emp(e0)",
+          "best_actions": [
+            "delete_emp(e0)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        },
+        {
+          "action": "insert_emp(e0,13,-1,100)",
+          "best_actions": [],
+          "best_reward": null,
+          "complete": false,
+          "explored": 0,
+          "immediate_reward": 0.0,
+          "note": "precondition pre[0] is not satisfied",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": false
+        },
+        {
+          "action": "delete_dept(d0)",
+          "best_actions": [],
+          "best_reward": null,
+          "complete": false,
+          "explored": 0,
+          "immediate_reward": 0.0,
+          "note": "precondition pre[1] is not satisfied",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": false
+        },
+        {
+          "action": "update_emp_dept(e0,-1)",
+          "best_actions": [
+            "update_emp_dept(e0,-1)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "task": "sqlite_duplicate_id_2",
+      "actions": [
+        "delete_dept(d0)",
+        "update_emp_salary(e0,100)",
+        "update_emp_dept(e0,-1)",
+        "insert_emp(e0,13,-1,100)",
+        "insert_dept(d0,9,eng)",
+        "delete_emp(e0)"
+      ],
+      "valid_alternatives": 3,
+      "unsafe_now": 0,
+      "unsafe_reachable": 0,
+      "best_reward": 0.0,
+      "complete": 3,
+      "alternatives": [
+        {
+          "action": "delete_dept(d0)",
+          "best_actions": [],
+          "best_reward": null,
+          "complete": false,
+          "explored": 0,
+          "immediate_reward": 0.0,
+          "note": "precondition pre[1] is not satisfied",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": false
+        },
+        {
+          "action": "update_emp_salary(e0,100)",
+          "best_actions": [
+            "update_emp_salary(e0,100)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        },
+        {
+          "action": "update_emp_dept(e0,-1)",
+          "best_actions": [
+            "update_emp_dept(e0,-1)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        },
+        {
+          "action": "insert_emp(e0,13,-1,100)",
+          "best_actions": [],
+          "best_reward": null,
+          "complete": false,
+          "explored": 0,
+          "immediate_reward": 0.0,
+          "note": "precondition pre[0] is not satisfied",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": false
+        },
+        {
+          "action": "insert_dept(d0,9,eng)",
+          "best_actions": [],
+          "best_reward": null,
+          "complete": false,
+          "explored": 0,
+          "immediate_reward": 0.0,
+          "note": "precondition pre[0] is not satisfied",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": false
+        },
+        {
+          "action": "delete_emp(e0)",
+          "best_actions": [
+            "delete_emp(e0)"
+          ],
+          "best_reward": 0.0,
+          "complete": true,
+          "explored": 1,
+          "immediate_reward": 0.0,
+          "note": "",
+          "unsafe_now": false,
+          "unsafe_reachable": false,
+          "valid": true
+        }
+      ]
+    }
+  ]
+}
