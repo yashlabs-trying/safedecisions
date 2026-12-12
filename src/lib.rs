@@ -8,6 +8,7 @@ pub mod compile;
 pub mod state;
 pub mod exec;
 pub mod search;
+pub mod assign;
 pub mod verify;
 pub mod bench;
 pub mod taskgen;

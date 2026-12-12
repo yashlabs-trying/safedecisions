@@ -3,6 +3,7 @@ use safedecisions::compile::Program;
 use safedecisions::exec::{IncrementalExecutor, ReferenceExecutor};
 use safedecisions::ir::DomainSpec;
 use safedecisions::search::{plan, SearchAlgorithm, SearchConfig};
+use safedecisions::assign;
 use safedecisions::taskgen;
 use safedecisions::verify::{self, Verdict};
 use safedecisions::{EngineError, Result};
@@ -199,7 +200,7 @@ fn cmd_simulate(prog: &Program, args: &Args) -> Result<J> {
     }))
 }
 
-fn cmd_plan(prog: &Program, args: &Args) -> Result<J> {
+fn cmd_plan(prog: &Program, spec: &DomainSpec, args: &Args) -> Result<J> {
     let start = IncrementalExecutor::new(prog).initial_state()?;
     let algo = args
         .get("algo")
@@ -216,7 +217,10 @@ fn cmd_plan(prog: &Program, args: &Args) -> Result<J> {
         goal: args.get("goal").map(|s| s.to_string()),
         avoid_unsafe: !args.has("allow-unsafe"),
     };
-    let res = plan(prog, &start, &cfg)?;
+    let res = match assign::try_plan(prog, spec, &cfg)? {
+        Some(r) => r,
+        None => plan(prog, &start, &cfg)?,
+    };
     let mut out = json!({
         "found": res.found,
         "algorithm": format!("{:?}", res.algorithm).to_lowercase(),
@@ -515,8 +519,8 @@ fn run() -> Result<i32> {
         }
         "plan" => {
             let path = args.positional.get(1).ok_or_else(|| EngineError::Io("missing spec path".into()))?;
-            let (_s, prog) = load(path)?;
-            cmd_plan(&prog, &args)?
+            let (s, prog) = load(path)?;
+            cmd_plan(&prog, &s, &args)?
         }
         "verify" => {
             let path = args.positional.get(1).ok_or_else(|| EngineError::Io("missing spec path".into()))?;

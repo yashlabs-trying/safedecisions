@@ -21,6 +21,7 @@ pub enum SearchAlgorithm {
     Astar,
     Beam,
     Mcts,
+    Assign,
 }
 
 impl SearchAlgorithm {
@@ -31,6 +32,7 @@ impl SearchAlgorithm {
             "astar" | "a*" => Some(SearchAlgorithm::Astar),
             "beam" => Some(SearchAlgorithm::Beam),
             "mcts" => Some(SearchAlgorithm::Mcts),
+            "assign" => Some(SearchAlgorithm::Assign),
             _ => None,
         }
     }
@@ -168,6 +170,9 @@ pub fn plan(prog: &Program, start: &State, cfg: &SearchConfig) -> Result<PlanRes
         SearchAlgorithm::Ucs | SearchAlgorithm::Astar => best_first(prog, start, cfg, &goal),
         SearchAlgorithm::Beam => beam(prog, start, cfg, &goal),
         SearchAlgorithm::Mcts => mcts(prog, start, cfg, &goal),
+        SearchAlgorithm::Assign => Err(EngineError::Unsupported(
+            "assign requires spec-aware dispatch".into(),
+        )),
     }
 }
 
