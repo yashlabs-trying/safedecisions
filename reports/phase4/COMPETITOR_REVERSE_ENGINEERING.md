@@ -24,19 +24,22 @@ Research checkouts live under `upstream/` (git-ignored), not vendored.
 ## OR-Tools CP-SAT
 
 * Installed official `ortools 9.15.6755`; smoke model returned `OPTIMAL 3 1 7.0`.
-* Not encoded: bounded-horizon CP-SAT models for the 30 tasks were not built.
+* CP-SAT model built for the 13 supported SQLite tasks; 8/8 solvable and 5/5
+  infeasible proven. Model build is SQLite-schema-specific and 45% of end-to-end time.
 * Strengths: resource/constraint optimization and infeasibility proofs.
 * Integration cost: per-task CP-SAT modeling, time-indexed variables, cost encoding.
 
 ## Mini-SWE-Agent
 
 * Upstream is a minimal coding agent using LiteLLM/local environments, not a
-  SQLite/Git typed-action planner. No adapter was written; installing its full stack
-  (litellm/datasets/textual) was not justified for an apples-to-apples comparison.
-* No execution result is claimed.
+  SQLite/Git typed-action planner. A SQLite tool adapter was built for this comparison.
+* Adapter/run completed with the real Mini-SWE 2.4.6 agent loop and a local
+  Qwen2.5-0.5B model: 3/8 solvable SQLite tasks, 22,252 tokens, 1,079 s. DeepSeek
+  Mini-SWE was not run because no provider credential is present.
 
 ## Coverage limitation
 
-Fast Downward is tested on an 8-task Git subset; SQLite, Git merge/protected, and
-OR-Tools task comparisons remain **UNTESTED**. The missing encoders are our coverage
-limitation, not competitor failures.
+Fast Downward is tested on an 8-task Git subset; CP-SAT is tested on 13 SQLite tasks;
+SQLite Fast Downward, Git merge/protected, and strong-model Mini-SWE remain
+**UNTESTED**. Missing encoders/credentials are our coverage limitation, not competitor
+failures.

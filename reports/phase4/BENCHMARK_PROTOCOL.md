@@ -19,9 +19,9 @@ Manifest: `reports/phase4/raw/phase4_manifest.json` (frozen before evaluation).
 | A Phase 3 native planner | **evaluated**, 30 tasks |
 | B generalized planner | same planner; generalization not separately validated |
 | C Fast Downward | **evaluated** on 8 encodable Git tasks; 7 excluded |
-| D OR-Tools CP-SAT | **UNTESTED** (no model encoder; smoke only) |
+| D OR-Tools CP-SAT | **evaluated** all 13 supported SQLite tasks; 8/8 solvable, 5/5 infeasible |
 | E real snapshot search | **evaluated** all 30; Git adapter repaired |
-| F Mini-SWE-Agent | **UNTESTED** (no adapter) |
+| F Mini-SWE-Agent | **evaluated** 13 supported SQLite tasks with local Qwen0.5B; DeepSeek untested |
 | G planner + DeepSeek goal translation | **UNTESTED** (no translator) |
 
 ## Controls

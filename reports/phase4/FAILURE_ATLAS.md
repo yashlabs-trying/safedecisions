@@ -38,8 +38,11 @@
 ## Competitor failures
 
 * Fast Downward: tested on 8 Git tasks; merge/protected/SQLite not encoded.
-* OR-Tools: no CP-SAT task model -> UNTESTED (smoke passes).
-* Mini-SWE-Agent: no adapter -> UNTESTED.
+* OR-Tools CP-SAT: 8/8 solvable SQLite tasks solved and 5/5 impossible tasks proven
+  infeasible; 2 trigger tasks unsupported. No failure on supported tasks.
+* Mini-SWE-Agent: 3/8 solvable SQLite tasks; 5 grounding/ordering failures; 10 wall
+  timeouts and 3 step-limit exits. All final states were safe (no false positives).
+* DeepSeek/OpenCode Mini-SWE was not run (no credential); local Qwen0.5B is a confound.
 
 ## Safety
 
@@ -52,3 +55,21 @@
 
 The 30 tasks are SQLite/Git variants; no filesystem/service/cross-system/adversarial
 tasks. This limits generalization.
+
+## CP-SAT failures / exclusions
+
+* 2 trigger tasks unsupported (same as the product model).
+* 5 impossible tasks correctly proven INFEASIBLE, not failures.
+* No wrong plan on the 8 solvable tasks; every plan was replayed natively.
+* No Git or cross-system CP-SAT comparison.
+
+## Mini-SWE-Agent failures (local Qwen0.5B, 13 supported)
+
+* 5/8 solvable tasks failed: reassign, delete_order, and three migrate tasks.
+* Reassign: changed employee id 10 (slot e0) instead of e2 (id 12) to slot 0.
+* Delete order: attempted to delete department d1 before clearing the referencing
+  employee; SQLite rejected the FK violation.
+* Migrate: updated the department primary key instead of moving e2 and deleting d1.
+* 10 tasks hit the 75 s wall limit; 3 hit the 5-step limit. All final databases were
+  safe; no false positives.
+* DeepSeek/OpenCode Mini-SWE was not run; the local 0.5B model is a confound.

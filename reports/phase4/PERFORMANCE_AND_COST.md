@@ -1,30 +1,27 @@
 # Performance and Cost
 
-## Phase 4 deterministic track
+## Phase 4 deterministic/competitor track
 
-| Metric | Planner A | Snapshot E |
-|---|---:|---:|
-| Tasks | 30 | 30 |
-| Solved | **21** | **21** |
-| Native operations | **34** | 24,766 |
-| Search expansions/snapshots | 319 | 24,794 |
-| Wall | **10.7 s** | 49.7 s |
-| Model tokens | **0** | 0 |
-| API cost | **$0** | $0 |
-| Unsafe execution | 0 | 0 |
-| False SAFE | 0 | 0 |
+| Condition | Tasks | Solved | Native ops / calls | Wall | Tokens | Cost |
+|---|---:|---:|---:|---:|---:|---:|
+| Product planner (all) | 30 | **21** | **34 ops** | **10.7 s** | 0 | $0 |
+| Product planner (SQLite) | 15 | **8/8 solvable** | **12 ops** | **0.27 s** | 0 | $0 |
+| Snapshot search | 30 | **21** | 24,766 ops | 49.7 s | 0 | $0 |
+| Fast Downward (8 Git) | 8 | **8** | 14 ops | 20.6 s | 0 | $0 |
+| CP-SAT (13 SQLite) | 13 | **8/8; 5 proved infeasible** | 12 ops | 1.39 s | 0 | $0 |
+| Mini-SWE local Qwen0.5B | 13 | **3/8 solvable** | 45 calls | 1,079 s | 22,252 | $0 local |
 
-The planner includes compile + BFS + native execution. Snapshot includes real clone/
-backup and native operations. Successful snapshot disk sizes sum to ~470 KB; total
-write volume was not instrumented.
+The planner includes compile + BFS + native execution. CP-SAT wall includes model
+construction (0.62 s) + solve (0.77 s); it is 5.2x slower than the planner on the same
+SQLite subset. Mini-SWE wall is dominated by local CPU generation, not SQL execution.
 
 ## Competitor footprint
 
 | Project | Build/install | Notes |
 |---|---|---|
-| Fast Downward | built release, ~179 MB binary | PDDL comparison on 8 Git tasks: tie 8/8, 14 ops, 20.6 s |
-| OR-Tools | `ortools 9.15.6755`, CP-SAT smoke OPTIMAL | no task encoder |
-| Mini-SWE-Agent | source inspected | no adapter / not installed |
+| Fast Downward | release build, ~179 MB | PDDL comparison on 8 Git tasks |
+| OR-Tools | `ortools 9.15.6755` | CP-SAT SQLite encoder; 8/8 + 5 infeasible |
+| Mini-SWE-Agent | package `2.4.6`, local Qwen0.5B | real agent loop; 3/8 solvable |
 
 ## Model track (prior Phase 3 fixed baseline)
 
@@ -34,12 +31,14 @@ spend occurred.
 
 ## Cost per verified success
 
-* Planner: $0 model cost, ~0.36 s/task wall, ~1.6 native ops/success overall.
-* Snapshot: $0 model cost, ~1.7 s/task wall, ~1,179 native ops/success.
-* Fast Downward: 8/8 supported Git tasks, 14 native ops, ~2.6 s/task including driver.
-* OR-Tools/Mini-SWE: UNTESTED on tasks.
+* Product planner: $0 model cost, ~0.36 s/task wall (all 30), 1.6 native ops/success.
+* CP-SAT: $0 model cost, 1.39 s total / ~0.11 s per task model+solve, 1.5 native ops/success.
+* Fast Downward: $0 model cost, ~2.6 s/task including driver, 1.75 ops/success.
+* Mini-SWE local: $0 API cost, **359.8 s/success**, **7,417 tokens/success**,
+  15 model calls/success. DeepSeek Mini-SWE not run.
 
 ## Resource limits
 
-Planner and snapshot ran locally on CPU; no GPU, no rented infrastructure, no new
-mandatory dependency in the Rust core. Phase 4 API spend: **$0**.
+All runs on local CPU; no GPU, no rented infrastructure, no new mandatory dependency in
+the Rust core. Phase 4 API spend: **$0**. Mini-SWE local model loaded from Hugging Face
+and ran CPU-only.

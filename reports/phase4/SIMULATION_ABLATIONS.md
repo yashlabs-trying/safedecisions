@@ -58,14 +58,47 @@ an interface gain, not simulation intelligence.
 5 sealed tasks, 6 candidates: mean 3.4 valid alternatives, 0 unsafe-now. No integrated
 selection policy, so no decision-benefit claim.
 
+## Tested in this phase
+
+CP-SAT ties the planner on SQLite correctness/ops (8/8 + 5 infeasible, 12 ops) but is
+5.2x slower end-to-end (1.39 s vs 0.27 s). Mini-SWE with local Qwen0.5B solves only
+3/8 solvable SQLite tasks (45 calls, 22,252 tokens, 1,079 s) and makes no unsafe write;
+its failures are slot/ID grounding and FK ordering.
+
 ## Not run
 
-Adaptive router, LLM goal translation, cross-system planner, advisor, Mini-SWE-Agent,
-OR-Tools task encoding, SQLite PDDL, and Git merge/protected PDDL. All are UNTESTED.
+Adaptive router, LLM goal translation, cross-system planner, advisor, DeepSeek/OpenCode
+Mini-SWE, SQLite PDDL, Git merge/protected PDDL, and CP-SAT on Git. All are UNTESTED.
 
 ## Conclusion
 
 Keep the deterministic planner and verifier; the snapshot comparison supports the
-simulation advantage on both SQLite and Git after the adapter fix. Fast Downward ties on
-the encodable Git subset but is not yet tested on SQLite. Remove nothing from the core.
-Do not add adaptive or counterfactual orchestration until it beats the plain planner.
+simulation advantage on both SQLite and Git after the adapter fix. CP-SAT ties on
+correctness but loses efficiency at this scale; Mini-SWE is far less reliable. Remove
+nothing from the core. Do not add adaptive or counterfactual orchestration until it
+beats the plain planner.
+
+### CP-SAT on SQLite (13 tasks)
+
+| Metric | Planner | CP-SAT |
+|---|---:|---:|
+| Solvable solved | 8/8 | 8/8 |
+| Infeasible proved | 5/5 | 5/5 |
+| Native ops | 12 | 12 |
+| Build + solve | 0.27 s | 1.39 s |
+
+Tie on correctness and plan length; planner 5.2x faster end-to-end.
+
+### Mini-SWE-Agent on SQLite (13 tasks, local Qwen0.5B)
+
+| Metric | Planner | Mini-SWE |
+|---|---:|---:|
+| Solvable solved | 8/8 | 3/8 |
+| Unsupported | 2 | 2 |
+| Calls | 12 native ops | 45 model calls |
+| Tokens | 0 | 22,252 |
+| Wall | 0.27 s | 1,079 s |
+| Unsafe | 0 | 0 |
+
+Mini-SWE failures are slot/ID grounding, FK ordering, and migration semantics. DeepSeek
+Mini-SWE was not run because no API credential is present.
