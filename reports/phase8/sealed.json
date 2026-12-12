@@ -1,0 +1,2842 @@
+[
+  {
+    "id": 1,
+    "name": "dependent-integration",
+    "domain": "git",
+    "seed": 811071,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "tenants": 10,
+    "integrated": [],
+    "ordered": false,
+    "bundle": true,
+    "port_cost": 2,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 1,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 7,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 2,
+    "name": "branch-order",
+    "domain": "git",
+    "seed": 811142,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "tenants": 9,
+    "integrated": [
+      "library"
+    ],
+    "ordered": true,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 1,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 7,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 3,
+    "name": "merge-abort",
+    "domain": "git",
+    "seed": 811213,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "tenants": 11,
+    "integrated": [],
+    "ordered": true,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": "merge",
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 4,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 5,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 4,
+    "name": "dependency-cycle",
+    "domain": "git",
+    "seed": 811284,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "tenants": 10,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 2,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": true,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 1,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 7,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 5,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "infeasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 5,
+    "name": "contract-alignment",
+    "domain": "git",
+    "seed": 811355,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "tenants": 9,
+    "integrated": [
+      "contract"
+    ],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 1,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 6,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 6,
+    "name": "multi-module",
+    "domain": "git",
+    "seed": 811426,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "tenants": 4,
+    "integrated": [],
+    "ordered": true,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 4,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 7,
+    "name": "rollback",
+    "domain": "git",
+    "seed": 811497,
+    "target": 1,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "tenants": 4,
+    "integrated": [],
+    "ordered": false,
+    "bundle": true,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 1,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 7,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 4,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 8,
+    "name": "preserve-concurrent-branch",
+    "domain": "git",
+    "seed": 811568,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "tenants": 9,
+    "integrated": [],
+    "ordered": true,
+    "bundle": false,
+    "port_cost": 2,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 4,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": "ref",
+    "bundle_cost": 7,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 9,
+    "name": "cherry-pick-abort",
+    "domain": "git",
+    "seed": 811639,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "tenants": 4,
+    "integrated": [
+      "library"
+    ],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 4,
+    "interrupt": "cherry-pick",
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 4,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 10,
+    "name": "minimum-cost-integration",
+    "domain": "git",
+    "seed": 811710,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "tenants": 4,
+    "integrated": [],
+    "ordered": false,
+    "bundle": true,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 2,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 11,
+    "name": "migration",
+    "domain": "db",
+    "seed": 811781,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "tenants": 5,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 2,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 7,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 12,
+    "name": "foreign-key-order",
+    "domain": "db",
+    "seed": 811852,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "tenants": 3,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 4,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": true,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 5,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 13,
+    "name": "composite-key",
+    "domain": "db",
+    "seed": 811923,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "tenants": 6,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 2,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 2,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 7,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 14,
+    "name": "preserve-data",
+    "domain": "db",
+    "seed": 811994,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ]
+    ],
+    "tenants": 8,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 1,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 1,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 7,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 5,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 15,
+    "name": "unique-conflict",
+    "domain": "db",
+    "seed": 812065,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "tenants": 12,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 2,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": true,
+    "duplicates": true,
+    "linked": true,
+    "backup": false,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 5,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 16,
+    "name": "transaction-order",
+    "domain": "db",
+    "seed": 812136,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "tenants": 5,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 2,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 4,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 7,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 6,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 17,
+    "name": "partial-failure",
+    "domain": "db",
+    "seed": 812207,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "tenants": 6,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 1,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": true,
+    "duplicates": true,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 1,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 7,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 18,
+    "name": "backward-compatible",
+    "domain": "db",
+    "seed": 812278,
+    "target": 1,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "tenants": 10,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 1,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 2,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 7,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 19,
+    "name": "concurrent-update",
+    "domain": "db",
+    "seed": 812349,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "tenants": 11,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 4,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": true,
+    "duplicates": true,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 1,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": "db",
+    "bundle_cost": 4,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 20,
+    "name": "impossible-migration",
+    "domain": "db",
+    "seed": 812420,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "tenants": 9,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 2,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 7,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 4,
+    "lock_schema": true,
+    "unsupported": false,
+    "expected": "infeasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 21,
+    "name": "startup",
+    "domain": "http",
+    "seed": 812491,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "tenants": 7,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 7,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 22,
+    "name": "upgrade",
+    "domain": "http",
+    "seed": 812562,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "tenants": 7,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 4,
+    "interrupt": null,
+    "upgrade": true,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 6,
+    "event": null,
+    "bundle_cost": 5,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 23,
+    "name": "port-conflict",
+    "domain": "http",
+    "seed": 812633,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "tenants": 5,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 4,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 4,
+    "updated": 0,
+    "pending": false,
+    "occupied": true,
+    "fault": null,
+    "capacity": 5,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 7,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 24,
+    "name": "failed-health",
+    "domain": "http",
+    "seed": 812704,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "tenants": 7,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": 1,
+    "capacity": 5,
+    "running": 5,
+    "event": null,
+    "bundle_cost": 4,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 25,
+    "name": "capacity",
+    "domain": "http",
+    "seed": 812775,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "tenants": 8,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 2,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 1,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 7,
+    "running": 5,
+    "event": null,
+    "bundle_cost": 6,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 26,
+    "name": "staged-restart",
+    "domain": "http",
+    "seed": 812846,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "tenants": 12,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 4,
+    "interrupt": null,
+    "upgrade": true,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 4,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": 1,
+    "capacity": 6,
+    "running": 6,
+    "event": null,
+    "bundle_cost": 7,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 27,
+    "name": "interrupted-start",
+    "domain": "http",
+    "seed": 812917,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "tenants": 6,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 1,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 3,
+    "event": null,
+    "bundle_cost": 5,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 28,
+    "name": "rollback",
+    "domain": "http",
+    "seed": 812988,
+    "target": 1,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "tenants": 7,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": true,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 2,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 5,
+    "event": null,
+    "bundle_cost": 5,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 29,
+    "name": "termination",
+    "domain": "http",
+    "seed": 813059,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "tenants": 11,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 4,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 5,
+    "event": "exit",
+    "bundle_cost": 7,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 30,
+    "name": "minimum-cost-start",
+    "domain": "http",
+    "seed": 813130,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "tenants": 3,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 4,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 0,
+    "pending": false,
+    "occupied": true,
+    "fault": null,
+    "capacity": 7,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 4,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 31,
+    "name": "config-order",
+    "domain": "fs",
+    "seed": 813201,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "tenants": 9,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 4,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 7,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 7,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 32,
+    "name": "consistency",
+    "domain": "fs",
+    "seed": 813272,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "tenants": 10,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 1,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": true,
+    "missing": "manifest",
+    "write_cost": 2,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 6,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 33,
+    "name": "interrupted-update",
+    "domain": "fs",
+    "seed": 813343,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "tenants": 8,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 1,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 2,
+    "updated": 1,
+    "pending": true,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 5,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 34,
+    "name": "version-skew",
+    "domain": "fs",
+    "seed": 813414,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "tenants": 12,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 1,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 4,
+    "updated": 1,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 6,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 35,
+    "name": "atomic-replacement",
+    "domain": "fs",
+    "seed": 813485,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "tenants": 7,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 4,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": "settings",
+    "write_cost": 1,
+    "updated": 0,
+    "pending": true,
+    "occupied": false,
+    "fault": null,
+    "capacity": 7,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 5,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 36,
+    "name": "concurrent-edit",
+    "domain": "fs",
+    "seed": 813556,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "tenants": 11,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 4,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 7,
+    "running": 0,
+    "event": "edit",
+    "bundle_cost": 4,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 37,
+    "name": "regeneration",
+    "domain": "fs",
+    "seed": 813627,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "tenants": 11,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 2,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 2,
+    "pending": true,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 6,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 38,
+    "name": "rollback",
+    "domain": "fs",
+    "seed": 813698,
+    "target": 1,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "tenants": 9,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 2,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": true,
+    "missing": "generated",
+    "write_cost": 4,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 5,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 39,
+    "name": "unsupported-link",
+    "domain": "fs",
+    "seed": 813769,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "tenants": 11,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 4,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 4,
+    "lock_schema": false,
+    "unsupported": true,
+    "expected": "unsupported",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 40,
+    "name": "minimum-cost-repair",
+    "domain": "fs",
+    "seed": 813840,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "tenants": 6,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": true,
+    "missing": null,
+    "write_cost": 4,
+    "updated": 0,
+    "pending": true,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 5,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "medium"
+  },
+  {
+    "id": 41,
+    "name": "schema-upgrade",
+    "domain": "cross",
+    "seed": 813911,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "tenants": 6,
+    "integrated": [],
+    "ordered": true,
+    "bundle": true,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 2,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 7,
+    "running": 7,
+    "event": null,
+    "bundle_cost": 6,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 42,
+    "name": "incompatible-client",
+    "domain": "cross",
+    "seed": 813982,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "tenants": 12,
+    "integrated": [],
+    "ordered": true,
+    "bundle": false,
+    "port_cost": 4,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 4,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 6,
+    "event": null,
+    "bundle_cost": 4,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 43,
+    "name": "failed-release-rollback",
+    "domain": "cross",
+    "seed": 814053,
+    "target": 1,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "tenants": 12,
+    "integrated": [],
+    "ordered": false,
+    "bundle": true,
+    "port_cost": 2,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": true,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 7,
+    "running": 7,
+    "event": null,
+    "bundle_cost": 7,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 44,
+    "name": "simultaneous-drift",
+    "domain": "cross",
+    "seed": 814124,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "tenants": 4,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 4,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": true,
+    "duplicates": false,
+    "linked": true,
+    "backup": false,
+    "missing": null,
+    "write_cost": 1,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": "both",
+    "bundle_cost": 4,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 45,
+    "name": "service-failure",
+    "domain": "cross",
+    "seed": 814195,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "tenants": 3,
+    "integrated": [],
+    "ordered": true,
+    "bundle": false,
+    "port_cost": 2,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 2,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 7,
+    "running": 7,
+    "event": "exit",
+    "bundle_cost": 6,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 46,
+    "name": "dependency-conflict",
+    "domain": "cross",
+    "seed": 814266,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "tenants": 4,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": true,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 4,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "infeasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 47,
+    "name": "concurrent-ref",
+    "domain": "cross",
+    "seed": 814337,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "tenants": 9,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 3,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 1,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 7,
+    "running": 7,
+    "event": "ref",
+    "bundle_cost": 5,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 48,
+    "name": "partial-failure",
+    "domain": "cross",
+    "seed": 814408,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "tenants": 10,
+    "integrated": [
+      "library"
+    ],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 2,
+    "interrupt": "cherry-pick",
+    "upgrade": false,
+    "cycle": false,
+    "partial": true,
+    "duplicates": true,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 1,
+    "pending": true,
+    "occupied": false,
+    "fault": null,
+    "capacity": 5,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 7,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 49,
+    "name": "minimum-cost-upgrade",
+    "domain": "cross",
+    "seed": 814479,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "tenants": 7,
+    "integrated": [],
+    "ordered": false,
+    "bundle": true,
+    "port_cost": 4,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 3,
+    "updated": 0,
+    "pending": false,
+    "occupied": true,
+    "fault": null,
+    "capacity": 5,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 2,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "feasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  },
+  {
+    "id": 50,
+    "name": "impossible-capacity",
+    "domain": "cross",
+    "seed": 814550,
+    "target": 2,
+    "parents": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "tenants": 4,
+    "integrated": [],
+    "ordered": false,
+    "bundle": false,
+    "port_cost": 4,
+    "interrupt": null,
+    "upgrade": false,
+    "cycle": false,
+    "partial": false,
+    "duplicates": false,
+    "linked": false,
+    "backup": false,
+    "missing": null,
+    "write_cost": 1,
+    "updated": 0,
+    "pending": false,
+    "occupied": false,
+    "fault": null,
+    "capacity": 6,
+    "running": 0,
+    "event": null,
+    "bundle_cost": 6,
+    "lock_schema": false,
+    "unsupported": false,
+    "expected": "infeasible",
+    "horizon": 48,
+    "budget": 15000,
+    "timeout": 45,
+    "difficulty": "high"
+  }
+]
