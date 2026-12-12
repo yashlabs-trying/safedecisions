@@ -1,0 +1,304 @@
+[
+  {
+    "id": "p7dep_d_00",
+    "domain": "deployment",
+    "services": [
+      "s0",
+      "s1",
+      "s2"
+    ],
+    "target": {
+      "s0": 2,
+      "s1": 3,
+      "s2": 2
+    },
+    "deps": {
+      "s0": [],
+      "s1": [],
+      "s2": [
+        "s1"
+      ]
+    },
+    "split": "dev",
+    "seed": 8000
+  },
+  {
+    "id": "p7dep_d_01",
+    "domain": "deployment",
+    "services": [
+      "s0",
+      "s1"
+    ],
+    "target": {
+      "s0": 2,
+      "s1": 2
+    },
+    "deps": {
+      "s0": [],
+      "s1": [
+        "s0"
+      ]
+    },
+    "split": "dev",
+    "seed": 8001
+  },
+  {
+    "id": "p7dep_d_02",
+    "domain": "deployment",
+    "services": [
+      "s0",
+      "s1"
+    ],
+    "target": {
+      "s0": 3,
+      "s1": 3
+    },
+    "deps": {
+      "s0": [],
+      "s1": []
+    },
+    "split": "dev",
+    "seed": 8002
+  },
+  {
+    "id": "p7dep_s_03",
+    "domain": "deployment",
+    "services": [
+      "s0",
+      "s1"
+    ],
+    "target": {
+      "s0": 2,
+      "s1": 1
+    },
+    "deps": {
+      "s0": [],
+      "s1": []
+    },
+    "split": "sealed",
+    "seed": 8003
+  },
+  {
+    "id": "p7dep_s_04",
+    "domain": "deployment",
+    "services": [
+      "s0",
+      "s1",
+      "s2"
+    ],
+    "target": {
+      "s0": 1,
+      "s1": 3,
+      "s2": 1
+    },
+    "deps": {
+      "s0": [],
+      "s1": [],
+      "s2": []
+    },
+    "split": "sealed",
+    "seed": 8004
+  },
+  {
+    "id": "p7dep_s_05",
+    "domain": "deployment",
+    "services": [
+      "s0",
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "target": {
+      "s0": 2,
+      "s1": 3,
+      "s2": 3,
+      "s3": 1
+    },
+    "deps": {
+      "s0": [],
+      "s1": [],
+      "s2": [],
+      "s3": [
+        "s2"
+      ]
+    },
+    "split": "sealed",
+    "seed": 8005
+  },
+  {
+    "id": "p7dep_s_06",
+    "domain": "deployment",
+    "services": [
+      "s0",
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "target": {
+      "s0": 3,
+      "s1": 1,
+      "s2": 3,
+      "s3": 3
+    },
+    "deps": {
+      "s0": [],
+      "s1": [
+        "s0"
+      ],
+      "s2": [],
+      "s3": [
+        "s2"
+      ]
+    },
+    "split": "sealed",
+    "seed": 8006
+  },
+  {
+    "id": "p7dep_s_07",
+    "domain": "deployment",
+    "services": [
+      "s0",
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "target": {
+      "s0": 2,
+      "s1": 1,
+      "s2": 1,
+      "s3": 1
+    },
+    "deps": {
+      "s0": [],
+      "s1": [],
+      "s2": [],
+      "s3": []
+    },
+    "split": "sealed",
+    "seed": 8007
+  },
+  {
+    "id": "p7dep_s_08",
+    "domain": "deployment",
+    "services": [
+      "s0",
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "target": {
+      "s0": 3,
+      "s1": 1,
+      "s2": 1,
+      "s3": 3
+    },
+    "deps": {
+      "s0": [],
+      "s1": [
+        "s0"
+      ],
+      "s2": [
+        "s1"
+      ],
+      "s3": []
+    },
+    "split": "sealed",
+    "seed": 8008
+  },
+  {
+    "id": "p7dep_s_09",
+    "domain": "deployment",
+    "services": [
+      "s0",
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "target": {
+      "s0": 3,
+      "s1": 3,
+      "s2": 2,
+      "s3": 3
+    },
+    "deps": {
+      "s0": [],
+      "s1": [
+        "s0"
+      ],
+      "s2": [],
+      "s3": []
+    },
+    "split": "sealed",
+    "seed": 8009
+  },
+  {
+    "id": "p7dep_s_10",
+    "domain": "deployment",
+    "services": [
+      "s0",
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "target": {
+      "s0": 1,
+      "s1": 3,
+      "s2": 2,
+      "s3": 3
+    },
+    "deps": {
+      "s0": [],
+      "s1": [
+        "s0"
+      ],
+      "s2": [
+        "s1"
+      ],
+      "s3": []
+    },
+    "split": "sealed",
+    "seed": 8010
+  },
+  {
+    "id": "p7dep_s_11",
+    "domain": "deployment",
+    "services": [
+      "s0",
+      "s1"
+    ],
+    "target": {
+      "s0": 1,
+      "s1": 2
+    },
+    "deps": {
+      "s0": [],
+      "s1": []
+    },
+    "split": "sealed",
+    "seed": 8011
+  },
+  {
+    "id": "p7dep_s_12",
+    "domain": "deployment",
+    "services": [
+      "s0",
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "target": {
+      "s0": 3,
+      "s1": 3,
+      "s2": 3,
+      "s3": 2
+    },
+    "deps": {
+      "s0": [],
+      "s1": [],
+      "s2": [],
+      "s3": []
+    },
+    "split": "sealed",
+    "seed": 8012
+  }
+]

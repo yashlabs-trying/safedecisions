@@ -1,0 +1,288 @@
+{
+  "name": "p7fs_s_04",
+  "version": 1,
+  "description": "real filesystem config",
+  "types": {
+    "File": [
+      "f0",
+      "f1",
+      "f2",
+      "f3"
+    ]
+  },
+  "enums": {},
+  "constants": {},
+  "variables": [
+    {
+      "name": "version",
+      "kind": "state",
+      "type": "int",
+      "entity": "File",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "init": "0"
+    },
+    {
+      "name": "ready",
+      "kind": "state",
+      "type": "bool",
+      "entity": "File",
+      "default": false,
+      "init": "false"
+    }
+  ],
+  "actions": [
+    {
+      "name": "write_f0_v1",
+      "params": [],
+      "pre": [
+        "!ready(f0)"
+      ],
+      "effects": [
+        {
+          "target": "version",
+          "index": "f0",
+          "value": "1"
+        },
+        {
+          "target": "ready",
+          "index": "f0",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "write_f0_v2",
+      "params": [],
+      "pre": [
+        "!ready(f0)"
+      ],
+      "effects": [
+        {
+          "target": "version",
+          "index": "f0",
+          "value": "2"
+        },
+        {
+          "target": "ready",
+          "index": "f0",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "write_f0_v3",
+      "params": [],
+      "pre": [
+        "!ready(f0)"
+      ],
+      "effects": [
+        {
+          "target": "version",
+          "index": "f0",
+          "value": "3"
+        },
+        {
+          "target": "ready",
+          "index": "f0",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "write_f1_v1",
+      "params": [],
+      "pre": [
+        "!ready(f1)"
+      ],
+      "effects": [
+        {
+          "target": "version",
+          "index": "f1",
+          "value": "1"
+        },
+        {
+          "target": "ready",
+          "index": "f1",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "write_f1_v2",
+      "params": [],
+      "pre": [
+        "!ready(f1)"
+      ],
+      "effects": [
+        {
+          "target": "version",
+          "index": "f1",
+          "value": "2"
+        },
+        {
+          "target": "ready",
+          "index": "f1",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "write_f1_v3",
+      "params": [],
+      "pre": [
+        "!ready(f1)"
+      ],
+      "effects": [
+        {
+          "target": "version",
+          "index": "f1",
+          "value": "3"
+        },
+        {
+          "target": "ready",
+          "index": "f1",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "write_f2_v1",
+      "params": [],
+      "pre": [
+        "!ready(f2)"
+      ],
+      "effects": [
+        {
+          "target": "version",
+          "index": "f2",
+          "value": "1"
+        },
+        {
+          "target": "ready",
+          "index": "f2",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "write_f2_v2",
+      "params": [],
+      "pre": [
+        "!ready(f2)"
+      ],
+      "effects": [
+        {
+          "target": "version",
+          "index": "f2",
+          "value": "2"
+        },
+        {
+          "target": "ready",
+          "index": "f2",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "write_f2_v3",
+      "params": [],
+      "pre": [
+        "!ready(f2)"
+      ],
+      "effects": [
+        {
+          "target": "version",
+          "index": "f2",
+          "value": "3"
+        },
+        {
+          "target": "ready",
+          "index": "f2",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "write_f3_v1",
+      "params": [],
+      "pre": [
+        "!ready(f3)",
+        "ready(f2)"
+      ],
+      "effects": [
+        {
+          "target": "version",
+          "index": "f3",
+          "value": "1"
+        },
+        {
+          "target": "ready",
+          "index": "f3",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "write_f3_v2",
+      "params": [],
+      "pre": [
+        "!ready(f3)",
+        "ready(f2)"
+      ],
+      "effects": [
+        {
+          "target": "version",
+          "index": "f3",
+          "value": "2"
+        },
+        {
+          "target": "ready",
+          "index": "f3",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "write_f3_v3",
+      "params": [],
+      "pre": [
+        "!ready(f3)",
+        "ready(f2)"
+      ],
+      "effects": [
+        {
+          "target": "version",
+          "index": "f3",
+          "value": "3"
+        },
+        {
+          "target": "ready",
+          "index": "f3",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    }
+  ],
+  "rules": [],
+  "invariants": [],
+  "terminations": [],
+  "goal": "version(f0) == 1 && version(f1) == 2 && version(f2) == 2 && version(f3) == 2",
+  "reward": "0.0",
+  "horizon": 6,
+  "discount": 1.0,
+  "max_ground_actions": 256
+}

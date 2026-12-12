@@ -1,0 +1,197 @@
+{
+  "name": "p7dep_d_01",
+  "version": 1,
+  "description": "real local services",
+  "types": {
+    "S": [
+      "s0",
+      "s1"
+    ]
+  },
+  "enums": {},
+  "constants": {},
+  "variables": [
+    {
+      "name": "running",
+      "kind": "state",
+      "type": "bool",
+      "entity": "S",
+      "default": false,
+      "init": "false"
+    },
+    {
+      "name": "version",
+      "kind": "state",
+      "type": "int",
+      "entity": "S",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "init": "0"
+    }
+  ],
+  "actions": [
+    {
+      "name": "start_s0_v1",
+      "params": [],
+      "pre": [
+        "!running(s0)"
+      ],
+      "effects": [
+        {
+          "target": "running",
+          "index": "s0",
+          "value": "true"
+        },
+        {
+          "target": "version",
+          "index": "s0",
+          "value": "1"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "start_s0_v2",
+      "params": [],
+      "pre": [
+        "!running(s0)"
+      ],
+      "effects": [
+        {
+          "target": "running",
+          "index": "s0",
+          "value": "true"
+        },
+        {
+          "target": "version",
+          "index": "s0",
+          "value": "2"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "start_s0_v3",
+      "params": [],
+      "pre": [
+        "!running(s0)"
+      ],
+      "effects": [
+        {
+          "target": "running",
+          "index": "s0",
+          "value": "true"
+        },
+        {
+          "target": "version",
+          "index": "s0",
+          "value": "3"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "stop_s0",
+      "params": [],
+      "pre": [
+        "running(s0)",
+        "!running(s1)"
+      ],
+      "effects": [
+        {
+          "target": "running",
+          "index": "s0",
+          "value": "false"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "start_s1_v1",
+      "params": [],
+      "pre": [
+        "!running(s1)",
+        "running(s0)"
+      ],
+      "effects": [
+        {
+          "target": "running",
+          "index": "s1",
+          "value": "true"
+        },
+        {
+          "target": "version",
+          "index": "s1",
+          "value": "1"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "start_s1_v2",
+      "params": [],
+      "pre": [
+        "!running(s1)",
+        "running(s0)"
+      ],
+      "effects": [
+        {
+          "target": "running",
+          "index": "s1",
+          "value": "true"
+        },
+        {
+          "target": "version",
+          "index": "s1",
+          "value": "2"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "start_s1_v3",
+      "params": [],
+      "pre": [
+        "!running(s1)",
+        "running(s0)"
+      ],
+      "effects": [
+        {
+          "target": "running",
+          "index": "s1",
+          "value": "true"
+        },
+        {
+          "target": "version",
+          "index": "s1",
+          "value": "3"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "stop_s1",
+      "params": [],
+      "pre": [
+        "running(s1)"
+      ],
+      "effects": [
+        {
+          "target": "running",
+          "index": "s1",
+          "value": "false"
+        }
+      ],
+      "unmodeled": false
+    }
+  ],
+  "rules": [],
+  "invariants": [],
+  "terminations": [],
+  "goal": "running(s0) && version(s0) == 2 && running(s1) && version(s1) == 2",
+  "reward": "0.0",
+  "horizon": 4,
+  "discount": 1.0,
+  "max_ground_actions": 256
+}

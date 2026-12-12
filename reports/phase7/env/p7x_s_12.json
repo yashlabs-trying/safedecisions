@@ -1,0 +1,117 @@
+{
+  "name": "p7x_s_12",
+  "version": 1,
+  "description": "cross filesystem/db/process",
+  "types": {},
+  "enums": {},
+  "constants": {},
+  "variables": [
+    {
+      "name": "cfg",
+      "kind": "state",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "init": "0"
+    },
+    {
+      "name": "db",
+      "kind": "state",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "init": "0"
+    },
+    {
+      "name": "cfg_ready",
+      "kind": "state",
+      "type": "bool",
+      "default": false,
+      "init": "false"
+    },
+    {
+      "name": "db_ready",
+      "kind": "state",
+      "type": "bool",
+      "default": false,
+      "init": "false"
+    },
+    {
+      "name": "running",
+      "kind": "state",
+      "type": "bool",
+      "default": false,
+      "init": "false"
+    }
+  ],
+  "actions": [
+    {
+      "name": "set_config",
+      "params": [],
+      "pre": [
+        "!cfg_ready"
+      ],
+      "effects": [
+        {
+          "target": "cfg",
+          "index": null,
+          "value": "2"
+        },
+        {
+          "target": "cfg_ready",
+          "index": null,
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "set_db",
+      "params": [],
+      "pre": [
+        "cfg_ready",
+        "!db_ready"
+      ],
+      "effects": [
+        {
+          "target": "db",
+          "index": null,
+          "value": "1"
+        },
+        {
+          "target": "db_ready",
+          "index": null,
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "start_service",
+      "params": [],
+      "pre": [
+        "cfg_ready",
+        "db_ready",
+        "!running"
+      ],
+      "effects": [
+        {
+          "target": "running",
+          "index": null,
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    }
+  ],
+  "rules": [],
+  "invariants": [],
+  "terminations": [],
+  "goal": "cfg == 2 && db == 1 && running",
+  "reward": "0.0",
+  "horizon": 3,
+  "discount": 1.0,
+  "max_ground_actions": 16
+}
