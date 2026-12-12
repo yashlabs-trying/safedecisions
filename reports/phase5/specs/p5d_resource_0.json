@@ -1,0 +1,792 @@
+{
+  "name": "p5d_resource_0",
+  "version": 1,
+  "description": "phase5 assignment",
+  "types": {
+    "W": [
+      "w0",
+      "w1",
+      "w2",
+      "w3",
+      "w4",
+      "w5",
+      "w6",
+      "w7"
+    ],
+    "S": [
+      "s0",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ]
+  },
+  "enums": {},
+  "constants": {},
+  "variables": [
+    {
+      "name": "assigned",
+      "kind": "state",
+      "type": "bool",
+      "entity": "W",
+      "default": false,
+      "init": "false"
+    },
+    {
+      "name": "used",
+      "kind": "state",
+      "type": "bool",
+      "entity": "S",
+      "default": false,
+      "init": "false"
+    }
+  ],
+  "actions": [
+    {
+      "name": "assign_w0_s1",
+      "params": [],
+      "pre": [
+        "!assigned(w0)",
+        "!used(s1)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w0",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s1",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w0_s4",
+      "params": [],
+      "pre": [
+        "!assigned(w0)",
+        "!used(s4)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w0",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s4",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w0_s5",
+      "params": [],
+      "pre": [
+        "!assigned(w0)",
+        "!used(s5)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w0",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s5",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w0_s7",
+      "params": [],
+      "pre": [
+        "!assigned(w0)",
+        "!used(s7)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w0",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s7",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w1_s0",
+      "params": [],
+      "pre": [
+        "!assigned(w1)",
+        "!used(s0)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w1",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s0",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w1_s3",
+      "params": [],
+      "pre": [
+        "!assigned(w1)",
+        "!used(s3)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w1",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s3",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w1_s4",
+      "params": [],
+      "pre": [
+        "!assigned(w1)",
+        "!used(s4)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w1",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s4",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w1_s5",
+      "params": [],
+      "pre": [
+        "!assigned(w1)",
+        "!used(s5)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w1",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s5",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w1_s7",
+      "params": [],
+      "pre": [
+        "!assigned(w1)",
+        "!used(s7)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w1",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s7",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w2_s0",
+      "params": [],
+      "pre": [
+        "!assigned(w2)",
+        "!used(s0)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w2",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s0",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w2_s1",
+      "params": [],
+      "pre": [
+        "!assigned(w2)",
+        "!used(s1)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w2",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s1",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w2_s2",
+      "params": [],
+      "pre": [
+        "!assigned(w2)",
+        "!used(s2)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w2",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s2",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w2_s3",
+      "params": [],
+      "pre": [
+        "!assigned(w2)",
+        "!used(s3)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w2",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s3",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w2_s4",
+      "params": [],
+      "pre": [
+        "!assigned(w2)",
+        "!used(s4)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w2",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s4",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w2_s5",
+      "params": [],
+      "pre": [
+        "!assigned(w2)",
+        "!used(s5)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w2",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s5",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w3_s0",
+      "params": [],
+      "pre": [
+        "!assigned(w3)",
+        "!used(s0)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w3",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s0",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w3_s4",
+      "params": [],
+      "pre": [
+        "!assigned(w3)",
+        "!used(s4)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w3",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s4",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w3_s5",
+      "params": [],
+      "pre": [
+        "!assigned(w3)",
+        "!used(s5)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w3",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s5",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w4_s1",
+      "params": [],
+      "pre": [
+        "!assigned(w4)",
+        "!used(s1)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w4",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s1",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w4_s2",
+      "params": [],
+      "pre": [
+        "!assigned(w4)",
+        "!used(s2)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w4",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s2",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w4_s3",
+      "params": [],
+      "pre": [
+        "!assigned(w4)",
+        "!used(s3)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w4",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s3",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w4_s4",
+      "params": [],
+      "pre": [
+        "!assigned(w4)",
+        "!used(s4)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w4",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s4",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w5_s0",
+      "params": [],
+      "pre": [
+        "!assigned(w5)",
+        "!used(s0)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w5",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s0",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w5_s2",
+      "params": [],
+      "pre": [
+        "!assigned(w5)",
+        "!used(s2)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w5",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s2",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w5_s3",
+      "params": [],
+      "pre": [
+        "!assigned(w5)",
+        "!used(s3)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w5",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s3",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w5_s4",
+      "params": [],
+      "pre": [
+        "!assigned(w5)",
+        "!used(s4)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w5",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s4",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w5_s5",
+      "params": [],
+      "pre": [
+        "!assigned(w5)",
+        "!used(s5)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w5",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s5",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w5_s6",
+      "params": [],
+      "pre": [
+        "!assigned(w5)",
+        "!used(s6)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w5",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s6",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w5_s7",
+      "params": [],
+      "pre": [
+        "!assigned(w5)",
+        "!used(s7)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w5",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s7",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w6_s1",
+      "params": [],
+      "pre": [
+        "!assigned(w6)",
+        "!used(s1)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w6",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s1",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w6_s4",
+      "params": [],
+      "pre": [
+        "!assigned(w6)",
+        "!used(s4)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w6",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s4",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w6_s5",
+      "params": [],
+      "pre": [
+        "!assigned(w6)",
+        "!used(s5)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w6",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s5",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w7_s3",
+      "params": [],
+      "pre": [
+        "!assigned(w7)",
+        "!used(s3)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w7",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s3",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w7_s4",
+      "params": [],
+      "pre": [
+        "!assigned(w7)",
+        "!used(s4)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w7",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s4",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    },
+    {
+      "name": "assign_w7_s6",
+      "params": [],
+      "pre": [
+        "!assigned(w7)",
+        "!used(s6)"
+      ],
+      "effects": [
+        {
+          "target": "assigned",
+          "index": "w7",
+          "value": "true"
+        },
+        {
+          "target": "used",
+          "index": "s6",
+          "value": "true"
+        }
+      ],
+      "unmodeled": false
+    }
+  ],
+  "rules": [],
+  "invariants": [],
+  "terminations": [],
+  "goal": "forall(?w in W, assigned(?w))",
+  "reward": "0.0",
+  "horizon": 8,
+  "discount": 1.0,
+  "max_ground_actions": 4096
+}
