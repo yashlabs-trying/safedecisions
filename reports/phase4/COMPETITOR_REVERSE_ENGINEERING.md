@@ -15,8 +15,9 @@ Research checkouts live under `upstream/` (git-ignored), not vendored.
 * Built with `python3 build.py release`; binary
   `upstream/downward/builds/release/bin/downward` (~179 MB).
 * CLI help works (constraint generator/help output).
-* Not encoded: our tasks are typed SQLite/Git actions with numeric/relational state;
-  a PDDL encoder was not built. Therefore no planning comparison is claimed.
+* PDDL encoder built for 8 Git tasks (`scripts/phase4_pddl.py`); `lama-first` solved
+  all 8 with plans identical to the planner. Five merge tasks and two
+  protected/impossible tasks were not encoded; no SQLite PDDL was built.
 * Strengths: mature heuristic/optimal planning, PDDL semantics, strong search.
 * Integration cost: PDDL grounding/encoding plus numeric/FK modeling; nontrivial.
 
@@ -36,5 +37,6 @@ Research checkouts live under `upstream/` (git-ignored), not vendored.
 
 ## Coverage limitation
 
-Fast Downward/OR-Tools comparisons are **UNTESTED**, not competitor failures. The
-absence of an encoder is our coverage limitation.
+Fast Downward is tested on an 8-task Git subset; SQLite, Git merge/protected, and
+OR-Tools task comparisons remain **UNTESTED**. The missing encoders are our coverage
+limitation, not competitor failures.

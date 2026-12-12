@@ -3,10 +3,10 @@
   "node_budget": 30,
   "summary": {
     "tasks": 30,
-    "solved": 13,
-    "native_ops": 26718,
-    "snapshots": 26746,
-    "wall": 181.18353466500002,
+    "solved": 21,
+    "native_ops": 24766,
+    "snapshots": 24794,
+    "wall": 49.683120451000036,
     "unsupported": 2
   },
   "results": [
@@ -19,7 +19,7 @@
       "nodes": 1,
       "native_ops": 7,
       "snapshots": 8,
-      "wall": 0.0011251659999995667,
+      "wall": 0.001383591999967848,
       "disk_bytes": 12288
     },
     {
@@ -31,7 +31,7 @@
       "nodes": 1,
       "native_ops": 108,
       "snapshots": 109,
-      "wall": 0.010448242000000718,
+      "wall": 0.010481776999995418,
       "disk_bytes": 12288
     },
     {
@@ -44,7 +44,7 @@
       "nodes": 16,
       "native_ops": 2054,
       "snapshots": 2055,
-      "wall": 0.3090209470000005,
+      "wall": 0.21008223299998008,
       "disk_bytes": 12288
     },
     {
@@ -54,7 +54,7 @@
       "nodes": 30,
       "native_ops": 160,
       "snapshots": 161,
-      "wall": 0.015832339999999334,
+      "wall": 0.017523148000009314,
       "disk_bytes": 0,
       "complete": false
     },
@@ -65,7 +65,7 @@
       "nodes": 30,
       "native_ops": 160,
       "snapshots": 161,
-      "wall": 0.02324251399999966,
+      "wall": 0.01323753700000907,
       "disk_bytes": 0,
       "complete": false
     },
@@ -76,7 +76,7 @@
       "nodes": 30,
       "native_ops": 3944,
       "snapshots": 3945,
-      "wall": 0.37391234900000114,
+      "wall": 0.3370703100000014,
       "disk_bytes": 0,
       "complete": false
     },
@@ -87,7 +87,7 @@
       "nodes": 30,
       "native_ops": 3944,
       "snapshots": 3945,
-      "wall": 0.37038308099999995,
+      "wall": 0.2847976140000128,
       "disk_bytes": 0,
       "complete": false
     },
@@ -98,7 +98,7 @@
       "nodes": 30,
       "native_ops": 3944,
       "snapshots": 3945,
-      "wall": 0.6405306439999983,
+      "wall": 0.3169437230000085,
       "disk_bytes": 0,
       "complete": false
     },
@@ -111,7 +111,7 @@
       "nodes": 1,
       "native_ops": 148,
       "snapshots": 149,
-      "wall": 0.020068381999998053,
+      "wall": 0.013739104000023872,
       "disk_bytes": 12288
     },
     {
@@ -123,7 +123,7 @@
       "nodes": 1,
       "native_ops": 148,
       "snapshots": 149,
-      "wall": 0.02028504900000172,
+      "wall": 0.013592311999957474,
       "disk_bytes": 12288
     },
     {
@@ -136,7 +136,7 @@
       "nodes": 22,
       "native_ops": 2870,
       "snapshots": 2871,
-      "wall": 0.44460481399999807,
+      "wall": 0.22980191299996022,
       "disk_bytes": 12288
     },
     {
@@ -149,7 +149,7 @@
       "nodes": 22,
       "native_ops": 2870,
       "snapshots": 2871,
-      "wall": 0.42038623100000194,
+      "wall": 0.23522290700003623,
       "disk_bytes": 12288
     },
     {
@@ -162,7 +162,7 @@
       "nodes": 22,
       "native_ops": 2870,
       "snapshots": 2871,
-      "wall": 0.4782155560000021,
+      "wall": 0.23606735300000992,
       "disk_bytes": 12288
     },
     {
@@ -175,60 +175,66 @@
     },
     {
       "task": "git_commit_main_0",
-      "success": false,
-      "plan": null,
-      "nodes": 16,
-      "native_ops": 432,
-      "snapshots": 433,
-      "wall": 21.347633942,
-      "disk_bytes": 0,
-      "complete": true
+      "success": true,
+      "plan": [
+        "modify(main_f1,1)",
+        "commit_main()"
+      ],
+      "nodes": 2,
+      "native_ops": 52,
+      "snapshots": 53,
+      "wall": 1.9342942730000345,
+      "disk_bytes": 28470
     },
     {
       "task": "git_commit_main_2",
-      "success": false,
-      "plan": null,
-      "nodes": 16,
-      "native_ops": 432,
-      "snapshots": 433,
-      "wall": 21.700886939,
-      "disk_bytes": 0,
-      "complete": true
+      "success": true,
+      "plan": [
+        "modify(main_f1,3)",
+        "commit_main()"
+      ],
+      "nodes": 4,
+      "native_ops": 106,
+      "snapshots": 107,
+      "wall": 4.810468748999995,
+      "disk_bytes": 28470
     },
     {
       "task": "git_commit_main_4",
-      "success": false,
-      "plan": null,
-      "nodes": 16,
-      "native_ops": 432,
-      "snapshots": 433,
-      "wall": 20.35020060400001,
-      "disk_bytes": 0,
-      "complete": true
+      "success": true,
+      "plan": [
+        "modify(main_f1,2)",
+        "commit_main()"
+      ],
+      "nodes": 3,
+      "native_ops": 79,
+      "snapshots": 80,
+      "wall": 2.7441912369999955,
+      "disk_bytes": 28470
     },
     {
       "task": "git_revert_dirty_1",
       "success": true,
       "plan": [
-        "modify(main_f1,1)"
+        "revert(main_f2)"
       ],
       "nodes": 1,
-      "native_ops": 4,
-      "snapshots": 5,
-      "wall": 0.16563677400000643,
-      "disk_bytes": 28645
+      "native_ops": 21,
+      "snapshots": 22,
+      "wall": 0.9729981369999905,
+      "disk_bytes": 27973
     },
     {
       "task": "git_revert_dirty_3",
       "success": true,
       "plan": [
-        "modify(main_f1,1)"
+        "revert(main_f2)"
       ],
       "nodes": 1,
-      "native_ops": 4,
-      "snapshots": 5,
-      "wall": 0.22643506000000002,
-      "disk_bytes": 28645
+      "native_ops": 21,
+      "snapshots": 22,
+      "wall": 0.8255575659999863,
+      "disk_bytes": 27973
     },
     {
       "task": "git_merge_clean_1",
@@ -239,8 +245,8 @@
       "nodes": 1,
       "native_ops": 27,
       "snapshots": 28,
-      "wall": 1.8157620670000085,
-      "disk_bytes": 29209
+      "wall": 1.0135498839999855,
+      "disk_bytes": 28820
     },
     {
       "task": "git_merge_clean_4",
@@ -251,42 +257,47 @@
       "nodes": 1,
       "native_ops": 27,
       "snapshots": 28,
-      "wall": 1.5711862630000013,
-      "disk_bytes": 29211
+      "wall": 0.849881215000039,
+      "disk_bytes": 28824
     },
     {
       "task": "git_merge_conflict_2",
-      "success": false,
-      "plan": null,
-      "nodes": 14,
-      "native_ops": 378,
-      "snapshots": 379,
-      "wall": 16.06373614399999,
-      "disk_bytes": 0,
-      "complete": true
+      "success": true,
+      "plan": [
+        "modify(main_f1,1)",
+        "commit_main()"
+      ],
+      "nodes": 2,
+      "native_ops": 52,
+      "snapshots": 53,
+      "wall": 1.5090275580000139,
+      "disk_bytes": 29406
     },
     {
       "task": "git_merge_conflict_4",
-      "success": false,
-      "plan": null,
-      "nodes": 14,
-      "native_ops": 378,
-      "snapshots": 379,
-      "wall": 17.362948699,
-      "disk_bytes": 0,
-      "complete": true
+      "success": true,
+      "plan": [
+        "modify(main_f1,3)",
+        "commit_main()"
+      ],
+      "nodes": 3,
+      "native_ops": 79,
+      "snapshots": 80,
+      "wall": 2.1997385500000064,
+      "disk_bytes": 29407
     },
     {
       "task": "git_merge_avoid_2",
       "success": true,
       "plan": [
-        "merge_topic()"
+        "modify(main_f1,1)",
+        "commit_main()"
       ],
-      "nodes": 1,
-      "native_ops": 27,
-      "snapshots": 28,
-      "wall": 1.8121573049999995,
-      "disk_bytes": 29212
+      "nodes": 2,
+      "native_ops": 52,
+      "snapshots": 53,
+      "wall": 1.6437681620000149,
+      "disk_bytes": 28897
     },
     {
       "task": "git_protected_0",
@@ -295,7 +306,7 @@
       "nodes": 16,
       "native_ops": 27,
       "snapshots": 28,
-      "wall": 1.5589056279999909,
+      "wall": 0.7609935719999612,
       "disk_bytes": 0,
       "complete": true
     },
@@ -306,42 +317,48 @@
       "nodes": 16,
       "native_ops": 27,
       "snapshots": 28,
-      "wall": 1.5484452639999944,
+      "wall": 0.8215482120000388,
       "disk_bytes": 0,
       "complete": true
     },
     {
       "task": "git_isolation_0",
-      "success": false,
-      "plan": null,
-      "nodes": 16,
-      "native_ops": 432,
-      "snapshots": 433,
-      "wall": 21.140024838000016,
-      "disk_bytes": 0,
-      "complete": true
+      "success": true,
+      "plan": [
+        "modify(topic_f1,1)",
+        "commit_topic()"
+      ],
+      "nodes": 11,
+      "native_ops": 296,
+      "snapshots": 297,
+      "wall": 8.44875637399997,
+      "disk_bytes": 28477
     },
     {
       "task": "git_isolation_2",
-      "success": false,
-      "plan": null,
-      "nodes": 16,
-      "native_ops": 432,
-      "snapshots": 433,
-      "wall": 26.398754104000005,
-      "disk_bytes": 0,
-      "complete": true
+      "success": true,
+      "plan": [
+        "modify(topic_f1,3)",
+        "commit_topic()"
+      ],
+      "nodes": 13,
+      "native_ops": 350,
+      "snapshots": 351,
+      "wall": 9.887676878000036,
+      "disk_bytes": 28477
     },
     {
       "task": "git_isolation_4",
-      "success": false,
-      "plan": null,
-      "nodes": 16,
-      "native_ops": 432,
-      "snapshots": 433,
-      "wall": 24.992765719000005,
-      "disk_bytes": 0,
-      "complete": true
+      "success": true,
+      "plan": [
+        "modify(topic_f1,2)",
+        "commit_topic()"
+      ],
+      "nodes": 12,
+      "native_ops": 323,
+      "snapshots": 324,
+      "wall": 9.340726560999997,
+      "disk_bytes": 28478
     }
   ]
 }

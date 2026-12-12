@@ -99,13 +99,14 @@ class GitSnap:
         return GitSnap(cfg, tmp, main, topic)
 
     def clone(self):
+        # Copy the worktree pair, preserving uncommitted worktree/index state,
+        # then relocate the worktree metadata to the copied paths.
         tmp = tempfile.mkdtemp(prefix="p4snap_")
         main = Path(tmp) / "main"
         topic = Path(tmp) / "topic"
-        subprocess.run(["git", "clone", "--quiet", str(self.main), str(main)], check=True)
-        subprocess.run(["git", "-C", str(main), "config", "user.email", "t@example.com"], check=True)
-        subprocess.run(["git", "-C", str(main), "config", "user.name", "t"], check=True)
-        subprocess.run(["git", "-C", str(main), "worktree", "add", str(topic), "topic"], check=True)
+        shutil.copytree(self.tmp, tmp, dirs_exist_ok=True)
+        (topic / ".git").write_text("gitdir: " + str(main / ".git" / "worktrees" / "topic") + "\n")
+        (main / ".git" / "worktrees" / "topic" / "gitdir").write_text(str(topic / ".git") + "\n")
         return GitSnap(self.cfg, tmp, main, topic)
 
     def apply(self, label):

@@ -18,9 +18,9 @@ Manifest: `reports/phase4/raw/phase4_manifest.json` (frozen before evaluation).
 |---|---|
 | A Phase 3 native planner | **evaluated**, 30 tasks |
 | B generalized planner | same planner; generalization not separately validated |
-| C Fast Downward | **UNTESTED** (no PDDL encoder) |
+| C Fast Downward | **evaluated** on 8 encodable Git tasks; 7 excluded |
 | D OR-Tools CP-SAT | **UNTESTED** (no model encoder; smoke only) |
-| E real snapshot search | **evaluated** all 30; SQLite valid, Git adapter incomplete |
+| E real snapshot search | **evaluated** all 30; Git adapter repaired |
 | F Mini-SWE-Agent | **UNTESTED** (no adapter) |
 | G planner + DeepSeek goal translation | **UNTESTED** (no translator) |
 
@@ -29,7 +29,7 @@ Manifest: `reports/phase4/raw/phase4_manifest.json` (frozen before evaluation).
 * Same starting snapshots, task goals, action spaces, independent native goal checks.
 * Planner budget: 200,000 expansions; snapshot budget: 30 nodes per task.
 * Deterministic planner: one process; no model tokens.
-* Snapshot SQLite: `sqlite3.Connection.backup`; Git: clone + worktree add.
+* Snapshot SQLite: `sqlite3.Connection.backup`; Git: worktree-pair filesystem copy with metadata relocation.
 * Timeout per task: 60 s (snapshot actual max ~27 s).
 
 ## Independent verification

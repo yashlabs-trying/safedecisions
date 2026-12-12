@@ -6,15 +6,32 @@
 
 | Metric | Planner | Snapshot |
 |---|---:|---:|
-| Solved | 21/30 | 13/30 |
+| Solved | 21/30 | 21/30 |
 | SQLite solved | 8/15 | 8/15 |
+| Git solved | 13/15 | 13/15 |
 | SQLite exploratory ops | **12** | **23,227** |
-| Total native ops | **34** | 26,718 |
-| Wall | **10.7 s** | 181.2 s |
+| Git exploratory ops | **22** | **1,539** |
+| Total native ops | **34** | 24,766 |
+| Snapshots | 319 | 24,794 |
+| Wall | **10.7 s** | 49.7 s |
 | Model tokens | 0 | 0 |
 
-On SQLite, simulation reduces real exploratory operations ~1,900× at equal success.
-Git snapshot results are invalid due to an incomplete clone adapter and are not used.
+After repairing the Git worktree-preservation adapter, snapshot search matches the
+planner's success on all 21 solvable tasks. Simulation reduces real exploratory
+operations ~1,900x on SQLite and ~70x on Git, ~728x overall.
+
+### Fast Downward on encodable Git subset (8 tasks)
+
+| Metric | Planner | Fast Downward |
+|---|---:|---:|
+| Solved | 8/8 | 8/8 |
+| Plan length | 1-2 | 1-2 (identical) |
+| Native ops | 14 | 14 |
+| Wall | ~2.9 s (subset share, estimated) | 20.6 s |
+
+Both find identical minimal plans. Fast Downward is slower end-to-end here because of
+per-task translator/driver startup; small state spaces give heuristics little to do.
+Five merge tasks and two protected/impossible tasks were not encoded.
 
 ### Verifier on/off (Phase 3 fixed adapter, 20 dev tasks)
 
@@ -33,8 +50,8 @@ abstention. Some provider empty-content failures remain.
 
 ### Interface repair
 
-Invalid outputs 17→6 native, 17→0 verifier on 19 tasks; success unchanged. This is an
-interface gain, not simulation intelligence.
+Invalid outputs 17 -> 6 native, 17 -> 0 verifier on 19 tasks; success unchanged. This is
+an interface gain, not simulation intelligence.
 
 ### Counterfactual comparison
 
@@ -44,10 +61,11 @@ selection policy, so no decision-benefit claim.
 ## Not run
 
 Adaptive router, LLM goal translation, cross-system planner, advisor, Mini-SWE-Agent,
-Fast Downward/OR-Tools task encodings. All are UNTESTED.
+OR-Tools task encoding, SQLite PDDL, and Git merge/protected PDDL. All are UNTESTED.
 
 ## Conclusion
 
 Keep the deterministic planner and verifier; the snapshot comparison supports the
-simulation advantage on SQLite. Remove nothing from the core. Do not add adaptive or
-counterfactual orchestration until it beats the plain planner.
+simulation advantage on both SQLite and Git after the adapter fix. Fast Downward ties on
+the encodable Git subset but is not yet tested on SQLite. Remove nothing from the core.
+Do not add adaptive or counterfactual orchestration until it beats the plain planner.

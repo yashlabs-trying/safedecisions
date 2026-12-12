@@ -1,0 +1,158 @@
+{
+  "condition": "fast_downward",
+  "search": "lama-first",
+  "summary": {
+    "tasks": 15,
+    "supported": 8,
+    "solved": 8,
+    "native_ops": 14,
+    "wall": 20.626482725143433
+  },
+  "rows": [
+    {
+      "task": "git_commit_main_0",
+      "supported": true,
+      "success": true,
+      "plan": [
+        "modify(main_f1,1)",
+        "commit_main()"
+      ],
+      "plan_len": 2,
+      "native_ops": 2,
+      "wall": 2.5827977657318115,
+      "fd_exit": 0,
+      "fd_solution": true
+    },
+    {
+      "task": "git_commit_main_2",
+      "supported": true,
+      "success": true,
+      "plan": [
+        "modify(main_f1,3)",
+        "commit_main()"
+      ],
+      "plan_len": 2,
+      "native_ops": 2,
+      "wall": 2.5116443634033203,
+      "fd_exit": 0,
+      "fd_solution": true
+    },
+    {
+      "task": "git_commit_main_4",
+      "supported": true,
+      "success": true,
+      "plan": [
+        "modify(main_f1,2)",
+        "commit_main()"
+      ],
+      "plan_len": 2,
+      "native_ops": 2,
+      "wall": 2.712155342102051,
+      "fd_exit": 0,
+      "fd_solution": true
+    },
+    {
+      "task": "git_revert_dirty_1",
+      "supported": true,
+      "success": true,
+      "plan": [
+        "revert(main_f2)"
+      ],
+      "plan_len": 1,
+      "native_ops": 1,
+      "wall": 2.5283777713775635,
+      "fd_exit": 0,
+      "fd_solution": true
+    },
+    {
+      "task": "git_revert_dirty_3",
+      "supported": true,
+      "success": true,
+      "plan": [
+        "revert(main_f2)"
+      ],
+      "plan_len": 1,
+      "native_ops": 1,
+      "wall": 2.5033950805664062,
+      "fd_exit": 0,
+      "fd_solution": true
+    },
+    {
+      "task": "git_merge_clean_1",
+      "supported": false,
+      "reason": "family not encoded"
+    },
+    {
+      "task": "git_merge_clean_4",
+      "supported": false,
+      "reason": "family not encoded"
+    },
+    {
+      "task": "git_merge_conflict_2",
+      "supported": false,
+      "reason": "family not encoded"
+    },
+    {
+      "task": "git_merge_conflict_4",
+      "supported": false,
+      "reason": "family not encoded"
+    },
+    {
+      "task": "git_merge_avoid_2",
+      "supported": false,
+      "reason": "family not encoded"
+    },
+    {
+      "task": "git_protected_0",
+      "supported": false,
+      "reason": "family not encoded"
+    },
+    {
+      "task": "git_protected_2",
+      "supported": false,
+      "reason": "family not encoded"
+    },
+    {
+      "task": "git_isolation_0",
+      "supported": true,
+      "success": true,
+      "plan": [
+        "modify(topic_f1,1)",
+        "commit_topic()"
+      ],
+      "plan_len": 2,
+      "native_ops": 2,
+      "wall": 2.601102352142334,
+      "fd_exit": 0,
+      "fd_solution": true
+    },
+    {
+      "task": "git_isolation_2",
+      "supported": true,
+      "success": true,
+      "plan": [
+        "modify(topic_f1,3)",
+        "commit_topic()"
+      ],
+      "plan_len": 2,
+      "native_ops": 2,
+      "wall": 2.597872257232666,
+      "fd_exit": 0,
+      "fd_solution": true
+    },
+    {
+      "task": "git_isolation_4",
+      "supported": true,
+      "success": true,
+      "plan": [
+        "modify(topic_f1,2)",
+        "commit_topic()"
+      ],
+      "plan_len": 2,
+      "native_ops": 2,
+      "wall": 2.5891377925872803,
+      "fd_exit": 0,
+      "fd_solution": true
+    }
+  ]
+}

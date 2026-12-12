@@ -1,30 +1,48 @@
 # Fast Downward Comparison
 
-## Status: UNTESTED
+## Status: TESTED on an encodable Git subset (8/15 tasks)
 
-Fast Downward was cloned and **built successfully** (`00e3620`, LICENSE.md,
-`builds/release/bin/downward`, ~179 MB). CLI help executes.
+Fast Downward was cloned and built (`00e3620`, release build, ~179 MB). A PDDL encoder
+was written in `scripts/phase4_pddl.py` and run with the official driver
+(`fast-downward.py --build release --alias lama-first`), one task per process, 60 s
+timeout.
 
-No PDDL encoding of the 30 tasks was implemented, so no planning comparison was run.
-This is a coverage limitation of our work, not a Fast Downward failure.
+## Encoding
 
-## What would be required
+* Domain: boolean `head(branch_file,value)` and `wt(branch_file,value)` predicates over
+  6 branch-file slots and versions 0-3.
+* Actions: `modify` (non-protected slots, versions 1-3), `revert`, `commit_main`,
+  `commit_topic`.
+* Goals: `head_main`, `head_topic`, `isolation`, and `clean_main` (disjunction over
+  clean head/wt values).
+* **Unsupported (7 tasks):** 5 `merge_*` tasks (conditional merge/conflict semantics not
+  encoded) and 2 `protected` tasks (impossible by construction; excluded rather than
+  given a PDDL goal).
 
-* Encode SQLite row/FK/uniqueness and Git branch/file operations in PDDL.
-* Grounded numeric/resource constraints would need finite encodings.
-* Translate goals/invariants and action costs.
-* Run a satisficing configuration (e.g., `lama-first`) and an optimal configuration.
-* Validate semantic equivalence against independent native verifiers.
-* One CPU thread, 60 s timeout, 2 GB limit.
+## Results (8 supported tasks)
 
-## Expected strengths (not measured here)
+| Metric | Planner (A) | Fast Downward (`lama-first`) |
+|---|---:|---:|
+| Supported tasks | 8 | 8 |
+| Solved | **8/8** | **8/8** |
+| Plan length | 1-2 | 1-2 (identical) |
+| Native operations | **14** | **14** (identical) |
+| Wall time | ~2.9 s (estimated subset share) | 20.6 s |
+| PDDL/model code | compiled IR | ~180 lines encoder + driver overhead |
 
-Fast Downward's heuristic search and optimal planning are likely stronger than our BFS
-on difficult structured state spaces. Its bottleneck is encoding/model construction and
-the mismatch with executable SQLite/Git semantics.
+Both systems found the same minimal plans on all 8 tasks. Fast Downward paid
+per-task translator/driver startup and was roughly 7× slower end-to-end in this
+small-state benchmark; its heuristic search had no difficult state space to exploit.
+
+## Coverage caveat
+
+This is **not** a 30-task comparison and does not test SQLite row/FK/uniqueness
+constraints. It establishes that Fast Downward can reproduce the planner's Git plans
+when the task is encodable. It does not establish superiority or inferiority on larger
+structured spaces.
 
 ## Decision
 
-**UNTESTED.** Do not claim a comparison or a 2× planning advantage. The next smallest
-Phase 5 experiment is a PDDL encoder for one task family plus a single Fast Downward
-run on identical tasks.
+**TESTED / TIE** on the encodable Git subset: same success and plan quality, higher
+construction and runtime overhead for this small benchmark. Keep Fast Downward as an
+optional backend candidate; the bottleneck is encoding, not search.
