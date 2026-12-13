@@ -1,0 +1,116 @@
+   Compiling safedecisions v0.1.0 (/mnt/c/Users/yashs/OneDrive/Documents/ChatGPT/simulation)
+    Finished `release` profile [optimized] target(s) in 3m 49s
+     Running unittests src/lib.rs (/tmp/sd10-1000/release/build/safedecisions/d66d5cc3856271ef/out/safedecisions-d66d5cc3856271ef)
+
+running 5 tests
+test assign::tests::exhaustive_three_by_three ... ok
+test assign::tests::matching_finds_complete_assignment ... ok
+test assign::tests::matching_reports_deficiency ... ok
+test assign::tests::order_respects_dependencies ... ok
+test assign::tests::long_alternating_path_and_dependencies ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/main.rs (/tmp/sd10-1000/release/build/safedecisions/3642e125746e331b/out/safedecisions-3642e125746e331b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/adversarial.rs (/tmp/sd10-1000/release/build/safedecisions/d45f61d047d0ce9d/out/adversarial-d45f61d047d0ce9d)
+
+running 8 tests
+test derived_target_cannot_be_written_by_an_action ... ok
+test division_by_zero_is_an_explicit_error ... ok
+test integer_overflow_is_an_explicit_error ... ok
+test invalid_object_reference_is_rejected ... ok
+test out_of_bounds_state_value_is_rejected ... ok
+test malformed_json_is_rejected ... ok
+test deep_nesting_fails_gracefully ... ok
+test grounding_explosion_is_rejected ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/assignment_contract.rs (/tmp/sd10-1000/release/build/safedecisions/a0ce020a65a1c983/out/assignment_contract-a0ce020a65a1c983)
+
+running 1 test
+test matching_requires_exact_semantics ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/cow.rs (/tmp/sd10-1000/release/build/safedecisions/fdad8106b2736206/out/cow-fdad8106b2736206)
+
+running 5 tests
+test nested_branches_are_independent ... ok
+test hash_tracks_mutations_and_roundtrips ... ok
+test fork_isolates_writes ... ok
+test same_detects_value_differences ... ok
+test cow_memory_sharing_is_real ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/differential.rs (/tmp/sd10-1000/release/build/safedecisions/b03d56c0723a2f40/out/differential-b03d56c0723a2f40)
+
+running 7 tests
+test differential_budget_is_at_least_100k ... ok
+test differential_inference_small ... ok
+test differential_aggregates ... ok
+test differential_multiple_seeds ... ok
+test differential_synthetic_sparse ... ok
+test differential_aggregates_wide ... ok
+test differential_synthetic_wide ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 24.67s
+
+     Running tests/expr_semantics.rs (/tmp/sd10-1000/release/build/safedecisions/5dade495e9a9d971/out/expr_semantics-5dade495e9a9d971)
+
+running 3 tests
+test boolean_not_is_folded_correctly ... ok
+test double_negation_and_real_literals ... ok
+test negative_literal_precondition_is_folded_correctly ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/hardening.rs (/tmp/sd10-1000/release/build/safedecisions/b19b0442bd5c553f/out/hardening-b19b0442bd5c553f)
+
+running 8 tests
+test numeric_boundaries_are_explicit ... ok
+test exact_mixed_equality_and_ground_limit ... ok
+test rollout_returns_the_complete_witness ... ok
+test cost_dominance_also_requires_depth_dominance ... ok
+test invalid_initial_state_cannot_be_certified ... ok
+test terminal_is_checked_but_never_extended ... ok
+test unicode_and_long_input_are_rejected_without_panics ... ok
+test unknown_fields_negative_cost_and_extreme_ranges_fail_closed ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/phase10.rs (/tmp/sd10-1000/release/build/safedecisions/150c9606cb483d43/out/phase10-150c9606cb483d43)
+
+running 10 tests
+test prefix_overflow ... ok
+test branch_cancel_reset ... ok
+test declaration_order ... ok
+test counterfactuals_retain_profitable_cycles_and_report_errors ... FAILED
+test compact_graphs_match_permutation_oracle ... ok
+test relevance_must_include_permissions_or_fall_back ... ok
+test randomized_sources_and_ordered_reals ... ok
+test reversed_chain_and_mixed_dependencies ... ok
+test self_dependency ... ok
+test large_siblings_and_chunk_boundaries ... ok
+
+failures:
+
+---- counterfactuals_retain_profitable_cycles_and_report_errors stdout ----
+
+thread 'counterfactuals_retain_profitable_cycles_and_report_errors' (29986) panicked at tests/phase10.rs:5:73:
+called `Result::unwrap()` on an `Err` value: Type("unknown identifier 'x-1'")
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    counterfactuals_retain_profitable_cycles_and_report_errors
+
+test result: FAILED. 9 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+error: test failed, to rerun pass `--test phase10`

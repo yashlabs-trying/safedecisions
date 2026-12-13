@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "source": "fixture invoice readiness only",
+  "validated": true,
+  "correction": "also require ready direct parents",
+  "authorization": false,
+  "supporting": [
+    "0/2",
+    "1/2"
+  ],
+  "validation": [
+    "2/0",
+    "2/1",
+    "2/2",
+    "2/3",
+    "3/0",
+    "3/1",
+    "3/2",
+    "3/3",
+    "4/0",
+    "4/1",
+    "4/2",
+    "4/3"
+  ],
+  "holdout": 20,
+  "frozen": {
+    "correct": 10,
+    "optimistic": 10,
+    "pessimistic": 0
+  },
+  "refresh": {
+    "correct": 15,
+    "optimistic": 5,
+    "pessimistic": 0
+  },
+  "candidate": {
+    "correct": 20,
+    "optimistic": 0,
+    "pessimistic": 0
+  },
+  "cost_ms": {
+    "library()": {
+      "observations": 5,
+      "frozen": 5.892485000003944,
+      "median": 8.60381900020002,
+      "frozen_mae": 2.4904437999794027,
+      "candidate_mae": 1.8221890000859275
+    },
+    "contract()": {
+      "observations": 5,
+      "frozen": 9.401881000030698,
+      "median": 8.696393999798602,
+      "frozen_mae": 2.548461800051882,
+      "candidate_mae": 1.8429747998197854
+    },
+    "api()": {
+      "observations": 5,
+      "frozen": 20.488689000103477,
+      "median": 6.555994999871473,
+      "frozen_mae": 7.582758200078388,
+      "candidate_mae": 8.541565400173567
+    },
+    "repair()": {
+      "observations": 5,
+      "frozen": 0.5114599998705671,
+      "median": 0.5773459997726604,
+      "frozen_mae": 0.2789653998661379,
+      "candidate_mae": 0.2657881998857192
+    },
+    "link()": {
+      "observations": 5,
+      "frozen": 0.7949030000418134,
+      "median": 0.7949030000418134,
+      "frozen_mae": 0.3923876000044402,
+      "candidate_mae": 0.3923876000044402
+    },
+    "publish()": {
+      "observations": 5,
+      "frozen": 1.8854629997804295,
+      "median": 0.9282309997615812,
+      "frozen_mae": 1.168348999817681,
+      "candidate_mae": 0.2111169997988327
+    },
+    "settings_0()": {
+      "observations": 5,
+      "frozen": 0.1561730000503303,
+      "median": 0.1841779999267601,
+      "frozen_mae": 0.02525119998608716,
+      "candidate_mae": 0.041512200004945043
+    },
+    "manifest_1()": {
+      "observations": 5,
+      "frozen": 0.21191999985603616,
+      "median": 0.2428739999231766,
+      "frozen_mae": 0.051313600033608964,
+      "candidate_mae": 0.03334439998070593
+    },
+    "generated_1()": {
+      "observations": 5,
+      "frozen": 0.21074899996165186,
+      "median": 0.26263600011589006,
+      "frozen_mae": 0.040906599951995304,
+      "candidate_mae": 0.06357960000968887
+    },
+    "start5()": {
+      "observations": 5,
+      "frozen": 394.3437850002738,
+      "median": 336.2259680002353,
+      "frozen_mae": 84.34518160011066,
+      "candidate_mae": 62.3682918000668
+    }
+  }
+}

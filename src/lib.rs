@@ -64,3 +64,6 @@ impl std::fmt::Display for EngineError {
 impl std::error::Error for EngineError {}
 
 pub type Result<T> = std::result::Result<T, EngineError>;
+
+pub mod compact;
+pub mod session;

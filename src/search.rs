@@ -76,6 +76,7 @@ pub struct PlanResult {
     pub depth: usize,
     pub expanded: usize,
     pub generated: usize,
+    pub candidate_actions: Option<usize>,
     pub unique_states: usize,
     pub unsafe_successors: usize,
     pub step_errors: usize,
@@ -105,6 +106,7 @@ impl PlanResult {
             depth: 0,
             expanded: 0,
             generated: 0,
+            candidate_actions: None,
             unique_states: 0,
             unsafe_successors: 0,
             step_errors: 0,
@@ -308,6 +310,53 @@ struct PathNode {
     depth: usize,
 }
 
+// Projection for total Boolean transitions only. Every writer of a
+// relevant slot is retained, including its prerequisites and permissions.
+// Dropping any other step preserves this projection, never increases cost
+// or depth, and cannot hide an evaluation error in this restricted fragment.
+fn relevant<'a>(p: &'a Program, goal: &CExpr) -> Option<Vec<&'a crate::Action>> {
+    use crate::expr::{BinOp, Ty, UnOp};
+    if p.unmodeled || !p.rules.is_empty() || !p.terminations.is_empty()
+        || !p.invariants.is_empty() || p.reward.is_some()
+        || p.vars.iter().any(|v| v.ty!=Ty::Bool || v.min.is_some() || v.max.is_some()) {
+        return None;
+    }
+    fn reads(e: &CExpr, slots: &mut Vec<usize>) -> Option<()> {
+        match e {
+            CExpr::Slot(i) => slots.push(*i),
+            CExpr::Const(Value::Bool(_)) => (),
+            CExpr::Unary(UnOp::Not,x) => reads(x,slots)?,
+            CExpr::Binary(BinOp::And|BinOp::Or,x,y) => { reads(x,slots)?; reads(y,slots)?; }
+            _ => return None,
+        }
+        Some(())
+    }
+    let mut pending=Vec::new();
+    reads(goal,&mut pending)?;
+    let mut writers=HashMap::<usize,Vec<usize>>::new();
+    let mut inputs=vec![Vec::new();p.actions.len()];
+    for a in &p.actions {
+        if a.cost>1e9 {return None;}
+        for e in &a.effects {
+            if !matches!(e.expr,CExpr::Const(Value::Bool(_))) {return None;}
+            writers.entry(e.slot).or_default().push(a.id);
+        }
+        for guard in a.requires.iter().chain(&a.pre) {
+            reads(&guard.expr,&mut inputs[a.id])?;
+        }
+    }
+    let mut keep=vec![false;p.actions.len()];
+    while let Some(slot)=pending.pop() {
+        if let Some(ids)=writers.remove(&slot) {
+            for id in ids {
+                keep[id]=true;
+                pending.append(&mut inputs[id]);
+            }
+        }
+    }
+    Some(p.actions.iter().filter(|a|keep[a.id]).collect())
+}
+
 fn best_first(
     prog: &Program,
     start: &State,
@@ -319,6 +368,8 @@ fn best_first(
     let astar = cfg.algorithm == SearchAlgorithm::Astar;
     let mut res = PlanResult::empty(cfg.algorithm, "budget", t0);
 
+    let candidates = if astar { None } else { relevant(prog,goal) };
+    res.candidate_actions = candidates.as_ref().map(Vec::len);
     let mut h0 = 0.0;
     if astar {
         if let Some(h) = &prog.heuristic {
@@ -387,7 +438,10 @@ fn best_first(
             break;
         }
         res.expanded += 1;
-        let acts = exec.available_actions(&state)?;
+        let acts = match &candidates {
+            Some(actions) => prog.available_from(&state, actions.iter().copied())?,
+            None => exec.available_actions(&state)?,
+        };
         for aid in acts {
             let action = prog.find_action(aid)?;
             res.candidate()?;

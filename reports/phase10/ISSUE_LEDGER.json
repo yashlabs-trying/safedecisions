@@ -1,0 +1,492 @@
+[
+  {
+    "finding_id": "V01",
+    "severity": "P0",
+    "affected_file": "src/verify.rs:132",
+    "root_cause": "Tail after termination skipped",
+    "reproduction": "tail",
+    "proposed_fix": "Reject extra operations",
+    "actual_fix": "Reject any remaining actions on terminal outcome",
+    "regression_test": "terminal_is_checked_but_never_extended",
+    "prior_severity": "high",
+    "current_impact": "Historical counterexample, guarded in afd11d6",
+    "prior_status": "passed",
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "V02",
+    "severity": "P0",
+    "affected_file": "src/verify.rs:378",
+    "root_cause": "Terminal states excluded before forbidden predicate",
+    "reproduction": "terminal",
+    "proposed_fix": "Inspect every successor",
+    "actual_fix": "Check successor before visit filtering",
+    "regression_test": "terminal_is_checked_but_never_extended",
+    "prior_severity": "high",
+    "current_impact": "Historical counterexample, guarded in afd11d6",
+    "prior_status": "passed",
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "V03",
+    "severity": "P0",
+    "affected_file": "src/verify.rs:115",
+    "root_cause": "Initial state invariants omitted",
+    "reproduction": "initial",
+    "proposed_fix": "Validate initial state",
+    "actual_fix": "Shared initial invariant check",
+    "regression_test": "invalid_initial_state_cannot_be_certified",
+    "prior_severity": "high",
+    "current_impact": "Historical counterexample, guarded in afd11d6",
+    "prior_status": "passed",
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "I01",
+    "severity": "P0",
+    "affected_file": "src/ir.rs:16",
+    "root_cause": "Unknown permission field silently discarded",
+    "reproduction": "unknown",
+    "proposed_fix": "Strict schema",
+    "actual_fix": "Deny unknown fields including nested objects",
+    "regression_test": "unknown_fields_negative_cost_and_extreme_ranges_fail_closed",
+    "prior_severity": "high",
+    "current_impact": "Historical counterexample, guarded in afd11d6",
+    "prior_status": "passed",
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "I02",
+    "severity": "P1",
+    "affected_file": "src/compile.rs:1572",
+    "root_cause": "Negative cost invalidated UCS assumptions",
+    "reproduction": "cost",
+    "proposed_fix": "Enforce nonnegative finite costs",
+    "actual_fix": "Compile-time validation",
+    "regression_test": "unknown_fields_negative_cost_and_extreme_ranges_fail_closed",
+    "prior_severity": "medium",
+    "current_impact": "Historical counterexample, guarded in afd11d6",
+    "prior_status": "passed",
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "I03",
+    "severity": "P0",
+    "affected_file": "src/compile.rs:1435",
+    "root_cause": "Extreme parameter width could overflow",
+    "reproduction": "range from i64::MIN to i64::MAX",
+    "proposed_fix": "Bound width",
+    "actual_fix": "abs_diff before expansion",
+    "regression_test": "unknown_fields_negative_cost_and_extreme_ranges_fail_closed",
+    "prior_severity": "medium",
+    "current_impact": "Historical counterexample, guarded in afd11d6",
+    "prior_status": "passed",
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "I04",
+    "severity": "P1",
+    "affected_file": "src/expr.rs:105",
+    "root_cause": "Operator lookup could split a UTF-8 character and flat expression trees could grow too deep",
+    "reproduction": "non-ASCII operator or very long operator chain",
+    "proposed_fix": "Bound tokens and use checked slice",
+    "actual_fix": "512-token cap and checked substring",
+    "regression_test": "unicode_and_long_input_are_rejected_without_panics",
+    "prior_severity": "medium",
+    "current_impact": "Historical counterexample, guarded in afd11d6",
+    "prior_status": "passed",
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "N01",
+    "severity": "P1",
+    "affected_file": "src/value.rs:162",
+    "root_cause": "Signed division and remainder can panic at MIN and -1",
+    "reproduction": "Integer boundary tests",
+    "proposed_fix": "Use checked arithmetic",
+    "actual_fix": "Checked Euclidean operations, finite-real and integer cast validation",
+    "regression_test": "numeric_boundaries_are_explicit",
+    "prior_severity": "medium",
+    "current_impact": "Historical counterexample, guarded in afd11d6",
+    "prior_status": "passed",
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "P01",
+    "severity": "P1",
+    "affected_file": "src/search.rs:300",
+    "root_cause": "Cheaper deep arrival discarded shorter viable path, reported last reward only",
+    "reproduction": "bounded six-action graph",
+    "proposed_fix": "Require cost and depth dominance",
+    "actual_fix": "Arena labels and summed path rewards",
+    "regression_test": "cost_dominance_also_requires_depth_dominance",
+    "prior_severity": "high",
+    "current_impact": "Historical counterexample, guarded in afd11d6",
+    "prior_status": "passed",
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "P02",
+    "severity": "P1",
+    "affected_file": "src/search.rs:565",
+    "root_cause": "Successful rollout dropped from MCTS witness",
+    "reproduction": "one expansion on three-step graph",
+    "proposed_fix": "Return entire witness",
+    "actual_fix": "Retain rollout actions and terminal state",
+    "regression_test": "rollout_returns_the_complete_witness",
+    "prior_severity": "high",
+    "current_impact": "Historical counterexample, guarded in afd11d6",
+    "prior_status": "passed",
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "P03",
+    "severity": "P1",
+    "affected_file": "src/assign.rs:134",
+    "root_cause": "Unbounded recursive depth on long alternating paths and precedence chains",
+    "reproduction": "10000-job chain",
+    "proposed_fix": "Bound stack growth",
+    "actual_fix": "Explicit graph worklists",
+    "regression_test": "long_alternating_path_and_dependencies",
+    "prior_severity": "medium",
+    "current_impact": "Historical counterexample, guarded in afd11d6",
+    "prior_status": "passed",
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "D01",
+    "severity": "P0",
+    "affected_file": "scripts/phase8_run.py:95",
+    "root_cause": "Row equality and integrity checks could miss absent FK or UNIQUE declarations",
+    "reproduction": "same invoice columns with nonunique index or no foreign key",
+    "proposed_fix": "Inspect schema",
+    "actual_fix": "Check full unique index and composite FK columns",
+    "regression_test": "scripts/phase8_checks.py cases 13 and 14",
+    "prior_severity": "high",
+    "current_impact": "Historical counterexample, guarded in afd11d6",
+    "prior_status": "passed",
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/negative_controls.json"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "C01",
+    "severity": "P0",
+    "affected_file": "scripts/phase8_world.py:294",
+    "root_cause": "Cross-system observation and writes are separate operations",
+    "reproduction": "noncooperative writer between last check and execution",
+    "proposed_fix": "Require isolated exclusive owner",
+    "actual_fix": "Exclusive generated fixtures only, checkpointed retry and SQLite image check under write transaction. General concurrent writers excluded.",
+    "regression_test": "recovery.jsonl covers scheduled changes only",
+    "prior_severity": "high",
+    "current_impact": "A previously valid action may overwrite a newer version",
+    "prior_status": "open",
+    "verification_status": "partial",
+    "evidence": [
+      "raw/drift.jsonl",
+      "raw/isolation.jsonl"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Partial. 120 staged events detected. No atomic check plus commit across systems."
+  },
+  {
+    "finding_id": "R01",
+    "severity": "P0",
+    "affected_file": "src/search.rs:300",
+    "root_cause": "No process-wide allocation ceiling or cancellation token",
+    "reproduction": "Large permitted search with high caller budget",
+    "proposed_fix": "Supervise process and enforce allocator budget",
+    "actual_fix": "Per-process rlimits and sampled tree supervisor, sanitized subprocesses and host constant consumer. Aggregate quotas and hostile same-user isolation unverified.",
+    "regression_test": "scale_audited.jsonl",
+    "prior_severity": "high",
+    "current_impact": "Untrusted jobs can exceed host resources",
+    "prior_status": "open",
+    "verification_status": "partial",
+    "evidence": [
+      "raw/limits.jsonl",
+      "raw/stress.jsonl",
+      "raw/isolation.jsonl"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Partial. Session caps and checkpoints added. Tree quota blocked on this host. See RESOURCE_AND_RELIABILITY.md."
+  },
+  {
+    "finding_id": "D02",
+    "severity": "P1",
+    "affected_file": "Cargo.lock:1",
+    "root_cause": "No local advisory scanner installed",
+    "reproduction": "cargo-audit, cargo-deny and pip-audit absent",
+    "proposed_fix": "Audit pinned artifacts before distributing",
+    "actual_fix": "OSV batch for public locked package versions. Executable advisory audit incomplete",
+    "regression_test": "dependencies.json",
+    "prior_severity": "medium",
+    "current_impact": "Unassessed dependency vulnerabilities",
+    "prior_status": "open",
+    "verification_status": "partial",
+    "evidence": [
+      "raw/osv.json"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Partial. No new advisory clearance."
+  },
+  {
+    "finding_id": "N02",
+    "severity": "P0",
+    "affected_file": "src/expr.rs:848",
+    "root_cause": "Integer/real mixed precision and bounds can round large integers",
+    "reproduction": "mixed expressions above 2^53",
+    "proposed_fix": "Define supported numeric ranges and check conversions",
+    "actual_fix": "Exact mixed equality and rejected lossy conversion or ambiguous integer bound",
+    "regression_test": "numeric_boundaries_are_explicit",
+    "prior_severity": "medium",
+    "current_impact": "Equality or bounds can incorrectly certify an action",
+    "prior_status": "open",
+    "verification_status": "closed for reproduced cases",
+    "evidence": [
+      "baseline/probes.json",
+      "raw/probes.json",
+      "raw/tests.txt"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "S01",
+    "severity": "P0",
+    "affected_file": "src/ir.rs:25-37, src/compile.rs:245,480",
+    "root_cause": "Map keys overwrite and repeated declarations alias",
+    "reproduction": "Duplicate constant, enum member or action",
+    "current_impact": "Ambiguous policy evaluation",
+    "proposed_fix": "Reject duplicates before use",
+    "regression_test": "duplicates",
+    "verification_status": "closed for reproduced cases",
+    "actual_fix": "Unique map deserialization, enum member and action declaration checks",
+    "evidence": [
+      "baseline/probes.json",
+      "raw/probes.json",
+      "raw/tests.txt"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "R02",
+    "severity": "P0",
+    "affected_file": "src/compile.rs:480,1599",
+    "root_cause": "Grounding limit applied per template",
+    "reproduction": "Two distinct unit actions with max_ground_actions 1",
+    "current_impact": "Aggregate expansion beyond declared budget",
+    "proposed_fix": "Enforce aggregate limit before expansion",
+    "regression_test": "aggregate",
+    "verification_status": "closed for reproduced cases",
+    "actual_fix": "Aggregate budget checked before Cartesian expansion",
+    "evidence": [
+      "baseline/probes.json",
+      "raw/probes.json",
+      "raw/tests.txt"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Retain prior scope and status. See raw/final/tests.txt and regression evidence."
+  },
+  {
+    "finding_id": "C02",
+    "severity": "P0",
+    "affected_file": "scripts/phase8_run.py:105,136,171; scripts/phase8_world.py:202",
+    "root_cause": "Child environment inheritance and repository Python execution",
+    "reproduction": "Set sentinel in parent, inspect child environment and replace fixture consumer",
+    "current_impact": "Host data exposure or execution if directory untrusted",
+    "proposed_fix": "Sanitize child environment, eliminate repository code loading and reject non-private workspaces",
+    "regression_test": "isolation",
+    "verification_status": "partial",
+    "actual_fix": "Per-process rlimits and sampled tree supervisor, sanitized subprocesses and host constant consumer. Aggregate quotas and hostile same-user isolation unverified.",
+    "evidence": [
+      "raw/limits.jsonl",
+      "raw/stress.jsonl",
+      "raw/isolation.jsonl"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Partial. Trusted disposable fixture use only."
+  },
+  {
+    "finding_id": "P04",
+    "severity": "P1",
+    "affected_file": "src/main.rs:225,537; src/ir.rs:180",
+    "root_cause": "Full JSON input copied and every omitted action cloned or dropped",
+    "reproduction": "Dense 500 parse and projection",
+    "current_impact": "Large elapsed time and peak memory",
+    "proposed_fix": "Profile parse and avoid unused ownership where justified",
+    "regression_test": "paired scale",
+    "verification_status": "open",
+    "actual_fix": "No speedup. Bounded input added for safety.",
+    "evidence": [
+      "raw/scale.jsonl"
+    ],
+    "inherited_from": "reports/phase9/ISSUE_LEDGER.json",
+    "phase10": "Partial. Optional compact unit matching avoids expansion. Verbose format still expensive."
+  },
+  {
+    "finding_id": "A10",
+    "severity": "P0",
+    "affected_file": "src/compile.rs",
+    "root_cause": "Aggregate IDs mixed with base offsets, stale derived state and false SAFE",
+    "actual_fix": "Use absolute base offsets",
+    "regression_test": "declaration_order",
+    "evidence": [
+      "raw/gate0.txt"
+    ],
+    "verification_status": "fixed for reproduced cases"
+  },
+  {
+    "finding_id": "A11",
+    "severity": "P0",
+    "affected_file": "src/compile.rs",
+    "root_cause": "Delta can mask ordered integer overflow",
+    "actual_fix": "Conservative range proof or ordered evaluation",
+    "regression_test": "prefix_overflow",
+    "evidence": [
+      "raw/final/tests.txt"
+    ],
+    "verification_status": "fixed for reproduced cases"
+  },
+  {
+    "finding_id": "A12",
+    "severity": "P0",
+    "affected_file": "src/compile.rs",
+    "root_cause": "Missing bound producer ordering and self-cycle rejection",
+    "actual_fix": "Order bound edges and reject self reads",
+    "regression_test": "reversed_chain_and_mixed_dependencies, self_dependency",
+    "evidence": [
+      "raw/final/tests.txt"
+    ],
+    "verification_status": "fixed for reproduced cases"
+  },
+  {
+    "finding_id": "V10",
+    "severity": "P1",
+    "affected_file": "src/verify.rs",
+    "root_cause": "Reward loop undercount and evaluation failures hidden by bounded comparison",
+    "actual_fix": "FIFO accumulated reward dominance and incomplete errors",
+    "regression_test": "counterfactuals_retain_profitable_cycles_and_report_errors",
+    "evidence": [
+      "raw/final/repeat-after.json"
+    ],
+    "verification_status": "fixed for reproduced cases"
+  },
+  {
+    "finding_id": "R10",
+    "severity": "P1",
+    "affected_file": "src/session.rs",
+    "root_cause": "Cooperative checks cannot interrupt compiler or a long operation",
+    "actual_fix": "Bound work and supervise externally",
+    "regression_test": "branch_cancel_reset",
+    "evidence": [
+      "raw/final/episodes.jsonl"
+    ],
+    "verification_status": "partial"
+  },
+  {
+    "finding_id": "W10",
+    "severity": "P1",
+    "affected_file": "scripts/phase10_beliefs.py",
+    "root_cause": "Stale local readiness can overpredict service availability",
+    "actual_fix": "Test direct dependency forecast in shadow only",
+    "regression_test": "service",
+    "evidence": [
+      "raw/final/correction.json"
+    ],
+    "verification_status": "partial"
+  },
+  {
+    "finding_id": "P10",
+    "severity": "P2",
+    "affected_file": "src/exec.rs",
+    "root_cause": "Full global invariant scans and dense costs",
+    "actual_fix": "Retain exact evaluator",
+    "regression_test": "examples/kernel.rs",
+    "evidence": [
+      "raw/final/kernel.jsonl"
+    ],
+    "verification_status": "open"
+  },
+  {
+    "finding_id": "P11",
+    "severity": "P1",
+    "affected_file": "src/search.rs",
+    "root_cause": "Arbitrary A* heuristic admissibility unknown",
+    "actual_fix": "Do not infer optimality from a witness",
+    "regression_test": "scripts/phase10_search.py tests UCS only",
+    "evidence": [
+      "COUNTERFACTUAL_OPTIMIZATION.md"
+    ],
+    "verification_status": "open"
+  }
+]

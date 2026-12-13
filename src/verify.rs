@@ -532,7 +532,12 @@ pub fn compare(
     let t0 = Instant::now();
     let exec = IncrementalExecutor::new(prog);
     let mut alternatives = Vec::new();
-    let per_action = (budget / action_ids.len().max(1)).max(1);
+    if horizon == 0 || horizon > 10_000 || action_ids.len() > 10_000 {
+        return Err(EngineError::Budget("comparison scope".into()));
+    }
+    let per_action = budget.min(1_000_000) / action_ids.len().max(1);
+    let mut remaining = 2_000_000usize;
+    let modeled = !is_unmodeled(prog) && initial_violation(prog,start,"compare")?.is_none();
     for &aid in action_ids {
         let action = prog.find_action(aid)?;
         let mut report = AlternativeReport {
@@ -563,14 +568,18 @@ pub fn compare(
         report.best_actions = vec![action.label.clone()];
         if horizon > 1 && !report.unsafe_now && !outcome.terminated {
             let (best, path, unsafe_reach, explored, complete) =
-                best_rollout(prog, &exec, outcome.next, horizon - 1, per_action)?;
-            report.best_reward = outcome.reward + best;
+                best_rollout(prog, &exec, outcome.next, outcome.reward, horizon - 1, per_action, &mut remaining)?;
+            report.best_reward = best;
             report.best_actions.extend(path);
             report.unsafe_reachable = unsafe_reach;
             report.explored = explored;
             report.complete = complete;
         } else {
             report.complete = true;
+        }
+        report.complete &= modeled;
+        if !report.complete {
+            report.note = "incomplete scope, budget or transition evaluation".into();
         }
         alternatives.push(report);
     }
@@ -585,8 +594,10 @@ fn best_rollout(
     prog: &Program,
     exec: &IncrementalExecutor<'_>,
     start: State,
+    initial_reward: f64,
     horizon: usize,
     budget: usize,
+    remaining: &mut usize,
 ) -> Result<(f64, Vec<String>, bool, usize, bool)> {
     struct Item {
         state: State,
@@ -594,16 +605,16 @@ fn best_rollout(
         path: Vec<String>,
         depth: usize,
     }
-    let mut best = 0.0f64;
+    let mut best = initial_reward;
     let mut best_path: Vec<String> = Vec::new();
     let mut unsafe_reach = false;
     let mut explored = 0usize;
     let mut complete = true;
-    let mut visited: HashMap<u64, Vec<State>> = HashMap::new();
+    let mut visited: HashMap<u64, Vec<(State, f64)>> = HashMap::new();
     let mut queue: VecDeque<Item> = VecDeque::new();
     queue.push_back(Item {
         state: start,
-        total: 0.0,
+        total: initial_reward,
         path: Vec::new(),
         depth: 0,
     });
@@ -618,16 +629,26 @@ fn best_rollout(
         explored += 1;
         let acts = exec.available_actions(&item.state)?;
         for aid in acts {
+            if *remaining == 0 {
+                return Ok((best, best_path, unsafe_reach, explored, false));
+            }
+            *remaining -= 1;
             let action = prog.find_action(aid)?;
             let outcome = match exec.step(&item.state, action) {
                 Ok(o) => o,
-                Err(_) => continue,
+                Err(_) => {
+                    complete = false;
+                    continue;
+                }
             };
             if outcome.invariants.iter().any(|(_, ok)| !ok) {
                 unsafe_reach = true;
                 continue;
             }
             let total = item.total + outcome.reward;
+            if !total.is_finite() {
+                return Err(EngineError::Overflow("cumulative reward".into()));
+            }
             if total > best {
                 best = total;
                 let mut p = item.path.clone();
@@ -635,10 +656,14 @@ fn best_rollout(
                 best_path = p;
             }
             let bucket = visited.entry(outcome.next.hash()).or_default();
-            if bucket.iter().any(|s| s.same(&outcome.next)) {
-                continue;
+            // FIFO guarantees that earlier arrivals have at least as much
+            // remaining horizon. Only an equal or higher reward dominates.
+            if let Some((_, prior)) = bucket.iter_mut().find(|(s,_)|s.same(&outcome.next)) {
+                if *prior >= total { continue; }
+                *prior = total;
+            } else {
+                bucket.push((outcome.next.fork(), total));
             }
-            bucket.push(outcome.next.fork());
             let mut p = item.path.clone();
             p.push(action.label.clone());
             if !outcome.terminated {

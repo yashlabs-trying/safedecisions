@@ -56,7 +56,14 @@ impl State {
     }
 
     pub fn from_values(values: &[Value]) -> State {
-        State::from_slice(values, DEFAULT_CHUNK)
+        // Balance cloned pointer directories against the first private
+        // chunk per branch. Keep small planning states fine grained.
+        let width = match values.len() {
+            65_536.. => 512,
+            16_384.. => 256,
+            _ => DEFAULT_CHUNK,
+        };
+        State::from_slice(values, width)
     }
 
     pub fn len(&self) -> usize {

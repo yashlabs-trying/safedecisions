@@ -53,8 +53,14 @@ impl Program {
     }
 
     fn available<S: crate::value::ReadSlot + ?Sized>(&self, state: &S) -> Result<Vec<usize>> {
+        self.available_from(state, &self.actions)
+    }
+
+    pub(crate) fn available_from<'a, S: crate::value::ReadSlot + ?Sized>(
+        &self, state: &S, candidates: impl IntoIterator<Item=&'a Action>,
+    ) -> Result<Vec<usize>> {
         let mut out = Vec::new();
-        for a in &self.actions {
+        for a in candidates {
             match self.permit(state, a) {
                 Ok(()) => out.push(a.id),
                 Err(EngineError::ActionRejected { .. }) => {}
@@ -235,15 +241,11 @@ fn triggered(rule: &Rule, obj: Option<usize>, sc: &Scratch) -> bool {
     false
 }
 
-fn is_pure_local(rule: &Rule) -> bool {
-    rule.dep_vars.is_empty() && rule.dep_slots.is_empty() && !rule.dep_bound.is_empty()
-}
-
 /// Incremental executor with reusable scratch state.
 ///
 /// Dirty tracking uses epoch stamps, so no O(n) clearing is performed per
 /// transition. Sparse workloads evaluate only affected rule objects; dense
-/// workloads switch to a full-recompute path when more than half the slots
+/// workloads switch to a full-recompute path when at least a quarter of the slots
 /// changed (`adaptive`).
 pub struct IncrementalExecutor<'a> {
     pub prog: &'a Program,
@@ -254,21 +256,11 @@ pub struct IncrementalExecutor<'a> {
 
 impl<'a> IncrementalExecutor<'a> {
     pub fn new(prog: &'a Program) -> Self {
-        IncrementalExecutor {
-            prog,
-            adaptive: true,
-            direct: true,
-            scratch: RefCell::new(Scratch::new(prog)),
-        }
+        Self::with_features(prog, true, true)
     }
 
     pub fn with_adaptive(prog: &'a Program, adaptive: bool) -> Self {
-        IncrementalExecutor {
-            prog,
-            adaptive,
-            direct: true,
-            scratch: RefCell::new(Scratch::new(prog)),
-        }
+        Self::with_features(prog, adaptive, true)
     }
 
     pub fn with_features(prog: &'a Program, adaptive: bool, direct: bool) -> Self {
@@ -441,7 +433,9 @@ impl<'a> IncrementalExecutor<'a> {
                     }
                     Some(b) => {
                         let b = b as usize;
-                        if self.direct && is_pure_local(rule) {
+                        // When no whole-variable or fixed input changed, even mixed
+                        // rules can only be affected at changed bound indices.
+                        if self.direct && !triggered(rule, None, sc) {
                             let mut objs = std::mem::take(&mut sc.objs);
                             objs.clear();
                             for &s in &sc.changed {
@@ -497,19 +491,19 @@ impl<'a> IncrementalExecutor<'a> {
         }
 
         let reward = match &prog.reward {
-            Some(e) => prog.eval_num_read(e, &next)?,
+            Some(e) => e.eval(&next, &mut sc.env)?.as_f64()?,
             None => 0.0,
         };
         let mut terminated = false;
         for t in &prog.terminations {
-            if prog.eval_bool_read(&t.expr, &next)? {
+            if t.expr.eval(&next, &mut sc.env)?.as_bool()? {
                 terminated = true;
                 break;
             }
         }
         let mut invariants = Vec::with_capacity(prog.invariants.len());
         for inv in &prog.invariants {
-            let ok = prog.eval_bool_read(&inv.expr, &next)?;
+            let ok = inv.expr.eval(&next, &mut sc.env)?.as_bool()?;
             invariants.push((inv.name.clone(), ok));
         }
 

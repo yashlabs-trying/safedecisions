@@ -15,6 +15,7 @@ fn usage() -> ! {
         "safedecisions â€” compile once, simulate repeatedly, verify before acting\n\
          \n\
          USAGE:\n\
+           safedecisions match     <unit-matching-v1.json>\n\
            safedecisions compile   <spec.json>\n\
            safedecisions simulate  <spec.json> [--actions 'a;b'] [--steps N]\n\
            safedecisions plan      <spec.json> [--goal \"expr\"] [--algo bfs|ucs|astar|beam|mcts]\n\
@@ -248,6 +249,7 @@ fn cmd_plan(mut spec: DomainSpec, args: &Args) -> Result<J> {
         "depth": res.depth,
         "expanded": res.expanded,
         "generated": res.generated,
+        "candidate_actions":res.candidate_actions.unwrap_or(prog.actions.len()),
         "unique_states": res.unique_states,
         "unsafe_successors_skipped": res.unsafe_successors,
         "step_errors": res.step_errors,
@@ -505,6 +507,22 @@ fn run() -> Result<i32> {
     }
     let cmd = args.positional[0].as_str();
     let out: J = match cmd {
+        "match" => {
+            use std::io::Read;
+            if args.positional.len() != 2 || !args.flags.is_empty() {
+                return Err(EngineError::Unsupported("match takes one v1 file".into()));
+            }
+            let mut data = Vec::new();
+            std::fs::File::open(&args.positional[1])
+                .and_then(|f| f.take((4 << 20) + 1).read_to_end(&mut data))
+                .map_err(|e| EngineError::Io(e.to_string()))?;
+            let begin = std::time::Instant::now();
+            let problem = safedecisions::compact::Assignment::parse(&data)?;
+            let load_ms = begin.elapsed().as_secs_f64()*1000.;
+            let mut result = problem.solve()?;
+            result["timings"] = json!({"decode_validate_compile_ms":load_ms,"grounded":0});
+            result
+        }
         "compile" | "inspect" => {
             let path = args
                 .positional

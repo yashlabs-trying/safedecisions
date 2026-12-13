@@ -12,7 +12,7 @@ use crate::Result;
 use std::collections::HashMap;
 use std::time::Instant;
 
-type Edge = (usize, usize); // slot and original action ID
+pub(crate) type Edge = (usize, usize); // slot and original action ID
 
 struct AssignShape {
     deps: Vec<Vec<usize>>,
@@ -131,7 +131,7 @@ fn shape(spec: &DomainSpec) -> Option<AssignShape> {
     Some(AssignShape { deps, allowed })
 }
 
-fn matching(n: usize, allowed: &[Vec<Edge>]) -> Option<Vec<usize>> {
+pub(crate) fn matching(n: usize, allowed: &[Vec<Edge>]) -> Option<Vec<usize>> {
     let slots = allowed
         .iter()
         .flatten()
@@ -181,7 +181,7 @@ fn matching(n: usize, allowed: &[Vec<Edge>]) -> Option<Vec<usize>> {
     Some(choice)
 }
 
-fn order(
+pub(crate) fn order(
     n: usize,
     deps: &[Vec<usize>],
     choice: &[usize],
