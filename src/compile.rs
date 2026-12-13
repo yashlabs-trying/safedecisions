@@ -1265,7 +1265,7 @@ fn analyze_agg(
     })
 }
 
-fn collect_deps(
+pub(crate) fn collect_deps(
     e: &CExpr,
     under_agg: bool,
     rule_bind: Option<u32>,

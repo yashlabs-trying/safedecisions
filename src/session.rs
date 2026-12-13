@@ -10,6 +10,7 @@ use std::{
 };
 
 struct Context<'a> {
+    scopes: Vec<crate::exec::Scope>,
     exec: IncrementalExecutor<'a>,
     initial: State,
     remaining: Cell<usize>,
@@ -59,6 +60,7 @@ impl<'a> Session<'a> {
         }
         let current = initial.fork();
         let ctx = Rc::new(Context {
+            scopes: p.invariants.iter().map(|inv| crate::exec::Scope::new(p, &inv.expr)).collect(),
             exec,
             initial,
             remaining: Cell::new(units.min(10_000_000)),
@@ -142,7 +144,7 @@ impl<'a> Session<'a> {
         self.charge(1)?;
         let p = self.ctx.exec.prog;
         let action = p.find_action(id)?;
-        let out = self.ctx.exec.step(&self.current, action)?;
+        let out = self.ctx.exec.from_verified(&self.current, action, &self.ctx.scopes)?;
         if let Some((name, _)) = out.invariants.iter().find(|(_, ok)| !*ok) {
             return Err(EngineError::InvariantViolation { name: name.clone() });
         }

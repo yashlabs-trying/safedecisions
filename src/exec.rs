@@ -1,5 +1,5 @@
 use crate::compile::{Action, Program, Rule};
-use crate::expr::AggKind;
+use crate::expr::{AggKind, CExpr};
 use crate::state::State;
 use crate::value::Value;
 use crate::{EngineError, Result};
@@ -241,6 +241,64 @@ fn triggered(rule: &Rule, obj: Option<usize>, sc: &Scratch) -> bool {
     false
 }
 
+/// Only valid for transitions out of a state known to satisfy all invariants.
+/// A changed fixed input or nested aggregate forces full evaluation.
+pub(crate) struct Scope {
+    vars: Vec<usize>,
+    slots: Vec<usize>,
+    bases: Vec<usize>,
+}
+
+impl Scope {
+    pub(crate) fn new(p: &Program, expr: &CExpr) -> Self {
+        let (body, bind) = match expr {
+            CExpr::Agg { kind: AggKind::Forall, body, bind, .. } => (body.as_ref(), Some(*bind)),
+            _ => (expr, None),
+        };
+        let (mut vars, mut slots, mut bound) = Default::default();
+        crate::compile::collect_deps(body, false, bind, &p.slot_var,
+            &mut vars, &mut slots, &mut bound);
+        Self {
+            vars: vars.into_iter().collect(),
+            slots: slots.into_iter().collect(),
+            bases: bound.into_iter().map(|d| d.0).collect(),
+        }
+    }
+
+    fn check(&self, p: &Program, expr: &CExpr, next: &State, sc: &mut Scratch) -> Result<bool> {
+        if self.vars.iter().any(|&v| sc.var_dirty(v))
+            || self.slots.iter().any(|&s| sc.slot_dirty(s)) {
+            return expr.eval(next, &mut sc.env)?.as_bool();
+        }
+        if self.bases.is_empty() {
+            return Ok(true);
+        }
+        let CExpr::Agg { kind: AggKind::Forall, body, bind, n } = expr else {
+            return expr.eval(next, &mut sc.env)?.as_bool();
+        };
+        if sc.changed.len() >= *n / 2 {
+            return expr.eval(next, &mut sc.env)?.as_bool();
+        }
+        sc.objs.clear();
+        for &slot in &sc.changed {
+            let base = p.vars[p.slot_var[slot]].base;
+            if self.bases.contains(&base) {
+                sc.objs.push(slot - base);
+            }
+        }
+        // Preserve the original short-circuit order, including evaluation errors.
+        sc.objs.sort_unstable();
+        sc.objs.dedup();
+        for &i in &sc.objs {
+            sc.env[*bind as usize] = i;
+            if !body.eval(next, &mut sc.env)?.as_bool()? {
+                return Ok(false);
+            }
+        }
+        Ok(true)
+    }
+}
+
 /// Incremental executor with reusable scratch state.
 ///
 /// Dirty tracking uses epoch stamps, so no O(n) clearing is performed per
@@ -286,10 +344,14 @@ impl<'a> IncrementalExecutor<'a> {
 
     pub fn step(&self, state: &State, a: &Action) -> Result<StateStep> {
         let mut sc = self.scratch.borrow_mut();
-        self.step_scratch(state, a, &mut sc)
+        self.step_scratch(state, a, &mut sc, None)
     }
 
-    fn step_scratch(&self, state: &State, a: &Action, sc: &mut Scratch) -> Result<StateStep> {
+    pub(crate) fn from_verified(&self, state: &State, a: &Action, scopes: &[Scope]) -> Result<StateStep> {
+        self.step_scratch(state, a, &mut self.scratch.borrow_mut(), Some(scopes))
+    }
+
+    fn step_scratch(&self, state: &State, a: &Action, sc: &mut Scratch, scopes: Option<&[Scope]>) -> Result<StateStep> {
         self.check_action(state, a)?;
         let prog = self.prog;
         sc.begin();
@@ -502,8 +564,11 @@ impl<'a> IncrementalExecutor<'a> {
             }
         }
         let mut invariants = Vec::with_capacity(prog.invariants.len());
-        for inv in &prog.invariants {
-            let ok = inv.expr.eval(&next, &mut sc.env)?.as_bool()?;
+        for (i, inv) in prog.invariants.iter().enumerate() {
+            let ok = match scopes {
+                Some(index) => index[i].check(prog, &inv.expr, &next, sc)?,
+                None => inv.expr.eval(&next, &mut sc.env)?.as_bool()?,
+            };
             invariants.push((inv.name.clone(), ok));
         }
 
