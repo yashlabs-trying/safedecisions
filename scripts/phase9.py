@@ -102,6 +102,46 @@ def probes():
         (RAW/"probes.json").write_text(json.dumps(results,indent=2))
 
 
+def matched(task):
+    # Unit costs make every feasible assignment optimal. These generated
+    # dependency DAGs can be ordered independently of their assignment.
+    from graphlib import TopologicalSorter
+    from ortools.graph.python.linear_sum_assignment import SimpleLinearSumAssignment
+    start = time.perf_counter()
+    order = list(TopologicalSorter(dict(enumerate(task["deps"]))).static_order())
+    solver = SimpleLinearSumAssignment()
+    for i, slots in enumerate(task["allowed"]):
+        for j in slots:
+            solver.add_arc_with_cost(i, j, 1)
+    begin = time.perf_counter()
+    require(solver.solve()==solver.OPTIMAL,"solver")
+    end = time.perf_counter()
+    plan = [f"assign_w{i}_s{solver.right_mate(i)}" for i in order]
+    require(len(set(solver.right_mate(i) for i in order))==len(order),"assignment")
+    return dict(plan=plan,solve_ms=(end-begin)*1000,warm_ms=(time.perf_counter()-start)*1000)
+
+
+def solver_samples():
+    def trial(job):
+        n, cold = job
+        t = build(n,True)
+        if cold:
+            begin = time.perf_counter()
+            payload = json.dumps(dict(allowed=[list(v) for v in t["allowed"].values()],
+                                      deps=list(t["deps"].values())))
+            cmd = "import json,sys;from phase9 import matched;print(json.dumps(matched(json.load(sys.stdin))))"
+            proc = subprocess.run([sys.executable,"-c",cmd],cwd=ROOT/"scripts",input=payload,
+                                  text=True,timeout=20,capture_output=True,check=True)
+            result = json.loads(proc.stdout)
+            result["cold_ms"] = (time.perf_counter()-begin)*1000
+        else:
+            result = matched(dict(allowed=list(t["allowed"].values()),deps=list(t["deps"].values())))
+        require(p.replay(t,result.pop("plan"))[0],"invalid assignment")
+        return dict(n=n,cold=cold,**result)
+    rows("solver",((f"{n}/{i}/{cold}",(n,cold)) for n in [10,50,100,250,500]
+                   for i in range(5) for cold in (True,False)),trial)
+
+
 def main():
     signal.signal(signal.SIGALRM, legacy.engineering.timeout)
     for section in sys.argv[1:]:
@@ -112,9 +152,11 @@ def main():
             import phase8b_dependencies
             phase8b_dependencies.main()
             probes()
+        elif section=="solver":
+            solver_samples()
         elif section=="profile":
             profile(RAW.name=="raw")
-        elif section in ("security","stress","limits","drift","fresh","soak","pipeline"):
+        elif section in ("security","isolation","stress","limits","drift","fresh","soak","pipeline"):
             import phase9_cases
             phase9_cases.run(section, rows)
         else:

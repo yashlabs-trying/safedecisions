@@ -1,0 +1,57 @@
+{
+  "git_snapshot_isolated": true,
+  "mutations": [
+    {
+      "domain": "git",
+      "rejection": "lost unrelated data"
+    },
+    {
+      "domain": "db",
+      "rejection": "source record mismatch"
+    },
+    {
+      "domain": "db",
+      "rejection": "missing full unique constraint"
+    },
+    {
+      "domain": "db",
+      "rejection": "wrong composite foreign key"
+    },
+    {
+      "domain": "fs",
+      "rejection": "application config"
+    },
+    {
+      "domain": "http",
+      "rejection": "functional HTTP check"
+    },
+    {
+      "domain": "cross",
+      "rejection": "new query"
+    }
+  ],
+  "duplicate_pick_guard": {
+    "counterexample": [
+      {
+        "action": "library()",
+        "reward": 0.0,
+        "state_hash": "4a695ef2cf58b653",
+        "step": 0,
+        "violations": [
+          "precondition pre[0] is not satisfied"
+        ]
+      }
+    ],
+    "reason": "step 0 is not permitted: precondition pre[0] is not satisfied",
+    "scope": "action",
+    "stats": {
+      "complete": true,
+      "depth_reached": 1,
+      "elapsed_ms": 0.7467199999999999,
+      "states_explored": 0,
+      "transitions": 0,
+      "unsafe_successors": 0
+    },
+    "verdict": "UNSAFE"
+  }
+}

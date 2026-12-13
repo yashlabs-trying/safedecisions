@@ -27,7 +27,8 @@ def fault(task, point, trace=False):
         if w.domain=="git":
             w.git("branch","-f",f"support{len(events)}","HEAD")
         elif w.domain=="fs":
-            w.write("settings", (w.root/"settings").read_text())
+            name = "settings" if (w.root/"settings").exists() else "manifest"
+            w.write(name, (w.root/name).read_text())
         elif w.domain=="db":
             inject(w,"db")
         elif w.children:
@@ -129,6 +130,54 @@ def run(section, rows):
                 ("interrupt",("import os;os.abort()","EXECUTION_FAILURE"))]
         jobs.extend((f"cancel{i}",("import time;time.sleep(10)","CANCELLED")) for i in range(10))
         rows(section,jobs,stress)
+    elif section=="isolation":
+        def check(i):
+            if i==0:
+                with fixture(case(1,900)) as w:
+                    hook = w.repo/".git/hooks/post-commit"
+                    hook.write_text("#!/bin/sh\\ntouch unexpected\\n")
+                    hook.chmod(0o700)
+                    w.execute("library")
+                    return dict(passed=not (w.repo/"unexpected").exists())
+            if i==1:
+                with fixture(case(11,901)) as w:
+                    with w.db() as other:
+                        other.execute("begin immediate")
+                        try:
+                            w.migrate("prepare")
+                        except sqlite3.OperationalError:
+                            return dict(passed=not w.observe()["prepared"])
+                    return dict(passed=False)
+            if i==2:
+                with fixture(case(11,902)) as w:
+                    w.migrate("prepare")
+                    try:
+                        w.migrate("fail")
+                    except sqlite3.IntegrityError:
+                        with w.db() as db:
+                            return dict(passed=db.execute("select sum(cents) from invoices").fetchone()==
+                                        db.execute("select sum(amount) from orders").fetchone())
+                    return dict(passed=False)
+            if i==3:
+                os.environ["SD_TEST_CANARY"] = "synthetic"
+                try:
+                    code = "import os,json;print(json.dumps(dict(passed='SD_TEST_CANARY' not in os.environ)))"
+                    return supervise([sys.executable,"-I","-c",code])
+                finally:
+                    del os.environ["SD_TEST_CANARY"]
+            if i==4:
+                with fixture(case(23,904)) as w:
+                    try:
+                        w.start(0,w.target)
+                    except OSError:
+                        return dict(passed=not w.children)
+                    return dict(passed=False)
+            with fixture(case(1,905)) as w:
+                before = snapshot(w)
+                (w.repo/"unrelated").write_text("test")
+                w.git("add","unrelated")
+                return dict(passed=before!=snapshot(w))
+        rows(section,((str(i),i) for i in range(6)),check)
     elif section=="limits":
         def trial(i):
             if i < 5:

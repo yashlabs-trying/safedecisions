@@ -11,7 +11,11 @@
     "prior_severity": "high",
     "current_impact": "Historical counterexample, guarded in afd11d6",
     "prior_status": "passed",
-    "verification_status": "pending"
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ]
   },
   {
     "finding_id": "V02",
@@ -25,7 +29,11 @@
     "prior_severity": "high",
     "current_impact": "Historical counterexample, guarded in afd11d6",
     "prior_status": "passed",
-    "verification_status": "pending"
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ]
   },
   {
     "finding_id": "V03",
@@ -39,7 +47,11 @@
     "prior_severity": "high",
     "current_impact": "Historical counterexample, guarded in afd11d6",
     "prior_status": "passed",
-    "verification_status": "pending"
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ]
   },
   {
     "finding_id": "I01",
@@ -53,7 +65,11 @@
     "prior_severity": "high",
     "current_impact": "Historical counterexample, guarded in afd11d6",
     "prior_status": "passed",
-    "verification_status": "pending"
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ]
   },
   {
     "finding_id": "I02",
@@ -67,7 +83,11 @@
     "prior_severity": "medium",
     "current_impact": "Historical counterexample, guarded in afd11d6",
     "prior_status": "passed",
-    "verification_status": "pending"
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ]
   },
   {
     "finding_id": "I03",
@@ -81,7 +101,11 @@
     "prior_severity": "medium",
     "current_impact": "Historical counterexample, guarded in afd11d6",
     "prior_status": "passed",
-    "verification_status": "pending"
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ]
   },
   {
     "finding_id": "I04",
@@ -95,7 +119,11 @@
     "prior_severity": "medium",
     "current_impact": "Historical counterexample, guarded in afd11d6",
     "prior_status": "passed",
-    "verification_status": "pending"
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ]
   },
   {
     "finding_id": "N01",
@@ -109,7 +137,11 @@
     "prior_severity": "medium",
     "current_impact": "Historical counterexample, guarded in afd11d6",
     "prior_status": "passed",
-    "verification_status": "pending"
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ]
   },
   {
     "finding_id": "P01",
@@ -123,7 +155,11 @@
     "prior_severity": "high",
     "current_impact": "Historical counterexample, guarded in afd11d6",
     "prior_status": "passed",
-    "verification_status": "pending"
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ]
   },
   {
     "finding_id": "P02",
@@ -137,7 +173,11 @@
     "prior_severity": "high",
     "current_impact": "Historical counterexample, guarded in afd11d6",
     "prior_status": "passed",
-    "verification_status": "pending"
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ]
   },
   {
     "finding_id": "P03",
@@ -151,7 +191,11 @@
     "prior_severity": "medium",
     "current_impact": "Historical counterexample, guarded in afd11d6",
     "prior_status": "passed",
-    "verification_status": "pending"
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/tests.txt",
+      "raw/inventory.json"
+    ]
   },
   {
     "finding_id": "D01",
@@ -165,7 +209,10 @@
     "prior_severity": "high",
     "current_impact": "Historical counterexample, guarded in afd11d6",
     "prior_status": "passed",
-    "verification_status": "pending"
+    "verification_status": "replayed",
+    "evidence": [
+      "raw/negative_controls.json"
+    ]
   },
   {
     "finding_id": "C01",
@@ -174,12 +221,16 @@
     "root_cause": "Cross-system observation and writes are separate operations",
     "reproduction": "noncooperative writer between last check and execution",
     "proposed_fix": "Require isolated exclusive owner",
-    "actual_fix": "Controlled fixtures and fresh checks only",
+    "actual_fix": "Exclusive generated fixtures only, checkpointed retry and SQLite image check under write transaction. General concurrent writers excluded.",
     "regression_test": "recovery.jsonl covers scheduled changes only",
     "prior_severity": "high",
     "current_impact": "A previously valid action may overwrite a newer version",
     "prior_status": "open",
-    "verification_status": "pending"
+    "verification_status": "partial",
+    "evidence": [
+      "raw/drift.jsonl",
+      "raw/isolation.jsonl"
+    ]
   },
   {
     "finding_id": "R01",
@@ -188,12 +239,17 @@
     "root_cause": "No process-wide allocation ceiling or cancellation token",
     "reproduction": "Large permitted search with high caller budget",
     "proposed_fix": "Supervise process and enforce allocator budget",
-    "actual_fix": "Process timeouts for qualification only",
+    "actual_fix": "Per-process rlimits and sampled tree supervisor, sanitized subprocesses and host constant consumer. Aggregate quotas and hostile same-user isolation unverified.",
     "regression_test": "scale_audited.jsonl",
     "prior_severity": "high",
     "current_impact": "Untrusted jobs can exceed host resources",
     "prior_status": "open",
-    "verification_status": "pending"
+    "verification_status": "partial",
+    "evidence": [
+      "raw/limits.jsonl",
+      "raw/stress.jsonl",
+      "raw/isolation.jsonl"
+    ]
   },
   {
     "finding_id": "D02",
@@ -202,12 +258,15 @@
     "root_cause": "No local advisory scanner installed",
     "reproduction": "cargo-audit, cargo-deny and pip-audit absent",
     "proposed_fix": "Audit pinned artifacts before distributing",
-    "actual_fix": "Offline SBOM and license resolution only",
+    "actual_fix": "OSV batch for public locked package versions. Executable advisory audit incomplete",
     "regression_test": "dependencies.json",
     "prior_severity": "medium",
     "current_impact": "Unassessed dependency vulnerabilities",
     "prior_status": "open",
-    "verification_status": "pending"
+    "verification_status": "partial",
+    "evidence": [
+      "raw/osv.json"
+    ]
   },
   {
     "finding_id": "N02",
@@ -216,12 +275,17 @@
     "root_cause": "Integer/real mixed precision and bounds can round large integers",
     "reproduction": "mixed expressions above 2^53",
     "proposed_fix": "Define supported numeric ranges and check conversions",
-    "actual_fix": "Integer ordering now compares i64 directly, mixed edge cases remain",
+    "actual_fix": "Exact mixed equality and rejected lossy conversion or ambiguous integer bound",
     "regression_test": "numeric_boundaries_are_explicit",
     "prior_severity": "medium",
     "current_impact": "Equality or bounds can incorrectly certify an action",
     "prior_status": "open",
-    "verification_status": "pending"
+    "verification_status": "closed for reproduced cases",
+    "evidence": [
+      "baseline/probes.json",
+      "raw/probes.json",
+      "raw/tests.txt"
+    ]
   },
   {
     "finding_id": "S01",
@@ -232,7 +296,13 @@
     "current_impact": "Ambiguous policy evaluation",
     "proposed_fix": "Reject duplicates before use",
     "regression_test": "duplicates",
-    "verification_status": "pending"
+    "verification_status": "closed for reproduced cases",
+    "actual_fix": "Unique map deserialization, enum member and action declaration checks",
+    "evidence": [
+      "baseline/probes.json",
+      "raw/probes.json",
+      "raw/tests.txt"
+    ]
   },
   {
     "finding_id": "R02",
@@ -243,7 +313,13 @@
     "current_impact": "Aggregate expansion beyond declared budget",
     "proposed_fix": "Enforce aggregate limit before expansion",
     "regression_test": "aggregate",
-    "verification_status": "pending"
+    "verification_status": "closed for reproduced cases",
+    "actual_fix": "Aggregate budget checked before Cartesian expansion",
+    "evidence": [
+      "baseline/probes.json",
+      "raw/probes.json",
+      "raw/tests.txt"
+    ]
   },
   {
     "finding_id": "C02",
@@ -254,7 +330,13 @@
     "current_impact": "Host data exposure or execution if directory untrusted",
     "proposed_fix": "Sanitize child environment, eliminate repository code loading and reject non-private workspaces",
     "regression_test": "isolation",
-    "verification_status": "pending"
+    "verification_status": "partial",
+    "actual_fix": "Per-process rlimits and sampled tree supervisor, sanitized subprocesses and host constant consumer. Aggregate quotas and hostile same-user isolation unverified.",
+    "evidence": [
+      "raw/limits.jsonl",
+      "raw/stress.jsonl",
+      "raw/isolation.jsonl"
+    ]
   },
   {
     "finding_id": "P04",
@@ -265,6 +347,10 @@
     "current_impact": "Large elapsed time and peak memory",
     "proposed_fix": "Profile parse and avoid unused ownership where justified",
     "regression_test": "paired scale",
-    "verification_status": "pending"
+    "verification_status": "open",
+    "actual_fix": "No speedup. Bounded input added for safety.",
+    "evidence": [
+      "raw/scale.jsonl"
+    ]
   }
 ]

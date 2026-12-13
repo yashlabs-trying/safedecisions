@@ -1,0 +1,7 @@
+# Effect checks and independent references
+
+Both runs recorded 180 fixtures with 1,299 positive step comparisons and no positive mismatch in transitions.jsonl. Each step starts from the previous prediction and compares the Rust simulator with live projection. Physical verification follows. The forced negative probe deliberately bypasses dispatch. All 180 were rejected, zero reported false SAFE or false UNSAFE. In 36 Git probes the forced invalid cherry-pick left conflict state. Rejection does not imply no side effects. Guarded operations must reject before dispatch.
+
+assignment_fidelity.json compares a historical Python predictor and executor with an independent permission and state calculation over 10,000 trials. Zero historical, effect or classification differences. This is not 10,000 Rust calls. All 165 duplicate and 165 deletion mutations were rejected. allocation.jsonl records 50 square, 50 capacitated and 50 multidimensional small instances compared against exhaustive enumeration, five samples each. No incorrect objective or infeasibility observed. Negative controls test actual consumer, schema, data and configuration failures. No universal guarantee.
+
+The baseline mixed equality probe incorrectly classified the initial state as unsafe. The final probe returns SAFE for the mathematically true inequality. The inverse is protected by the same exact comparison. Integer bounds at or beyond 2^53 and inexact mixed coercions now fail closed. Real arithmetic still uses binary64.

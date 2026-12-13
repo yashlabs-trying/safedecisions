@@ -1,0 +1,5 @@
+# Selective grounding audit
+
+src/assign.rs validates canonical shape and constraints before selecting an original-ID witness. src/main.rs still projects, compiles and checks the selected actions. All 130 executable runs verified with identical witness digests by input. Dense 500 retained 500 of 250,000 candidate actions. Sparse 10,000 retained 10,000 of 80,000. This demonstrates generalization of the reduction in action count across tested densities. Both revisions already use projection. The earlier 92.7% latency reduction against full grounding was not independently re-established here.
+
+At 500 dense, selection plus projection and compilation medians were 33.34 + 85.36 ms for the reference and 36.26 + 93.63 ms for the candidate. Sparse 10,000 measured 19.81 + 99.32 and 22.55 + 109.26 ms. Matching work is a small part of load time. No new cache, compact wire format or specialized parser was introduced. A material optimization remains open. Security controls and regression checks took priority. No warm in-process domain reuse measurement.
