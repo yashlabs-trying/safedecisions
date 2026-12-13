@@ -1,0 +1,692 @@
+{
+  "A": {
+    "tests": 62,
+    "permitted": 1299,
+    "negative": 180,
+    "forced_changes": 36,
+    "single": {
+      "cpu_s": 17.32,
+      "peak_kib": 8208.0,
+      "digests": [
+        4986708169353377637,
+        5566709635454618139
+      ],
+      "elapsed_s": 17.543978377,
+      "episodes": 1000000,
+      "workers": 1,
+      "eps": 56999.61425573753,
+      "first_kib": 3796,
+      "last_kib": 3800,
+      "estimated_mib_seconds_per_1000": 0.06510392194674308
+    },
+    "parallel": {
+      "cpu_s": 21.98,
+      "peak_kib": 8148.0,
+      "digests": [
+        4986708169353377637,
+        5566709635454618139
+      ],
+      "elapsed_s": 11.410069849,
+      "episodes": 1000000,
+      "workers": 2,
+      "eps": 87641.88241035544,
+      "first_kib": 3816,
+      "last_kib": 4020,
+      "estimated_mib_seconds_per_1000": 0.04321430243552707
+    },
+    "prepare_500_False": {
+      "build_ms": 1.0664989999999999,
+      "encode_ms": 2.0599325,
+      "cli_ms": 41.000331,
+      "total_ms": 44.1926395,
+      "replayed_ms": 47.748408,
+      "rss_kib": 3468.0
+    },
+    "prepare_10000_False": {
+      "build_ms": 73.7236855,
+      "encode_ms": 249.928868,
+      "cli_ms": 84.76434950000001,
+      "total_ms": 416.567742,
+      "replayed_ms": 573.810649,
+      "rss_kib": 8726.0
+    },
+    "profile": {
+      "cpu_s": 3.12,
+      "peak_kib": 151824.0,
+      "median_ns": {
+        "10": {
+          "snapshot": 73,
+          "full_copy": 70,
+          "hash": 25,
+          "write": 196,
+          "materialize_hash": 223,
+          "serialize": 221,
+          "decode_json": 1256,
+          "global_repeat": 1194,
+          "global_random": 1195,
+          "local_repeat": 840,
+          "local_random": 840,
+          "deep": 725
+        },
+        "100": {
+          "snapshot": 120,
+          "full_copy": 174,
+          "hash": 28,
+          "write": 215,
+          "materialize_hash": 1540,
+          "serialize": 1902,
+          "decode_json": 6277,
+          "global_repeat": 6365,
+          "global_random": 6930,
+          "local_repeat": 1219,
+          "local_random": 1192,
+          "deep": 1017
+        },
+        "1000": {
+          "snapshot": 652,
+          "full_copy": 2225,
+          "hash": 30,
+          "write": 724,
+          "materialize_hash": 14903,
+          "serialize": 20019,
+          "decode_json": 110939,
+          "global_repeat": 48461,
+          "global_random": 48461,
+          "local_repeat": 1948,
+          "local_random": 2033,
+          "deep": 1425
+        },
+        "10000": {
+          "snapshot": 1269,
+          "full_copy": 10759,
+          "hash": 53,
+          "write": 1485,
+          "materialize_hash": 90554,
+          "serialize": 169575,
+          "decode_json": 695709,
+          "global_repeat": 427924,
+          "global_random": 399253,
+          "local_repeat": 3254,
+          "local_random": 3479,
+          "deep": 1709
+        },
+        "100000": {
+          "snapshot": 6262,
+          "full_copy": 209583,
+          "hash": 22,
+          "write": 6615,
+          "materialize_hash": 800216,
+          "serialize": 1339395,
+          "decode_json": 10148917,
+          "global_repeat": 3998589,
+          "global_random": 3675742,
+          "local_repeat": 11553,
+          "local_random": 11944,
+          "deep": 6854
+        },
+        "1000000": {
+          "snapshot": 27644,
+          "write": 29809
+        }
+      }
+    }
+  },
+  "F": {
+    "tests": 68,
+    "permitted": 1299,
+    "negative": 180,
+    "forced_changes": 36,
+    "single": {
+      "cpu_s": 2.99,
+      "peak_kib": 8152.0,
+      "digests": [
+        4986708169353377637,
+        5566709635454618139
+      ],
+      "elapsed_s": 3.153755356,
+      "episodes": 1000000,
+      "workers": 1,
+      "eps": 317082.29939189996,
+      "first_kib": 3724,
+      "last_kib": 3788,
+      "estimated_mib_seconds_per_1000": 0.011664459848730626
+    },
+    "parallel": {
+      "cpu_s": 3.1199999999999997,
+      "peak_kib": 8164.0,
+      "digests": [
+        4986708169353377637,
+        5566709635454618139
+      ],
+      "elapsed_s": 1.639098891,
+      "episodes": 1000000,
+      "workers": 2,
+      "eps": 610091.3163268073,
+      "first_kib": 3792,
+      "last_kib": 3988,
+      "estimated_mib_seconds_per_1000": 0.006172295788722305
+    },
+    "prepare_500_False": {
+      "build_ms": 0.980214,
+      "encode_ms": 1.8601450000000002,
+      "cli_ms": 36.6554,
+      "total_ms": 39.6649955,
+      "replayed_ms": 42.821515000000005,
+      "rss_kib": 3540.0
+    },
+    "prepare_500_True": {
+      "build_ms": 1.238668,
+      "encode_ms": 0.5122825,
+      "cli_ms": 37.1797895,
+      "total_ms": 39.228168,
+      "replayed_ms": 42.881966,
+      "rss_kib": 3530.0
+    },
+    "prepare_10000_False": {
+      "build_ms": 41.052982,
+      "encode_ms": 131.1694235,
+      "cli_ms": 68.83695800000001,
+      "total_ms": 243.280008,
+      "replayed_ms": 345.344765,
+      "rss_kib": 8772.0
+    },
+    "prepare_10000_True": {
+      "build_ms": 50.947637,
+      "encode_ms": 22.078406,
+      "cli_ms": 74.5303045,
+      "total_ms": 150.4678255,
+      "replayed_ms": 231.073144,
+      "rss_kib": 8790.0
+    },
+    "profile": {
+      "cpu_s": 1.01,
+      "peak_kib": 152264.0,
+      "median_ns": {
+        "10": {
+          "snapshot": 60,
+          "full_copy": 74,
+          "hash": 23,
+          "write": 253,
+          "materialize_hash": 602,
+          "serialize": 231,
+          "decode_json": 853,
+          "global_repeat": 605,
+          "global_random": 1047,
+          "local_repeat": 393,
+          "local_random": 981,
+          "deep": 738
+        },
+        "100": {
+          "snapshot": 93,
+          "full_copy": 259,
+          "hash": 25,
+          "write": 611,
+          "materialize_hash": 1273,
+          "serialize": 1842,
+          "decode_json": 6294,
+          "global_repeat": 827,
+          "global_random": 1300,
+          "local_repeat": 287,
+          "local_random": 1040,
+          "deep": 1129
+        },
+        "1000": {
+          "snapshot": 39,
+          "full_copy": 1771,
+          "hash": 43,
+          "write": 631,
+          "materialize_hash": 16206,
+          "serialize": 19026,
+          "decode_json": 65056,
+          "global_repeat": 305,
+          "global_random": 1663,
+          "local_repeat": 223,
+          "local_random": 1412,
+          "deep": 1338
+        },
+        "10000": {
+          "snapshot": 36,
+          "full_copy": 9965,
+          "hash": 23,
+          "write": 1512,
+          "materialize_hash": 93678,
+          "serialize": 197154,
+          "decode_json": 653516,
+          "global_repeat": 311,
+          "global_random": 2635,
+          "local_repeat": 254,
+          "local_random": 2490,
+          "deep": 1993
+        },
+        "100000": {
+          "snapshot": 60,
+          "full_copy": 340367,
+          "hash": 21,
+          "write": 7353,
+          "materialize_hash": 861933,
+          "serialize": 1604101,
+          "decode_json": 7254399,
+          "global_repeat": 566,
+          "global_random": 8199,
+          "local_repeat": 414,
+          "local_random": 8339,
+          "deep": 8999
+        },
+        "1000000": {
+          "snapshot": 41,
+          "write": 34298
+        }
+      }
+    }
+  },
+  "B": {
+    "profile": {
+      "cpu_s": 0.99,
+      "peak_kib": 151984.0,
+      "median_ns": {
+        "10": {
+          "snapshot": 96,
+          "full_copy": 118,
+          "hash": 30,
+          "write": 299,
+          "materialize_hash": 177,
+          "serialize": 146,
+          "decode_json": 842,
+          "global_repeat": 824,
+          "global_random": 838,
+          "local_repeat": 902,
+          "local_random": 556,
+          "deep": 570
+        },
+        "100": {
+          "snapshot": 122,
+          "full_copy": 157,
+          "hash": 26,
+          "write": 207,
+          "materialize_hash": 1681,
+          "serialize": 1130,
+          "decode_json": 6978,
+          "global_repeat": 1039,
+          "global_random": 793,
+          "local_repeat": 770,
+          "local_random": 1038,
+          "deep": 869
+        },
+        "1000": {
+          "snapshot": 480,
+          "full_copy": 1029,
+          "hash": 21,
+          "write": 579,
+          "materialize_hash": 8811,
+          "serialize": 11485,
+          "decode_json": 48964,
+          "global_repeat": 3289,
+          "global_random": 3953,
+          "local_repeat": 1450,
+          "local_random": 1441,
+          "deep": 1029
+        },
+        "10000": {
+          "snapshot": 1064,
+          "full_copy": 11041,
+          "hash": 21,
+          "write": 2163,
+          "materialize_hash": 66004,
+          "serialize": 99477,
+          "decode_json": 545004,
+          "global_repeat": 3525,
+          "global_random": 3464,
+          "local_repeat": 2819,
+          "local_random": 2734,
+          "deep": 1772
+        },
+        "100000": {
+          "snapshot": 5081,
+          "full_copy": 219740,
+          "hash": 28,
+          "write": 5327,
+          "materialize_hash": 913273,
+          "serialize": 2107853,
+          "decode_json": 7984299,
+          "global_repeat": 11820,
+          "global_random": 13410,
+          "local_repeat": 15538,
+          "local_random": 14451,
+          "deep": 8165
+        },
+        "1000000": {
+          "snapshot": 31543,
+          "write": 27970
+        }
+      }
+    }
+  },
+  "C": {
+    "profile": {
+      "cpu_s": 3.27,
+      "peak_kib": 152252.0,
+      "median_ns": {
+        "10": {
+          "snapshot": 39,
+          "full_copy": 86,
+          "hash": 20,
+          "write": 267,
+          "materialize_hash": 457,
+          "serialize": 250,
+          "decode_json": 818,
+          "global_repeat": 1251,
+          "global_random": 1270,
+          "local_repeat": 763,
+          "local_random": 744,
+          "deep": 801
+        },
+        "100": {
+          "snapshot": 36,
+          "full_copy": 145,
+          "hash": 67,
+          "write": 323,
+          "materialize_hash": 1531,
+          "serialize": 4483,
+          "decode_json": 6165,
+          "global_repeat": 5237,
+          "global_random": 5400,
+          "local_repeat": 1010,
+          "local_random": 1057,
+          "deep": 1483
+        },
+        "1000": {
+          "snapshot": 55,
+          "full_copy": 1169,
+          "hash": 38,
+          "write": 1133,
+          "materialize_hash": 14351,
+          "serialize": 16412,
+          "decode_json": 61242,
+          "global_repeat": 45862,
+          "global_random": 44376,
+          "local_repeat": 1409,
+          "local_random": 1313,
+          "deep": 1263
+        },
+        "10000": {
+          "snapshot": 49,
+          "full_copy": 8393,
+          "hash": 25,
+          "write": 1794,
+          "materialize_hash": 101034,
+          "serialize": 158586,
+          "decode_json": 667192,
+          "global_repeat": 421583,
+          "global_random": 419723,
+          "local_repeat": 2329,
+          "local_random": 2353,
+          "deep": 2292
+        },
+        "100000": {
+          "snapshot": 51,
+          "full_copy": 343551,
+          "hash": 40,
+          "write": 6865,
+          "materialize_hash": 1403115,
+          "serialize": 2047934,
+          "decode_json": 9040035,
+          "global_repeat": 4480118,
+          "global_random": 4412686,
+          "local_repeat": 7631,
+          "local_random": 7986,
+          "deep": 7147
+        },
+        "1000000": {
+          "snapshot": 34,
+          "write": 28253
+        }
+      }
+    }
+  },
+  "D": {
+    "profile": {
+      "cpu_s": 9.58,
+      "peak_kib": 151924.0,
+      "median_ns": {
+        "10": {
+          "snapshot": 76,
+          "full_copy": 61,
+          "hash": 35,
+          "write": 188,
+          "materialize_hash": 211,
+          "serialize": 242,
+          "decode_json": 783,
+          "global_repeat": 566,
+          "global_random": 1219,
+          "local_repeat": 527,
+          "local_random": 1006,
+          "deep": 831
+        },
+        "100": {
+          "snapshot": 121,
+          "full_copy": 148,
+          "hash": 26,
+          "write": 311,
+          "materialize_hash": 1070,
+          "serialize": 1891,
+          "decode_json": 8435,
+          "global_repeat": 2619,
+          "global_random": 7658,
+          "local_repeat": 2440,
+          "local_random": 1275,
+          "deep": 1271
+        },
+        "1000": {
+          "snapshot": 538,
+          "full_copy": 1236,
+          "hash": 21,
+          "write": 803,
+          "materialize_hash": 11785,
+          "serialize": 58723,
+          "decode_json": 81804,
+          "global_repeat": 21008,
+          "global_random": 53637,
+          "local_repeat": 20986,
+          "local_random": 3024,
+          "deep": 2487
+        },
+        "10000": {
+          "snapshot": 1255,
+          "full_copy": 10197,
+          "hash": 27,
+          "write": 2917,
+          "materialize_hash": 111441,
+          "serialize": 197375,
+          "decode_json": 720114,
+          "global_repeat": 209955,
+          "global_random": 490164,
+          "local_repeat": 225188,
+          "local_random": 7193,
+          "deep": 5740
+        },
+        "100000": {
+          "snapshot": 6877,
+          "full_copy": 536695,
+          "hash": 41,
+          "write": 9719,
+          "materialize_hash": 1805710,
+          "serialize": 2355069,
+          "decode_json": 20981430,
+          "global_repeat": 2355047,
+          "global_random": 5308727,
+          "local_repeat": 2426556,
+          "local_random": 31392,
+          "deep": 22286
+        },
+        "1000000": {
+          "snapshot": 32203,
+          "write": 54795
+        }
+      }
+    }
+  },
+  "E": {
+    "profile": {
+      "cpu_s": 4.3100000000000005,
+      "peak_kib": 182336.0,
+      "median_ns": {
+        "10": {
+          "snapshot": 90,
+          "full_copy": 72,
+          "hash": 28,
+          "write": 179,
+          "materialize_hash": 196,
+          "serialize": 259,
+          "decode_json": 860,
+          "global_repeat": 1260,
+          "global_random": 1166,
+          "local_repeat": 850,
+          "local_random": 837,
+          "deep": 736
+        },
+        "100": {
+          "snapshot": 136,
+          "full_copy": 198,
+          "hash": 28,
+          "write": 254,
+          "materialize_hash": 1711,
+          "serialize": 2091,
+          "decode_json": 6855,
+          "global_repeat": 5577,
+          "global_random": 5548,
+          "local_repeat": 1111,
+          "local_random": 1184,
+          "deep": 857
+        },
+        "1000": {
+          "snapshot": 560,
+          "full_copy": 1294,
+          "hash": 57,
+          "write": 709,
+          "materialize_hash": 12727,
+          "serialize": 23514,
+          "decode_json": 56733,
+          "global_repeat": 46258,
+          "global_random": 46826,
+          "local_repeat": 1938,
+          "local_random": 2044,
+          "deep": 1437
+        },
+        "10000": {
+          "snapshot": 1347,
+          "full_copy": 10189,
+          "hash": 38,
+          "write": 1426,
+          "materialize_hash": 86913,
+          "serialize": 170118,
+          "decode_json": 672520,
+          "global_repeat": 449658,
+          "global_random": 466825,
+          "local_repeat": 3758,
+          "local_random": 3496,
+          "deep": 2266
+        },
+        "100000": {
+          "snapshot": 6134,
+          "full_copy": 533677,
+          "hash": 29,
+          "write": 6540,
+          "materialize_hash": 1787994,
+          "serialize": 2061711,
+          "decode_json": 10301942,
+          "global_repeat": 5070734,
+          "global_random": 5495197,
+          "local_repeat": 15914,
+          "local_random": 15214,
+          "deep": 8451
+        },
+        "1000000": {
+          "snapshot": 36021,
+          "write": 37584
+        }
+      }
+    }
+  },
+  "G": {
+    "profile": {
+      "cpu_s": 0.91,
+      "peak_kib": 152392.0,
+      "median_ns": {
+        "10": {
+          "snapshot": 54,
+          "full_copy": 158,
+          "hash": 21,
+          "write": 286,
+          "materialize_hash": 223,
+          "serialize": 226,
+          "decode_json": 660,
+          "global_repeat": 971,
+          "global_random": 1443,
+          "local_repeat": 978,
+          "local_random": 689,
+          "deep": 928
+        },
+        "100": {
+          "snapshot": 38,
+          "full_copy": 177,
+          "hash": 25,
+          "write": 265,
+          "materialize_hash": 1124,
+          "serialize": 1873,
+          "decode_json": 6118,
+          "global_repeat": 1040,
+          "global_random": 867,
+          "local_repeat": 842,
+          "local_random": 1165,
+          "deep": 1124
+        },
+        "1000": {
+          "snapshot": 35,
+          "full_copy": 1146,
+          "hash": 19,
+          "write": 609,
+          "materialize_hash": 8237,
+          "serialize": 17735,
+          "decode_json": 44334,
+          "global_repeat": 1199,
+          "global_random": 1589,
+          "local_repeat": 1201,
+          "local_random": 1161,
+          "deep": 1412
+        },
+        "10000": {
+          "snapshot": 33,
+          "full_copy": 9845,
+          "hash": 23,
+          "write": 1212,
+          "materialize_hash": 97193,
+          "serialize": 95149,
+          "decode_json": 552811,
+          "global_repeat": 1849,
+          "global_random": 2611,
+          "local_repeat": 1841,
+          "local_random": 1817,
+          "deep": 1917
+        },
+        "100000": {
+          "snapshot": 31,
+          "full_copy": 279826,
+          "hash": 19,
+          "write": 5092,
+          "materialize_hash": 812181,
+          "serialize": 1670652,
+          "decode_json": 6287205,
+          "global_repeat": 7232,
+          "global_random": 7426,
+          "local_repeat": 7936,
+          "local_random": 7361,
+          "deep": 8086
+        },
+        "1000000": {
+          "snapshot": 38,
+          "write": 32327
+        }
+      }
+    }
+  }
+}
