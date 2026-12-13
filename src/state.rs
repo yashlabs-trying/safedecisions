@@ -6,12 +6,12 @@ pub const DEFAULT_CHUNK: usize = 64;
 
 /// Chunked copy-on-write state.
 ///
-/// * `fork()` clones a vector of chunk pointers: O(number_of_chunks), not O(values).
-/// * `set()` clones at most one chunk (only if it is shared).
+/// * `fork()` shares the directory in O(1).
+/// * The first changed write detaches a shared directory and the affected chunk.
 /// * the hash is maintained incrementally in O(1) per write.
 #[derive(Clone, Debug)]
 pub struct State {
-    chunks: Vec<Arc<Vec<Value>>>,
+    chunks: Arc<Vec<Arc<Vec<Value>>>>,
     n: usize,
     chunk_size: usize,
     hash: u64,
@@ -48,7 +48,7 @@ impl State {
             i = end;
         }
         State {
-            chunks,
+            chunks: Arc::new(chunks),
             n,
             chunk_size,
             hash,
@@ -94,12 +94,12 @@ impl State {
         let c = i / self.chunk_size;
         let o = i % self.chunk_size;
         // copy-on-write: clones the chunk only when it is shared with a parent
-        Arc::make_mut(&mut self.chunks[c])[o] = v;
+        Arc::make_mut(&mut Arc::make_mut(&mut self.chunks)[c])[o] = v;
     }
 
     pub fn to_vec(&self) -> Vec<Value> {
         let mut out = Vec::with_capacity(self.n);
-        for c in &self.chunks {
+        for c in self.chunks.iter() {
             out.extend_from_slice(c);
         }
         out
@@ -112,6 +112,14 @@ impl State {
     pub fn same(&self, other: &State) -> bool {
         if self.n != other.n || self.hash != other.hash {
             return false;
+        }
+        if Arc::ptr_eq(&self.chunks, &other.chunks) {
+            return true;
+        }
+        if self.chunk_size == other.chunk_size {
+            return self.chunks.iter().zip(other.chunks.iter()).all(|(a, b)| {
+                Arc::ptr_eq(a, b) || a.iter().zip(b.iter()).all(|(x, y)| x.identical(y))
+            });
         }
         for i in 0..self.n {
             if !self.get(i).identical(&other.get(i)) {
@@ -133,7 +141,7 @@ impl State {
         let mut seen: HashSet<*const Vec<Value>> = HashSet::new();
         let mut bytes = 0usize;
         for s in states {
-            for c in &s.chunks {
+            for c in s.chunks.iter() {
                 let p = Arc::as_ptr(c);
                 if seen.insert(p) {
                     bytes += c.capacity() * std::mem::size_of::<Value>();
