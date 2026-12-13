@@ -183,3 +183,17 @@ pub struct Branch {
     pub parent: Option<usize>,
     pub depth: usize,
 }
+
+#[cfg(test)]
+mod collision {
+    use super::*;
+    #[test]
+    fn equal_hash_does_not_establish_state_identity() {
+        let a = State::from_values(&vec![Value::Int(1); 130]);
+        let mut b = a.fork();
+        b.set(129, Value::Int(2));
+        b.hash = a.hash;
+        assert!(!a.same(&b));
+        assert!(a.same(&State::from_vec(a.to_vec(), 17)));
+    }
+}

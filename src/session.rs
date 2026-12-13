@@ -3,13 +3,14 @@
 use crate::{verify, EngineError, IncrementalExecutor, Program, Result, State, Verdict};
 use serde::Serialize;
 use std::{
-    cell::Cell,
+    cell::{Cell, RefCell},
     rc::Rc,
     sync::atomic::{AtomicBool, Ordering},
     time::Instant,
 };
 
 struct Context<'a> {
+    replay: RefCell<Option<Replay>>,
     scopes: Vec<crate::exec::Scope>,
     exec: IncrementalExecutor<'a>,
     initial: State,
@@ -24,7 +25,14 @@ pub struct Session<'a> {
     terminal: bool,
 }
 
-#[derive(Serialize, Debug)]
+#[derive(Default)]
+struct Replay {
+    last: Option<(State, State, Prediction)>,
+    hits: usize,
+    misses: usize,
+}
+
+#[derive(Clone, Serialize, Debug)]
 pub struct Prediction {
     pub schema: u32,
     pub model: String,
@@ -60,6 +68,7 @@ impl<'a> Session<'a> {
         }
         let current = initial.fork();
         let ctx = Rc::new(Context {
+            replay: RefCell::new(None),
             scopes: p.invariants.iter().map(|inv| crate::exec::Scope::new(p, &inv.expr)).collect(),
             exec,
             initial,
@@ -95,6 +104,17 @@ impl<'a> Session<'a> {
 
     pub fn observe(&self) -> &State {
         &self.current
+    }
+
+    /// Opt into one deterministic transition shared across this session's forks.
+    /// Changing the setting clears the entry and counters for every sibling.
+    pub fn set_replay_cache(&mut self, enabled: bool) {
+        *self.ctx.replay.borrow_mut() = enabled.then(Replay::default);
+    }
+
+    /// Successful reuses and lookup misses since the last configuration change.
+    pub fn replay_counts(&self) -> Option<(usize, usize)> {
+        self.ctx.replay.borrow().as_ref().map(|r| (r.hits, r.misses))
     }
 
     pub fn reset(&mut self) -> Result<()> {
@@ -144,6 +164,21 @@ impl<'a> Session<'a> {
         self.charge(1)?;
         let p = self.ctx.exec.prog;
         let action = p.find_action(id)?;
+        let cache = &self.ctx.replay;
+        if let Some(r) = cache.borrow_mut().as_mut() {
+            if let Some((before, after, pred)) = &r.last {
+                if pred.action == id && before.same(&self.current) {
+                    let result = pred.clone();
+                    let next = after.fork();
+                    self.charge(0)?;
+                    r.hits += 1;
+                    self.current = next;
+                    self.terminal = result.terminated;
+                    return Ok(result);
+                }
+            }
+            r.misses += 1;
+        }
         let out = self.ctx.exec.from_verified(&self.current, action, &self.ctx.scopes)?;
         if let Some((name, _)) = out.invariants.iter().find(|(_, ok)| !*ok) {
             return Err(EngineError::InvariantViolation { name: name.clone() });
@@ -168,7 +203,13 @@ impl<'a> Session<'a> {
             invariants: out.invariants,
             scope: "declared transition only, no optimality or physical guarantee",
         };
-        self.charge(0)?;
+        if let Some(r) = cache.borrow_mut().as_mut() {
+            let entry = (self.current.fork(), out.next.fork(), evidence.clone());
+            self.charge(0)?;
+            r.last = Some(entry);
+        } else {
+            self.charge(0)?;
+        }
         self.current = out.next;
         self.terminal = out.terminated;
         Ok(evidence)

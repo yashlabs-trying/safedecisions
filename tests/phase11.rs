@@ -37,6 +37,9 @@ fn differential_branch_sequences() {
     let oracle = ReferenceExecutor::new(&p);
     let mut rng = 19u64;
     for i in 0..4000 {
+        if i == 2000 {
+            s.set_replay_cache(true);
+        }
         rng = rng.wrapping_mul(6364136223846793005).wrapping_add(1);
         if i % 401 == 0 {
             s.reset().unwrap();
@@ -116,10 +119,36 @@ fn budget_replay_cannot_bypass_work_charge() {
     );
     let cancel = AtomicBool::new(false);
     let mut s = Session::new(&p, 1, Instant::now() + Duration::from_secs(60), &cancel).unwrap();
+    s.set_replay_cache(true);
     s.step(0).unwrap();
     assert!(s
         .step(0)
         .unwrap_err()
         .to_string()
         .contains("RESOURCE_EXHAUSTED"));
+}
+
+#[test]
+fn replay_tracks_exact_parent_action_and_session() {
+    let p = compile(json!({"name":"cache","variables":[{"name":"x","type":"int"}],
+        "actions":[{"name":"inc","effects":[{"target":"x","value":"x+1"}]},
+                   {"name":"idle"}],"reward":"x","terminations":["x==2"]}));
+    let flag = AtomicBool::new(false);
+    let mut s = session(&p, &flag);
+    let mut other = session(&p, &flag);
+    s.set_replay_cache(true);
+    let mut sibling = s.fork().unwrap();
+    assert_eq!(s.step(0).unwrap().reward, 1.0);
+    assert_eq!(sibling.step(0).unwrap().reward, 1.0);
+    assert_eq!(s.replay_counts(), Some((1, 1)));
+    assert!(s.step(0).unwrap().terminated);
+    assert!(sibling.step(0).unwrap().terminated);
+    assert!(sibling.step(0).is_err());
+    sibling.reset().unwrap();
+    assert_eq!(sibling.step(1).unwrap().reward, 0.0);
+    assert_eq!(s.replay_counts(), Some((2, 3)));
+    assert_eq!(other.replay_counts(), None);
+    assert_eq!(other.step(0).unwrap().reward, 1.0);
+    sibling.set_replay_cache(false);
+    assert_eq!(s.replay_counts(), None);
 }
