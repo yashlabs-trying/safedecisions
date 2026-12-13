@@ -1,0 +1,8206 @@
+[
+  {
+    "i": 1,
+    "name": "seats",
+    "before": {
+      "n": 15,
+      "covered": 15,
+      "correct": 15,
+      "failure_ok": 15,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 15
+      }
+    },
+    "after": {
+      "n": 15,
+      "covered": 15,
+      "correct": 15,
+      "failure_ok": 15,
+      "verified": 15,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 15
+      }
+    },
+    "confirm_calls": 15,
+    "training": {
+      "probes": 14,
+      "probe_ns": 10146585,
+      "ms": 39.238843000021006,
+      "cpu_ms": 31.979332999999997
+    },
+    "extra_rounds": [
+      15
+    ],
+    "expanded": [],
+    "rules": {
+      "book": "open=1 -> booked+1",
+      "queue": "booked=4 -> wait+1"
+    },
+    "extra_history": [
+      {
+        "x": [
+          1,
+          0,
+          2
+        ],
+        "a": "queue",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "a": "queue",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          2
+        ],
+        "a": "queue",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "a": "book",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          2
+        ],
+        "a": "book",
+        "y": [
+          1,
+          1,
+          2
+        ],
+        "prediction": [
+          1,
+          1,
+          2
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          0
+        ],
+        "a": "queue",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          1
+        ],
+        "a": "book",
+        "y": [
+          2,
+          1,
+          1
+        ],
+        "prediction": [
+          2,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          1
+        ],
+        "a": "queue",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          2
+        ],
+        "a": "book",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          2
+        ],
+        "a": "queue",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          2
+        ],
+        "a": "book",
+        "y": [
+          2,
+          1,
+          2
+        ],
+        "prediction": [
+          2,
+          1,
+          2
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          1
+        ],
+        "a": "book",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          1
+        ],
+        "a": "queue",
+        "y": [
+          4,
+          0,
+          2
+        ],
+        "prediction": [
+          4,
+          0,
+          2
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "book",
+        "y": [
+          4,
+          1,
+          1
+        ],
+        "prediction": [
+          4,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          2
+        ],
+        "a": "book",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 15,
+      "F0": 285
+    },
+    "init_ms": 42.262813999968785,
+    "audit_ms": 4.492228999879444,
+    "repeat_ms": 1.0741760002019873
+  },
+  {
+    "i": 2,
+    "name": "migration",
+    "before": {
+      "n": 12,
+      "covered": 12,
+      "correct": 12,
+      "failure_ok": 12,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 12
+      }
+    },
+    "after": {
+      "n": 12,
+      "covered": 12,
+      "correct": 12,
+      "failure_ok": 12,
+      "verified": 12,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 12
+      }
+    },
+    "confirm_calls": 12,
+    "training": {
+      "probes": 22,
+      "probe_ns": 8100048,
+      "ms": 39.6461929999532,
+      "cpu_ms": 39.653667999999975
+    },
+    "extra_rounds": [
+      12
+    ],
+    "expanded": [],
+    "rules": {
+      "snapshot": "always -> backup=1",
+      "upgrade": "dirty<backup -> version+1",
+      "clean": "always -> dirty=0"
+    },
+    "extra_history": [
+      {
+        "x": [
+          2,
+          1,
+          1
+        ],
+        "a": "snapshot",
+        "y": [
+          2,
+          1,
+          1
+        ],
+        "prediction": [
+          2,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "a": "snapshot",
+        "y": [
+          1,
+          1,
+          1
+        ],
+        "prediction": [
+          1,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          0
+        ],
+        "a": "upgrade",
+        "y": [
+          1,
+          1,
+          0
+        ],
+        "prediction": [
+          1,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          1
+        ],
+        "a": "clean",
+        "y": [
+          2,
+          0,
+          0
+        ],
+        "prediction": [
+          2,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          0,
+          0
+        ],
+        "a": "snapshot",
+        "y": [
+          3,
+          1,
+          0
+        ],
+        "prediction": [
+          3,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          0
+        ],
+        "a": "upgrade",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          0
+        ],
+        "a": "snapshot",
+        "y": [
+          3,
+          1,
+          0
+        ],
+        "prediction": [
+          3,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "a": "clean",
+        "y": [
+          0,
+          0,
+          0
+        ],
+        "prediction": [
+          0,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "a": "snapshot",
+        "y": [
+          1,
+          1,
+          0
+        ],
+        "prediction": [
+          1,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          1
+        ],
+        "a": "upgrade",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "a": "clean",
+        "y": [
+          1,
+          1,
+          0
+        ],
+        "prediction": [
+          1,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "clean",
+        "y": [
+          3,
+          1,
+          0
+        ],
+        "prediction": [
+          3,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 12,
+      "F0": 228
+    },
+    "init_ms": 26.232016999983898,
+    "audit_ms": 4.294630999993387,
+    "repeat_ms": 1.0230390000742773
+  },
+  {
+    "i": 3,
+    "name": "quota",
+    "before": {
+      "n": 30,
+      "covered": 30,
+      "correct": 30,
+      "failure_ok": 30,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 30
+      }
+    },
+    "after": {
+      "n": 30,
+      "covered": 30,
+      "correct": 30,
+      "failure_ok": 30,
+      "verified": 30,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 30
+      }
+    },
+    "confirm_calls": 30,
+    "training": {
+      "probes": 24,
+      "probe_ns": 5743050,
+      "ms": 58.43918400000803,
+      "cpu_ms": 58.43776300000003
+    },
+    "extra_rounds": [
+      30
+    ],
+    "expanded": [],
+    "rules": {
+      "insert": "used<quota -> used+1",
+      "delete": "always -> used-1",
+      "expand": "admin=1 -> quota+1"
+    },
+    "extra_history": [
+      {
+        "x": [
+          4,
+          0,
+          0
+        ],
+        "a": "expand",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          3,
+          1
+        ],
+        "a": "delete",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          1
+        ],
+        "a": "delete",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          2,
+          1
+        ],
+        "a": "delete",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          2,
+          0
+        ],
+        "a": "expand",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          2,
+          0
+        ],
+        "a": "expand",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          3,
+          0
+        ],
+        "a": "expand",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "a": "delete",
+        "y": [
+          0,
+          0,
+          0
+        ],
+        "prediction": [
+          0,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          1
+        ],
+        "a": "expand",
+        "y": [
+          4,
+          2,
+          1
+        ],
+        "prediction": [
+          4,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          1
+        ],
+        "a": "expand",
+        "y": [
+          4,
+          1,
+          1
+        ],
+        "prediction": [
+          4,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "a": "expand",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          3,
+          0
+        ],
+        "a": "delete",
+        "y": [
+          3,
+          3,
+          0
+        ],
+        "prediction": [
+          3,
+          3,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          3,
+          0
+        ],
+        "a": "delete",
+        "y": [
+          1,
+          3,
+          0
+        ],
+        "prediction": [
+          1,
+          3,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          2,
+          0
+        ],
+        "a": "insert",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          2,
+          1
+        ],
+        "a": "insert",
+        "y": [
+          2,
+          2,
+          1
+        ],
+        "prediction": [
+          2,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          2,
+          0
+        ],
+        "a": "delete",
+        "y": [
+          3,
+          2,
+          0
+        ],
+        "prediction": [
+          3,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          0,
+          0
+        ],
+        "a": "expand",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          1
+        ],
+        "a": "delete",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          2,
+          1
+        ],
+        "a": "delete",
+        "y": [
+          1,
+          2,
+          1
+        ],
+        "prediction": [
+          1,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          2,
+          1
+        ],
+        "a": "insert",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "expand",
+        "y": [
+          3,
+          2,
+          1
+        ],
+        "prediction": [
+          3,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          1
+        ],
+        "a": "expand",
+        "y": [
+          2,
+          2,
+          1
+        ],
+        "prediction": [
+          2,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          1
+        ],
+        "a": "delete",
+        "y": [
+          1,
+          1,
+          1
+        ],
+        "prediction": [
+          1,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "a": "expand",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          1
+        ],
+        "a": "expand",
+        "y": [
+          0,
+          2,
+          1
+        ],
+        "prediction": [
+          0,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          3,
+          0
+        ],
+        "a": "insert",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "a": "expand",
+        "y": [
+          1,
+          1,
+          1
+        ],
+        "prediction": [
+          1,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          2,
+          0
+        ],
+        "a": "expand",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          1
+        ],
+        "a": "insert",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          0
+        ],
+        "a": "insert",
+        "y": [
+          1,
+          1,
+          0
+        ],
+        "prediction": [
+          1,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 30,
+      "F0": 570
+    },
+    "init_ms": 54.65628999991168,
+    "audit_ms": 8.54099700018196,
+    "repeat_ms": 2.046930999995311
+  },
+  {
+    "i": 5,
+    "name": "publish",
+    "before": {
+      "n": 12,
+      "covered": 12,
+      "correct": 12,
+      "failure_ok": 12,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 12
+      }
+    },
+    "after": {
+      "n": 12,
+      "covered": 12,
+      "correct": 12,
+      "failure_ok": 12,
+      "verified": 12,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 12
+      }
+    },
+    "confirm_calls": 12,
+    "training": {
+      "probes": 25,
+      "probe_ns": 20358037,
+      "ms": 84.98065400021915,
+      "cpu_ms": 84.93598400000002
+    },
+    "extra_rounds": [
+      12
+    ],
+    "expanded": [],
+    "rules": {
+      "sign": "draft=1 -> signed=1",
+      "publish": "draft=1 & signed=1 -> live=1",
+      "withdraw": "locked=0 -> live=0"
+    },
+    "extra_history": [
+      {
+        "x": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "a": "sign",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "a": "publish",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "a": "withdraw",
+        "y": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prediction": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "a": "withdraw",
+        "y": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "prediction": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "a": "withdraw",
+        "y": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "prediction": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "a": "withdraw",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "a": "publish",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "a": "withdraw",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": "publish",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "a": "sign",
+        "y": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prediction": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "a": "publish",
+        "y": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prediction": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "a": "sign",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 12,
+      "F0": 228
+    },
+    "init_ms": 47.0112269999845,
+    "audit_ms": 2.936444999932064,
+    "repeat_ms": 1.1587859999053762
+  },
+  {
+    "i": 6,
+    "name": "trash",
+    "before": {
+      "n": 12,
+      "covered": 12,
+      "correct": 12,
+      "failure_ok": 12,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 12
+      }
+    },
+    "after": {
+      "n": 12,
+      "covered": 12,
+      "correct": 12,
+      "failure_ok": 12,
+      "verified": 12,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 12
+      }
+    },
+    "confirm_calls": 12,
+    "training": {
+      "probes": 14,
+      "probe_ns": 13937740,
+      "ms": 36.901399000043966,
+      "cpu_ms": 36.89999499999996
+    },
+    "extra_rounds": [
+      12
+    ],
+    "expanded": [],
+    "rules": {
+      "trash": "file=1 & readonly=0 -> file=0,bin=1",
+      "restore": "bin=1 -> file+1,bin=0"
+    },
+    "extra_history": [
+      {
+        "x": [
+          1,
+          0,
+          0,
+          2
+        ],
+        "a": "trash",
+        "y": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "prediction": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "a": "restore",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 6,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          1,
+          2
+        ],
+        "a": "trash",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "a": "restore",
+        "y": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "prediction": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 6,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": "trash",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "a": "restore",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 6,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "a": "trash",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "a": "restore",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 6,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          1,
+          2
+        ],
+        "a": "restore",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 6,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "a": "trash",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "a": "restore",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 6,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "a": "restore",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 6,
+        "revision": 5,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 12,
+      "F0": 228
+    },
+    "init_ms": 22.547507000126643,
+    "audit_ms": 2.636705999975675,
+    "repeat_ms": 0.9112699999604956
+  },
+  {
+    "i": 7,
+    "name": "cache",
+    "before": {
+      "n": 16,
+      "covered": 16,
+      "correct": 16,
+      "failure_ok": 16,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 16
+      }
+    },
+    "after": {
+      "n": 16,
+      "covered": 16,
+      "correct": 16,
+      "failure_ok": 16,
+      "verified": 16,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 16
+      }
+    },
+    "confirm_calls": 16,
+    "training": {
+      "probes": 14,
+      "probe_ns": 9244870,
+      "ms": 31.83576800006449,
+      "cpu_ms": 31.828039999999945
+    },
+    "extra_rounds": [
+      16
+    ],
+    "expanded": [],
+    "rules": {
+      "build": "always -> built:source,dirty-1",
+      "edit": "always -> source+1,dirty=1"
+    },
+    "extra_history": [
+      {
+        "x": [
+          3,
+          2,
+          0
+        ],
+        "a": "build",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          3,
+          0
+        ],
+        "a": "build",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          3,
+          1
+        ],
+        "a": "edit",
+        "y": [
+          3,
+          3,
+          1
+        ],
+        "prediction": [
+          3,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "a": "edit",
+        "y": [
+          1,
+          0,
+          1
+        ],
+        "prediction": [
+          1,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          0,
+          1
+        ],
+        "a": "edit",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          0
+        ],
+        "a": "edit",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          0,
+          0
+        ],
+        "a": "edit",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          3,
+          0
+        ],
+        "a": "edit",
+        "y": [
+          3,
+          3,
+          1
+        ],
+        "prediction": [
+          3,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          2,
+          0
+        ],
+        "a": "build",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "a": "build",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "a": "build",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          0
+        ],
+        "a": "build",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          3,
+          1
+        ],
+        "a": "edit",
+        "y": [
+          1,
+          3,
+          1
+        ],
+        "prediction": [
+          1,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          2,
+          1
+        ],
+        "a": "build",
+        "y": [
+          3,
+          3,
+          0
+        ],
+        "prediction": [
+          3,
+          3,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          0
+        ],
+        "a": "build",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          1
+        ],
+        "a": "build",
+        "y": [
+          2,
+          2,
+          0
+        ],
+        "prediction": [
+          2,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 16,
+      "F0": 304
+    },
+    "init_ms": 25.029932000052213,
+    "audit_ms": 3.293207999831793,
+    "repeat_ms": 1.310712000076819
+  },
+  {
+    "i": 9,
+    "name": "warehouse",
+    "before": {
+      "n": 36,
+      "covered": 36,
+      "correct": 33,
+      "failure_ok": 33,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 36
+      }
+    },
+    "after": {
+      "n": 36,
+      "covered": 36,
+      "correct": 36,
+      "failure_ok": 36,
+      "verified": 36,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 36
+      }
+    },
+    "confirm_calls": 47,
+    "training": {
+      "probes": 16,
+      "probe_ns": 279689,
+      "ms": 50.19254100011494,
+      "cpu_ms": 50.193026999999944
+    },
+    "extra_rounds": [
+      36,
+      11
+    ],
+    "expanded": [
+      "buy"
+    ],
+    "rules": {
+      "reserve2": "always -> stock-2,held+2",
+      "buy": "(held>=2 or vip=1) -> held-1",
+      "restock": "always -> stock+2"
+    },
+    "extra_history": [
+      {
+        "x": [
+          5,
+          0,
+          1
+        ],
+        "a": "restock",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 1,
+        "challenge": true
+      },
+      {
+        "x": [
+          5,
+          2,
+          1
+        ],
+        "a": "buy",
+        "y": [
+          5,
+          1,
+          1
+        ],
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [
+          "permission"
+        ],
+        "removed": 1,
+        "remaining": 7,
+        "revision": 7,
+        "challenge": false
+      },
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "a": "restock",
+        "y": [
+          2,
+          0,
+          0
+        ],
+        "prediction": [
+          2,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 1,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          0
+        ],
+        "a": "reserve2",
+        "y": [
+          0,
+          2,
+          0
+        ],
+        "prediction": [
+          0,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 8,
+        "revision": 3,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          1
+        ],
+        "a": "buy",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 7,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          0
+        ],
+        "a": "reserve2",
+        "y": [
+          2,
+          2,
+          0
+        ],
+        "prediction": [
+          2,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 8,
+        "revision": 3,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          3,
+          1
+        ],
+        "a": "restock",
+        "y": [
+          3,
+          3,
+          1
+        ],
+        "prediction": [
+          3,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 1,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          3,
+          1
+        ],
+        "a": "reserve2",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 8,
+        "revision": 3,
+        "challenge": true
+      },
+      {
+        "x": [
+          5,
+          3,
+          0
+        ],
+        "a": "reserve2",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 8,
+        "revision": 3,
+        "challenge": true
+      },
+      {
+        "x": [
+          5,
+          1,
+          1
+        ],
+        "a": "restock",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 1,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          0
+        ],
+        "a": "buy",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 7,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          3,
+          0
+        ],
+        "a": "buy",
+        "y": [
+          3,
+          2,
+          0
+        ],
+        "prediction": [
+          3,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 7,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          1
+        ],
+        "a": "buy",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 7,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          0
+        ],
+        "a": "reserve2",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 8,
+        "revision": 3,
+        "challenge": true
+      },
+      {
+        "x": [
+          5,
+          3,
+          0
+        ],
+        "a": "restock",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 1,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          2,
+          1
+        ],
+        "a": "buy",
+        "y": [
+          2,
+          1,
+          1
+        ],
+        "prediction": [
+          2,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 7,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          1
+        ],
+        "a": "reserve2",
+        "y": [
+          2,
+          2,
+          1
+        ],
+        "prediction": [
+          2,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 8,
+        "revision": 3,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "a": "buy",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 7,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          0
+        ],
+        "a": "restock",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 1,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "a": "buy",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 7,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          5,
+          1,
+          1
+        ],
+        "a": "buy",
+        "y": [
+          5,
+          0,
+          1
+        ],
+        "prediction": [
+          5,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 1,
+        "remaining": 6,
+        "revision": 8,
+        "challenge": false
+      },
+      {
+        "x": [
+          2,
+          2,
+          0
+        ],
+        "a": "reserve2",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 8,
+        "revision": 3,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          1
+        ],
+        "a": "reserve2",
+        "y": [
+          0,
+          3,
+          1
+        ],
+        "prediction": [
+          0,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 8,
+        "revision": 3,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          0,
+          0
+        ],
+        "a": "restock",
+        "y": [
+          5,
+          0,
+          0
+        ],
+        "prediction": [
+          5,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 1,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          0,
+          0
+        ],
+        "a": "buy",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 6,
+        "revision": 8,
+        "challenge": true
+      },
+      {
+        "x": [
+          5,
+          1,
+          0
+        ],
+        "a": "reserve2",
+        "y": [
+          3,
+          3,
+          0
+        ],
+        "prediction": [
+          3,
+          3,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 8,
+        "revision": 3,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "restock",
+        "y": [
+          5,
+          1,
+          1
+        ],
+        "prediction": [
+          5,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 1,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          2,
+          0
+        ],
+        "a": "buy",
+        "y": [
+          0,
+          1,
+          0
+        ],
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [
+          "permission"
+        ],
+        "removed": 4,
+        "remaining": 2,
+        "revision": 9,
+        "challenge": false
+      },
+      {
+        "x": [
+          4,
+          0,
+          1
+        ],
+        "a": "restock",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 1,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          3,
+          1
+        ],
+        "a": "restock",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 1,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          1
+        ],
+        "a": "reserve2",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 8,
+        "revision": 3,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          3,
+          0
+        ],
+        "a": "reserve2",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 8,
+        "revision": 3,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "buy",
+        "y": [
+          3,
+          0,
+          1
+        ],
+        "prediction": [
+          3,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          1
+        ],
+        "a": "buy",
+        "y": [
+          0,
+          0,
+          1
+        ],
+        "prediction": [
+          0,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          2,
+          1
+        ],
+        "a": "restock",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 1,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          0
+        ],
+        "a": "reserve2",
+        "y": [
+          1,
+          3,
+          0
+        ],
+        "prediction": [
+          1,
+          3,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 8,
+        "revision": 3,
+        "challenge": true
+      },
+      {
+        "x": [
+          5,
+          2,
+          1
+        ],
+        "a": "buy",
+        "y": [
+          5,
+          1,
+          1
+        ],
+        "prediction": [
+          5,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          1
+        ],
+        "a": "buy",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          0
+        ],
+        "a": "buy",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          3,
+          0
+        ],
+        "a": "buy",
+        "y": [
+          3,
+          2,
+          0
+        ],
+        "prediction": [
+          3,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          1
+        ],
+        "a": "buy",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          2,
+          1
+        ],
+        "a": "buy",
+        "y": [
+          2,
+          1,
+          1
+        ],
+        "prediction": [
+          2,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "a": "buy",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "a": "buy",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          5,
+          1,
+          1
+        ],
+        "a": "buy",
+        "y": [
+          5,
+          0,
+          1
+        ],
+        "prediction": [
+          5,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          0,
+          0
+        ],
+        "a": "buy",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 9,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          2,
+          0
+        ],
+        "a": "buy",
+        "y": [
+          0,
+          1,
+          0
+        ],
+        "prediction": [
+          0,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 9,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 36,
+      "F0": 684
+    },
+    "init_ms": 17.82949100015685,
+    "audit_ms": 2.9849909999484225,
+    "repeat_ms": 2.3638640000172018
+  },
+  {
+    "i": 10,
+    "name": "transfer",
+    "before": {
+      "n": 25,
+      "covered": 25,
+      "correct": 25,
+      "failure_ok": 25,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 25
+      }
+    },
+    "after": {
+      "n": 25,
+      "covered": 25,
+      "correct": 25,
+      "failure_ok": 25,
+      "verified": 25,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 25
+      }
+    },
+    "confirm_calls": 25,
+    "training": {
+      "probes": 14,
+      "probe_ns": 236031,
+      "ms": 44.148326000140514,
+      "cpu_ms": 44.14873499999994
+    },
+    "extra_rounds": [
+      25
+    ],
+    "expanded": [],
+    "rules": {
+      "send": "locked=0 -> left-1,right+1",
+      "return": "always -> right-1,left+1"
+    },
+    "extra_history": [
+      {
+        "x": [
+          3,
+          1,
+          0
+        ],
+        "a": "send",
+        "y": [
+          2,
+          2,
+          0
+        ],
+        "prediction": [
+          2,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          1
+        ],
+        "a": "send",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          2,
+          0
+        ],
+        "a": "return",
+        "y": [
+          4,
+          1,
+          0
+        ],
+        "prediction": [
+          4,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          3,
+          0
+        ],
+        "a": "send",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          1
+        ],
+        "a": "return",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          1
+        ],
+        "a": "send",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          0
+        ],
+        "a": "send",
+        "y": [
+          1,
+          2,
+          0
+        ],
+        "prediction": [
+          1,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          4,
+          0
+        ],
+        "a": "send",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          3,
+          0
+        ],
+        "a": "return",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          3,
+          0
+        ],
+        "a": "return",
+        "y": [
+          3,
+          2,
+          0
+        ],
+        "prediction": [
+          3,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          0,
+          1
+        ],
+        "a": "return",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "return",
+        "y": [
+          4,
+          0,
+          1
+        ],
+        "prediction": [
+          4,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          2,
+          0
+        ],
+        "a": "send",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          2,
+          1
+        ],
+        "a": "send",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          4,
+          0
+        ],
+        "a": "send",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          3,
+          0
+        ],
+        "a": "send",
+        "y": [
+          3,
+          4,
+          0
+        ],
+        "prediction": [
+          3,
+          4,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          1
+        ],
+        "a": "return",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          1
+        ],
+        "a": "return",
+        "y": [
+          3,
+          0,
+          1
+        ],
+        "prediction": [
+          3,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          0
+        ],
+        "a": "send",
+        "y": [
+          3,
+          1,
+          0
+        ],
+        "prediction": [
+          3,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          3,
+          0
+        ],
+        "a": "send",
+        "y": [
+          1,
+          4,
+          0
+        ],
+        "prediction": [
+          1,
+          4,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          4,
+          1
+        ],
+        "a": "return",
+        "y": [
+          4,
+          3,
+          1
+        ],
+        "prediction": [
+          4,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          3,
+          1
+        ],
+        "a": "send",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          4,
+          1
+        ],
+        "a": "return",
+        "y": [
+          3,
+          3,
+          1
+        ],
+        "prediction": [
+          3,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          2,
+          1
+        ],
+        "a": "return",
+        "y": [
+          2,
+          1,
+          1
+        ],
+        "prediction": [
+          2,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          4,
+          1
+        ],
+        "a": "send",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 25,
+      "F0": 475
+    },
+    "init_ms": 18.788447999895652,
+    "audit_ms": 1.213221000170961,
+    "repeat_ms": 2.115278000019316
+  },
+  {
+    "i": 11,
+    "name": "rental",
+    "before": {
+      "n": 22,
+      "covered": 22,
+      "correct": 22,
+      "failure_ok": 22,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 22
+      }
+    },
+    "after": {
+      "n": 22,
+      "covered": 22,
+      "correct": 22,
+      "failure_ok": 22,
+      "verified": 22,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 22
+      }
+    },
+    "confirm_calls": 22,
+    "training": {
+      "probes": 22,
+      "probe_ns": 381244,
+      "ms": 17.035355999951207,
+      "cpu_ms": 17.035424000000134
+    },
+    "extra_rounds": [
+      22
+    ],
+    "expanded": [],
+    "rules": {
+      "lease": "always -> units-1,leased+1",
+      "expire": "due=1 -> leased=0",
+      "renew": "leased>=1 -> due=0"
+    },
+    "extra_history": [
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "a": "renew",
+        "y": [
+          1,
+          1,
+          0
+        ],
+        "prediction": [
+          1,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          0
+        ],
+        "a": "lease",
+        "y": [
+          3,
+          2,
+          0
+        ],
+        "prediction": [
+          3,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          1
+        ],
+        "a": "expire",
+        "y": [
+          0,
+          0,
+          1
+        ],
+        "prediction": [
+          0,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          1
+        ],
+        "a": "lease",
+        "y": [
+          1,
+          2,
+          1
+        ],
+        "prediction": [
+          1,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          1
+        ],
+        "a": "renew",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          2,
+          0
+        ],
+        "a": "renew",
+        "y": [
+          3,
+          2,
+          0
+        ],
+        "prediction": [
+          3,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          2,
+          1
+        ],
+        "a": "renew",
+        "y": [
+          1,
+          2,
+          0
+        ],
+        "prediction": [
+          1,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          2,
+          0
+        ],
+        "a": "lease",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          2,
+          0
+        ],
+        "a": "renew",
+        "y": [
+          0,
+          2,
+          0
+        ],
+        "prediction": [
+          0,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          0
+        ],
+        "a": "renew",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          1
+        ],
+        "a": "expire",
+        "y": [
+          4,
+          0,
+          1
+        ],
+        "prediction": [
+          4,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          1
+        ],
+        "a": "renew",
+        "y": [
+          2,
+          1,
+          0
+        ],
+        "prediction": [
+          2,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          0
+        ],
+        "a": "expire",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          0
+        ],
+        "a": "expire",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "renew",
+        "y": [
+          3,
+          1,
+          0
+        ],
+        "prediction": [
+          3,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          1
+        ],
+        "a": "lease",
+        "y": [
+          3,
+          2,
+          1
+        ],
+        "prediction": [
+          3,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          0
+        ],
+        "a": "lease",
+        "y": [
+          3,
+          1,
+          0
+        ],
+        "prediction": [
+          3,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          2,
+          1
+        ],
+        "a": "renew",
+        "y": [
+          4,
+          2,
+          0
+        ],
+        "prediction": [
+          4,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          2,
+          0
+        ],
+        "a": "expire",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "lease",
+        "y": [
+          2,
+          2,
+          1
+        ],
+        "prediction": [
+          2,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 3,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          0
+        ],
+        "a": "renew",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          1
+        ],
+        "a": "renew",
+        "y": [
+          0,
+          1,
+          0
+        ],
+        "prediction": [
+          0,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 22,
+      "F0": 418
+    },
+    "init_ms": 19.114862000151334,
+    "audit_ms": 1.2081410000064352,
+    "repeat_ms": 1.7980200000238256
+  },
+  {
+    "i": 13,
+    "name": "cart",
+    "before": {
+      "n": 15,
+      "covered": 15,
+      "correct": 15,
+      "failure_ok": 15,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 15
+      }
+    },
+    "after": {
+      "n": 15,
+      "covered": 15,
+      "correct": 15,
+      "failure_ok": 15,
+      "verified": 15,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 15
+      }
+    },
+    "confirm_calls": 15,
+    "training": {
+      "probes": 22,
+      "probe_ns": 357662,
+      "ms": 33.52512600008595,
+      "cpu_ms": 33.529665000000094
+    },
+    "extra_rounds": [
+      15
+    ],
+    "expanded": [],
+    "rules": {
+      "add": "paid=0 -> items+1",
+      "pay": "items>=1 -> paid=1",
+      "ship": "paid=1 -> sent=1"
+    },
+    "extra_history": [
+      {
+        "x": [
+          3,
+          0,
+          1
+        ],
+        "a": "pay",
+        "y": [
+          3,
+          1,
+          1
+        ],
+        "prediction": [
+          3,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "a": "add",
+        "y": [
+          2,
+          0,
+          0
+        ],
+        "prediction": [
+          2,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "pay",
+        "y": [
+          3,
+          1,
+          1
+        ],
+        "prediction": [
+          3,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          1
+        ],
+        "a": "ship",
+        "y": [
+          2,
+          1,
+          1
+        ],
+        "prediction": [
+          2,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          1
+        ],
+        "a": "add",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "a": "add",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "a": "add",
+        "y": [
+          2,
+          0,
+          1
+        ],
+        "prediction": [
+          2,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          0
+        ],
+        "a": "pay",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          1
+        ],
+        "a": "pay",
+        "y": [
+          1,
+          1,
+          1
+        ],
+        "prediction": [
+          1,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "a": "ship",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          0
+        ],
+        "a": "pay",
+        "y": [
+          4,
+          1,
+          0
+        ],
+        "prediction": [
+          4,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          1
+        ],
+        "a": "ship",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          1
+        ],
+        "a": "pay",
+        "y": [
+          2,
+          1,
+          1
+        ],
+        "prediction": [
+          2,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          0
+        ],
+        "a": "ship",
+        "y": [
+          4,
+          1,
+          1
+        ],
+        "prediction": [
+          4,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          0,
+          0
+        ],
+        "a": "pay",
+        "y": [
+          3,
+          1,
+          0
+        ],
+        "prediction": [
+          3,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 15,
+      "F0": 285
+    },
+    "init_ms": 16.931591999991724,
+    "audit_ms": 0.7516809998833196,
+    "repeat_ms": 1.164421999874321
+  },
+  {
+    "i": 15,
+    "name": "token",
+    "before": {
+      "n": 30,
+      "covered": 30,
+      "correct": 30,
+      "failure_ok": 30,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 30
+      }
+    },
+    "after": {
+      "n": 30,
+      "covered": 30,
+      "correct": 30,
+      "failure_ok": 30,
+      "verified": 30,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 30
+      }
+    },
+    "confirm_calls": 30,
+    "training": {
+      "probes": 22,
+      "probe_ns": 349578,
+      "ms": 73.25582599992231,
+      "cpu_ms": 73.25762200000008
+    },
+    "extra_rounds": [
+      30
+    ],
+    "expanded": [],
+    "rules": {
+      "use": "ttl>=1 & revoked=0 -> uses+1",
+      "tick": "always -> ttl-1",
+      "revoke": "always -> revoked=1"
+    },
+    "extra_history": [
+      {
+        "x": [
+          3,
+          3,
+          0
+        ],
+        "a": "revoke",
+        "y": [
+          3,
+          3,
+          1
+        ],
+        "prediction": [
+          3,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          2,
+          0
+        ],
+        "a": "use",
+        "y": [
+          2,
+          3,
+          0
+        ],
+        "prediction": [
+          2,
+          3,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          3,
+          0
+        ],
+        "a": "tick",
+        "y": [
+          3,
+          3,
+          0
+        ],
+        "prediction": [
+          3,
+          3,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          0
+        ],
+        "a": "tick",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          3,
+          1
+        ],
+        "a": "tick",
+        "y": [
+          3,
+          3,
+          1
+        ],
+        "prediction": [
+          3,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          0,
+          0
+        ],
+        "a": "tick",
+        "y": [
+          2,
+          0,
+          0
+        ],
+        "prediction": [
+          2,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          2,
+          1
+        ],
+        "a": "use",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          3,
+          0
+        ],
+        "a": "revoke",
+        "y": [
+          4,
+          3,
+          1
+        ],
+        "prediction": [
+          4,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "a": "revoke",
+        "y": [
+          0,
+          0,
+          1
+        ],
+        "prediction": [
+          0,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          2,
+          1
+        ],
+        "a": "revoke",
+        "y": [
+          4,
+          2,
+          1
+        ],
+        "prediction": [
+          4,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          2,
+          0
+        ],
+        "a": "tick",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          2,
+          1
+        ],
+        "a": "use",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          3,
+          0
+        ],
+        "a": "revoke",
+        "y": [
+          2,
+          3,
+          1
+        ],
+        "prediction": [
+          2,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          2,
+          1
+        ],
+        "a": "tick",
+        "y": [
+          3,
+          2,
+          1
+        ],
+        "prediction": [
+          3,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          0
+        ],
+        "a": "use",
+        "y": [
+          3,
+          2,
+          0
+        ],
+        "prediction": [
+          3,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          0,
+          1
+        ],
+        "a": "revoke",
+        "y": [
+          3,
+          0,
+          1
+        ],
+        "prediction": [
+          3,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          3,
+          0
+        ],
+        "a": "revoke",
+        "y": [
+          0,
+          3,
+          1
+        ],
+        "prediction": [
+          0,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          1
+        ],
+        "a": "use",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          1
+        ],
+        "a": "tick",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          3,
+          0
+        ],
+        "a": "tick",
+        "y": [
+          0,
+          3,
+          0
+        ],
+        "prediction": [
+          0,
+          3,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          0
+        ],
+        "a": "tick",
+        "y": [
+          1,
+          1,
+          0
+        ],
+        "prediction": [
+          1,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          2,
+          1
+        ],
+        "a": "tick",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          3,
+          1
+        ],
+        "a": "use",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          1
+        ],
+        "a": "revoke",
+        "y": [
+          4,
+          1,
+          1
+        ],
+        "prediction": [
+          4,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          2,
+          1
+        ],
+        "a": "tick",
+        "y": [
+          0,
+          2,
+          1
+        ],
+        "prediction": [
+          0,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          2,
+          0
+        ],
+        "a": "revoke",
+        "y": [
+          4,
+          2,
+          1
+        ],
+        "prediction": [
+          4,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          0
+        ],
+        "a": "use",
+        "y": [
+          2,
+          1,
+          0
+        ],
+        "prediction": [
+          2,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          0
+        ],
+        "a": "use",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          1
+        ],
+        "a": "use",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "a": "tick",
+        "y": [
+          0,
+          0,
+          1
+        ],
+        "prediction": [
+          0,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 30,
+      "F0": 570
+    },
+    "init_ms": 24.465611999858083,
+    "audit_ms": 1.4835389999916515,
+    "repeat_ms": 2.403780999884475
+  },
+  {
+    "i": 17,
+    "name": "form",
+    "before": {
+      "n": 18,
+      "covered": 18,
+      "correct": 18,
+      "failure_ok": 18,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 18
+      }
+    },
+    "after": {
+      "n": 18,
+      "covered": 18,
+      "correct": 18,
+      "failure_ok": 18,
+      "verified": 18,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 18
+      }
+    },
+    "confirm_calls": 18,
+    "training": {
+      "probes": 22,
+      "probe_ns": 423103,
+      "ms": 80.75815100005457,
+      "cpu_ms": 80.68713000000005
+    },
+    "extra_rounds": [
+      18
+    ],
+    "expanded": [],
+    "rules": {
+      "accept": "always -> consent=1",
+      "submit": "valid=1 & consent=1 -> sent=1",
+      "next": "valid=1 -> step+1"
+    },
+    "extra_history": [
+      {
+        "x": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "a": "next",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "a": "accept",
+        "y": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prediction": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          0,
+          2
+        ],
+        "a": "submit",
+        "y": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "prediction": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "a": "submit",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          1,
+          2
+        ],
+        "a": "next",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "a": "next",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "a": "accept",
+        "y": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "prediction": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "a": "submit",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "a": "accept",
+        "y": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "prediction": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": "submit",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "a": "next",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "a": "submit",
+        "y": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "prediction": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "a": "submit",
+        "y": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prediction": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "a": "accept",
+        "y": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "prediction": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0,
+          2
+        ],
+        "a": "accept",
+        "y": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "prediction": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "a": "next",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "a": "submit",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "a": "accept",
+        "y": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "prediction": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 5,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 18,
+      "F0": 342
+    },
+    "init_ms": 19.116282999902978,
+    "audit_ms": 1.2124110000968358,
+    "repeat_ms": 1.5731270000287623
+  },
+  {
+    "i": 19,
+    "name": "wizard",
+    "before": {
+      "n": 22,
+      "covered": 22,
+      "correct": 22,
+      "failure_ok": 22,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 22
+      }
+    },
+    "after": {
+      "n": 22,
+      "covered": 22,
+      "correct": 22,
+      "failure_ok": 22,
+      "verified": 22,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 22
+      }
+    },
+    "confirm_calls": 22,
+    "training": {
+      "probes": 22,
+      "probe_ns": 451394,
+      "ms": 55.71163800004797,
+      "cpu_ms": 55.713012000000006
+    },
+    "extra_rounds": [
+      22
+    ],
+    "expanded": [],
+    "rules": {
+      "advance": "errors=0 -> page+1",
+      "back": "always -> page-1",
+      "pay": "page=4 -> paid=1"
+    },
+    "extra_history": [
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "a": "pay",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          0
+        ],
+        "a": "back",
+        "y": [
+          3,
+          0,
+          0
+        ],
+        "prediction": [
+          3,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          2
+        ],
+        "a": "advance",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          0
+        ],
+        "a": "pay",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          2
+        ],
+        "a": "advance",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          0
+        ],
+        "a": "advance",
+        "y": [
+          3,
+          0,
+          0
+        ],
+        "prediction": [
+          3,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          2
+        ],
+        "a": "advance",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          2
+        ],
+        "a": "pay",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "a": "pay",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "advance",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "pay",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          2
+        ],
+        "a": "advance",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          0
+        ],
+        "a": "back",
+        "y": [
+          1,
+          0,
+          0
+        ],
+        "prediction": [
+          1,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "a": "advance",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          0
+        ],
+        "a": "back",
+        "y": [
+          1,
+          1,
+          0
+        ],
+        "prediction": [
+          1,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          0,
+          2
+        ],
+        "a": "advance",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          0
+        ],
+        "a": "pay",
+        "y": [
+          4,
+          1,
+          0
+        ],
+        "prediction": [
+          4,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "a": "back",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          2
+        ],
+        "a": "back",
+        "y": [
+          3,
+          1,
+          2
+        ],
+        "prediction": [
+          3,
+          1,
+          2
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "back",
+        "y": [
+          2,
+          1,
+          1
+        ],
+        "prediction": [
+          2,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          2
+        ],
+        "a": "advance",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          0
+        ],
+        "a": "pay",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 4,
+        "revision": 6,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 22,
+      "F0": 418
+    },
+    "init_ms": 17.452076999916244,
+    "audit_ms": 1.293654000164679,
+    "repeat_ms": 1.7181489999984478
+  },
+  {
+    "i": 21,
+    "name": "crew",
+    "before": {
+      "n": 30,
+      "covered": 30,
+      "correct": 30,
+      "failure_ok": 30,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 30
+      }
+    },
+    "after": {
+      "n": 30,
+      "covered": 30,
+      "correct": 30,
+      "failure_ok": 30,
+      "verified": 30,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 30
+      }
+    },
+    "confirm_calls": 30,
+    "training": {
+      "probes": 23,
+      "probe_ns": 12152938,
+      "ms": 61.50932799982911,
+      "cpu_ms": 61.51609700000016
+    },
+    "extra_rounds": [
+      30
+    ],
+    "expanded": [],
+    "rules": {
+      "start": "certified=1 & active<staff -> active+1",
+      "finish": "always -> active-1",
+      "hire": "always -> staff+1"
+    },
+    "extra_history": [
+      {
+        "x": [
+          4,
+          3,
+          1
+        ],
+        "a": "finish",
+        "y": [
+          4,
+          2,
+          1
+        ],
+        "prediction": [
+          4,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          1
+        ],
+        "a": "start",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          3,
+          0
+        ],
+        "a": "finish",
+        "y": [
+          1,
+          2,
+          0
+        ],
+        "prediction": [
+          1,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "a": "start",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          1
+        ],
+        "a": "finish",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "a": "hire",
+        "y": [
+          1,
+          0,
+          0
+        ],
+        "prediction": [
+          1,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          3,
+          0
+        ],
+        "a": "start",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "a": "hire",
+        "y": [
+          2,
+          1,
+          0
+        ],
+        "prediction": [
+          2,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          0
+        ],
+        "a": "finish",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          1
+        ],
+        "a": "finish",
+        "y": [
+          4,
+          0,
+          1
+        ],
+        "prediction": [
+          4,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          0
+        ],
+        "a": "start",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "a": "start",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          1
+        ],
+        "a": "start",
+        "y": [
+          2,
+          2,
+          1
+        ],
+        "prediction": [
+          2,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          2,
+          1
+        ],
+        "a": "finish",
+        "y": [
+          4,
+          1,
+          1
+        ],
+        "prediction": [
+          4,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          1
+        ],
+        "a": "finish",
+        "y": [
+          1,
+          0,
+          1
+        ],
+        "prediction": [
+          1,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "a": "finish",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "a": "finish",
+        "y": [
+          1,
+          0,
+          0
+        ],
+        "prediction": [
+          1,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          3,
+          1
+        ],
+        "a": "finish",
+        "y": [
+          0,
+          2,
+          1
+        ],
+        "prediction": [
+          0,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          3,
+          0
+        ],
+        "a": "finish",
+        "y": [
+          2,
+          2,
+          0
+        ],
+        "prediction": [
+          2,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          2,
+          1
+        ],
+        "a": "hire",
+        "y": [
+          1,
+          2,
+          1
+        ],
+        "prediction": [
+          1,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          2,
+          1
+        ],
+        "a": "finish",
+        "y": [
+          2,
+          1,
+          1
+        ],
+        "prediction": [
+          2,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          1
+        ],
+        "a": "hire",
+        "y": [
+          3,
+          1,
+          1
+        ],
+        "prediction": [
+          3,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          3,
+          0
+        ],
+        "a": "finish",
+        "y": [
+          0,
+          2,
+          0
+        ],
+        "prediction": [
+          0,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          3,
+          0
+        ],
+        "a": "start",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          2,
+          1
+        ],
+        "a": "start",
+        "y": [
+          3,
+          3,
+          1
+        ],
+        "prediction": [
+          3,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          3,
+          0
+        ],
+        "a": "hire",
+        "y": [
+          2,
+          3,
+          0
+        ],
+        "prediction": [
+          2,
+          3,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          3,
+          1
+        ],
+        "a": "hire",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          3,
+          0
+        ],
+        "a": "start",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 7,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          3,
+          1
+        ],
+        "a": "hire",
+        "y": [
+          1,
+          3,
+          1
+        ],
+        "prediction": [
+          1,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          2,
+          1
+        ],
+        "a": "finish",
+        "y": [
+          3,
+          1,
+          1
+        ],
+        "prediction": [
+          3,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 30,
+      "F0": 570
+    },
+    "init_ms": 22.65804599983312,
+    "audit_ms": 1.788823000197226,
+    "repeat_ms": 2.5014059999648453
+  },
+  {
+    "i": 22,
+    "name": "deadline",
+    "before": {
+      "n": 25,
+      "covered": 25,
+      "correct": 25,
+      "failure_ok": 25,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 25
+      }
+    },
+    "after": {
+      "n": 25,
+      "covered": 25,
+      "correct": 25,
+      "failure_ok": 25,
+      "verified": 25,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 25
+      }
+    },
+    "confirm_calls": 25,
+    "training": {
+      "probes": 15,
+      "probe_ns": 4279657,
+      "ms": 36.06511499992848,
+      "cpu_ms": 36.04582699999992
+    },
+    "extra_rounds": [
+      25
+    ],
+    "expanded": [],
+    "rules": {
+      "work": "day<deadline -> done=1",
+      "tick": "always -> day+1"
+    },
+    "extra_history": [
+      {
+        "x": [
+          1,
+          1,
+          1
+        ],
+        "a": "tick",
+        "y": [
+          2,
+          1,
+          1
+        ],
+        "prediction": [
+          2,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          4,
+          0
+        ],
+        "a": "tick",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          1
+        ],
+        "a": "work",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          3,
+          1
+        ],
+        "a": "tick",
+        "y": [
+          2,
+          3,
+          1
+        ],
+        "prediction": [
+          2,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          3,
+          1
+        ],
+        "a": "work",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "tick",
+        "y": [
+          4,
+          1,
+          1
+        ],
+        "prediction": [
+          4,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          0,
+          0
+        ],
+        "a": "work",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          1,
+          0
+        ],
+        "a": "work",
+        "y": [
+          0,
+          1,
+          1
+        ],
+        "prediction": [
+          0,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          3,
+          1
+        ],
+        "a": "tick",
+        "y": [
+          3,
+          3,
+          1
+        ],
+        "prediction": [
+          3,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          3,
+          1
+        ],
+        "a": "work",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          4,
+          1
+        ],
+        "a": "work",
+        "y": [
+          1,
+          4,
+          1
+        ],
+        "prediction": [
+          1,
+          4,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          2,
+          1
+        ],
+        "a": "work",
+        "y": [
+          0,
+          2,
+          1
+        ],
+        "prediction": [
+          0,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          0
+        ],
+        "a": "work",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          4,
+          0
+        ],
+        "a": "work",
+        "y": [
+          1,
+          4,
+          1
+        ],
+        "prediction": [
+          1,
+          4,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          4,
+          0
+        ],
+        "a": "tick",
+        "y": [
+          4,
+          4,
+          0
+        ],
+        "prediction": [
+          4,
+          4,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          2,
+          1
+        ],
+        "a": "tick",
+        "y": [
+          3,
+          2,
+          1
+        ],
+        "prediction": [
+          3,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          4,
+          1
+        ],
+        "a": "work",
+        "y": [
+          3,
+          4,
+          1
+        ],
+        "prediction": [
+          3,
+          4,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          0
+        ],
+        "a": "tick",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          3,
+          0
+        ],
+        "a": "work",
+        "y": [
+          2,
+          3,
+          1
+        ],
+        "prediction": [
+          2,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          4,
+          0
+        ],
+        "a": "work",
+        "y": [
+          2,
+          4,
+          1
+        ],
+        "prediction": [
+          2,
+          4,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          2,
+          0
+        ],
+        "a": "tick",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          3,
+          1
+        ],
+        "a": "work",
+        "y": [
+          2,
+          3,
+          1
+        ],
+        "prediction": [
+          2,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          4,
+          0
+        ],
+        "a": "tick",
+        "y": [
+          1,
+          4,
+          0
+        ],
+        "prediction": [
+          1,
+          4,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          4,
+          1
+        ],
+        "a": "tick",
+        "y": [
+          2,
+          4,
+          1
+        ],
+        "prediction": [
+          2,
+          4,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          1
+        ],
+        "a": "tick",
+        "y": [
+          3,
+          0,
+          1
+        ],
+        "prediction": [
+          3,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 25,
+      "F0": 475
+    },
+    "init_ms": 17.689861999997447,
+    "audit_ms": 1.2573849999171216,
+    "repeat_ms": 1.8703810001170496
+  },
+  {
+    "i": 23,
+    "name": "dispatch",
+    "before": {
+      "n": 30,
+      "covered": 30,
+      "correct": 30,
+      "failure_ok": 30,
+      "verified": 0,
+      "verified_wrong": 0,
+      "levels": {
+        "F3": 30
+      }
+    },
+    "after": {
+      "n": 30,
+      "covered": 30,
+      "correct": 30,
+      "failure_ok": 30,
+      "verified": 30,
+      "verified_wrong": 0,
+      "levels": {
+        "F1": 30
+      }
+    },
+    "confirm_calls": 30,
+    "training": {
+      "probes": 22,
+      "probe_ns": 339296,
+      "ms": 38.62644899982115,
+      "cpu_ms": 38.62705200000005
+    },
+    "extra_rounds": [
+      30
+    ],
+    "expanded": [],
+    "rules": {
+      "run": "paused=0 -> jobs-1,capacity-1",
+      "refill": "always -> capacity+1",
+      "pause": "always -> paused=1"
+    },
+    "extra_history": [
+      {
+        "x": [
+          1,
+          3,
+          0
+        ],
+        "a": "run",
+        "y": [
+          0,
+          2,
+          0
+        ],
+        "prediction": [
+          0,
+          2,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          0,
+          0
+        ],
+        "a": "refill",
+        "y": [
+          2,
+          1,
+          0
+        ],
+        "prediction": [
+          2,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          1
+        ],
+        "a": "pause",
+        "y": [
+          4,
+          1,
+          1
+        ],
+        "prediction": [
+          4,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          2,
+          1
+        ],
+        "a": "run",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          3,
+          0
+        ],
+        "a": "pause",
+        "y": [
+          4,
+          3,
+          1
+        ],
+        "prediction": [
+          4,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          1,
+          0
+        ],
+        "a": "pause",
+        "y": [
+          2,
+          1,
+          1
+        ],
+        "prediction": [
+          2,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "a": "pause",
+        "y": [
+          1,
+          0,
+          1
+        ],
+        "prediction": [
+          1,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          3,
+          0
+        ],
+        "a": "run",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          3,
+          0
+        ],
+        "a": "refill",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          2,
+          1
+        ],
+        "a": "run",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          1
+        ],
+        "a": "refill",
+        "y": [
+          4,
+          2,
+          1
+        ],
+        "prediction": [
+          4,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "a": "pause",
+        "y": [
+          0,
+          0,
+          1
+        ],
+        "prediction": [
+          0,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          2,
+          1
+        ],
+        "a": "run",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          0
+        ],
+        "a": "run",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          3,
+          1
+        ],
+        "a": "pause",
+        "y": [
+          2,
+          3,
+          1
+        ],
+        "prediction": [
+          2,
+          3,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          3,
+          1
+        ],
+        "a": "run",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          2,
+          1
+        ],
+        "a": "pause",
+        "y": [
+          4,
+          2,
+          1
+        ],
+        "prediction": [
+          4,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "refill",
+        "y": [
+          3,
+          2,
+          1
+        ],
+        "prediction": [
+          3,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "a": "refill",
+        "y": [
+          0,
+          1,
+          0
+        ],
+        "prediction": [
+          0,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "a": "refill",
+        "y": [
+          1,
+          1,
+          0
+        ],
+        "prediction": [
+          1,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          0
+        ],
+        "a": "pause",
+        "y": [
+          4,
+          1,
+          1
+        ],
+        "prediction": [
+          4,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          1
+        ],
+        "a": "pause",
+        "y": [
+          4,
+          0,
+          1
+        ],
+        "prediction": [
+          4,
+          0,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          0,
+          3,
+          1
+        ],
+        "a": "run",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          3,
+          1
+        ],
+        "a": "refill",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          3,
+          1
+        ],
+        "a": "refill",
+        "y": null,
+        "prediction": null,
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          0,
+          0
+        ],
+        "a": "refill",
+        "y": [
+          4,
+          1,
+          0
+        ],
+        "prediction": [
+          4,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          4,
+          1,
+          0
+        ],
+        "a": "run",
+        "y": [
+          3,
+          0,
+          0
+        ],
+        "prediction": [
+          3,
+          0,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          1,
+          1,
+          1
+        ],
+        "a": "refill",
+        "y": [
+          1,
+          2,
+          1
+        ],
+        "prediction": [
+          1,
+          2,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      },
+      {
+        "x": [
+          3,
+          1,
+          1
+        ],
+        "a": "pause",
+        "y": [
+          3,
+          1,
+          1
+        ],
+        "prediction": [
+          3,
+          1,
+          1
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 1,
+        "revision": 6,
+        "challenge": true
+      },
+      {
+        "x": [
+          2,
+          2,
+          0
+        ],
+        "a": "run",
+        "y": [
+          1,
+          1,
+          0
+        ],
+        "prediction": [
+          1,
+          1,
+          0
+        ],
+        "status": "INFERRED",
+        "discrepancy": [],
+        "removed": 0,
+        "remaining": 2,
+        "revision": 5,
+        "challenge": true
+      }
+    ],
+    "levels": {
+      "F1": 30,
+      "F0": 570
+    },
+    "init_ms": 18.737533000148687,
+    "audit_ms": 1.49069399981272,
+    "repeat_ms": 2.5238489999992453
+  }
+]
