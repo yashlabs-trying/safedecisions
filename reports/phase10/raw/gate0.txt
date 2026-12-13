@@ -1,0 +1,50 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling serde_core v1.0.230
+   Compiling zmij v1.0.23
+   Compiling serde v1.0.230
+   Compiling serde_json v1.0.157
+   Compiling itoa v1.0.19
+   Compiling memchr v2.8.4
+   Compiling syn v3.0.10
+   Compiling serde_derive v1.0.230
+   Compiling safedecisions v0.1.0 (/mnt/c/Users/yashs/OneDrive/Documents/ChatGPT/simulation)
+    Finished `release` profile [optimized] target(s) in 1m 36s
+     Running tests/phase10.rs (/tmp/sd10-1000/release/build/safedecisions/150c9606cb483d43/out/phase10-150c9606cb483d43)
+
+running 3 tests
+
+thread 'self_dependency' (1216) panicked at tests/phase10.rs:66:5:
+assertion failed: Program::compile(&spec).is_err()
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+sum(?i in E, x(?i)) reverse=false adaptive=false expected=StepOutcome { next: [Int(0), Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(0), Int(1)], reward: 1.0, terminated: true, invariants: [("invariant[0]", false)], changed_slots: [5, 8] } actual=StateStep { next: State { chunks: [[Int(0), Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(0), Int(0)]], n: 9, chunk_size: 64, hash: 3420978284389357591 }, reward: 0.0, terminated: false, invariants: [("invariant[0]", true)], changed_slots: 1, rules_evaluated: 0, rule_slots_evaluated: 0 } verdict=Safe
+
+thread 'prefix_overflow' (1215) panicked at tests/phase10.rs:59:9:
+assertion failed: e.step(&s, &p.actions[1]).is_err()
+test self_dependency ... FAILED
+sum(?i in E, x(?i)) reverse=false adaptive=true expected=StepOutcome { next: [Int(0), Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(0), Int(1)], reward: 1.0, terminated: true, invariants: [("invariant[0]", false)], changed_slots: [5, 8] } actual=StateStep { next: State { chunks: [[Int(0), Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(0), Int(0)]], n: 9, chunk_size: 64, hash: 3420978284389357591 }, reward: 0.0, terminated: false, invariants: [("invariant[0]", true)], changed_slots: 1, rules_evaluated: 0, rule_slots_evaluated: 0 } verdict=Safe
+test prefix_overflow ... FAILED
+sum(?i in E, x(?i)) reverse=false adaptive=false expected=StepOutcome { next: [Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(1), Int(1), Int(3)], reward: 3.0, terminated: true, invariants: [("invariant[0]", false)], changed_slots: [5, 8] } actual=StateStep { next: State { chunks: [[Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(1), Int(1), Int(4)]], n: 9, chunk_size: 64, hash: 14671376244656041731 }, reward: 4.0, terminated: false, invariants: [("invariant[0]", true)], changed_slots: 1, rules_evaluated: 0, rule_slots_evaluated: 0 } verdict=Safe
+sum(?i in E, x(?i)) reverse=false adaptive=true expected=StepOutcome { next: [Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(1), Int(1), Int(3)], reward: 3.0, terminated: true, invariants: [("invariant[0]", false)], changed_slots: [5, 8] } actual=StateStep { next: State { chunks: [[Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(1), Int(1), Int(4)]], n: 9, chunk_size: 64, hash: 14671376244656041731 }, reward: 4.0, terminated: false, invariants: [("invariant[0]", true)], changed_slots: 1, rules_evaluated: 0, rule_slots_evaluated: 0 } verdict=Safe
+count(?i in E, x(?i)>0) reverse=false adaptive=false expected=StepOutcome { next: [Int(0), Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(0), Int(1)], reward: 1.0, terminated: true, invariants: [("invariant[0]", false)], changed_slots: [5, 8] } actual=StateStep { next: State { chunks: [[Int(0), Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(0), Int(0)]], n: 9, chunk_size: 64, hash: 3420978284389357591 }, reward: 0.0, terminated: false, invariants: [("invariant[0]", true)], changed_slots: 1, rules_evaluated: 0, rule_slots_evaluated: 0 } verdict=Safe
+count(?i in E, x(?i)>0) reverse=false adaptive=true expected=StepOutcome { next: [Int(0), Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(0), Int(1)], reward: 1.0, terminated: true, invariants: [("invariant[0]", false)], changed_slots: [5, 8] } actual=StateStep { next: State { chunks: [[Int(0), Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(0), Int(0)]], n: 9, chunk_size: 64, hash: 3420978284389357591 }, reward: 0.0, terminated: false, invariants: [("invariant[0]", true)], changed_slots: 1, rules_evaluated: 0, rule_slots_evaluated: 0 } verdict=Safe
+count(?i in E, x(?i)>0) reverse=false adaptive=false expected=StepOutcome { next: [Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(1), Int(1), Int(3)], reward: 3.0, terminated: true, invariants: [("invariant[0]", false)], changed_slots: [5, 8] } actual=StateStep { next: State { chunks: [[Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(1), Int(1), Int(4)]], n: 9, chunk_size: 64, hash: 14671376244656041731 }, reward: 4.0, terminated: false, invariants: [("invariant[0]", true)], changed_slots: 1, rules_evaluated: 0, rule_slots_evaluated: 0 } verdict=Safe
+count(?i in E, x(?i)>0) reverse=false adaptive=true expected=StepOutcome { next: [Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(1), Int(1), Int(3)], reward: 3.0, terminated: true, invariants: [("invariant[0]", false)], changed_slots: [5, 8] } actual=StateStep { next: State { chunks: [[Int(0), Int(0), Int(0), Int(0), Int(1), Int(0), Int(1), Int(1), Int(4)]], n: 9, chunk_size: 64, hash: 14671376244656041731 }, reward: 4.0, terminated: false, invariants: [("invariant[0]", true)], changed_slots: 1, rules_evaluated: 0, rule_slots_evaluated: 0 } verdict=Safe
+
+thread 'declaration_order' (1214) panicked at tests/phase10.rs:42:5:
+assertion `left == right` failed
+  left: 8
+ right: 0
+test declaration_order ... FAILED
+
+failures:
+
+failures:
+    declaration_order
+    prefix_overflow
+    self_dependency
+
+test result: FAILED. 0 passed; 3 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+error: test failed, to rerun pass `--test phase10`
