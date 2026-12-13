@@ -244,6 +244,9 @@ impl Program {
         }
         let enums = spec.enums.clone();
         for (name, objs) in &enums {
+            if entities.contains_key(name) || objs.iter().collect::<HashSet<_>>().len() != objs.len() {
+                return Err(EngineError::Type("duplicate enum identifier".into()));
+            }
             if objs.is_empty() {
                 return Err(EngineError::Type(format!("enum '{name}' has no values")));
             }
@@ -299,7 +302,13 @@ impl Program {
                 }
                 None => (1usize, None),
             };
-            let default = default_value(ty, vs.default.as_ref(), &enums, enum_name.as_deref())?;
+            if base + n > 1_000_000 {
+                return Err(EngineError::Unsupported("resource limit: slots".into()));
+            }
+            if ty == Ty::Int && [vs.min, vs.max].into_iter().flatten().any(|b| b.abs() >= 9007199254740992.0) {
+                return Err(EngineError::Type("integer bounds require exact real representation below 2^53".into()));
+            }
+            let default = coerce(default_value(ty, vs.default.as_ref(), &enums, enum_name.as_deref())?, ty)?;
             let (min, max) = match (ty, &enum_name) {
                 (Ty::Int, Some(en)) => {
                     (
@@ -477,9 +486,13 @@ impl Program {
         }
 
         // ---- actions -------------------------------------------------------
-        let max_ground = spec.max_ground_actions.unwrap_or(4096);
+        let max_ground = spec.max_ground_actions.unwrap_or(4096).min(300_000);
         let mut actions: Vec<Action> = Vec::new();
+        let mut names = HashSet::new();
         for aspec in &spec.actions {
+            if !names.insert(&aspec.name) {
+                return Err(EngineError::Type("duplicate action".into()));
+            }
             compile_action(
                 aspec,
                 &symbols,
@@ -700,6 +713,9 @@ impl Program {
 
     pub fn enforce_bounds(&self, var: usize, v: Value) -> Result<Value> {
         let info = &self.vars[var];
+        if info.min.is_none() && info.max.is_none() {
+            return Ok(v);
+        }
         let x = v.as_f64()?;
         if let Some(lo) = info.min {
             if x < lo {
@@ -1605,6 +1621,9 @@ fn compile_action(
         domains.push(d);
     }
 
+    if total > max_ground.saturating_sub(out.len()) {
+        return Err(EngineError::Unsupported("resource limit: aggregate grounding".into()));
+    }
     // enumerate cartesian product deterministically (last parameter varies fastest)
     let mut combos: Vec<Vec<usize>> = vec![Vec::new()];
     for d in &domains {

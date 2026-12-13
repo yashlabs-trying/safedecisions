@@ -2,6 +2,31 @@ use crate::{EngineError, Result, Value};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 
+fn unique_map<'de, D, T>(de: D) -> std::result::Result<BTreeMap<String, T>, D::Error>
+where
+    D: serde::Deserializer<'de>,
+    T: Deserialize<'de>,
+{
+    use serde::de::{Error, MapAccess, Visitor};
+    struct Unique<T>(std::marker::PhantomData<T>);
+    impl<'de, T: Deserialize<'de>> Visitor<'de> for Unique<T> {
+        type Value = BTreeMap<String, T>;
+        fn expecting(&self, f: &mut std::fmt::Formatter) -> std::fmt::Result {
+            f.write_str("unique identifiers")
+        }
+        fn visit_map<A: MapAccess<'de>>(self, mut map: A) -> std::result::Result<Self::Value, A::Error> {
+            let mut result = BTreeMap::new();
+            while let Some((k, v)) = map.next_entry()? {
+                if result.insert(k, v).is_some() {
+                    return Err(A::Error::custom("duplicate identifier"));
+                }
+            }
+            Ok(result)
+        }
+    }
+    de.deserialize_map(Unique(std::marker::PhantomData))
+}
+
 fn default_discount() -> f64 {
     1.0
 }
@@ -26,13 +51,13 @@ pub struct DomainSpec {
     #[serde(default)]
     pub description: Option<String>,
     /// Entity types and their finite object domain.
-    #[serde(default)]
+    #[serde(default, deserialize_with = "unique_map")]
     pub types: BTreeMap<String, Vec<String>>,
     /// Enumeration types (lowered to bounded integers).
-    #[serde(default)]
+    #[serde(default, deserialize_with = "unique_map")]
     pub enums: BTreeMap<String, Vec<String>>,
     /// Global constants referenced by expressions.
-    #[serde(default)]
+    #[serde(default, deserialize_with = "unique_map")]
     pub constants: BTreeMap<String, serde_json::Value>,
     pub variables: Vec<VarSpec>,
     #[serde(default)]
@@ -171,11 +196,17 @@ pub fn json_to_value(v: &serde_json::Value) -> Result<Value> {
 
 impl DomainSpec {
     pub fn from_json_str(s: &str) -> Result<DomainSpec> {
+        if s.len() > 128 * 1024 * 1024 {
+            return Err(EngineError::Unsupported("resource limit: input".into()));
+        }
         serde_json::from_str(s).map_err(|e| EngineError::Parse(e.to_string()))
     }
 
     pub fn load(path: &std::path::Path) -> Result<DomainSpec> {
-        let text = std::fs::read_to_string(path)
+        use std::io::Read;
+        let mut text = String::new();
+        std::fs::File::open(path)
+            .and_then(|f| f.take(128 * 1024 * 1024 + 1).read_to_string(&mut text))
             .map_err(|e| EngineError::Io(format!("{}: {e}", path.display())))?;
         Self::from_json_str(&text)
     }

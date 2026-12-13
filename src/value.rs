@@ -57,7 +57,8 @@ impl Value {
 
     pub fn as_f64(&self) -> Result<f64> {
         match self {
-            Value::Int(i) => Ok(*i as f64),
+            Value::Int(i) if (*i as f64) as i128 == *i as i128 => Ok(*i as f64),
+            Value::Int(_) => Err(EngineError::Overflow("inexact integer to real conversion".into())),
             Value::Bool(b) => Ok(*b as i64 as f64),
             Value::Real(r) => Ok(*r),
         }
@@ -89,8 +90,9 @@ impl PartialEq for Value {
             (Value::Real(a), Value::Real(b)) => a.to_bits() == b.to_bits(),
             // numeric cross-type equality is intentional for expressions, but
             // state identity uses `same_type_eq` to avoid 1 == 1.0 ambiguities.
-            (Value::Int(a), Value::Real(b)) => (*a as f64) == *b,
-            (Value::Real(a), Value::Int(b)) => *a == (*b as f64),
+            (Value::Int(a), Value::Real(b)) | (Value::Real(b), Value::Int(a)) => {
+                Value::Real(*b).as_int().ok() == Some(*a)
+            }
             _ => false,
         }
     }

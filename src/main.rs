@@ -12,7 +12,7 @@ use std::path::Path;
 
 fn usage() -> ! {
     eprintln!(
-        "safedecisions — compile once, simulate repeatedly, verify before acting\n\
+        "safedecisions â€” compile once, simulate repeatedly, verify before acting\n\
          \n\
          USAGE:\n\
            safedecisions compile   <spec.json>\n\
@@ -218,6 +218,9 @@ fn cmd_plan(mut spec: DomainSpec, args: &Args) -> Result<J> {
         goal: args.get("goal").map(|s| s.to_string()),
         avoid_unsafe: !args.has("allow-unsafe"),
     };
+    if spec.actions.len() > 300_000 {
+        return Err(EngineError::Unsupported("resource limit: actions".into()));
+    }
     let selected = assign::select(&spec, &cfg)?;
     let selection_ms = begin.elapsed().as_secs_f64()*1000.0;
     let compile = Instant::now();

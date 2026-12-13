@@ -69,7 +69,7 @@ class World:
         self.capacity = task["capacity"]
 
     def git(self, *args, data=None, conflict=False):
-        result = subprocess.run(["git", "-c", "core.hooksPath=/dev/null", *args], cwd=self.repo,
+        result = subprocess.run(["/usr/bin/git", "-c", "core.hooksPath=/dev/null", *args], cwd=self.repo,
                                 env=ENV, input=data, capture_output=True, text=True, timeout=5)
         require(result.returncode == int(conflict), f"git {args} {result.stderr}")
         return result.stdout.strip()
@@ -93,6 +93,7 @@ class World:
             "test.py":"from app import read, invoice\nimport sys\nv=int(sys.argv[1])\n"
                       "assert read('api') == read('contract') == read('library') == v\n"
                       "assert invoice(7)==8*v\n"})
+        self.consumer = base["app.py"] + "\n" + base["test.py"].replace("from app import read, invoice", "")
         stream = commit("main", 1, "base", base)
         for i in range(2,51):
             stream += commit("main", i, f"history{i}", {"revision":str(i)}, i-1)
@@ -155,6 +156,9 @@ class World:
     def migrate(self, action):
         with self.db() as db:
             db.execute("begin immediate")
+            expected = getattr(self, "expected_db", None)
+            if expected is not None:
+                require(hashlib.sha256(db.serialize()).digest() == expected, "state changed")
             if action == "prepare":
                 db.execute("""create table invoices(tenant,id,cents integer not null,code text,
                            primary key(tenant,id),foreign key(tenant,id) references orders)""")

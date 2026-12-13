@@ -11,7 +11,7 @@ import tempfile
 import time
 
 from phase8_cases import OUT, development
-from phase8_world import fixture, MODULES, FILES, table_data, require, request
+from phase8_world import ENV, fixture, MODULES, FILES, table_data, require, request
 
 BIN = Path(os.getenv("SD_BIN","target/p8/engine")).resolve()
 RAW = OUT/"raw"
@@ -107,8 +107,10 @@ def verify(w):
         for name in ("app.py","test.py"):
             require(w.git("rev-parse",f"HEAD:{name}")==w.git("rev-parse",f"{w.original}:{name}"),
                     "fixture consumer changed")
-        subprocess.run([sys.executable,"-B","test.py",str(v)],cwd=w.repo,env={"PATH":os.defpath},
-                       timeout=3,check=True)
+        # Run only the fixed consumer from the original, host-generated commit.
+        # No imports from the mutable working tree or its bytecode cache.
+        subprocess.run([sys.executable,"-I","-S","-c",w.consumer,str(v)],
+                       cwd=w.repo,env=ENV,timeout=3,check=True)
         evidence.update(head=w.git("rev-parse","HEAD"),commits=int(w.git("rev-list","--count","HEAD")),
                         branches=len(w.git("branch","--list").splitlines()))
         require(evidence["commits"]>=50 and evidence["branches"]>=10,"repository too small")
@@ -150,7 +152,7 @@ def verify(w):
         app = subprocess.check_output([sys.executable,"-I","-c",
             "from pathlib import Path as P; m=int(P('manifest').read_text()); "
             "s=int(P('settings').read_text()); a=P('generated').read_text(); "
-            "print(s*7 if s==m and a==f'api-{m}' else 0)"],cwd=w.root,timeout=2)
+            "print(s*7 if s==m and a==f'api-{m}' else 0)"],cwd=w.root,timeout=2,env=ENV)
         require(int(app)==7*v,"configuration consumer failed")
     if w.live:
         for i in range(len(w.parents)):
@@ -164,7 +166,7 @@ def invoke(spec,cmd,*options):
     with tempfile.TemporaryDirectory() as tmp:
         path=Path(tmp)/"input.json"
         path.write_text(json.dumps(spec))
-        p=subprocess.run([BIN,cmd,path,*options],capture_output=True,text=True,timeout=10)
+        p=subprocess.run([BIN,cmd,path,*options],capture_output=True,text=True,timeout=10,env=ENV)
         require(p.returncode==0,p.stderr[:300])
         return json.loads(p.stdout)
 

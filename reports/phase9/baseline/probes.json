@@ -1,0 +1,38 @@
+{
+  "precision": {
+    "input": "{\"name\": \"probe\", \"variables\": [{\"name\": \"x\", \"type\": \"int\", \"default\": 9007199254740993}], \"actions\": [{\"name\": \"go\"}], \"invariants\": [\"x != 9007199254740992.0\"]}",
+    "exit": 0,
+    "stdout": "{\n  \"counterexample\": [\n    {\n      \"action\": \"<initial>\",\n      \"reward\": 0.0,\n      \"state_hash\": \"29f79388b4ad71fd\",\n      \"step\": 0,\n      \"violations\": [\n        \"invariant[0]\"\n      ]\n    }\n  ],\n  \"plan\": [\n    \"go()\"\n  ],\n  \"reason\": \"initial invariant violation\",\n  \"scope\": \"plan\",\n  \"stats\": {\n    \"complete\": true,\n    \"depth_reached\": 0,\n    \"elapsed_ms\": 0.0,\n    \"states_explored\": 0,\n    \"transitions\": 0,\n    \"unsafe_successors\": 0\n  },\n  \"verdict\": \"UNSAFE\"\n}\n",
+    "stderr": ""
+  },
+  "bounds": {
+    "input": "{\"name\": \"probe\", \"variables\": [{\"name\": \"x\", \"type\": \"int\", \"default\": 9007199254740993, \"max\": 9007199254740992}], \"actions\": [{\"name\": \"go\"}], \"invariants\": [\"x != 9007199254740992.0\"]}",
+    "exit": 0,
+    "stdout": "{\n  \"actions\": [\n    {\n      \"cost\": 1.0,\n      \"effects\": 0,\n      \"id\": 0,\n      \"label\": \"go()\",\n      \"preconditions\": 0,\n      \"requires\": 0,\n      \"schema\": \"go\",\n      \"unmodeled\": false\n    }\n  ],\n  \"dependency_edges\": 0,\n  \"dependency_levels\": 1,\n  \"discount\": 1.0,\n  \"entities\": {},\n  \"ground_actions\": 1,\n  \"horizon\": 0,\n  \"invariants\": 1,\n  \"max_level_width\": 0,\n  \"name\": \"probe\",\n  \"rules\": 0,\n  \"slots\": 1,\n  \"terminations\": 0,\n  \"unmodeled\": false,\n  \"variable_table\": [\n    {\n      \"base\": 0,\n      \"count\": 1,\n      \"default\": 9007199254740993,\n      \"entity\": null,\n      \"kind\": \"state\",\n      \"max\": 9007199254740992.0,\n      \"min\": null,\n      \"name\": \"x\",\n      \"provenance\": null,\n      \"type\": \"int\"\n    }\n  ],\n  \"variables\": 1,\n  \"version\": 1\n}\n",
+    "stderr": ""
+  },
+  "aggregate": {
+    "input": "{\"name\": \"probe\", \"variables\": [{\"name\": \"x\", \"type\": \"int\", \"default\": 9007199254740993}], \"actions\": [{\"name\": \"a\"}, {\"name\": \"b\"}], \"invariants\": [\"x != 9007199254740992.0\"], \"max_ground_actions\": 1}",
+    "exit": 0,
+    "stdout": "{\n  \"actions\": [\n    {\n      \"cost\": 1.0,\n      \"effects\": 0,\n      \"id\": 0,\n      \"label\": \"a()\",\n      \"preconditions\": 0,\n      \"requires\": 0,\n      \"schema\": \"a\",\n      \"unmodeled\": false\n    },\n    {\n      \"cost\": 1.0,\n      \"effects\": 0,\n      \"id\": 1,\n      \"label\": \"b()\",\n      \"preconditions\": 0,\n      \"requires\": 0,\n      \"schema\": \"b\",\n      \"unmodeled\": false\n    }\n  ],\n  \"dependency_edges\": 0,\n  \"dependency_levels\": 1,\n  \"discount\": 1.0,\n  \"entities\": {},\n  \"ground_actions\": 2,\n  \"horizon\": 0,\n  \"invariants\": 1,\n  \"max_level_width\": 0,\n  \"name\": \"probe\",\n  \"rules\": 0,\n  \"slots\": 1,\n  \"terminations\": 0,\n  \"unmodeled\": false,\n  \"variable_table\": [\n    {\n      \"base\": 0,\n      \"count\": 1,\n      \"default\": 9007199254740993,\n      \"entity\": null,\n      \"kind\": \"state\",\n      \"max\": null,\n      \"min\": null,\n      \"name\": \"x\",\n      \"provenance\": null,\n      \"type\": \"int\"\n    }\n  ],\n  \"variables\": 1,\n  \"version\": 1\n}\n",
+    "stderr": ""
+  },
+  "duplicate_action": {
+    "input": "{\"name\": \"probe\", \"variables\": [{\"name\": \"x\", \"type\": \"int\", \"default\": 9007199254740993}], \"actions\": [{\"name\": \"a\"}, {\"name\": \"a\"}], \"invariants\": [\"x != 9007199254740992.0\"]}",
+    "exit": 0,
+    "stdout": "{\n  \"actions\": [\n    {\n      \"cost\": 1.0,\n      \"effects\": 0,\n      \"id\": 0,\n      \"label\": \"a()\",\n      \"preconditions\": 0,\n      \"requires\": 0,\n      \"schema\": \"a\",\n      \"unmodeled\": false\n    },\n    {\n      \"cost\": 1.0,\n      \"effects\": 0,\n      \"id\": 1,\n      \"label\": \"a()\",\n      \"preconditions\": 0,\n      \"requires\": 0,\n      \"schema\": \"a\",\n      \"unmodeled\": false\n    }\n  ],\n  \"dependency_edges\": 0,\n  \"dependency_levels\": 1,\n  \"discount\": 1.0,\n  \"entities\": {},\n  \"ground_actions\": 2,\n  \"horizon\": 0,\n  \"invariants\": 1,\n  \"max_level_width\": 0,\n  \"name\": \"probe\",\n  \"rules\": 0,\n  \"slots\": 1,\n  \"terminations\": 0,\n  \"unmodeled\": false,\n  \"variable_table\": [\n    {\n      \"base\": 0,\n      \"count\": 1,\n      \"default\": 9007199254740993,\n      \"entity\": null,\n      \"kind\": \"state\",\n      \"max\": null,\n      \"min\": null,\n      \"name\": \"x\",\n      \"provenance\": null,\n      \"type\": \"int\"\n    }\n  ],\n  \"variables\": 1,\n  \"version\": 1\n}\n",
+    "stderr": ""
+  },
+  "duplicate_enum": {
+    "input": "{\"name\": \"probe\", \"variables\": [{\"name\": \"x\", \"type\": \"int\", \"default\": 9007199254740993}], \"actions\": [{\"name\": \"go\"}], \"invariants\": [\"x != 9007199254740992.0\"], \"enums\": {\"T\": [\"v\", \"v\"]}}",
+    "exit": 0,
+    "stdout": "{\n  \"actions\": [\n    {\n      \"cost\": 1.0,\n      \"effects\": 0,\n      \"id\": 0,\n      \"label\": \"go()\",\n      \"preconditions\": 0,\n      \"requires\": 0,\n      \"schema\": \"go\",\n      \"unmodeled\": false\n    }\n  ],\n  \"dependency_edges\": 0,\n  \"dependency_levels\": 1,\n  \"discount\": 1.0,\n  \"entities\": {},\n  \"ground_actions\": 1,\n  \"horizon\": 0,\n  \"invariants\": 1,\n  \"max_level_width\": 0,\n  \"name\": \"probe\",\n  \"rules\": 0,\n  \"slots\": 1,\n  \"terminations\": 0,\n  \"unmodeled\": false,\n  \"variable_table\": [\n    {\n      \"base\": 0,\n      \"count\": 1,\n      \"default\": 9007199254740993,\n      \"entity\": null,\n      \"kind\": \"state\",\n      \"max\": null,\n      \"min\": null,\n      \"name\": \"x\",\n      \"provenance\": null,\n      \"type\": \"int\"\n    }\n  ],\n  \"variables\": 1,\n  \"version\": 1\n}\n",
+    "stderr": ""
+  },
+  "duplicate_map": {
+    "input": "{\"name\": \"probe\", \"variables\": [{\"name\": \"x\", \"type\": \"int\", \"default\": 9007199254740993}], \"actions\": [{\"name\": \"go\"}], \"invariants\": [\"x != 9007199254740992.0\"], \"constants\": {\"k\":1,\"k\":2}}",
+    "exit": 0,
+    "stdout": "{\n  \"actions\": [\n    {\n      \"cost\": 1.0,\n      \"effects\": 0,\n      \"id\": 0,\n      \"label\": \"go()\",\n      \"preconditions\": 0,\n      \"requires\": 0,\n      \"schema\": \"go\",\n      \"unmodeled\": false\n    }\n  ],\n  \"dependency_edges\": 0,\n  \"dependency_levels\": 1,\n  \"discount\": 1.0,\n  \"entities\": {},\n  \"ground_actions\": 1,\n  \"horizon\": 0,\n  \"invariants\": 1,\n  \"max_level_width\": 0,\n  \"name\": \"probe\",\n  \"rules\": 0,\n  \"slots\": 1,\n  \"terminations\": 0,\n  \"unmodeled\": false,\n  \"variable_table\": [\n    {\n      \"base\": 0,\n      \"count\": 1,\n      \"default\": 9007199254740993,\n      \"entity\": null,\n      \"kind\": \"state\",\n      \"max\": null,\n      \"min\": null,\n      \"name\": \"x\",\n      \"provenance\": null,\n      \"type\": \"int\"\n    }\n  ],\n  \"variables\": 1,\n  \"version\": 1\n}\n",
+    "stderr": ""
+  }
+}

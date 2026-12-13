@@ -86,6 +86,14 @@ pub struct PlanResult {
 }
 
 impl PlanResult {
+    fn candidate(&mut self) -> Result<()> {
+        if self.generated >= 2_000_000 {
+            return Err(EngineError::Unsupported("resource limit: candidates".into()));
+        }
+        self.generated += 1;
+        Ok(())
+    }
+
     pub(crate) fn empty(algo: SearchAlgorithm, termination: &str, t0: Instant) -> PlanResult {
         PlanResult {
             found: false,
@@ -164,6 +172,9 @@ impl Visited {
 }
 
 pub fn plan(prog: &Program, start: &State, cfg: &SearchConfig) -> Result<PlanResult> {
+    if cfg.horizon > 10_000 || cfg.max_expansions > 1_000_000 || cfg.beam_width > 100_000 {
+        return Err(EngineError::Unsupported("resource limit: search".into()));
+    }
     let goal = goal_expr(prog, cfg)?;
     if is_goal(prog, &goal, start)? {
         let mut res = PlanResult::empty(cfg.algorithm, "goal_initial", Instant::now());
@@ -208,6 +219,7 @@ fn bfs(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resul
         let acts = exec.available_actions(&state)?;
         for aid in acts {
             let action = prog.find_action(aid)?;
+            res.candidate()?;
             let outcome = match exec.step(&state, action) {
                 Ok(o) => o,
                 Err(_) => {
@@ -215,7 +227,6 @@ fn bfs(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resul
                     continue;
                 }
             };
-            res.generated += 1;
             if cfg.avoid_unsafe && !invariants_hold(&outcome) {
                 res.unsafe_successors += 1;
                 continue;
@@ -379,6 +390,7 @@ fn best_first(
         let acts = exec.available_actions(&state)?;
         for aid in acts {
             let action = prog.find_action(aid)?;
+            res.candidate()?;
             let outcome = match exec.step(&state, action) {
                 Ok(o) => o,
                 Err(_) => {
@@ -386,7 +398,6 @@ fn best_first(
                     continue;
                 }
             };
-            res.generated += 1;
             if cfg.avoid_unsafe && !invariants_hold(&outcome) {
                 res.unsafe_successors += 1;
                 continue;
@@ -465,6 +476,7 @@ fn beam(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resu
             let acts = exec.available_actions(state)?;
             for aid in acts {
                 let action = prog.find_action(aid)?;
+                res.candidate()?;
                 let outcome = match exec.step(state, action) {
                     Ok(o) => o,
                     Err(_) => {
@@ -472,7 +484,6 @@ fn beam(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resu
                         continue;
                     }
                 };
-                res.generated += 1;
                 if cfg.avoid_unsafe && !invariants_hold(&outcome) {
                     res.unsafe_successors += 1;
                     continue;
@@ -617,9 +628,9 @@ fn mcts(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resu
             let k = rng.below(tree[cur].untried.len());
             let aid = tree[cur].untried.swap_remove(k);
             let action = prog.find_action(aid)?;
+            res.candidate()?;
             match exec.step(&tree[cur].state, action) {
                 Ok(out) => {
-                    res.generated += 1;
                     if cfg.avoid_unsafe && !invariants_hold(&out) {
                         res.unsafe_successors += 1;
                         cur
@@ -669,6 +680,7 @@ fn mcts(prog: &Program, start: &State, cfg: &SearchConfig, goal: &CExpr) -> Resu
             }
             let aid = acts[rng.below(acts.len())];
             let action = prog.find_action(aid)?;
+            res.candidate()?;
             match exec.step(&sim_state, action) {
                 Ok(out) => {
                     if cfg.avoid_unsafe && !invariants_hold(&out) {

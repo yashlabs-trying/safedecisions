@@ -137,6 +137,23 @@ fn rollout_returns_the_complete_witness() {
 
 #[test]
 fn unicode_and_long_input_are_rejected_without_panics() {
-    assert!(safedecisions::expr::parse_expr("1+🌑").is_err());
+    assert!(safedecisions::expr::parse_expr("1+ðŸŒ‘").is_err());
     assert!(safedecisions::expr::parse_expr(&"1+".repeat(8000)).is_err());
+}
+
+#[test]
+fn exact_mixed_equality_and_ground_limit() {
+    for i in [9007199254740993i64, -9007199254740993, i64::MAX] {
+        assert_ne!(Value::Int(i), Value::Real(i as f64));
+        assert!(Value::Int(i).as_f64().is_err());
+    }
+    assert_eq!(Value::Int(42), Value::Real(42.0));
+    for input in [
+        r#"{"name":"d","variables":[],"types":{"T":["x"],"T":["y"]}}"#,
+        r#"{"name":"d","variables":[],"enums":{"T":["x","x"]}}"#,
+        r#"{"name":"d","variables":[],"actions":[{"name":"a"},{"name":"a"}]}"#,
+        r#"{"name":"d","variables":[],"max_ground_actions":2,"actions":[{"name":"a","params":[{"name":"b","type":"bool"}]},{"name":"b"}]}"#,
+    ] {
+        assert!(DomainSpec::from_json_str(input).and_then(|d| Program::compile(&d)).is_err());
+    }
 }

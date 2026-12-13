@@ -422,6 +422,9 @@ fn explore(
             }
         };
         for aid in acts {
+            if stats.transitions >= 2_000_000 {
+                return Ok(Verdict::unknown("exhaustive", "candidate limit", stats.clone()));
+            }
             let action = prog.find_action(aid)?;
             let outcome = match exec.step(&state, action) {
                 Ok(o) => o,
