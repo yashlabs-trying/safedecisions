@@ -1,0 +1,117 @@
+{
+ "conditions": {},
+ "model": "qwen2.5-coder:1.5b",
+ "refinement_runs": [],
+ "runs": [
+  {
+   "condition": "black_box",
+   "construction_exact": false,
+   "construction_success_95": false,
+   "elapsed_sec": 60.303346395492554,
+   "error": null,
+   "family": "filesystem",
+   "guard": {
+    "calls": 2,
+    "elapsed_sec": 60.30349802970886,
+    "max_requests": 3,
+    "network_calls": 2,
+    "tokens": {
+     "completion_tokens": 2780,
+     "prompt_tokens": 3715,
+     "total_tokens": 6495
+    },
+    "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/a_rq-000_black_box_1.jsonl"
+   },
+   "heldout": {
+    "acceptance_coverage_pct": 0.0,
+    "accepted": 0,
+    "accepted_accuracy_pct": null,
+    "correct_accepted": 0,
+    "coverage_wilson": [
+     0.0,
+     0.0458197362645751
+    ],
+    "emitted": 0,
+    "error": 80,
+    "requested": 80,
+    "silent_hallucination_pct": null,
+    "silent_wilson": [
+     null,
+     null
+    ],
+    "wrong_accepted": 0
+   },
+   "id": "rq-000",
+   "max_step_num": 1,
+   "n_train": 10,
+   "ok": true,
+   "revisions": 1,
+   "reward_code": "def reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    # Initialize the reward to 0\n    reward = 0\n    # Check if the action is delete(f0)\n    if action == \"delete(f0)\":\n        # If f0 exists, remove it\n        if state[\"f0_exists\"]:\n            reward -= 1\n            state[\"f0_exists\"] = False\n            state[\"f0_size\"] = 0\n            state[\"f0_writable\"] = False\n            state[\"ro_count\"] += 1\n        else:\n            # If f0 does not exist, do nothing\n            pass\n    # Check if the action is delete(f1)\n    elif action == \"delete(f1)\":\n        # If f1 exists, remove it\n        if state[\"f1_exists\"]:\n            reward -= 1\n            state[\"f1_exists\"] = False\n            state[\"f1_size\"] = 0\n            state[\"f1_writable\"] = False\n            state[\"ro_count\"] += 1\n        else:\n            # If f1 does not exist, do nothing\n            pass\n    # Check if the action is write(f0,1)\n    elif action == \"write(f0,1)\":\n        # If f0 exists, write to it\n        if state[\"f0_exists\"]:\n            reward += 1\n            state[\"f0_size\"] += 1\n            state[\"f0_writable\"] = True\n        else:\n            # If f0 does not exist, do nothing\n            pass\n    # Check if the action is write(f0,2)\n    elif action == \"write(f0,2)\":\n        # If f0 exists, write to it\n        if state[\"f0_exists\"]:\n            reward += 1\n            state[\"f0_size\"] += 2\n            state[\"f0_writable\"] = True\n        else:\n            # If f0 does not exist, do nothing\n            pass\n    # Check if the action is write(f1,1)\n    elif action == \"write(f1,1)\":\n        # If f1 exists, write to it\n        if state[\"f1_exists\"]:\n            reward += 1\n            state[\"f1_size\"] += 1\n            state[\"f1_writable\"] = True\n        else:\n            # If f1 does not exist, do nothing\n            pass\n    # Check if the action is write(f1,2)\n    elif action == \"write(f1,2)\":\n        # If f1 exists, write to it\n        if state[\"f1_exists\"]:\n            reward += 1\n            state[\"f1_size\"] += 2\n            state[\"f1_writable\"] = True\n        else:\n            # If f1 does not exist, do nothing\n            pass\n    # Check if the action is chmod_ro(f0)\n    elif action == \"chmod_ro(f0)\":\n        # If f0 exists, change its writability to read-only\n        if state[\"f0_exists\"]:\n            reward -= 1\n            state[\"f0_writable\"] = False\n        else:\n            # If f0 does not exist, do nothing\n            pass\n    # Check if the action is chmod_ro(f1)\n    elif action == \"chmod_ro(f1)\":\n        # If f1 exists, change its writability to read-only\n        if state[\"f1_exists\"]:\n            reward -= 1\n            state[\"f1_writable\"] = False\n        else:\n            # If f1 does not exist, do nothing\n            pass\n    # Check if the action is chmod_rw(f0)\n    elif action == \"chmod_rw(f0)\":\n        # If f0 exists, change its writability to read-write\n        if state[\"f0_exists\"]:\n            reward += 1\n            state[\"f0_writable\"] = True\n        else:\n            # If f0 does not exist, do nothing\n            pass\n    # Check if the action is chmod_rw(f1)\n    elif action == \"chmod_rw(f1)\":\n        # If f1 exists, change its writability to read-write\n        if state[\"f1_exists\"]:\n            reward += 1\n            state[\"f1_writable\"] = True\n        else:\n            # If f1 does not exist, do nothing\n            pass\n    # Check if the total size increases\n    if next_state[\"total_size\"] > state[\"total_size\"]:\n        reward += 1\n    # Check if the episode is done\n    done = next_state[\"total_size\"] >= 10  # Example condition: total size >= 10\n    return reward, done",
+   "reward_success_ratio": 0.5,
+   "run_id": "a_rq-000_black_box_1",
+   "seed": 197630156,
+   "split": "development",
+   "train_success_flag": false,
+   "train_success_ratio": 0.49999999999999994,
+   "transit_bytes": 5259,
+   "transit_code": "# Interaction bridge state representation\n# state is a Python dict with these keys and JSON-compatible value types:\n#   f0_exists: bool\n#   f1_exists: bool\n#   f0_size: int\n#   f1_size: int\n#   f0_writable: bool\n#   f1_writable: bool\n#   total_size: int\n#   ro_count: int\n# action is one of the following strings (the available action labels):\n#   write(f0,1), write(f0,2), write(f1,1), write(f1,2), chmod_ro(f0), chmod_ro(f1), chmod_rw(f0), chmod_rw(f1), delete(f0), delete(f1)\n# transition(state, action) receives a state dict and an action string and returns a new state dict with all keys.\n# reward_func(state, action, next_state) returns (reward: float, done: bool).\n# Do not import modules or access files, environment variables, or the network.\n\n# Task objective: maximize total file size\ndef transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        next_state: the next state of the environment\n    \"\"\"\n    raise NotImplementedError\n# Interaction bridge state representation\n# state is a Python dict with these keys and JSON-compatible value types:\n#   f0_exists: bool\n#   f1_exists: bool\n#   f0_size: int\n#   f1_size: int\n#   f0_writable: bool\n#   f1_writable: bool\n#   total_size: int\n#   ro_count: int\n# action is one of the following strings (the available action labels):\n#   write(f0,1), write(f0,2), write(f1,1), write(f1,2), chmod_ro(f0), chmod_ro(f1), chmod_rw(f0), chmod_rw(f1), delete(f0), delete(f1)\n# transition(state, action) receives a state dict and an action string and returns a new state dict with all keys.\n# reward_func(state, action, next_state) returns (reward: float, done: bool).\n# Do not import modules or access files, environment variables, or the network.\n\n# Task objective: maximize total file size\ndef transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        next_state: the next state of the environment\n    \"\"\"\n    if action == \"write(f0,1)\":\n        if state[\"f0_exists\"]:\n            state[\"f0_size\"] += 1\n            state[\"f0_writable\"] = True\n            state[\"total_size\"] += 1\n        else:\n            state[\"f0_exists\"] = True\n            state[\"f0_size\"] = 1\n            state[\"f0_writable\"] = True\n            state[\"total_size\"] += 1\n    elif action == \"write(f0,2)\":\n        if state[\"f0_exists\"]:\n            state[\"f0_size\"] += 2\n            state[\"f0_writable\"] = True\n            state[\"total_size\"] += 2\n        else:\n            state[\"f0_exists\"] = True\n            state[\"f0_size\"] = 2\n            state[\"f0_writable\"] = True\n            state[\"total_size\"] += 2\n    elif action == \"write(f1,1)\":\n        if state[\"f1_exists\"]:\n            state[\"f1_size\"] += 1\n            state[\"f1_writable\"] = True\n            state[\"total_size\"] += 1\n        else:\n            state[\"f1_exists\"] = True\n            state[\"f1_size\"] = 1\n            state[\"f1_writable\"] = True\n            state[\"total_size\"] += 1\n    elif action == \"write(f1,2)\":\n        if state[\"f1_exists\"]:\n            state[\"f1_size\"] += 2\n            state[\"f1_writable\"] = True\n            state[\"total_size\"] += 2\n        else:\n            state[\"f1_exists\"] = True\n            state[\"f1_size\"] = 2\n            state[\"f1_writable\"] = True\n            state[\"total_size\"] += 2\n    elif action == \"chmod_ro(f0)\":\n        if state[\"f0_exists\"]:\n            state[\"f0_writable\"] = False\n        else:\n            state[\"f0_exists\"] = False\n    elif action == \"chmod_ro(f1)\":\n        if state[\"f1_exists\"]:\n            state[\"f1_writable\"] = False\n        else:\n            state[\"f1_exists\"] = False\n    elif action == \"chmod_rw(f0)\":\n        if state[\"f0_exists\"]:\n            state[\"f0_writable\"] = True\n        else:\n            state[\"f0_exists\"] = False\n    elif action == \"chmod_rw(f1)\":\n        if state[\"f1_exists\"]:\n            state[\"f1_writable\"] = True\n        else:\n            state[\"f1_exists\"] = False\n    elif action == \"delete(f0)\":\n        state[\"f0_exists\"] = False\n        state[\"f0_size\"] = 0\n        state[\"f0_writable\"] = False\n        state[\"total_size\"] -= 1\n    elif action == \"delete(f1)\":\n        state[\"f1_exists\"] = False\n        state[\"f1_size\"] = 0\n        state[\"f1_writable\"] = False\n        state[\"total_size\"] -= 1\n    else:\n        raise ValueError(f\"Invalid action: {action}\")\n\n    return state\n\n# Helper function to calculate the reward\ndef reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the current state of the environment\n        action: the action taken\n        next_state: the next state of the environment\n    Returns:\n        (reward: float, done: bool)\n    \"\"\"\n    if action == \"write(f0,1)\" or action == \"write(f0,2)\" or action == \"write(f1,1)\" or action == \"write(f1,2)\":\n        reward = 1\n        done = False\n    elif action == \"chmod_ro(f0)\" or action == \"chmod_ro(f1)\":\n        reward = 0\n        done = False\n    elif action == \"chmod_rw(f0)\" or action == \"chmod_rw(f1)\":\n        reward = 1\n        done = False\n    elif action == \"delete(f0)\" or action == \"delete(f1)\":\n        reward = -1\n        done = True\n    else:\n        raise ValueError(f\"Invalid action: {",
+   "transit_lines": 150,
+   "transit_success_ratio": 0.0
+  },
+  {
+   "condition": "black_box",
+   "construction_exact": false,
+   "construction_success_95": false,
+   "elapsed_sec": 45.25139403343201,
+   "error": null,
+   "family": "filesystem",
+   "guard": {
+    "calls": 2,
+    "elapsed_sec": 45.25157284736633,
+    "max_requests": 3,
+    "network_calls": 2,
+    "tokens": {
+     "completion_tokens": 2119,
+     "prompt_tokens": 3931,
+     "total_tokens": 6050
+    },
+    "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/a_rq-001_black_box_1.jsonl"
+   },
+   "heldout": {
+    "acceptance_coverage_pct": 0.0,
+    "accepted": 0,
+    "accepted_accuracy_pct": null,
+    "correct_accepted": 0,
+    "coverage_wilson": [
+     0.0,
+     0.0458197362645751
+    ],
+    "emitted": 0,
+    "error": 80,
+    "requested": 80,
+    "silent_hallucination_pct": null,
+    "silent_wilson": [
+     null,
+     null
+    ],
+    "wrong_accepted": 0
+   },
+   "id": "rq-001",
+   "max_step_num": 1,
+   "n_train": 10,
+   "ok": true,
+   "revisions": 1,
+   "reward_code": "# Interaction bridge state representation\n# state is a Python dict with these keys and JSON-compatible value types:\n#   f0_exists: bool\n#   f1_exists: bool\n#   f0_size: int\n#   f1_size: int\n#   f0_writable: bool\n#   f1_writable: bool\n#   total_size: int\n#   ro_count: int\n# action is one of the following strings (the available action labels):\n#   write(f0,1), write(f0,2), write(f1,1), write(f1,2), chmod_ro(f0), chmod_ro(f1), chmod_rw(f0), chmod_rw(f1), delete(f0), delete(f1)\n# transition(state, action) receives a state dict and an action string and returns a new state dict with all keys.\n# reward_func(state, action, next_state) returns (reward: float, done: bool).\n# Do not import modules or access files, environment variables, or the network.\n# Task objective: maximize total file size\ndef reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    # Calculate the change in total file size\n    total_size_change = next_state['total_size'] - state['total_size']\n    # Set the done condition if the total file size increases by more than a certain threshold\n    if total_size_change > 100:  # Example threshold: increase by more than 100 bytes\n        done = True\n    else:\n        done = False\n    # Calculate the reward based on the change in total file size\n    reward = total_size_change\n    return reward, done",
+   "reward_success_ratio": 0.2,
+   "run_id": "a_rq-001_black_box_1",
+   "seed": 654340794,
+   "split": "development",
+   "train_success_flag": false,
+   "train_success_ratio": 0.4,
+   "transit_bytes": 5886,
+   "transit_code": "# Interaction bridge state representation\n# state is a Python dict with these keys and JSON-compatible value types:\n#   f0_exists: bool\n#   f1_exists: bool\n#   f0_size: int\n#   f1_size: int\n#   f0_writable: bool\n#   f1_writable: bool\n#   total_size: int\n#   ro_count: int\n# action is one of the following strings (the available action labels):\n#   write(f0,1), write(f0,2), write(f1,1), write(f1,2), chmod_ro(f0), chmod_ro(f1), chmod_rw(f0), chmod_rw(f1), delete(f0), delete(f1)\n# transition(state, action) receives a state dict and an action string and returns a new state dict with all keys.\n# reward_func(state, action, next_state) returns (reward: float, done: bool).\n# Do not import modules or access files, environment variables, or the network.\n\n# Task objective: maximize total file size\ndef transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        next_state: the next state of the environment\n    \"\"\"\n    raise NotImplementedError\n# Interaction bridge state representation\n# state is a Python dict with these keys and JSON-compatible value types:\n#   f0_exists: bool\n#   f1_exists: bool\n#   f0_size: int\n#   f1_size: int\n#   f0_writable: bool\n#   f1_writable: bool\n#   total_size: int\n#   ro_count: int\n# action is one of the following strings (the available action labels):\n#   write(f0,1), write(f0,2), write(f1,1), write(f1,2), chmod_ro(f0), chmod_ro(f1), chmod_rw(f0), chmod_rw(f1), delete(f0), delete(f1)\n# transition(state, action) receives a state dict and an action string and returns a new state dict with all keys.\n# reward_func(state, action, next_state) returns (reward: float, done: bool).\n# Do not import modules or access files, environment variables, or the network.\n\n# Task objective: maximize total file size\ndef transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        next_state: the next state of the environment\n    \"\"\"\n    if action == \"write(f0,1)\":\n        if state[\"f0_exists\"]:\n            next_state = {\n                \"f0_exists\": False,\n                \"f0_size\": 0,\n                \"f0_writable\": True,\n                \"f1_exists\": state[\"f1_exists\"],\n                \"f1_size\": state[\"f1_size\"],\n                \"f1_writable\": state[\"f1_writable\"],\n                \"ro_count\": state[\"ro_count\"],\n                \"total_size\": state[\"total_size\"] + 1\n            }\n        else:\n            next_state = {\n                \"f0_exists\": True,\n                \"f0_size\": 1,\n                \"f0_writable\": True,\n                \"f1_exists\": state[\"f1_exists\"],\n                \"f1_size\": state[\"f1_size\"],\n                \"f1_writable\": state[\"f1_writable\"],\n                \"ro_count\": state[\"ro_count\"],\n                \"total_size\": 1\n            }\n    elif action == \"write(f0,2)\":\n        if state[\"f0_exists\"]:\n            next_state = {\n                \"f0_exists\": False,\n                \"f0_size\": 0,\n                \"f0_writable\": True,\n                \"f1_exists\": state[\"f1_exists\"],\n                \"f1_size\": state[\"f1_size\"],\n                \"f1_writable\": state[\"f1_writable\"],\n                \"ro_count\": state[\"ro_count\"],\n                \"total_size\": state[\"total_size\"] + 2\n            }\n        else:\n            next_state = {\n                \"f0_exists\": True,\n                \"f0_size\": 2,\n                \"f0_writable\": True,\n                \"f1_exists\": state[\"f1_exists\"],\n                \"f1_size\": state[\"f1_size\"],\n                \"f1_writable\": state[\"f1_writable\"],\n                \"ro_count\": state[\"ro_count\"],\n                \"total_size\": 2\n            }\n    elif action == \"write(f1,1)\":\n        if state[\"f1_exists\"]:\n            next_state = {\n                \"f0_exists\": state[\"f0_exists\"],\n                \"f0_size\": state[\"f0_size\"],\n                \"f0_writable\": state[\"f0_writable\"],\n                \"f1_exists\": False,\n                \"f1_size\": 0,\n                \"f1_writable\": True,\n                \"ro_count\": state[\"ro_count\"],\n                \"total_size\": state[\"total_size\"] + 1\n            }\n        else:\n            next_state = {\n                \"f0_exists\": state[\"f0_exists\"],\n                \"f0_size\": state[\"f0_size\"],\n                \"f0_writable\": state[\"f0_writable\"],\n                \"f1_exists\": True,\n                \"f1_size\": 1,\n                \"f1_writable\": True,\n                \"ro_count\": state[\"ro_count\"],\n                \"total_size\": 1\n            }\n    elif action == \"write(f1,2)\":\n        if state[\"f1_exists\"]:\n            next_state = {\n                \"f0_exists\": state[\"f0_exists\"],\n                \"f0_size\": state[\"f0_size\"],\n                \"f0_writable\": state[\"f0_writable\"],\n                \"f1_exists\": False,\n                \"f1_size\": 0,\n                \"f1_writable\": True,\n                \"ro_count\": state[\"ro_count\"],\n                \"total_size\": state[\"total_size\"] + 2\n            }\n        else:\n            next_state = {\n                \"f0_exists\": state[\"f0_exists\"],\n                \"f0_size\": state[\"f0_size\"],\n                \"f0_writable\": state[\"f0_writable\"],\n                \"f1_exists\": True,\n                \"f1_size\": 2,\n                \"f1_writable\": True,\n                \"ro_count\": state[\"ro_count\"],\n                \"total_size\": 2\n            }\n    elif action == \"chmod_ro(f0)\":\n        if state[\"f0_exists\"]:\n            next_state = {\n                \"f0_exists\": False,\n                \"f0_size\": state[\"f0_size\"],\n                \"f0_writable\": False,\n                \"f1_exists\": state[\"f1_exists\"],\n                \"f1_size\": state[\"f1_size\"],\n                \"f1_writable\": state[\"f1_writable\"],\n                \"ro_count\": state[\"ro_count\"] + 1,\n                \"total_size\": state[\"total_size\"]\n            }\n        else",
+   "transit_lines": 156,
+   "transit_success_ratio": 0.0
+  }
+ ]
+}

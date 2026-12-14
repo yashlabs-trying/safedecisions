@@ -1,0 +1,62 @@
+{
+ "cache_dir": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/cache/synthesis_plan_by_bandits/577fec6090ae79262128f7c590cefd84",
+ "condition": "black_box",
+ "elapsed_sec": 37.58549499511719,
+ "error": null,
+ "fitness": 0.5833333333333333,
+ "guard": {
+  "calls": 2,
+  "elapsed_sec": 37.58557486534119,
+  "max_requests": 3,
+  "network_calls": 2,
+  "tokens": {
+   "completion_tokens": 707,
+   "prompt_tokens": 3865,
+   "total_tokens": 4572
+  },
+  "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/ls_i_rq-000_7b.jsonl"
+ },
+ "mission": "maximize total file size",
+ "model": "qwen2.5-coder:7b",
+ "n_experiences": 8,
+ "ok": true,
+ "revisions": [
+  {
+   "action": "InitAction",
+   "costs": {
+    "completion_tokens": 910,
+    "prompt_tokens": 3702,
+    "requests": 2,
+    "total_tokens": 4612
+   },
+   "file": "step1_logs_58.3_InitAction_0.0.pkl",
+   "reward_code": {
+    "maximize total file size": "def reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    if action.startswith(\"write\"):\n        file, size = action.split('(')[1].split(',')\n        file = file.strip(')')\n        size = int(size)\n        if state[file + \"_exists\"] and state[file + \"_writable\"]:\n            if next_state[file + \"_size\"] > state[file + \"_size\"]:\n                return size, False\n    elif action.startswith(\"delete\"):\n        file = action.split('(')[1].strip(')')\n        if state[file + \"_exists\"]:\n            if next_state[file + \"_exists\"] is False:\n                return -state[file + \"_size\"], False\n    elif action.startswith(\"chmod\"):\n        file = action.split('(')[1].strip(')')\n        if state[file + \"_exists\"]:\n            if next_state[file + \"_writable\"] != state[file + \"_writable\"]:\n                return 0, False\n    return 0, False"
+   },
+   "reward_success_ratio": 0.5,
+   "step": 1,
+   "success_flag": false,
+   "success_ratio": 0.5833333333333333,
+   "transit_code": "def transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        next_state: the next state of the environment\n    \"\"\"\n    next_state = state.copy()\n    if action.startswith(\"write\"):\n        file, size = action.split('(')[1].split(',')\n        file = file.strip(')')\n        size = int(size.strip())\n        if file == \"f0\":\n            next_state[\"f0_exists\"] = True\n            next_state[\"f0_size\"] = size\n            next_state[\"f0_writable\"] = True\n            next_state[\"total_size\"] += size\n        elif file == \"f1\":\n            next_state[\"f1_exists\"] = True\n            next_state[\"f1_size\"] = size\n            next_state[\"f1_writable\"] = True\n            next_state[\"total_size\"] += size\n    elif action.startswith(\"chmod_ro\"):\n        file = action.split('(')[1].strip(')')\n        if file == \"f0\":\n            next_state[\"f0_writable\"] = False\n        elif file == \"f1\":\n            next_state[\"f1_writable\"] = False\n    elif action.startswith(\"chmod_rw\"):\n        file = action.split('(')[1].strip(')')\n        if file == \"f0\":\n            next_state[\"f0_writable\"] = True\n        elif file == \"f1\":\n            next_state[\"f1_writable\"] = True\n    elif action.startswith(\"delete\"):\n        file = action.split('(')[1].strip(')')\n        if file == \"f0\":\n            next_state[\"f0_exists\"] = False\n            next_state[\"f0_size\"] = 0\n            next_state[\"f0_writable\"] = False\n            next_state[\"total_size\"] -= state[\"f0_size\"]\n        elif file == \"f1\":\n            next_state[\"f1_exists\"] = False\n            next_state[\"f1_size\"] = 0\n            next_state[\"f1_writable\"] = False\n            next_state[\"total_size\"] -= state[\"f1_size\"]\n    return next_state",
+   "transit_success_ratio": 0.5
+  }
+ ],
+ "reward_bytes": 1093,
+ "reward_code": "def reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    if action.startswith(\"write\"):\n        file, size = action.split('(')[1].split(',')\n        file = file.strip(')')\n        size = int(size)\n        if state[file + \"_exists\"] and state[file + \"_writable\"]:\n            if next_state[file + \"_size\"] > state[file + \"_size\"]:\n                return size, False\n    elif action.startswith(\"delete\"):\n        file = action.split('(')[1].strip(')')\n        if state[file + \"_exists\"]:\n            if next_state[file + \"_exists\"] is False:\n                return -state[file + \"_size\"], False\n    elif action.startswith(\"chmod\"):\n        file = action.split('(')[1].strip(')')\n        if state[file + \"_exists\"]:\n            if next_state[file + \"_writable\"] != state[file + \"_writable\"]:\n                return 0, False\n    return 0, False",
+ "reward_lines": 28,
+ "reward_success_flag": false,
+ "reward_success_ratio": 0.5,
+ "run_id": "ls_i_rq-000_7b",
+ "success_flag": false,
+ "success_ratio": 0.5833333333333333,
+ "total_costs_sum": {
+  "completion_tokens": 910.0,
+  "prompt_tokens": 3702.0,
+  "requests": 2.0,
+  "total_tokens": 4612.0
+ },
+ "transit_bytes": 1780,
+ "transit_lines": 48,
+ "transit_success_flag": false,
+ "transit_success_ratio": 0.5
+}

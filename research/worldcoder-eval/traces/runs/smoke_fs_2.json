@@ -1,0 +1,22 @@
+{
+ "condition": "black_box",
+ "elapsed_sec": 32.06568121910095,
+ "error": "KeyError: 'reward_code'",
+ "guard": {
+  "calls": 2,
+  "elapsed_sec": 32.065759897232056,
+  "max_requests": 4,
+  "network_calls": 2,
+  "tokens": {
+   "completion_tokens": 2466,
+   "prompt_tokens": 3457,
+   "total_tokens": 5923
+  },
+  "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/smoke_fs_2.jsonl"
+ },
+ "model": "qwen2.5-coder:1.5b",
+ "n_experiences": 6,
+ "ok": false,
+ "run_id": "smoke_fs_2",
+ "traceback": "Traceback (most recent call last):\n  File \"/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/harness/wc_runner.py\", line 223, in run_synthesis\n    \"reward_bytes\": len(result[\"reward_code\"]), \"reward_lines\": result[\"reward_code\"].count(\"\\n\") + 1,\n                        ~~~~~~^^^^^^^^^^^^^^^\nKeyError: 'reward_code'\n"
+}

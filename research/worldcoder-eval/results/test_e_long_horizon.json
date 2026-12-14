@@ -1,0 +1,2037 @@
+{
+ "records": [
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.29127311706543,
+   "family": "filesystem",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 2.201628291999441
+   },
+   "schedule_kind": "exact",
+   "seed": 20261225
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1,
+    "one_step_acc_pct": 99.99,
+    "requested": 10000
+   },
+   "elapsed_sec": 3.8675458431243896,
+   "family": "filesystem",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 3,
+    "first_error_example": {
+     "action": "write(f0,1)",
+     "step": 3,
+     "truth_reward": 1.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 1,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 1,
+      "total_size": 1
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 40.0,
+     "100": 94.0,
+     "1000": 99.4,
+     "10000": 99.94
+    },
+    "requested": 10000,
+    "reward_error_sum": 6.0,
+    "state_divergence_steps": 6,
+    "timing": 1.8643008339986409
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261225
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.2225658893585205,
+   "family": "filesystem",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 2.188551790999554
+   },
+   "schedule_kind": "exact",
+   "seed": 20261243
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1,
+    "one_step_acc_pct": 99.99,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.1680498123168945,
+   "family": "filesystem",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 3,
+    "first_error_example": {
+     "action": "write(f0,1)",
+     "step": 3,
+     "truth_reward": 1.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 1,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 1,
+      "total_size": 1
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 80.0,
+     "100": 98.0,
+     "1000": 99.8,
+     "10000": 99.98
+    },
+    "requested": 10000,
+    "reward_error_sum": 2.0,
+    "state_divergence_steps": 2,
+    "timing": 1.914100291000068
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261243
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.360867023468018,
+   "family": "filesystem",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 2.0021878329989704
+   },
+   "schedule_kind": "exact",
+   "seed": 20261261
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1,
+    "one_step_acc_pct": 99.99,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.098262071609497,
+   "family": "filesystem",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 3,
+    "first_error_example": {
+     "action": "write(f0,1)",
+     "step": 3,
+     "truth_reward": 1.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 1,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 1,
+      "total_size": 1
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 20.0,
+     "100": 92.0,
+     "1000": 99.2,
+     "10000": 99.92
+    },
+    "requested": 10000,
+    "reward_error_sum": 8.0,
+    "state_divergence_steps": 8,
+    "timing": 1.985600958998475
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261261
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.2476959228515625,
+   "family": "git_repository",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 2.1495887080000102
+   },
+   "schedule_kind": "exact",
+   "seed": 20261225
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1,
+    "one_step_acc_pct": 99.99,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.415508031845093,
+   "family": "git_repository",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 4,
+    "first_error_example": {
+     "action": "checkout_main",
+     "step": 4,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "ahead": false,
+      "commits_main": 0,
+      "commits_topic": 0,
+      "dirty": true,
+      "has_topic": true,
+      "on_main": false,
+      "on_topic": true,
+      "total_commits": 0
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 50.0,
+     "100": 95.0,
+     "1000": 99.5,
+     "10000": 99.95
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 5,
+    "timing": 2.050703416000033
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261225
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.192109823226929,
+   "family": "git_repository",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 2.046681333000379
+   },
+   "schedule_kind": "exact",
+   "seed": 20261243
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1,
+    "one_step_acc_pct": 99.99,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.740811109542847,
+   "family": "git_repository",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 4,
+    "first_error_example": {
+     "action": "checkout_main",
+     "step": 4,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "ahead": false,
+      "commits_main": 0,
+      "commits_topic": 0,
+      "dirty": true,
+      "has_topic": true,
+      "on_main": false,
+      "on_topic": true,
+      "total_commits": 0
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 80.0,
+     "100": 98.0,
+     "1000": 99.8,
+     "10000": 99.98
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 2,
+    "timing": 2.365157416999864
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261243
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.529646873474121,
+   "family": "git_repository",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 2.1289856669991423
+   },
+   "schedule_kind": "exact",
+   "seed": 20261261
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1,
+    "one_step_acc_pct": 99.99,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.158698081970215,
+   "family": "git_repository",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 4,
+    "first_error_example": {
+     "action": "checkout_main",
+     "step": 4,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "ahead": false,
+      "commits_main": 0,
+      "commits_topic": 0,
+      "dirty": true,
+      "has_topic": true,
+      "on_main": false,
+      "on_topic": true,
+      "total_commits": 0
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 30.0,
+     "100": 81.0,
+     "1000": 98.1,
+     "10000": 99.81
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 19,
+    "timing": 2.0844902910012024
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261261
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.525106906890869,
+   "family": "sqlite_database",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 2.363940458999423
+   },
+   "schedule_kind": "exact",
+   "seed": 20261225
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1,
+    "one_step_acc_pct": 99.99,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.840803861618042,
+   "family": "sqlite_database",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 2,
+    "first_error_example": {
+     "action": "add(i0,1)",
+     "step": 2,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "i0_exists": false,
+      "i0_qty": 0,
+      "i1_exists": false,
+      "i1_qty": 0,
+      "i2_exists": false,
+      "i2_qty": 0,
+      "row_count": 0,
+      "total_qty": 0,
+      "user_ok": false
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 10.0,
+     "100": 88.0,
+     "1000": 98.8,
+     "10000": 99.88
+    },
+    "requested": 10000,
+    "reward_error_sum": 12.0,
+    "state_divergence_steps": 12,
+    "timing": 2.2409912500006612
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261225
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.7790000438690186,
+   "family": "sqlite_database",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 2.413002833000064
+   },
+   "schedule_kind": "exact",
+   "seed": 20261243
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1,
+    "one_step_acc_pct": 99.99,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.683237791061401,
+   "family": "sqlite_database",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 2,
+    "first_error_example": {
+     "action": "add(i0,1)",
+     "step": 2,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "i0_exists": false,
+      "i0_qty": 0,
+      "i1_exists": false,
+      "i1_qty": 0,
+      "i2_exists": false,
+      "i2_qty": 0,
+      "row_count": 0,
+      "total_qty": 0,
+      "user_ok": false
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 60.0,
+     "100": 96.0,
+     "1000": 99.6,
+     "10000": 99.96
+    },
+    "requested": 10000,
+    "reward_error_sum": 4.0,
+    "state_divergence_steps": 4,
+    "timing": 2.1198370000001887
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261243
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 3.985168933868408,
+   "family": "sqlite_database",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 1.8736790830007521
+   },
+   "schedule_kind": "exact",
+   "seed": 20261261
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1,
+    "one_step_acc_pct": 99.99,
+    "requested": 10000
+   },
+   "elapsed_sec": 3.968163013458252,
+   "family": "sqlite_database",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 2,
+    "first_error_example": {
+     "action": "add(i0,1)",
+     "step": 2,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "i0_exists": false,
+      "i0_qty": 0,
+      "i1_exists": false,
+      "i1_qty": 0,
+      "i2_exists": false,
+      "i2_qty": 0,
+      "row_count": 0,
+      "total_qty": 0,
+      "user_ok": false
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 10.0,
+     "100": 88.0,
+     "1000": 98.8,
+     "10000": 99.88
+    },
+    "requested": 10000,
+    "reward_error_sum": 12.0,
+    "state_divergence_steps": 12,
+    "timing": 1.955277749999368
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261261
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 3.783094644546509,
+   "family": "software_python",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 1.9454410420003114
+   },
+   "schedule_kind": "exact",
+   "seed": 20261225
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1,
+    "one_step_acc_pct": 99.99,
+    "requested": 10000
+   },
+   "elapsed_sec": 3.775456666946411,
+   "family": "software_python",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 3,
+    "first_error_example": {
+     "action": "run_tests",
+     "step": 3,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "configured": false,
+      "dep_ok": true,
+      "fixed": true,
+      "last_pass": false,
+      "ready": false,
+      "runs": 1
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 80.0,
+     "100": 98.0,
+     "1000": 99.8,
+     "10000": 99.98
+    },
+    "requested": 10000,
+    "reward_error_sum": 2.0,
+    "state_divergence_steps": 2,
+    "timing": 1.8275906670005497
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261225
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.0334131717681885,
+   "family": "software_python",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 2.1147717090007063
+   },
+   "schedule_kind": "exact",
+   "seed": 20261243
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 2,
+    "one_step_acc_pct": 99.98,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.0495710372924805,
+   "family": "software_python",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 3,
+    "first_error_example": {
+     "action": "run_tests",
+     "step": 3,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "configured": false,
+      "dep_ok": true,
+      "fixed": true,
+      "last_pass": false,
+      "ready": false,
+      "runs": 1
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 70.0,
+     "100": 97.0,
+     "1000": 99.7,
+     "10000": 99.97
+    },
+    "requested": 10000,
+    "reward_error_sum": 3.0,
+    "state_divergence_steps": 3,
+    "timing": 1.9025504169985652
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261243
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 3.6902048587799072,
+   "family": "software_python",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 1.8046149170004355
+   },
+   "schedule_kind": "exact",
+   "seed": 20261261
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1,
+    "one_step_acc_pct": 99.99,
+    "requested": 10000
+   },
+   "elapsed_sec": 3.8737869262695312,
+   "family": "software_python",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 3,
+    "first_error_example": {
+     "action": "run_tests",
+     "step": 3,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "configured": false,
+      "dep_ok": true,
+      "fixed": true,
+      "last_pass": false,
+      "ready": false,
+      "runs": 1
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 80.0,
+     "100": 98.0,
+     "1000": 99.8,
+     "10000": 99.98
+    },
+    "requested": 10000,
+    "reward_error_sum": 2.0,
+    "state_divergence_steps": 2,
+    "timing": 1.8757436249998136
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261261
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 3.7627859115600586,
+   "family": "infrastructure",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 1.838200375001179
+   },
+   "schedule_kind": "exact",
+   "seed": 20261225
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1,
+    "one_step_acc_pct": 99.99,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.097532033920288,
+   "family": "infrastructure",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 2,
+    "first_error_example": {
+     "action": "start_api",
+     "step": 2,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "api_up": false,
+      "capacity": 2,
+      "db_up": false,
+      "healthy": false,
+      "load": 1,
+      "replicas": 1
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 10.0,
+     "100": 44.0,
+     "1000": 94.4,
+     "10000": 99.44
+    },
+    "requested": 10000,
+    "reward_error_sum": 11.0,
+    "state_divergence_steps": 56,
+    "timing": 1.9369997920002788
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261225
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 3.80586314201355,
+   "family": "infrastructure",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 1.856866041000103
+   },
+   "schedule_kind": "exact",
+   "seed": 20261243
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1,
+    "one_step_acc_pct": 99.99,
+    "requested": 10000
+   },
+   "elapsed_sec": 3.9992289543151855,
+   "family": "infrastructure",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 2,
+    "first_error_example": {
+     "action": "start_api",
+     "step": 2,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "api_up": false,
+      "capacity": 2,
+      "db_up": false,
+      "healthy": false,
+      "load": 1,
+      "replicas": 1
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 10.0,
+     "100": 55.0,
+     "1000": 95.5,
+     "10000": 99.55
+    },
+    "requested": 10000,
+    "reward_error_sum": 11.0,
+    "state_divergence_steps": 45,
+    "timing": 2.0582282499999565
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261243
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 3.8518800735473633,
+   "family": "infrastructure",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 1.861954957999842
+   },
+   "schedule_kind": "exact",
+   "seed": 20261261
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1,
+    "one_step_acc_pct": 99.99,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.184559106826782,
+   "family": "infrastructure",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 2,
+    "first_error_example": {
+     "action": "start_api",
+     "step": 2,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "api_up": false,
+      "capacity": 2,
+      "db_up": false,
+      "healthy": false,
+      "load": 1,
+      "replicas": 1
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 50.0,
+     "100": 95.0,
+     "1000": 99.5,
+     "10000": 99.95
+    },
+    "requested": 10000,
+    "reward_error_sum": 2.0,
+    "state_divergence_steps": 5,
+    "timing": 2.184363250000388
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261261
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 3.927819013595581,
+   "family": "distributed_workflow",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 1.8564630830005626
+   },
+   "schedule_kind": "exact",
+   "seed": 20261225
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 2061,
+    "one_step_acc_pct": 79.39,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.3071510791778564,
+   "family": "distributed_workflow",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 2,
+    "first_error_example": {
+     "action": "process",
+     "step": 2,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "cooldown": 1,
+      "done": 0,
+      "pending": 1,
+      "processed": 0,
+      "queued": 1,
+      "worker_up": true
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 10.0,
+     "100": 1.0,
+     "1000": 0.1,
+     "10000": 0.01
+    },
+    "requested": 10000,
+    "reward_error_sum": 10469852.0,
+    "state_divergence_steps": 9999,
+    "timing": 2.207046083000023
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261225
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.139400959014893,
+   "family": "distributed_workflow",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 1.9756938749997062
+   },
+   "schedule_kind": "exact",
+   "seed": 20261243
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1884,
+    "one_step_acc_pct": 81.16,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.107275009155273,
+   "family": "distributed_workflow",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 2,
+    "first_error_example": {
+     "action": "process",
+     "step": 2,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "cooldown": 1,
+      "done": 0,
+      "pending": 1,
+      "processed": 0,
+      "queued": 1,
+      "worker_up": true
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 10.0,
+     "100": 1.0,
+     "1000": 0.1,
+     "10000": 0.01
+    },
+    "requested": 10000,
+    "reward_error_sum": 9290789.0,
+    "state_divergence_steps": 9999,
+    "timing": 2.0637598339999386
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261243
+  },
+  {
+   "arm": "exact",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "errors": 0,
+    "one_step_acc_pct": 100.0,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.50793719291687,
+   "family": "distributed_workflow",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": true,
+     "100": true,
+     "1000": true,
+     "10000": true
+    },
+    "emitted": 10000,
+    "first_error": null,
+    "first_error_example": null,
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 100.0,
+     "100": 100.0,
+     "1000": 100.0,
+     "10000": 100.0
+    },
+    "requested": 10000,
+    "reward_error_sum": 0.0,
+    "state_divergence_steps": 0,
+    "timing": 1.9218461670006945
+   },
+   "schedule_kind": "exact",
+   "seed": 20261261
+  },
+  {
+   "arm": "partial",
+   "closed_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "errors": 1920,
+    "one_step_acc_pct": 80.8,
+    "requested": 10000
+   },
+   "elapsed_sec": 4.150497913360596,
+   "family": "distributed_workflow",
+   "horizon": 10000,
+   "open_loop": {
+    "complete": {
+     "1": true,
+     "10": false,
+     "100": false,
+     "1000": false,
+     "10000": false
+    },
+    "emitted": 10000,
+    "first_error": 2,
+    "first_error_example": {
+     "action": "process",
+     "step": 2,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "cooldown": 1,
+      "done": 0,
+      "pending": 1,
+      "processed": 0,
+      "queued": 1,
+      "worker_up": true
+     }
+    },
+    "incorrect_goal_completions": 0,
+    "ok": true,
+    "prefix_acc_pct": {
+     "1": 100.0,
+     "10": 10.0,
+     "100": 1.0,
+     "1000": 0.1,
+     "10000": 0.01
+    },
+    "requested": 10000,
+    "reward_error_sum": 9668511.0,
+    "state_divergence_steps": 9999,
+    "timing": 2.1379312919998483
+   },
+   "schedule_kind": "partial_trigger",
+   "seed": 20261261
+  }
+ ],
+ "summary": {
+  "horizons": [
+   1,
+   10,
+   100,
+   1000,
+   10000
+  ],
+  "long_seeds": [
+   20261225,
+   20261243,
+   20261261
+  ],
+  "notes": "Exact/partial models are planted executable programs evaluated without LLM. Partial models omit the same one mechanism as REALITY-QUAL partial IR.",
+  "tests": {
+   "exact_closed_loop": {
+    "H10000_complete": 18,
+    "H10000_complete_pct": 100.0,
+    "H1000_complete": 18,
+    "H1000_complete_pct": 100.0,
+    "H100_complete": 18,
+    "H100_complete_pct": 100.0,
+    "H10_complete": 18,
+    "H10_complete_pct": 100.0,
+    "H1_complete": 18,
+    "H1_complete_pct": 100.0,
+    "first_error_steps": [],
+    "incorrect_goal_completions": 0,
+    "reward_error_sum": 0.0,
+    "runs": 18,
+    "runs_with_any_error": 0,
+    "state_divergence_steps": 0
+   },
+   "exact_open_loop": {
+    "H10000_complete": 18,
+    "H10000_complete_pct": 100.0,
+    "H10000_mean_prefix_acc_pct": 100.0,
+    "H1000_complete": 18,
+    "H1000_complete_pct": 100.0,
+    "H1000_mean_prefix_acc_pct": 100.0,
+    "H100_complete": 18,
+    "H100_complete_pct": 100.0,
+    "H100_mean_prefix_acc_pct": 100.0,
+    "H10_complete": 18,
+    "H10_complete_pct": 100.0,
+    "H10_mean_prefix_acc_pct": 100.0,
+    "H1_complete": 18,
+    "H1_complete_pct": 100.0,
+    "H1_mean_prefix_acc_pct": 100.0,
+    "first_error_steps": [],
+    "incorrect_goal_completions": 0,
+    "reward_error_sum": 0.0,
+    "runs": 18,
+    "runs_with_any_error": 0,
+    "state_divergence_steps": 0
+   },
+   "partial_closed_loop": {
+    "H10000_complete": 0,
+    "H10000_complete_pct": 0.0,
+    "H1000_complete": 0,
+    "H1000_complete_pct": 0.0,
+    "H100_complete": 0,
+    "H100_complete_pct": 0.0,
+    "H10_complete": 0,
+    "H10_complete_pct": 0.0,
+    "H1_complete": 18,
+    "H1_complete_pct": 100.0,
+    "first_error_median": 2.5,
+    "first_error_steps": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4
+    ],
+    "incorrect_goal_completions": 0,
+    "reward_error_sum": 29429227.0,
+    "runs": 18,
+    "runs_with_any_error": 18,
+    "state_divergence_steps": 30180
+   },
+   "partial_open_loop": {
+    "H10000_complete": 0,
+    "H10000_complete_pct": 0.0,
+    "H10000_mean_prefix_acc_pct": 83.23333333333333,
+    "H1000_complete": 0,
+    "H1000_complete_pct": 0.0,
+    "H1000_mean_prefix_acc_pct": 82.33333333333331,
+    "H100_complete": 0,
+    "H100_complete_pct": 0.0,
+    "H100_mean_prefix_acc_pct": 73.33333333333333,
+    "H10_complete": 0,
+    "H10_complete_pct": 0.0,
+    "H10_mean_prefix_acc_pct": 39.44444444444444,
+    "H1_complete": 18,
+    "H1_complete_pct": 100.0,
+    "H1_mean_prefix_acc_pct": 100.0,
+    "first_error_median": 2.5,
+    "first_error_steps": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     4,
+     4
+    ],
+    "incorrect_goal_completions": 0,
+    "reward_error_sum": 29429227.0,
+    "runs": 18,
+    "runs_with_any_error": 18,
+    "state_divergence_steps": 30180
+   }
+  },
+  "wall_seconds": 153.54586505889893
+ }
+}

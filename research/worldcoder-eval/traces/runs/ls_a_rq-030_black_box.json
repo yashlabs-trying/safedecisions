@@ -1,0 +1,42 @@
+{
+ "cache_dir": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/cache/synthesis_plan_by_bandits/ce659dc5fa554877120507b6a2dcb154",
+ "condition": "black_box",
+ "elapsed_sec": 28.84652280807495,
+ "error": null,
+ "fitness": 1.0,
+ "guard": {
+  "calls": 2,
+  "elapsed_sec": 28.84666085243225,
+  "max_requests": 3,
+  "network_calls": 2,
+  "tokens": {
+   "completion_tokens": 1531,
+   "prompt_tokens": 2780,
+   "total_tokens": 4311
+  },
+  "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/ls_a_rq-030_black_box.jsonl"
+ },
+ "mission": "make the software ready and tests pass",
+ "model": "qwen2.5-coder:1.5b",
+ "n_experiences": 9,
+ "ok": true,
+ "revisions": [],
+ "reward_bytes": 1326,
+ "reward_code": "def reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    # Initialize reward and done to 0.0\n    reward = 0.0\n    done = False\n    # Parse the action label\n    action_label = action.split('(')[0].split(',')[0].strip()\n    # Define the reward and done values based on the action label\n    if action_label == 'patch':\n        # If the action is patch, the reward is 0.0 and the done is False\n        reward = 0.0\n        done = False\n    elif action_label == 'configure':\n        # If the action is configure, the reward is 0.0 and the done is False\n        reward = 0.0\n        done = False\n    elif action_label == 'install_dep':\n        # If the action is install_dep, the reward is 0.0 and the done is False\n        reward = 0.0\n        done = False\n    elif action_label == 'run_tests':\n        # If the action is run_tests, the reward is 0.0 and the done is False\n        reward = 0.0\n        done = False\n    else:\n        # If the action label is not recognized, raise an error\n        raise ValueError(f\"Unknown action label: {action_label}\")\n    return reward, done",
+ "reward_lines": 36,
+ "reward_success_flag": true,
+ "reward_success_ratio": 1.0,
+ "run_id": "ls_a_rq-030_black_box",
+ "success_flag": true,
+ "success_ratio": 1.0,
+ "total_costs_sum": {
+  "completion_tokens": 2102.0,
+  "prompt_tokens": 2622.0,
+  "requests": 2.0,
+  "total_tokens": 4724.0
+ },
+ "transit_bytes": 3083,
+ "transit_lines": 83,
+ "transit_success_flag": true,
+ "transit_success_ratio": 1.0
+}

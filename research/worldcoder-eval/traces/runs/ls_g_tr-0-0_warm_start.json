@@ -1,0 +1,22 @@
+{
+ "condition": "black_box",
+ "elapsed_sec": 0.007255077362060547,
+ "error": "AssertionError: len(crt_experiences) == 0",
+ "guard": {
+  "calls": 0,
+  "elapsed_sec": 0.0073621273040771484,
+  "max_requests": 4,
+  "network_calls": 0,
+  "tokens": {
+   "completion_tokens": 0,
+   "prompt_tokens": 0,
+   "total_tokens": 0
+  },
+  "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/ls_g_tr-0-0_warm_start.jsonl"
+ },
+ "model": "qwen2.5-coder:1.5b",
+ "n_experiences": 7,
+ "ok": false,
+ "run_id": "ls_g_tr-0-0_warm_start",
+ "traceback": "Traceback (most recent call last):\n  File \"/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/harness/wc_runner.py\", line 199, in run_synthesis\n    fitness, packed = refine_world_model(\n                      ^^^^^^^^^^^^^^^^^^^\n  File \"/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/__init__.py\", line 71, in refine_world_model\n    best_output, cache_dir = synthesis(\n                             ^^^^^^^^^^\n  File \"/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/synthesizer.py\", line 564, in synthesis\n    output = action()\n             ^^^^^^^^\n  File \"/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/synthesizer.py\", line 242, in __call__\n    output = self.main_call()\n             ^^^^^^^^^^^^^^^^\n  File \"/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/synthesizer.py\", line 250, in main_call\n    assert len(crt_experiences) > 0, f'len(crt_experiences) == 0'\n           ^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: len(crt_experiences) == 0\n"
+}

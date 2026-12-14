@@ -1,0 +1,42 @@
+{
+ "cache_dir": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/cache/synthesis_plan_by_bandits/f44e51cdcc8aadeb5e626db75b59408f",
+ "condition": "black_box",
+ "elapsed_sec": 39.116005182266235,
+ "error": null,
+ "fitness": 1.0,
+ "guard": {
+  "calls": 2,
+  "elapsed_sec": 39.11610698699951,
+  "max_requests": 3,
+  "network_calls": 2,
+  "tokens": {
+   "completion_tokens": 2119,
+   "prompt_tokens": 1536,
+   "total_tokens": 3655
+  },
+  "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/ls_c_hidden_common_cause.jsonl"
+ },
+ "mission": "maximize both outputs",
+ "model": "qwen2.5-coder:1.5b",
+ "n_experiences": 2,
+ "ok": true,
+ "revisions": [],
+ "reward_bytes": 1100,
+ "reward_code": "def transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        new_state: the new state of the environment\n    \"\"\"\n    if action == \"cause_on\":\n        new_state = {\"a\": state[\"a\"] + 1, \"b\": state[\"b\"] + 1}\n    elif action == \"cause_off\":\n        new_state = {\"a\": state[\"a\"] - 1, \"b\": state[\"b\"] - 1}\n    else:\n        raise ValueError(f\"Invalid action: {action}\")\n    return new_state\ndef reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    reward = 0.0\n    done = False\n    if action == \"cause_on\":\n        reward = 2.0\n    elif action == \"cause_off\":\n        reward = 0.0\n    return reward, done\n# Example usage\nstate = {\"a\": 1, \"b\": 1}\naction = \"cause_on\"\nnext_state = transition(state, action)\nreward, done = reward_func(state, action, next_state)",
+ "reward_lines": 37,
+ "reward_success_flag": true,
+ "reward_success_ratio": 1.0,
+ "run_id": "ls_c_hidden_common_cause",
+ "success_flag": true,
+ "success_ratio": 1.0,
+ "total_costs_sum": {
+  "completion_tokens": 2800.0,
+  "prompt_tokens": 1468.0,
+  "requests": 2.0,
+  "total_tokens": 4268.0
+ },
+ "transit_bytes": 1080,
+ "transit_lines": 25,
+ "transit_success_flag": true,
+ "transit_success_ratio": 1.0
+}

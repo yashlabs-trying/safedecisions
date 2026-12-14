@@ -1,0 +1,39 @@
+, to get this variable you can do `env.unwrapped.width` for environment variables or `env.get_wrapper_attr('width')` that will search the reminding wrappers.[0m
+  logger.warn(
+/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/venv-wc/lib/python3.11/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.height to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.height` for environment variables or `env.get_wrapper_attr('height')` that will search the reminding wrappers.[0m
+  logger.warn(
+/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/venv-wc/lib/python3.11/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.mission to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.mission` for environment variables or `env.get_wrapper_attr('mission')` that will search the reminding wrappers.[0m
+  logger.warn(
+No git dir found
+No git dir found
+No git dir found
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/learn.py", line 188, in <module>
+    main()
+  File "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/learn.py", line 144, in main
+    was_world_model_updated = agent.learn(old_state, mission, action, new_state, reward, done)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/agent.py", line 186, in learn
+    inconsistent, actually_updated = self.evaluate_and_update(care_about_plan=not self.tried_to_plan)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/agent.py", line 157, in evaluate_and_update
+    if inconsistent: actually_updated = self.update_world_model()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/agent.py", line 264, in update_world_model
+    fitness, (_transit_code, _reward_code, _output, path) = refine_world_model(
+                                                            ^^^^^^^^^^^^^^^^^^^
+  File "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/__init__.py", line 71, in refine_world_model
+    best_output, cache_dir = synthesis(
+                             ^^^^^^^^^^
+  File "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/synthesizer.py", line 564, in synthesis
+    output = action()
+             ^^^^^^^^
+  File "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/synthesizer.py", line 242, in __call__
+    output = self.main_call()
+             ^^^^^^^^^^^^^^^^
+  File "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/synthesizer.py", line 250, in main_call
+    assert len(crt_experiences) > 0, f'len(crt_experiences) == 0'
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: len(crt_experiences) == 0

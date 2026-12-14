@@ -1,0 +1,22 @@
+{
+ "condition": "black_box",
+ "elapsed_sec": 0.0015289783477783203,
+ "error": "TypeError: Client.__init__() got an unexpected keyword argument 'proxies'",
+ "guard": {
+  "calls": 0,
+  "elapsed_sec": 0.0017328262329101562,
+  "max_requests": 4,
+  "network_calls": 0,
+  "tokens": {
+   "completion_tokens": 0,
+   "prompt_tokens": 0,
+   "total_tokens": 0
+  },
+  "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/smoke_fs_1.jsonl"
+ },
+ "model": "qwen2.5-coder:1.5b",
+ "n_experiences": 6,
+ "ok": false,
+ "run_id": "smoke_fs_1",
+ "traceback": "Traceback (most recent call last):\n  File \"/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/harness/wc_runner.py\", line 194, in run_synthesis\n    fitness, packed = refine_world_model(\n                      ^^^^^^^^^^^^^^^^^^^\n  File \"/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/__init__.py\", line 68, in refine_world_model\n    llm = LLM(seed=0, default_args=llm_default_args)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/llm_utils.py\", line 33, in __init__\n    self.llm = _LLM(default_args=copy.deepcopy(default_args))\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/llm_utils.py\", line 50, in __init__\n    self.client = OpenAI()\n                  ^^^^^^^^\n  File \"/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/venv-wc/lib/python3.11/site-packages/openai/_client.py\", line 114, in __init__\n    super().__init__(\n  File \"/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/venv-wc/lib/python3.11/site-packages/openai/_base_client.py\", line 826, in __init__\n    self._client = http_client or SyncHttpxClientWrapper(\n                                  ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/venv-wc/lib/python3.11/site-packages/openai/_base_client.py\", line 724, in __init__\n    super().__init__(**kwargs)\nTypeError: Client.__init__() got an unexpected keyword argument 'proxies'\n"
+}

@@ -1,0 +1,62 @@
+{
+ "cache_dir": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/cache/synthesis_plan_by_bandits/707b022393651056179f3c5b8cb28a74",
+ "condition": "black_box",
+ "elapsed_sec": 32.84634613990784,
+ "error": null,
+ "fitness": 0.6666666666666666,
+ "guard": {
+  "calls": 2,
+  "elapsed_sec": 32.846683979034424,
+  "max_requests": 3,
+  "network_calls": 2,
+  "tokens": {
+   "completion_tokens": 1637,
+   "prompt_tokens": 3023,
+   "total_tokens": 4660
+  },
+  "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/ls_b_rq-100_n50.jsonl"
+ },
+ "mission": "complete queued jobs",
+ "model": "qwen2.5-coder:1.5b",
+ "n_experiences": 41,
+ "ok": true,
+ "revisions": [
+  {
+   "action": "InitAction",
+   "costs": {
+    "completion_tokens": 1808,
+    "prompt_tokens": 2830,
+    "requests": 2,
+    "total_tokens": 4638
+   },
+   "file": "step1_logs_66.7_InitAction_0.0.pkl",
+   "reward_code": {
+    "complete queued jobs": "def reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    if action == \"enqueue\":\n        if next_state[\"queued\"] < next_state[\"pending\"]:\n            reward = 0.0\n        else:\n            reward = 0.0\n    elif action == \"process\":\n        if next_state[\"processed\"] < next_state[\"pending\"]:\n            reward = 0.0\n        else:\n            reward = 0.0\n    elif action == \"start_worker\":\n        reward = 0.0\n    elif action == \"stop_worker\":\n        reward = 0.0\n    else:\n        raise ValueError(f\"Unknown action: {action}\")\n    done = False\n    return reward, done"
+   },
+   "reward_success_ratio": 1.0,
+   "step": 1,
+   "success_flag": false,
+   "success_ratio": 0.6666666666666666,
+   "transit_code": "# CRITICAL OUTPUT FORMAT: Reply with exactly one short ```python``` code block only. No prose. Implement `transition(state, action)` in at most 40 lines by parsing the action label compactly (e.g. action.split('('), action.endswith(')')) and using compact rules; do not write one verbose branch per action and do not repeat these comments.\n# Interaction bridge state representation\n# state is a Python dict with these keys and JSON-compatible value types:\n#   queued: int\n#   done: int\n#   cooldown: int\n#   worker_up: bool\n#   pending: int\n#   processed: int\n# action is one of the following strings (the available action labels):\n#   enqueue, process, start_worker, stop_worker\n# transition(state, action) receives a state dict and an action string and returns a new state dict with all keys.\n# reward_func(state, action, next_state) returns (reward: float, done: bool).\n# Do not import modules or access files, environment variables, or the network.\n\n# Task objective: complete queued jobs\ndef transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        next_state: the next state of the environment\n    \"\"\"\n    raise NotImplementedError\n# CRITICAL OUTPUT FORMAT: Reply with exactly one short ```python``` code block only. No prose. Implement `transition(state, action)` in at most 40 lines by parsing the action label compactly (e.g. action.split('('), action.endswith(')')) and using compact rules; do not write one verbose branch per action and do not repeat these comments.\n# Interaction bridge state representation\n# state is a Python dict with these keys and JSON-compatible value types:\n#   queued: int\n#   done: int\n#   cooldown: int\n#   worker_up: bool\n#   pending: int\n#   processed: int\n# action is one of the following strings (the available action labels):\n#   enqueue, process, start_worker, stop_worker\n# transition(state, action) receives a state dict and an action string and returns a new state dict with all keys.\n# reward_func(state, action, next_state) returns (reward: float, done: bool).\n# Do not import modules or access files, environment variables, or the network.\n\n# Task objective: complete queued jobs\ndef transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        next_state: the next state of the environment\n    \"\"\"\n    # Parse the action label\n    action_parts = action.split('(')\n    action_label = action_parts[0].strip()\n    action_args = action_parts[1].strip(')').split(',')\n\n    # Update the state based on the action\n    if action_label == 'enqueue':\n        # Increment the queued job count\n        queued = int(state['queued']) + 1\n        # Increment the pending job count\n        pending = int(state['pending']) + 1\n        # Increment the cooldown time\n        cooldown = int(state['cooldown']) + 1\n    elif action_label == 'process':\n        # Increment the processed job count\n        processed = int(state['processed']) + 1\n        # Decrement the pending job count\n        pending = int(state['pending']) - 1\n        # Decrement the cooldown time\n        cooldown = int(state['cooldown']) - 1\n    elif action_label == 'start_worker':\n        # Set the worker up\n        worker_up = True\n    elif action_label == 'stop_worker':\n        # Set the worker down\n        worker_up = False\n    else:\n        # Handle unknown action\n        raise ValueError(f\"Unknown action: {action}\")\n\n    # Update the state with the new values\n    next_state = {\n        'queued': queued,\n        'done': state['done'],\n        'cooldown': cooldown,\n        'worker_up': worker_up,\n        'pending': pending,\n        'processed': processed\n    }\n\n    return next_state\n\n# Example usage\nstate = {\n    'queued': 5,\n    'done': 0,\n    'cooldown': 10,\n    'worker_up': False,\n    'pending': 0,\n    'processed': 0\n}\naction = 'enqueue(5, 10, True)'\nnext_state = transition(state, action)\nprint(next_state)",
+   "transit_success_ratio": 0.0
+  }
+ ],
+ "reward_bytes": 824,
+ "reward_code": "def reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    if action == \"enqueue\":\n        if next_state[\"queued\"] < next_state[\"pending\"]:\n            reward = 0.0\n        else:\n            reward = 0.0\n    elif action == \"process\":\n        if next_state[\"processed\"] < next_state[\"pending\"]:\n            reward = 0.0\n        else:\n            reward = 0.0\n    elif action == \"start_worker\":\n        reward = 0.0\n    elif action == \"stop_worker\":\n        reward = 0.0\n    else:\n        raise ValueError(f\"Unknown action: {action}\")\n    done = False\n    return reward, done",
+ "reward_lines": 28,
+ "reward_success_flag": true,
+ "reward_success_ratio": 1.0,
+ "run_id": "ls_b_rq-100_n50",
+ "success_flag": false,
+ "success_ratio": 0.6666666666666666,
+ "total_costs_sum": {
+  "completion_tokens": 1808.0,
+  "prompt_tokens": 2830.0,
+  "requests": 2.0,
+  "total_tokens": 4638.0
+ },
+ "transit_bytes": 4016,
+ "transit_lines": 103,
+ "transit_success_flag": false,
+ "transit_success_ratio": 0.0
+}

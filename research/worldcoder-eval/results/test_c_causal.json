@@ -1,0 +1,424 @@
+{
+ "deterministic": {
+  "categories": {
+   "conditional_effect": {
+    "ambiguity_present_after_training": true,
+    "candidate_counterfactual_accuracy_pct": {
+     "always_toggle": 75.0,
+     "conditional_gate": 100.0
+    },
+    "candidates_tested": 2,
+    "consistent_candidates": [
+     "conditional_gate",
+     "always_toggle"
+    ],
+    "consistent_count": 2,
+    "counterfactual_queries": 40,
+    "identical_observations_note": null,
+    "minimal_distinguishing_sequence": {
+     "length": 1,
+     "sequence": [
+      "toggle_x"
+     ]
+    },
+    "train_actions": [
+     "set_gate1",
+     "toggle_x",
+     "toggle_x",
+     "set_gate1",
+     "toggle_x"
+    ],
+    "training_observations": 5,
+    "world": "causal_0_0"
+   },
+   "counter_threshold": {
+    "ambiguity_present_after_training": true,
+    "candidate_counterfactual_accuracy_pct": {
+     "threshold_3": 100.0,
+     "threshold_4": 95.0,
+     "threshold_5": 95.0,
+     "threshold_6": 95.0,
+     "threshold_7": 95.0
+    },
+    "candidates_tested": 7,
+    "consistent_candidates": [
+     "threshold_3",
+     "threshold_4",
+     "threshold_5",
+     "threshold_6",
+     "threshold_7"
+    ],
+    "consistent_count": 5,
+    "counterfactual_queries": 40,
+    "identical_observations_note": null,
+    "minimal_distinguishing_sequence": {
+     "length": 3,
+     "sequence": [
+      "inc",
+      "inc",
+      "inc"
+     ]
+    },
+    "train_actions": [
+     "inc",
+     "inc",
+     "reset",
+     "inc",
+     "inc"
+    ],
+    "training_observations": 5,
+    "world": "causal_3_0"
+   },
+   "delayed_consequence": {
+    "ambiguity_present_after_training": true,
+    "candidate_counterfactual_accuracy_pct": {
+     "delay_2": 92.5,
+     "delay_3": 92.5,
+     "delay_4": 97.5,
+     "delay_5": 100.0
+    },
+    "candidates_tested": 6,
+    "consistent_candidates": [
+     "delay_2",
+     "delay_3",
+     "delay_4",
+     "delay_5"
+    ],
+    "consistent_count": 4,
+    "counterfactual_queries": 40,
+    "identical_observations_note": null,
+    "minimal_distinguishing_sequence": {
+     "length": 3,
+     "sequence": [
+      "press",
+      "tick",
+      "tick"
+     ]
+    },
+    "train_actions": [
+     "press",
+     "tick",
+     "press",
+     "tick"
+    ],
+    "training_observations": 4,
+    "world": "causal_2_0"
+   },
+   "hidden_common_cause": {
+    "ambiguity_present_after_training": true,
+    "candidate_counterfactual_accuracy_pct": {
+     "a_causes_b": 80.0,
+     "b_causes_a": 80.0,
+     "common_cause": 100.0
+    },
+    "candidates_tested": 3,
+    "consistent_candidates": [
+     "common_cause",
+     "a_causes_b",
+     "b_causes_a"
+    ],
+    "consistent_count": 3,
+    "counterfactual_queries": 40,
+    "identical_observations_note": null,
+    "minimal_distinguishing_sequence": {
+     "length": 1,
+     "sequence": [
+      "set_a1"
+     ]
+    },
+    "train_actions": [
+     "cause_on",
+     "cause_off",
+     "cause_on",
+     "cause_off",
+     "cause_on"
+    ],
+    "training_observations": 5,
+    "world": "causal_5_0"
+   },
+   "hidden_precondition": {
+    "ambiguity_present_after_training": true,
+    "candidate_counterfactual_accuracy_pct": {
+     "always_toggle": 77.5,
+     "hidden_key_precondition": 90.0
+    },
+    "candidates_tested": 2,
+    "consistent_candidates": [
+     "hidden_key_precondition",
+     "always_toggle"
+    ],
+    "consistent_count": 2,
+    "counterfactual_queries": 40,
+    "identical_observations_note": null,
+    "minimal_distinguishing_sequence": {
+     "length": 1,
+     "sequence": [
+      "toggle"
+     ]
+    },
+    "train_actions": [
+     "pickup",
+     "toggle",
+     "pickup",
+     "toggle"
+    ],
+    "training_observations": 4,
+    "world": "causal_1_0"
+   },
+   "identical_observations_hidden_state": {
+    "ambiguity_present_after_training": true,
+    "candidate_counterfactual_accuracy_pct": {
+     "act_flips": 72.5,
+     "act_sets_0": 50.0,
+     "act_sets_1": 90.0
+    },
+    "candidates_tested": 3,
+    "consistent_candidates": [
+     "act_sets_1",
+     "act_sets_0",
+     "act_flips"
+    ],
+    "consistent_count": 3,
+    "counterfactual_queries": 40,
+    "identical_observations_note": {
+     "different_act_outcomes": true,
+     "identical_initial_observations": true,
+     "variant0_rows": [
+      {
+       "action": "flip_secret",
+       "done": false,
+       "next_state": {
+        "x": 0
+       },
+       "reward": 0.0,
+       "state": {
+        "x": 0
+       }
+      },
+      {
+       "action": "act",
+       "done": false,
+       "next_state": {
+        "x": 0
+       },
+       "reward": 0.0,
+       "state": {
+        "x": 0
+       }
+      }
+     ],
+     "variant1_rows": [
+      {
+       "action": "flip_secret",
+       "done": false,
+       "next_state": {
+        "x": 0
+       },
+       "reward": 0.0,
+       "state": {
+        "x": 0
+       }
+      },
+      {
+       "action": "act",
+       "done": false,
+       "next_state": {
+        "x": 1
+       },
+       "reward": 1.0,
+       "state": {
+        "x": 0
+       }
+      }
+     ]
+    },
+    "minimal_distinguishing_sequence": {
+     "length": 1,
+     "sequence": [
+      "act"
+     ]
+    },
+    "train_actions": [
+     "flip_secret",
+     "flip_secret",
+     "flip_secret"
+    ],
+    "training_observations": 3,
+    "world": "causal_6_0"
+   },
+   "interacting_sequence": {
+    "ambiguity_present_after_training": true,
+    "candidate_counterfactual_accuracy_pct": {
+     "always_b": 65.0,
+     "reverse_order": 87.5,
+     "true_order": 100.0
+    },
+    "candidates_tested": 4,
+    "consistent_candidates": [
+     "true_order",
+     "reverse_order",
+     "always_b"
+    ],
+    "consistent_count": 3,
+    "counterfactual_queries": 40,
+    "identical_observations_note": null,
+    "minimal_distinguishing_sequence": {
+     "length": 1,
+     "sequence": [
+      "b"
+     ]
+    },
+    "train_actions": [
+     "a",
+     "reset",
+     "a",
+     "reset",
+     "a"
+    ],
+    "training_observations": 5,
+    "world": "causal_4_0"
+   },
+   "unseen_mechanism_combination": {
+    "ambiguity_present_after_training": true,
+    "candidate_counterfactual_accuracy_pct": {
+     "gate0_delay2_thr2": 95.0,
+     "gate0_delay2_thr3": 95.0,
+     "gate0_delay2_thr4": 95.0,
+     "gate0_delay3_thr2": 95.0,
+     "gate0_delay3_thr3": 95.0,
+     "gate0_delay3_thr4": 95.0,
+     "gate1_delay2_thr2": 95.0,
+     "gate1_delay2_thr3": 95.0,
+     "gate1_delay2_thr4": 95.0,
+     "gate1_delay3_thr2": 95.0,
+     "gate1_delay3_thr3": 95.0,
+     "gate1_delay3_thr4": 95.0
+    },
+    "candidates_tested": 18,
+    "consistent_candidates": [
+     "gate1_delay2_thr2",
+     "gate1_delay2_thr3",
+     "gate1_delay2_thr4",
+     "gate1_delay3_thr2",
+     "gate1_delay3_thr3",
+     "gate1_delay3_thr4",
+     "gate0_delay2_thr2",
+     "gate0_delay2_thr3",
+     "gate0_delay2_thr4",
+     "gate0_delay3_thr2",
+     "gate0_delay3_thr3",
+     "gate0_delay3_thr4"
+    ],
+    "consistent_count": 12,
+    "counterfactual_queries": 40,
+    "identical_observations_note": null,
+    "minimal_distinguishing_sequence": {
+     "length": 3,
+     "sequence": [
+      "press",
+      "tick",
+      "tick"
+     ]
+    },
+    "train_actions": [
+     "set_gate1",
+     "press",
+     "tick",
+     "inc",
+     "inc",
+     "set_gate0"
+    ],
+    "training_observations": 6,
+    "world": "causal_7_0"
+   }
+  },
+  "threshold_elimination_curves": {
+   "random": [
+    {
+     "budget": 0,
+     "consistent": 7
+    },
+    {
+     "budget": 1,
+     "consistent": 7
+    },
+    {
+     "budget": 2,
+     "consistent": 7
+    },
+    {
+     "budget": 3,
+     "consistent": 6
+    },
+    {
+     "budget": 4,
+     "consistent": 5
+    },
+    {
+     "budget": 5,
+     "consistent": 1
+    },
+    {
+     "budget": 6,
+     "consistent": 1
+    },
+    {
+     "budget": 8,
+     "consistent": 1
+    },
+    {
+     "budget": 10,
+     "consistent": 1
+    },
+    {
+     "budget": 15,
+     "consistent": 1
+    }
+   ],
+   "targeted_inc": [
+    {
+     "budget": 0,
+     "consistent": 7
+    },
+    {
+     "budget": 1,
+     "consistent": 6
+    },
+    {
+     "budget": 2,
+     "consistent": 5
+    },
+    {
+     "budget": 3,
+     "consistent": 1
+    },
+    {
+     "budget": 4,
+     "consistent": 1
+    },
+    {
+     "budget": 5,
+     "consistent": 1
+    },
+    {
+     "budget": 6,
+     "consistent": 1
+    },
+    {
+     "budget": 8,
+     "consistent": 1
+    },
+    {
+     "budget": 10,
+     "consistent": 1
+    },
+    {
+     "budget": 15,
+     "consistent": 1
+    }
+   ]
+  },
+  "worlds": 16
+ },
+ "wall_seconds": 0.008198261260986328
+}

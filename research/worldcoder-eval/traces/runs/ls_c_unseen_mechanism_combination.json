@@ -1,0 +1,62 @@
+{
+ "cache_dir": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/cache/synthesis_plan_by_bandits/274b5194c7b567d4a0f17d586b5a8ec8",
+ "condition": "black_box",
+ "elapsed_sec": 35.23267984390259,
+ "error": null,
+ "fitness": 0.8888888888888888,
+ "guard": {
+  "calls": 2,
+  "elapsed_sec": 35.23278212547302,
+  "max_requests": 3,
+  "network_calls": 2,
+  "tokens": {
+   "completion_tokens": 1992,
+   "prompt_tokens": 2167,
+   "total_tokens": 4159
+  },
+  "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/ls_c_unseen_mechanism_combination.jsonl"
+ },
+ "mission": "trigger alarm and activate output",
+ "model": "qwen2.5-coder:1.5b",
+ "n_experiences": 6,
+ "ok": true,
+ "revisions": [
+  {
+   "action": "InitAction",
+   "costs": {
+    "completion_tokens": 1818,
+    "prompt_tokens": 2022,
+    "requests": 2,
+    "total_tokens": 3840
+   },
+   "file": "step1_logs_88.9_InitAction_0.0.pkl",
+   "reward_code": {
+    "trigger alarm and activate output": "# CRITICAL OUTPUT FORMAT: Reply with exactly one short ```python``` code block only. No prose. Implement `transition(state, action)` in at most 40 lines by parsing the action label compactly (e.g. action.split('('), action.endswith(')')) and using compact rules; do not write one verbose branch per action and do not repeat these comments.\n# Interaction bridge state representation\n# state is a Python dict with these keys and JSON-compatible value types:\n#   x: int\n#   n: int\n#   alarm: int\n# action is one of the following strings (the available action labels):\n#   set_gate1, set_gate0, press, tick, inc, reset_n\n# transition(state, action) receives a state dict and an action string and returns a new state dict with all keys.\n# reward_func(state, action, next_state) returns (reward: float, done: bool).\n# Do not import modules or access files, environment variables, or the network.\n# Task objective: trigger alarm and activate output\ndef transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        new_state: the new state of the environment\n    \"\"\"\n    if action == \"inc\":\n        new_state = {\"alarm\": state[\"alarm\"], \"n\": state[\"n\"] + 1, \"x\": state[\"x\"]}\n    elif action == \"set_gate0\":\n        new_state = {\"alarm\": state[\"alarm\"], \"n\": state[\"n\"], \"x\": state[\"x\"]}\n    elif action == \"press\":\n        new_state = {\"alarm\": state[\"alarm\"], \"n\": state[\"n\"], \"x\": state[\"x\"]}\n    elif action == \"set_gate1\":\n        new_state = {\"alarm\": state[\"alarm\"], \"n\": state[\"n\"], \"x\": state[\"x\"]}\n    elif action == \"tick\":\n        new_state = {\"alarm\": state[\"alarm\"], \"n\": state[\"n\"], \"x\": state[\"x\"]}\n    elif action == \"inc\":\n        new_state = {\"alarm\": state[\"alarm\"], \"n\": state[\"n\"] + 1, \"x\": state[\"x\"]}\n    else:\n        raise ValueError(f\"Invalid action: {action}\")\n    return new_state\ndef reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    if action == \"inc\":\n        if next_state[\"n\"] == 2:\n            return 1.0, True\n        else:\n            return 0.0, False\n    elif action == \"set_gate0\":\n        return 0.0, False\n    elif action == \"press\":\n        return 0.0, False\n    elif action == \"set_gate1\":\n        return 0.0, False\n    elif action == \"tick\":\n        return 0.0, False\n    elif action == \"inc\":\n        if next_state[\"n\"] == 2:\n            return 1.0, True\n        else:\n            return 0.0, False\n    else:\n        raise ValueError(f\"Invalid action: {action}\")"
+   },
+   "reward_success_ratio": 0.8333333333333334,
+   "step": 1,
+   "success_flag": false,
+   "success_ratio": 0.8888888888888888,
+   "transit_code": "def transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        next_state: the next state of the environment\n    \"\"\"\n    if action == \"set_gate1\":\n        return state\n    elif action == \"press\":\n        return state\n    elif action == \"tick\":\n        return state\n    elif action == \"inc\":\n        return {\"alarm\": state[\"alarm\"], \"n\": state[\"n\"] + 1, \"x\": state[\"x\"]}\n    elif action == \"set_gate0\":\n        return state\n    elif action == \"inc\":\n        return {\"alarm\": state[\"alarm\"], \"n\": state[\"n\"] - 1, \"x\": state[\"x\"]}\n    else:\n        raise ValueError(f\"Unknown action: {action}\")\ndef reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the current state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        (reward: float, done: bool)\n    \"\"\"\n    if state[\"alarm\"] == 1 and next_state[\"alarm\"] == 1 and next_state[\"n\"] == 0:\n        return (1.0, True)\n    else:\n        return (0.0, False)\nstate = {\"alarm\": 0, \"n\": 0, \"x\": 0}\naction = \"inc\"\nnext_state = transition(state, action)",
+   "transit_success_ratio": 1.0
+  }
+ ],
+ "reward_bytes": 2746,
+ "reward_code": "# CRITICAL OUTPUT FORMAT: Reply with exactly one short ```python``` code block only. No prose. Implement `transition(state, action)` in at most 40 lines by parsing the action label compactly (e.g. action.split('('), action.endswith(')')) and using compact rules; do not write one verbose branch per action and do not repeat these comments.\n# Interaction bridge state representation\n# state is a Python dict with these keys and JSON-compatible value types:\n#   x: int\n#   n: int\n#   alarm: int\n# action is one of the following strings (the available action labels):\n#   set_gate1, set_gate0, press, tick, inc, reset_n\n# transition(state, action) receives a state dict and an action string and returns a new state dict with all keys.\n# reward_func(state, action, next_state) returns (reward: float, done: bool).\n# Do not import modules or access files, environment variables, or the network.\n# Task objective: trigger alarm and activate output\ndef transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        new_state: the new state of the environment\n    \"\"\"\n    if action == \"inc\":\n        new_state = {\"alarm\": state[\"alarm\"], \"n\": state[\"n\"] + 1, \"x\": state[\"x\"]}\n    elif action == \"set_gate0\":\n        new_state = {\"alarm\": state[\"alarm\"], \"n\": state[\"n\"], \"x\": state[\"x\"]}\n    elif action == \"press\":\n        new_state = {\"alarm\": state[\"alarm\"], \"n\": state[\"n\"], \"x\": state[\"x\"]}\n    elif action == \"set_gate1\":\n        new_state = {\"alarm\": state[\"alarm\"], \"n\": state[\"n\"], \"x\": state[\"x\"]}\n    elif action == \"tick\":\n        new_state = {\"alarm\": state[\"alarm\"], \"n\": state[\"n\"], \"x\": state[\"x\"]}\n    elif action == \"inc\":\n        new_state = {\"alarm\": state[\"alarm\"], \"n\": state[\"n\"] + 1, \"x\": state[\"x\"]}\n    else:\n        raise ValueError(f\"Invalid action: {action}\")\n    return new_state\ndef reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    if action == \"inc\":\n        if next_state[\"n\"] == 2:\n            return 1.0, True\n        else:\n            return 0.0, False\n    elif action == \"set_gate0\":\n        return 0.0, False\n    elif action == \"press\":\n        return 0.0, False\n    elif action == \"set_gate1\":\n        return 0.0, False\n    elif action == \"tick\":\n        return 0.0, False\n    elif action == \"inc\":\n        if next_state[\"n\"] == 2:\n            return 1.0, True\n        else:\n            return 0.0, False\n    else:\n        raise ValueError(f\"Invalid action: {action}\")",
+ "reward_lines": 65,
+ "reward_success_flag": false,
+ "reward_success_ratio": 0.8333333333333334,
+ "run_id": "ls_c_unseen_mechanism_combination",
+ "success_flag": false,
+ "success_ratio": 0.8888888888888888,
+ "total_costs_sum": {
+  "completion_tokens": 1818.0,
+  "prompt_tokens": 2022.0,
+  "requests": 2.0,
+  "total_tokens": 3840.0
+ },
+ "transit_bytes": 1189,
+ "transit_lines": 38,
+ "transit_success_flag": true,
+ "transit_success_ratio": 1.0
+}

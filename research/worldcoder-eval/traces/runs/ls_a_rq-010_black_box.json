@@ -1,0 +1,62 @@
+{
+ "cache_dir": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/cache/synthesis_plan_by_bandits/7cf95561141b946a112ae1cb2d53421a",
+ "condition": "black_box",
+ "elapsed_sec": 34.096718072891235,
+ "error": null,
+ "fitness": 0.7407407407407408,
+ "guard": {
+  "calls": 2,
+  "elapsed_sec": 34.096861839294434,
+  "max_requests": 3,
+  "network_calls": 2,
+  "tokens": {
+   "completion_tokens": 1901,
+   "prompt_tokens": 3349,
+   "total_tokens": 5250
+  },
+  "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/ls_a_rq-010_black_box.jsonl"
+ },
+ "mission": "maximize total commits",
+ "model": "qwen2.5-coder:1.5b",
+ "n_experiences": 9,
+ "ok": true,
+ "revisions": [
+  {
+   "action": "InitAction",
+   "costs": {
+    "completion_tokens": 2196,
+    "prompt_tokens": 3186,
+    "requests": 2,
+    "total_tokens": 5382
+   },
+   "file": "step1_logs_74.1_InitAction_0.0.pkl",
+   "reward_code": {
+    "maximize total commits": "def reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    # Calculate the difference between the current state and the next state\n    diff = {}\n    for key in state:\n        diff[key] = next_state[key] - state[key]\n    # Determine the reward and done flag\n    reward = 0.0\n    done = False\n    # Example reward logic: positive reward for creating a topic, negative reward for merging\n    if action == \"create_topic\":\n        reward += 10.0\n    elif action == \"merge\":\n        reward -= 5.0\n    # Example done logic: episode is done if the total commits increase\n    if next_state[\"total_commits\"] > state[\"total_commits\"]:\n        done = True\n    return reward, done"
+   },
+   "reward_success_ratio": 0.6666666666666666,
+   "step": 1,
+   "success_flag": false,
+   "success_ratio": 0.7407407407407408,
+   "transit_code": "# CRITICAL OUTPUT FORMAT: Reply with exactly one short ```python``` code block only. No prose. Implement `transition(state, action)` in at most 40 lines by parsing the action label compactly (e.g. action.split('('), action.endswith(')')) and using compact rules; do not write one verbose branch per action and do not repeat these comments.\n# Interaction bridge state representation\n# state is a Python dict with these keys and JSON-compatible value types:\n#   on_main: bool\n#   on_topic: bool\n#   has_topic: bool\n#   commits_main: int\n#   commits_topic: int\n#   dirty: bool\n#   total_commits: int\n#   ahead: bool\n# action is one of the following strings (the available action labels):\n#   create_topic, checkout_topic, checkout_main, edit, commit, merge, discard\n# transition(state, action) receives a state dict and an action string and returns a new state dict with all keys.\n# reward_func(state, action, next_state) returns (reward: float, done: bool).\n# Do not import modules or access files, environment variables, or the network.\n# Task objective: maximize total commits\ndef transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        next_state: the next state of the environment\n    \"\"\"\n    if action == \"create_topic\":\n        return update_state(state, action, {\"has_topic\": True})\n    elif action == \"checkout_topic\":\n        return update_state(state, action, {\"on_topic\": True})\n    elif action == \"checkout_main\":\n        return update_state(state, action, {\"on_main\": True})\n    elif action == \"edit\":\n        return update_state(state, action, {\"dirty\": True})\n    elif action == \"commit\":\n        return update_state(state, action, {\"total_commits\": state[\"total_commits\"] + 1})\n    elif action == \"merge\":\n        return update_state(state, action, {\"commits_main\": state[\"commits_main\"] + 1})\n    elif action == \"discard\":\n        return update_state(state, action, {\"dirty\": False})\n    else:\n        raise ValueError(f\"Unknown action: {action}\")\ndef update_state(state, action, new_state):\n    \"\"\"\n    Args:\n        state: the current state of the environment\n        action: the action to be executed\n        new_state: the new state to be returned\n    Returns:\n        next_state: the next state of the environment\n    \"\"\"\n    return {**state, **new_state}\ndef reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the current state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        (reward: float, done: bool)\n    \"\"\"\n    if action == \"create_topic\":\n        return (0, False)\n    elif action == \"checkout_topic\":\n        return (0, False)\n    elif action == \"checkout_main\":\n        return (0, False)\n    elif action == \"edit\":\n        return (0, False)\n    elif action == \"commit\":\n        return (1, False)\n    elif action == \"merge\":\n        return (1, False)\n    elif action == \"discard\":\n        return (0, False)\n    else:\n        raise ValueError(f\"Unknown action: {action}\")",
+   "transit_success_ratio": 0.5555555555555556
+  }
+ ],
+ "reward_bytes": 918,
+ "reward_code": "def reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    # Calculate the difference between the current state and the next state\n    diff = {}\n    for key in state:\n        diff[key] = next_state[key] - state[key]\n    # Determine the reward and done flag\n    reward = 0.0\n    done = False\n    # Example reward logic: positive reward for creating a topic, negative reward for merging\n    if action == \"create_topic\":\n        reward += 10.0\n    elif action == \"merge\":\n        reward -= 5.0\n    # Example done logic: episode is done if the total commits increase\n    if next_state[\"total_commits\"] > state[\"total_commits\"]:\n        done = True\n    return reward, done",
+ "reward_lines": 26,
+ "reward_success_flag": false,
+ "reward_success_ratio": 0.6666666666666666,
+ "run_id": "ls_a_rq-010_black_box",
+ "success_flag": false,
+ "success_ratio": 0.7407407407407408,
+ "total_costs_sum": {
+  "completion_tokens": 2196.0,
+  "prompt_tokens": 3186.0,
+  "requests": 2.0,
+  "total_tokens": 5382.0
+ },
+ "transit_bytes": 3104,
+ "transit_lines": 76,
+ "transit_success_flag": false,
+ "transit_success_ratio": 0.5555555555555556
+}

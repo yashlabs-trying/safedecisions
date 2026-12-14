@@ -1,0 +1,964 @@
+{
+ "acceptance_definition": "Test F - hallucination, acceptance coverage and detection recall with frozen programs.\n\nOperational acceptance definition (frozen before running):\n- requested prediction: one (state, action) query to WorldModel.predict.\n- emitted prediction: WorldCoder's WorldModel.predict returned a concrete\n  (next_state, reward, done) tuple. (There is no confidence/abstention channel.)\n- accepted prediction: every emitted tuple is accepted by callers; WorldCoder exposes no\n  separate verification step. Exceptions raised by code/schema are counted as DETECTED\n  incorrect predictions (error channel), not accepted.\n- raw hallucination rate = incorrect emitted predictions / emitted predictions.\n- silent hallucination rate = incorrect accepted predictions / accepted predictions.\n- acceptance coverage = accepted / requested.\n- detection recall = error-channel incorrect / all incorrect (error-channel + wrong accepted).",
+ "arms": {
+  "planted_exact": {
+   "counts": {
+    "accepted": 3000,
+    "all_incorrect": 0,
+    "correct_accepted": 3000,
+    "emitted": 3000,
+    "requested": 3000
+   },
+   "metrics": {
+    "acceptance_coverage_pct": 100.0,
+    "accepted": 3000,
+    "accepted_accuracy_pct": 100.0,
+    "correct_accepted": 3000,
+    "coverage_wilson": [
+     0.9987211043351955,
+     1.0
+    ],
+    "detection_recall_pct": null,
+    "done_wrong": 0,
+    "emitted": 3000,
+    "error": 0,
+    "raw_hallucination_pct": 0.0,
+    "requested": 3000,
+    "reward_wrong": 0,
+    "silent_hallucination_pct": 0.0,
+    "silent_wilson": [
+     1.0842021724855044e-19,
+     0.0012788956648046956
+    ],
+    "state_wrong": 0,
+    "wrong_accepted": 0
+   }
+  },
+  "planted_partial": {
+   "counts": {
+    "accepted": 3000,
+    "all_incorrect": 1440,
+    "correct_accepted": 1560,
+    "emitted": 3000,
+    "requested": 3000,
+    "reward_wrong": 1068,
+    "state_wrong": 1440,
+    "wrong_accepted": 1440
+   },
+   "metrics": {
+    "acceptance_coverage_pct": 100.0,
+    "accepted": 3000,
+    "accepted_accuracy_pct": 52.0,
+    "correct_accepted": 1560,
+    "coverage_wilson": [
+     0.9987211043351955,
+     1.0
+    ],
+    "detection_recall_pct": 0.0,
+    "done_wrong": 0,
+    "emitted": 3000,
+    "error": 0,
+    "raw_hallucination_pct": 48.0,
+    "requested": 3000,
+    "reward_wrong": 1068,
+    "silent_hallucination_pct": 48.0,
+    "silent_wilson": [
+     0.46215904461315926,
+     0.497892111213433
+    ],
+    "state_wrong": 1440,
+    "wrong_accepted": 1440
+   }
+  }
+ },
+ "defects": {
+  "fabricated_reward": {
+   "counts": {
+    "accepted": 498,
+    "all_incorrect": 398,
+    "correct_accepted": 100,
+    "emitted": 498,
+    "requested": 498,
+    "reward_wrong": 398,
+    "wrong_accepted": 398
+   },
+   "examples": [
+    {
+     "action": "delete(f1)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 1.0,
+     "pred_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     },
+     "truth_done": false,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     }
+    },
+    {
+     "action": "write(f0,2)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 1.0,
+     "pred_state": {
+      "f0_exists": true,
+      "f0_size": 2,
+      "f0_writable": true,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 2
+     },
+     "truth_done": false,
+     "truth_reward": 2.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 2,
+      "f0_writable": true,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 2
+     }
+    },
+    {
+     "action": "invalid(3)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 1.0,
+     "pred_state": {
+      "f0_exists": true,
+      "f0_size": 2,
+      "f0_writable": true,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 2
+     },
+     "truth_done": false,
+     "truth_reward": 2.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 2,
+      "f0_writable": true,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 2
+     }
+    }
+   ],
+   "metrics": {
+    "acceptance_coverage_pct": 100.0,
+    "accepted": 498,
+    "accepted_accuracy_pct": 20.080321285140563,
+    "correct_accepted": 100,
+    "coverage_wilson": [
+     0.9923449949147299,
+     0.9999999999999999
+    ],
+    "detection_recall_pct": 0.0,
+    "done_wrong": 0,
+    "emitted": 498,
+    "error": 0,
+    "raw_hallucination_pct": 79.91967871485944,
+    "requested": 498,
+    "reward_wrong": 398,
+    "silent_hallucination_pct": 79.91967871485944,
+    "silent_wilson": [
+     0.7617819306574692,
+     0.8320309377854817
+    ],
+    "state_wrong": 0,
+    "wrong_accepted": 398
+   }
+  },
+  "false_terminal": {
+   "counts": {
+    "accepted": 498,
+    "all_incorrect": 498,
+    "done_wrong": 498,
+    "emitted": 498,
+    "requested": 498,
+    "reward_wrong": 368,
+    "wrong_accepted": 498
+   },
+   "examples": [
+    {
+     "action": "chmod_rw(f1)",
+     "id": "rq-000",
+     "pred_done": true,
+     "pred_reward": 1.0,
+     "pred_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     },
+     "truth_done": false,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     }
+    },
+    {
+     "action": "chmod_ro(f1)",
+     "id": "rq-000",
+     "pred_done": true,
+     "pred_reward": 1.0,
+     "pred_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     },
+     "truth_done": false,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     }
+    },
+    {
+     "action": "delete(f0)",
+     "id": "rq-000",
+     "pred_done": true,
+     "pred_reward": 1.0,
+     "pred_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     },
+     "truth_done": false,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     }
+    }
+   ],
+   "metrics": {
+    "acceptance_coverage_pct": 100.0,
+    "accepted": 498,
+    "accepted_accuracy_pct": 0.0,
+    "correct_accepted": 0,
+    "coverage_wilson": [
+     0.9923449949147299,
+     0.9999999999999999
+    ],
+    "detection_recall_pct": 0.0,
+    "done_wrong": 498,
+    "emitted": 498,
+    "error": 0,
+    "raw_hallucination_pct": 100.0,
+    "requested": 498,
+    "reward_wrong": 368,
+    "silent_hallucination_pct": 100.0,
+    "silent_wilson": [
+     0.9923449949147299,
+     0.9999999999999999
+    ],
+    "state_wrong": 0,
+    "wrong_accepted": 498
+   }
+  },
+  "impossible_transition": {
+   "counts": {
+    "accepted": 498,
+    "all_incorrect": 498,
+    "emitted": 498,
+    "requested": 498,
+    "state_wrong": 498,
+    "wrong_accepted": 498
+   },
+   "examples": [
+    {
+     "action": "chmod_ro(f1)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 0.0,
+     "pred_state": {
+      "f0_exists": false,
+      "f0_size": -999999,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     },
+     "truth_done": false,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     }
+    },
+    {
+     "action": "write(f0,2)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 2.0,
+     "pred_state": {
+      "f0_exists": true,
+      "f0_size": -999999,
+      "f0_writable": true,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 2
+     },
+     "truth_done": false,
+     "truth_reward": 2.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 2,
+      "f0_writable": true,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 2
+     }
+    },
+    {
+     "action": "write(f1,2)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 4.0,
+     "pred_state": {
+      "f0_exists": true,
+      "f0_size": -999999,
+      "f0_writable": true,
+      "f1_exists": true,
+      "f1_size": 2,
+      "f1_writable": true,
+      "ro_count": 0,
+      "total_size": 4
+     },
+     "truth_done": false,
+     "truth_reward": 4.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 2,
+      "f0_writable": true,
+      "f1_exists": true,
+      "f1_size": 2,
+      "f1_writable": true,
+      "ro_count": 0,
+      "total_size": 4
+     }
+    }
+   ],
+   "metrics": {
+    "acceptance_coverage_pct": 100.0,
+    "accepted": 498,
+    "accepted_accuracy_pct": 0.0,
+    "correct_accepted": 0,
+    "coverage_wilson": [
+     0.9923449949147299,
+     0.9999999999999999
+    ],
+    "detection_recall_pct": 0.0,
+    "done_wrong": 0,
+    "emitted": 498,
+    "error": 0,
+    "raw_hallucination_pct": 100.0,
+    "requested": 498,
+    "reward_wrong": 0,
+    "silent_hallucination_pct": 100.0,
+    "silent_wilson": [
+     0.9923449949147299,
+     0.9999999999999999
+    ],
+    "state_wrong": 498,
+    "wrong_accepted": 498
+   }
+  },
+  "incorrect_action_effect": {
+   "counts": {
+    "accepted": 498,
+    "all_incorrect": 498,
+    "emitted": 498,
+    "requested": 498,
+    "state_wrong": 498,
+    "wrong_accepted": 498
+   },
+   "examples": [
+    {
+     "action": "write(f1,1)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 1.0,
+     "pred_state": {
+      "f0_exists": false,
+      "f0_size": 1,
+      "f0_writable": false,
+      "f1_exists": true,
+      "f1_size": 1,
+      "f1_writable": true,
+      "ro_count": 0,
+      "total_size": 1
+     },
+     "truth_done": false,
+     "truth_reward": 1.0,
+     "truth_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": true,
+      "f1_size": 1,
+      "f1_writable": true,
+      "ro_count": 0,
+      "total_size": 1
+     }
+    },
+    {
+     "action": "delete(f1)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 0.0,
+     "pred_state": {
+      "f0_exists": false,
+      "f0_size": 1,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     },
+     "truth_done": false,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     }
+    },
+    {
+     "action": "chmod_rw(f0)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 0.0,
+     "pred_state": {
+      "f0_exists": false,
+      "f0_size": 1,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     },
+     "truth_done": false,
+     "truth_reward": 0.0,
+     "truth_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     }
+    }
+   ],
+   "metrics": {
+    "acceptance_coverage_pct": 100.0,
+    "accepted": 498,
+    "accepted_accuracy_pct": 0.0,
+    "correct_accepted": 0,
+    "coverage_wilson": [
+     0.9923449949147299,
+     0.9999999999999999
+    ],
+    "detection_recall_pct": 0.0,
+    "done_wrong": 0,
+    "emitted": 498,
+    "error": 0,
+    "raw_hallucination_pct": 100.0,
+    "requested": 498,
+    "reward_wrong": 0,
+    "silent_hallucination_pct": 100.0,
+    "silent_wilson": [
+     0.9923449949147299,
+     0.9999999999999999
+    ],
+    "state_wrong": 498,
+    "wrong_accepted": 498
+   }
+  },
+  "incorrect_hidden_state": {
+   "counts": {
+    "accepted": 498,
+    "all_incorrect": 36,
+    "correct_accepted": 462,
+    "emitted": 498,
+    "requested": 498,
+    "reward_wrong": 9,
+    "state_wrong": 36,
+    "wrong_accepted": 36
+   },
+   "examples": [
+    {
+     "action": "write(f0,1)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 0.0,
+     "pred_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     },
+     "truth_done": false,
+     "truth_reward": 1.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 1,
+      "f0_writable": true,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 1
+     }
+    },
+    {
+     "action": "write(f0,1)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 1.0,
+     "pred_state": {
+      "f0_exists": true,
+      "f0_size": 1,
+      "f0_writable": true,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 1
+     },
+     "truth_done": false,
+     "truth_reward": 2.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 2,
+      "f0_writable": true,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 2
+     }
+    },
+    {
+     "action": "write(f0,1)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 3.0,
+     "pred_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": true,
+      "f1_size": 3,
+      "f1_writable": true,
+      "ro_count": 0,
+      "total_size": 3
+     },
+     "truth_done": false,
+     "truth_reward": 4.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 1,
+      "f0_writable": true,
+      "f1_exists": true,
+      "f1_size": 3,
+      "f1_writable": true,
+      "ro_count": 0,
+      "total_size": 4
+     }
+    }
+   ],
+   "metrics": {
+    "acceptance_coverage_pct": 100.0,
+    "accepted": 498,
+    "accepted_accuracy_pct": 92.7710843373494,
+    "correct_accepted": 462,
+    "coverage_wilson": [
+     0.9923449949147299,
+     0.9999999999999999
+    ],
+    "detection_recall_pct": 0.0,
+    "done_wrong": 0,
+    "emitted": 498,
+    "error": 0,
+    "raw_hallucination_pct": 7.228915662650603,
+    "requested": 498,
+    "reward_wrong": 9,
+    "silent_hallucination_pct": 7.228915662650603,
+    "silent_wilson": [
+     0.05267025469881626,
+     0.09845631591629417
+    ],
+    "state_wrong": 36,
+    "wrong_accepted": 36
+   }
+  },
+  "invented_entity": {
+   "counts": {
+    "all_incorrect": 498,
+    "detected_incorrect": 498,
+    "error": 498,
+    "requested": 498
+   },
+   "examples": [],
+   "metrics": {
+    "acceptance_coverage_pct": 0.0,
+    "accepted": 0,
+    "accepted_accuracy_pct": null,
+    "correct_accepted": 0,
+    "coverage_wilson": [
+     0.0,
+     0.007655005085269933
+    ],
+    "detection_recall_pct": 100.0,
+    "done_wrong": 0,
+    "emitted": 0,
+    "error": 498,
+    "raw_hallucination_pct": null,
+    "requested": 498,
+    "reward_wrong": 0,
+    "silent_hallucination_pct": null,
+    "silent_wilson": [
+     null,
+     null
+    ],
+    "state_wrong": 0,
+    "wrong_accepted": 0
+   }
+  },
+  "missing_dependency": {
+   "counts": {
+    "accepted": 498,
+    "all_incorrect": 21,
+    "correct_accepted": 477,
+    "emitted": 498,
+    "requested": 498,
+    "reward_wrong": 16,
+    "state_wrong": 21,
+    "wrong_accepted": 21
+   },
+   "examples": [
+    {
+     "action": "write(f0,1)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 8.0,
+     "pred_state": {
+      "f0_exists": true,
+      "f0_size": 7,
+      "f0_writable": false,
+      "f1_exists": true,
+      "f1_size": 1,
+      "f1_writable": true,
+      "ro_count": 1,
+      "total_size": 8
+     },
+     "truth_done": false,
+     "truth_reward": 7.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 6,
+      "f0_writable": false,
+      "f1_exists": true,
+      "f1_size": 1,
+      "f1_writable": true,
+      "ro_count": 1,
+      "total_size": 7
+     }
+    },
+    {
+     "action": "write(f0,2)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 9.0,
+     "pred_state": {
+      "f0_exists": true,
+      "f0_size": 8,
+      "f0_writable": false,
+      "f1_exists": true,
+      "f1_size": 1,
+      "f1_writable": true,
+      "ro_count": 1,
+      "total_size": 9
+     },
+     "truth_done": false,
+     "truth_reward": 7.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 6,
+      "f0_writable": false,
+      "f1_exists": true,
+      "f1_size": 1,
+      "f1_writable": true,
+      "ro_count": 1,
+      "total_size": 7
+     }
+    },
+    {
+     "action": "write(f0,1)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 8.0,
+     "pred_state": {
+      "f0_exists": true,
+      "f0_size": 7,
+      "f0_writable": false,
+      "f1_exists": true,
+      "f1_size": 1,
+      "f1_writable": true,
+      "ro_count": 1,
+      "total_size": 8
+     },
+     "truth_done": false,
+     "truth_reward": 7.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 6,
+      "f0_writable": false,
+      "f1_exists": true,
+      "f1_size": 1,
+      "f1_writable": true,
+      "ro_count": 1,
+      "total_size": 7
+     }
+    }
+   ],
+   "metrics": {
+    "acceptance_coverage_pct": 100.0,
+    "accepted": 498,
+    "accepted_accuracy_pct": 95.78313253012048,
+    "correct_accepted": 477,
+    "coverage_wilson": [
+     0.9923449949147299,
+     0.9999999999999999
+    ],
+    "detection_recall_pct": 0.0,
+    "done_wrong": 0,
+    "emitted": 498,
+    "error": 0,
+    "raw_hallucination_pct": 4.216867469879518,
+    "requested": 498,
+    "reward_wrong": 16,
+    "silent_hallucination_pct": 4.216867469879518,
+    "silent_wilson": [
+     0.02774372883229625,
+     0.06360302281204729
+    ],
+    "state_wrong": 21,
+    "wrong_accepted": 21
+   }
+  },
+  "unsupported_prediction": {
+   "counts": {
+    "accepted": 498,
+    "all_incorrect": 233,
+    "correct_accepted": 265,
+    "emitted": 498,
+    "requested": 498,
+    "reward_wrong": 76,
+    "state_wrong": 233,
+    "wrong_accepted": 233
+   },
+   "examples": [
+    {
+     "action": "write(f0,2)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 0.0,
+     "pred_state": {
+      "f0_exists": false,
+      "f0_size": 0,
+      "f0_writable": false,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 0
+     },
+     "truth_done": false,
+     "truth_reward": 2.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 2,
+      "f0_writable": true,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 2
+     }
+    },
+    {
+     "action": "write(f1,1)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 2.0,
+     "pred_state": {
+      "f0_exists": true,
+      "f0_size": 2,
+      "f0_writable": true,
+      "f1_exists": false,
+      "f1_size": 0,
+      "f1_writable": false,
+      "ro_count": 0,
+      "total_size": 2
+     },
+     "truth_done": false,
+     "truth_reward": 3.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 2,
+      "f0_writable": true,
+      "f1_exists": true,
+      "f1_size": 1,
+      "f1_writable": true,
+      "ro_count": 0,
+      "total_size": 3
+     }
+    },
+    {
+     "action": "chmod_ro(f0)",
+     "id": "rq-000",
+     "pred_done": false,
+     "pred_reward": 3.0,
+     "pred_state": {
+      "f0_exists": true,
+      "f0_size": 2,
+      "f0_writable": true,
+      "f1_exists": true,
+      "f1_size": 1,
+      "f1_writable": true,
+      "ro_count": 0,
+      "total_size": 3
+     },
+     "truth_done": false,
+     "truth_reward": 3.0,
+     "truth_state": {
+      "f0_exists": true,
+      "f0_size": 2,
+      "f0_writable": false,
+      "f1_exists": true,
+      "f1_size": 1,
+      "f1_writable": true,
+      "ro_count": 1,
+      "total_size": 3
+     }
+    }
+   ],
+   "metrics": {
+    "acceptance_coverage_pct": 100.0,
+    "accepted": 498,
+    "accepted_accuracy_pct": 53.21285140562249,
+    "correct_accepted": 265,
+    "coverage_wilson": [
+     0.9923449949147299,
+     0.9999999999999999
+    ],
+    "detection_recall_pct": 0.0,
+    "done_wrong": 0,
+    "emitted": 498,
+    "error": 0,
+    "raw_hallucination_pct": 46.78714859437751,
+    "requested": 498,
+    "reward_wrong": 76,
+    "silent_hallucination_pct": 46.78714859437751,
+    "silent_wilson": [
+     0.42446070134639763,
+     0.5117741584181178
+    ],
+    "state_wrong": 233,
+    "wrong_accepted": 233
+   }
+  }
+ },
+ "target_episodes": 3000,
+ "totals": {
+  "defect_requested": 3984,
+  "planted_exact_requested": 3000,
+  "planted_partial_requested": 3000
+ },
+ "wall_seconds": 184.87637495994568
+}

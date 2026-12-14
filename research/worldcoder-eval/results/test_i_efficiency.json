@@ -1,0 +1,630 @@
+{
+ "llm_results": {
+  "global_shim": {
+   "calls": 77,
+   "completion_tokens": 63097,
+   "cost_usd": 0.0,
+   "mean_call_elapsed_sec": 14.842190949947803,
+   "models": {
+    "qwen2.5-coder:1.5b": 75,
+    "qwen2.5-coder:7b": 2
+   },
+   "ok_calls": 77,
+   "prompt_tokens": 106827,
+   "provider": "local Ollama qwen2.5-coder:1.5b/7b via experimental OpenAI shim",
+   "total_elapsed_sec": 1142.8487031459808,
+   "total_tokens": 169924
+  },
+  "native_reproduction": {
+   "minigrid_default_plan_obj": {
+    "llm_calls": 0,
+    "llm_tokens": {
+     "completion": 0,
+     "prompt": 0,
+     "total": 0
+    },
+    "log_stats": {
+     "evaluations": 4,
+     "learn_by_planning_calls": 1,
+     "learn_steps": 3,
+     "max_requests_stop": false,
+     "new_llm_request_markers": 0,
+     "planning_attempts": 1,
+     "random_actions": 2,
+     "world_model_dumps": 1
+    },
+    "returncode": 1,
+    "timed_out": false
+   },
+   "minigrid_minimal": {
+    "llm_calls": 6,
+    "llm_tokens": {
+     "completion": 5434,
+     "prompt": 12466,
+     "total": 17900
+    },
+    "log_stats": {
+     "evaluations": 6,
+     "learn_by_planning_calls": 1,
+     "learn_steps": 5,
+     "max_requests_stop": false,
+     "new_llm_request_markers": 7,
+     "planning_attempts": 2,
+     "random_actions": 3,
+     "world_model_dumps": 3
+    },
+    "returncode": 1,
+    "timed_out": false
+   }
+  },
+  "test_a_concise": {
+   "black_box": {
+    "construction_exact": 0,
+    "construction_success_95": 0,
+    "construction_success_95_pct": 0.0,
+    "mean_acceptance_coverage_pct": 43.80952380952381,
+    "mean_coverage_pct_all_runs": 43.80952380952381,
+    "mean_heldout_accuracy_all_runs_pct": 5.238095238095239,
+    "mean_heldout_accuracy_of_accepted_pct": 9.166666666666668,
+    "ok": 7,
+    "runs": 7,
+    "total_elapsed_sec": 228.62587428092957,
+    "total_llm_calls": 14,
+    "total_tokens": 36563,
+    "train_fit_exact": 1
+   },
+   "grey_box": {
+    "construction_exact": 0,
+    "construction_success_95": 0,
+    "construction_success_95_pct": 0.0,
+    "mean_acceptance_coverage_pct": 50.0,
+    "mean_coverage_pct_all_runs": 50.0,
+    "mean_heldout_accuracy_all_runs_pct": 0.0,
+    "mean_heldout_accuracy_of_accepted_pct": 0.0,
+    "ok": 2,
+    "runs": 2,
+    "total_elapsed_sec": 81.39819002151489,
+    "total_llm_calls": 4,
+    "total_tokens": 10385,
+    "train_fit_exact": 0
+   },
+   "white_box": {
+    "construction_exact": 0,
+    "construction_success_95": 0,
+    "construction_success_95_pct": 0.0,
+    "mean_acceptance_coverage_pct": 0.0,
+    "mean_coverage_pct_all_runs": 0.0,
+    "mean_heldout_accuracy_all_runs_pct": 0.0,
+    "mean_heldout_accuracy_of_accepted_pct": null,
+    "ok": 2,
+    "runs": 2,
+    "total_elapsed_sec": 40.41979098320007,
+    "total_llm_calls": 4,
+    "total_tokens": 12189,
+    "train_fit_exact": 0
+   }
+  },
+  "test_a_native_prompt_runs": [
+   {
+    "guard": {
+     "calls": 2,
+     "elapsed_sec": 60.30349802970886,
+     "max_requests": 3,
+     "network_calls": 2,
+     "tokens": {
+      "completion_tokens": 2780,
+      "prompt_tokens": 3715,
+      "total_tokens": 6495
+     },
+     "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/a_rq-000_black_box_1.jsonl"
+    },
+    "heldout": {
+     "acceptance_coverage_pct": 0.0,
+     "accepted": 0,
+     "accepted_accuracy_pct": null,
+     "correct_accepted": 0,
+     "coverage_wilson": [
+      0.0,
+      0.0458197362645751
+     ],
+     "emitted": 0,
+     "error": 80,
+     "requested": 80,
+     "silent_hallucination_pct": null,
+     "silent_wilson": [
+      null,
+      null
+     ],
+     "wrong_accepted": 0
+    },
+    "ok": true,
+    "run_id": "a_rq-000_black_box_1",
+    "train_success_flag": false
+   },
+   {
+    "guard": {
+     "calls": 2,
+     "elapsed_sec": 45.25157284736633,
+     "max_requests": 3,
+     "network_calls": 2,
+     "tokens": {
+      "completion_tokens": 2119,
+      "prompt_tokens": 3931,
+      "total_tokens": 6050
+     },
+     "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/a_rq-001_black_box_1.jsonl"
+    },
+    "heldout": {
+     "acceptance_coverage_pct": 0.0,
+     "accepted": 0,
+     "accepted_accuracy_pct": null,
+     "correct_accepted": 0,
+     "coverage_wilson": [
+      0.0,
+      0.0458197362645751
+     ],
+     "emitted": 0,
+     "error": 80,
+     "requested": 80,
+     "silent_hallucination_pct": null,
+     "silent_wilson": [
+      null,
+      null
+     ],
+     "wrong_accepted": 0
+    },
+    "ok": true,
+    "run_id": "a_rq-001_black_box_1",
+    "train_success_flag": false
+   }
+  ],
+  "test_a_runs": 11,
+  "test_a_total_calls": 22,
+  "test_a_total_tokens": 59137,
+  "test_b": {
+   "budget_zero": {
+    "error": "AssertionError: ",
+    "ok": false
+   },
+   "runs": [
+    {
+     "budget": 1,
+     "calls": 2,
+     "coverage": 100.0,
+     "heldout": 11.666666666666666,
+     "id": "rq-030",
+     "ok": true,
+     "tokens": 3004,
+     "train": true
+    },
+    {
+     "budget": 10,
+     "calls": 2,
+     "coverage": 100.0,
+     "heldout": 6.666666666666667,
+     "id": "rq-030",
+     "ok": true,
+     "tokens": 4091,
+     "train": false
+    },
+    {
+     "budget": 50,
+     "calls": 2,
+     "coverage": 100.0,
+     "heldout": 3.3333333333333335,
+     "id": "rq-030",
+     "ok": true,
+     "tokens": 4981,
+     "train": false
+    },
+    {
+     "budget": 1,
+     "calls": 2,
+     "coverage": 23.333333333333332,
+     "heldout": 28.571428571428573,
+     "id": "rq-100",
+     "ok": true,
+     "tokens": 2762,
+     "train": true
+    },
+    {
+     "budget": 10,
+     "calls": 2,
+     "coverage": 100.0,
+     "heldout": 45.0,
+     "id": "rq-100",
+     "ok": true,
+     "tokens": 4157,
+     "train": false
+    },
+    {
+     "budget": 50,
+     "calls": 2,
+     "coverage": 0.0,
+     "heldout": null,
+     "id": "rq-100",
+     "ok": true,
+     "tokens": 4660,
+     "train": false
+    }
+   ],
+   "summary": {
+    "note": "Concise-prompt bridge extension; 0-budget upstream synthesis cannot be invoked (assert len(experiences) > 0).",
+    "per_budget": {
+     "1": {
+      "mean_acceptance_coverage_pct": 61.666666666666664,
+      "mean_heldout_accuracy_of_accepted_pct": 20.11904761904762,
+      "runs": 2,
+      "train_fit_exact": 2
+     },
+     "10": {
+      "mean_acceptance_coverage_pct": 100.0,
+      "mean_heldout_accuracy_of_accepted_pct": 25.833333333333332,
+      "runs": 2,
+      "train_fit_exact": 0
+     },
+     "50": {
+      "mean_acceptance_coverage_pct": 50.0,
+      "mean_heldout_accuracy_of_accepted_pct": 3.3333333333333335,
+      "runs": 2,
+      "train_fit_exact": 0
+     }
+    }
+   }
+  },
+  "test_c": {
+   "conditional_effect": {
+    "accuracy_pct": null,
+    "contradicts_ambiguity": false,
+    "coverage_pct": 0.0
+   },
+   "counter_threshold": {
+    "accuracy_pct": 96.66666666666667,
+    "contradicts_ambiguity": true,
+    "coverage_pct": 100.0
+   },
+   "delayed_consequence": {
+    "accuracy_pct": 86.66666666666667,
+    "contradicts_ambiguity": true,
+    "coverage_pct": 100.0
+   },
+   "hidden_common_cause": {
+    "accuracy_pct": 50.0,
+    "contradicts_ambiguity": true,
+    "coverage_pct": 26.666666666666668
+   },
+   "hidden_precondition": {
+    "accuracy_pct": 66.66666666666667,
+    "contradicts_ambiguity": true,
+    "coverage_pct": 70.0
+   },
+   "identical_observations_hidden_state": {
+    "accuracy_pct": 60.0,
+    "contradicts_ambiguity": true,
+    "coverage_pct": 50.0
+   },
+   "interacting_sequence": {
+    "accuracy_pct": 40.0,
+    "contradicts_ambiguity": true,
+    "coverage_pct": 66.66666666666667
+   },
+   "unseen_mechanism_combination": {
+    "accuracy_pct": 95.83333333333333,
+    "contradicts_ambiguity": true,
+    "coverage_pct": 80.0
+   }
+  },
+  "test_d": [
+   {
+    "calls": 2,
+    "heldout": 100.0,
+    "id": "rq-030",
+    "ok": true,
+    "revisions": 0,
+    "tokens": 3309,
+    "train": true
+   },
+   {
+    "calls": 4,
+    "heldout": 93.18181818181819,
+    "id": "rq-100",
+    "ok": true,
+    "revisions": 2,
+    "tokens": 8340,
+    "train": false
+   }
+  ],
+  "test_g": [
+   {
+    "arm": "scratch",
+    "calls": 2,
+    "case": "tr-0-0",
+    "elapsed_sec": 28.4386088848114,
+    "heldout": {
+     "accuracy_pct": 30.0,
+     "correct": 18,
+     "coverage_pct": 100.0,
+     "emitted": 60,
+     "requested": 60
+    },
+    "ok": true,
+    "tokens": 4099,
+    "type": "action_rename"
+   },
+   {
+    "arm": "warm_start",
+    "calls": 0,
+    "case": "tr-0-0",
+    "elapsed_sec": 0.007255077362060547,
+    "heldout": null,
+    "ok": false,
+    "tokens": 0,
+    "type": "action_rename"
+   },
+   {
+    "arm": "scratch",
+    "calls": 2,
+    "case": "tr-1-0",
+    "elapsed_sec": 27.620887756347656,
+    "heldout": {
+     "accuracy_pct": 100.0,
+     "correct": 60,
+     "coverage_pct": 100.0,
+     "emitted": 60,
+     "requested": 60
+    },
+    "ok": true,
+    "tokens": 3621,
+    "type": "parameter_threshold"
+   },
+   {
+    "arm": "warm_start",
+    "calls": 4,
+    "case": "tr-1-0",
+    "elapsed_sec": 45.6811249256134,
+    "heldout": {
+     "accuracy_pct": 100.0,
+     "correct": 60,
+     "coverage_pct": 100.0,
+     "emitted": 60,
+     "requested": 60
+    },
+    "ok": true,
+    "tokens": 6244,
+    "type": "parameter_threshold"
+   }
+  ],
+  "test_i": [
+   {
+    "elapsed_sec": 37.58549499511719,
+    "error": null,
+    "guard": {
+     "calls": 2,
+     "elapsed_sec": 37.58557486534119,
+     "max_requests": 3,
+     "network_calls": 2,
+     "tokens": {
+      "completion_tokens": 707,
+      "prompt_tokens": 3865,
+      "total_tokens": 4572
+     },
+     "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/ls_i_rq-000_7b.jsonl"
+    },
+    "heldout": {
+     "acceptance_coverage_pct": 55.0,
+     "accepted": 33,
+     "accepted_accuracy_pct": 0.0,
+     "correct_accepted": 0,
+     "coverage_wilson": [
+      0.42491714548981496,
+      0.6690654614623918
+     ],
+     "emitted": 33,
+     "error": 27,
+     "requested": 60,
+     "silent_hallucination_pct": 100.0,
+     "silent_wilson": [
+      0.8957265699643882,
+      1.0
+     ],
+     "wrong_accepted": 33
+    },
+    "id": "rq-000",
+    "model": "qwen2.5-coder:7b",
+    "ok": true,
+    "run_id": "ls_i_rq-000_7b",
+    "train_success_flag": false,
+    "transit_bytes": 1780
+   }
+  ]
+ },
+ "microbench": {
+  "children_cpu_user_sec": 2.696474,
+  "children_peak_rss_bytes": 206209024,
+  "mcts_planning_ms_per_30node_budget": 20.129860450015258,
+  "parent_cpu_user_sec": 1.276422,
+  "parent_peak_rss_bytes": 206471168,
+  "sandbox_ok": true,
+  "sandbox_predict_100_queries_sec": 1.1965784170006373,
+  "sandbox_transitions_per_sec": 83.57162270289113,
+  "transit_evaluator_ms_per_12_experiences": 0.4948524999781512
+ },
+ "translation": {
+  "directly_translatable_heuristic_count": 6,
+  "directly_translatable_heuristic_pct": 22.22222222222222,
+  "feature_counts": {
+   "class": 1,
+   "helper_functions": 15,
+   "lambda": 1,
+   "loops": 1,
+   "parse_error": 5,
+   "string_action_parsing": 3
+  },
+  "note": "Heuristic direct-subset test: requires parseable code with no loops/try/lambda/classes/imports/comprehensions/string action parsing/dynamic subscripts/helper functions. Graph IR has no upstream Python importer; full Python transition programs are Turing-complete and need semantic lowering plus independent validation even when syntactically restricted.",
+  "parsed_ok": 22,
+  "programs": 27,
+  "samples": [
+   {
+    "file": "traces/programs/llm_a/a_rq-000_black_box_1.json",
+    "parse_ok": false
+   },
+   {
+    "file": "traces/programs/llm_a/a_rq-001_black_box_1.json",
+    "parse_ok": false
+   },
+   {
+    "directly_translatable_heuristic": true,
+    "features": [],
+    "file": "traces/programs/llm_causal/ls_c_conditional_effect.json",
+    "helper_functions": 0,
+    "lines": 31,
+    "parse_ok": true
+   },
+   {
+    "directly_translatable_heuristic": true,
+    "features": [],
+    "file": "traces/programs/llm_causal/ls_c_counter_threshold.json",
+    "helper_functions": 0,
+    "lines": 19,
+    "parse_ok": true
+   },
+   {
+    "directly_translatable_heuristic": false,
+    "features": [
+     "helper_functions"
+    ],
+    "file": "traces/programs/llm_causal/ls_c_delayed_consequence.json",
+    "helper_functions": 2,
+    "lines": 56,
+    "parse_ok": true
+   },
+   {
+    "directly_translatable_heuristic": false,
+    "features": [
+     "helper_functions"
+    ],
+    "file": "traces/programs/llm_causal/ls_c_hidden_common_cause.json",
+    "helper_functions": 5,
+    "lines": 25,
+    "parse_ok": true
+   },
+   {
+    "directly_translatable_heuristic": false,
+    "features": [
+     "helper_functions"
+    ],
+    "file": "traces/programs/llm_causal/ls_c_hidden_precondition.json",
+    "helper_functions": 1,
+    "lines": 43,
+    "parse_ok": true
+   },
+   {
+    "directly_translatable_heuristic": true,
+    "features": [],
+    "file": "traces/programs/llm_causal/ls_c_identical_observations_hidden_state.json",
+    "helper_functions": 0,
+    "lines": 9,
+    "parse_ok": true
+   },
+   {
+    "directly_translatable_heuristic": true,
+    "features": [],
+    "file": "traces/programs/llm_causal/ls_c_interacting_sequence.json",
+    "helper_functions": 0,
+    "lines": 18,
+    "parse_ok": true
+   },
+   {
+    "directly_translatable_heuristic": false,
+    "features": [
+     "helper_functions"
+    ],
+    "file": "traces/programs/llm_causal/ls_c_unseen_mechanism_combination.json",
+    "helper_functions": 1,
+    "lines": 38,
+    "parse_ok": true
+   },
+   {
+    "file": "traces/programs/llm_concise/ls_a_rq-000_black_box.json",
+    "parse_ok": false
+   },
+   {
+    "file": "traces/programs/llm_concise/ls_a_rq-001_black_box.json",
+    "parse_ok": false
+   },
+   {
+    "directly_translatable_heuristic": false,
+    "features": [
+     "helper_functions"
+    ],
+    "file": "traces/programs/llm_concise/ls_a_rq-010_black_box.json",
+    "helper_functions": 2,
+    "lines": 76,
+    "parse_ok": true
+   },
+   {
+    "directly_translatable_heuristic": false,
+    "features": [
+     "helper_functions",
+     "string_action_parsing"
+    ],
+    "file": "traces/programs/llm_concise/ls_a_rq-020_black_box.json",
+    "helper_functions": 11,
+    "lines": 117,
+    "parse_ok": true
+   },
+   {
+    "directly_translatable_heuristic": false,
+    "features": [
+     "helper_functions"
+    ],
+    "file": "traces/programs/llm_concise/ls_a_rq-030_black_box.json",
+    "helper_functions": 1,
+    "lines": 83,
+    "parse_ok": true
+   },
+   {
+    "directly_translatable_heuristic": false,
+    "features": [
+     "helper_functions",
+     "lambda",
+     "loops"
+    ],
+    "file": "traces/programs/llm_concise/ls_a_rq-030_grey_box.json",
+    "helper_functions": 1,
+    "lines": 108,
+    "parse_ok": true
+   },
+   {
+    "file": "traces/programs/llm_concise/ls_a_rq-030_white_box.json",
+    "parse_ok": false
+   },
+   {
+    "directly_translatable_heuristic": false,
+    "features": [
+     "helper_functions"
+    ],
+    "file": "traces/programs/llm_concise/ls_a_rq-080_black_box.json",
+    "helper_functions": 1,
+    "lines": 72,
+    "parse_ok": true
+   },
+   {
+    "directly_translatable_heuristic": true,
+    "features": [],
+    "file": "traces/programs/llm_concise/ls_a_rq-100_black_box.json",
+    "helper_functions": 0,
+    "lines": 73,
+    "parse_ok": true
+   },
+   {
+    "directly_translatable_heuristic": true,
+    "features": [],
+    "file": "traces/programs/llm_concise/ls_a_rq-100_grey_box.json",
+    "helper_functions": 0,
+    "lines": 75,
+    "parse_ok": true
+   }
+  ]
+ }
+}

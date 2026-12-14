@@ -1,0 +1,62 @@
+{
+ "cache_dir": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/cache/synthesis_plan_by_bandits/5aabf09abc8a5457daa8bc879b113f87",
+ "condition": "black_box",
+ "elapsed_sec": 13.482629776000977,
+ "error": null,
+ "fitness": 0.5,
+ "guard": {
+  "calls": 2,
+  "elapsed_sec": 13.4827299118042,
+  "max_requests": 3,
+  "network_calls": 2,
+  "tokens": {
+   "completion_tokens": 703,
+   "prompt_tokens": 1470,
+   "total_tokens": 2173
+  },
+  "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/ls_c_interacting_sequence.jsonl"
+ },
+ "mission": "reach the target output",
+ "model": "qwen2.5-coder:1.5b",
+ "n_experiences": 2,
+ "ok": true,
+ "revisions": [
+  {
+   "action": "InitAction",
+   "costs": {
+    "completion_tokens": 738,
+    "prompt_tokens": 1402,
+    "requests": 2,
+    "total_tokens": 2140
+   },
+   "file": "step1_logs_50.0_InitAction_0.0.pkl",
+   "reward_code": {
+    "reach the target output": "def transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        new_state: the new state of the environment\n    \"\"\"\n    if action == \"reset\":\n        new_state = {\"last\": -1, \"x\": 0}\n    elif action == \"a\":\n        new_state = {\"last\": 0, \"x\": 0}\n    else:\n        raise ValueError(f\"Invalid action: {action}\")\n    return new_state\ndef reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    if state == next_state:\n        reward = 0.0\n        done = False\n    else:\n        reward = 0.0\n        done = True\n    return reward, done"
+   },
+   "reward_success_ratio": 0.0,
+   "step": 1,
+   "success_flag": false,
+   "success_ratio": 0.5,
+   "transit_code": "def transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        next_state: the next state of the environment\n    \"\"\"\n    if action == 'a':\n        next_state = {'last': state['last'], 'x': state['x']}\n    elif action == 'reset':\n        next_state = {'last': -1, 'x': 0}\n    else:\n        raise ValueError(f\"Invalid action: {action}\")\n    return next_state\nstate = {'last': -1, 'x': 0}\naction = 'a'\nnext_state = transition(state, action)",
+   "transit_success_ratio": 0.5
+  }
+ ],
+ "reward_bytes": 874,
+ "reward_code": "def transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        new_state: the new state of the environment\n    \"\"\"\n    if action == \"reset\":\n        new_state = {\"last\": -1, \"x\": 0}\n    elif action == \"a\":\n        new_state = {\"last\": 0, \"x\": 0}\n    else:\n        raise ValueError(f\"Invalid action: {action}\")\n    return new_state\ndef reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    if state == next_state:\n        reward = 0.0\n        done = False\n    else:\n        reward = 0.0\n        done = True\n    return reward, done",
+ "reward_lines": 32,
+ "reward_success_flag": false,
+ "reward_success_ratio": 0.0,
+ "run_id": "ls_c_interacting_sequence",
+ "success_flag": false,
+ "success_ratio": 0.5,
+ "total_costs_sum": {
+  "completion_tokens": 738.0,
+  "prompt_tokens": 1402.0,
+  "requests": 2.0,
+  "total_tokens": 2140.0
+ },
+ "transit_bytes": 530,
+ "transit_lines": 18,
+ "transit_success_flag": false,
+ "transit_success_ratio": 0.5
+}

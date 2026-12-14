@@ -1,0 +1,42 @@
+{
+ "cache_dir": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/cache/synthesis_plan_by_bandits/f5c47e95183d17d452f1ec65c396f82a",
+ "condition": "black_box",
+ "elapsed_sec": 18.34201192855835,
+ "error": null,
+ "fitness": 1.0,
+ "guard": {
+  "calls": 2,
+  "elapsed_sec": 18.342060804367065,
+  "max_requests": 3,
+  "network_calls": 2,
+  "tokens": {
+   "completion_tokens": 1516,
+   "prompt_tokens": 1488,
+   "total_tokens": 3004
+  },
+  "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/ls_b_rq-030_n1.jsonl"
+ },
+ "mission": "make the software ready and tests pass",
+ "model": "qwen2.5-coder:1.5b",
+ "n_experiences": 1,
+ "ok": true,
+ "revisions": [],
+ "reward_bytes": 482,
+ "reward_code": "def reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward of the action\n        done: whether the episode is done\n    \"\"\"\n    if action == \"run_tests\":\n        if next_state[\"runs\"] == 1:\n            return 0.0, False\n        else:\n            return -1.0, False\n    else:\n        return 0.0, False",
+ "reward_lines": 17,
+ "reward_success_flag": true,
+ "reward_success_ratio": 1.0,
+ "run_id": "ls_b_rq-030_n1",
+ "success_flag": true,
+ "success_ratio": 1.0,
+ "total_costs_sum": {
+  "completion_tokens": 2230.0,
+  "prompt_tokens": 1436.0,
+  "requests": 2.0,
+  "total_tokens": 3666.0
+ },
+ "transit_bytes": 2465,
+ "transit_lines": 64,
+ "transit_success_flag": true,
+ "transit_success_ratio": 1.0
+}

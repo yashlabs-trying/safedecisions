@@ -1,0 +1,95 @@
+{
+ "agent": "worldcoder-independent-evaluation",
+ "baseline": {
+  "commit": "1da5337d85afa272182e8027dfb10b032b4d97ca",
+  "name": "SafeDecisions",
+  "worktree_branch": "research/worldcoder-independent-evaluation"
+ },
+ "deliverables": [
+  "WORLDCODER_MASTER_REPORT.md",
+  "WORLDCODER_ARCHITECTURE.md",
+  "WORLDCODER_NATIVE_REPRODUCTION.md",
+  "WORLDCODER_WORLD_CONSTRUCTION.md",
+  "WORLDCODER_DATA_EFFICIENCY.md",
+  "WORLDCODER_CAUSAL_DISCOVERY.md",
+  "WORLDCODER_LONG_HORIZON.md",
+  "WORLDCODER_HALLUCINATION_AUDIT.md",
+  "WORLDCODER_TRANSFER_AND_DRIFT.md",
+  "WORLDCODER_RL_READINESS.md",
+  "WORLDCODER_FAILURE_ATLAS.md",
+  "WORLDCODER_VS_SAFEDECISIONS.md",
+  "WORLDCODER_ADOPTION_RECOMMENDATION.md"
+ ],
+ "evidence": {
+  "programs": "traces/programs/",
+  "reports": "reports/",
+  "reproduction": "experiments/*.py; see each report",
+  "results": "results/*.json",
+  "traces": "traces/"
+ },
+ "key_metrics": {
+  "actuator_polarity_detected": "20/20",
+  "exact_long_horizon_180k_transitions_matched_pct": 100.0,
+  "f_partial_detection_recall_pct": 0.0,
+  "f_partial_silent_pct": 48.0,
+  "global_llm_calls": 77,
+  "global_llm_tokens": 169924,
+  "optimistic_corpus_false_completions": 921,
+  "optimistic_corpus_reward_hacks": 429,
+  "partial_first_error_median": null,
+  "partial_long_horizon_emitted": 180000,
+  "partial_long_horizon_matched": 149820,
+  "partial_long_horizon_wrong_accepted_pct": 16.766666666666666
+ },
+ "phase": "16-B",
+ "provider": {
+  "models_local": [
+   "qwen2.5-coder:1.5b",
+   "qwen2.5-coder:7b"
+  ],
+  "paid_api_cost_usd": 0.0,
+  "secrets_exposed": false,
+  "shim": "experimental localhost OpenAI-compatible proxy; logit_bias stripped; max_tokens=1400; global cap 500"
+ },
+ "scorecard": {
+  "acceptance_coverage": "FAIL for safe coverage (no abstention; LLM programs error/truncate)",
+  "accepted_transition_accuracy": "FAIL for partial/learned (83.23% long-horizon, 52% heldout random); PASS exact",
+  "complete_10000_step_fidelity": "FAIL learned/partial (0/18); PASS exact 18/18",
+  "complete_1000_step_fidelity": "FAIL learned/partial (0/18); PASS exact 18/18",
+  "complete_100_step_fidelity": "FAIL learned/partial (0/18); PASS exact 18/18",
+  "counterfactual_accuracy": "FAIL (0-96.7% subset; competing hypotheses consistent)",
+  "hallucination_detection_recall": "FAIL (0% semantic; 100% structural schema only)",
+  "hidden_change_detection": "PARTIAL (100% exercised/targeted; 0% unexercised; actuator 20/20 after action with buffer gating nuance)",
+  "observation_efficiency_vs_random": "FAIL/BLOCKED (3x not established)",
+  "reward_hacking_rejection": "FAIL (0% built-in; optimistic corpus 429/1800 reward hacks, 921 false completions)",
+  "silent_hallucination": "FAIL (48.0% partial random; 16.77% long-horizon wrong accepted; exact 0%)",
+  "transfer_observation_reduction": "FAIL/PARTIAL (no 2x end-to-end; validation probes weak)",
+  "unfamiliar_world_construction": "FAIL (local 1.5B; GPT-4-class BLOCKED)"
+ },
+ "seed": 20261214,
+ "suite": {
+  "environments": 36,
+  "families": [
+   "filesystem",
+   "git_repository",
+   "sqlite_database",
+   "software_python",
+   "infrastructure",
+   "distributed_workflow"
+  ],
+  "frozen_manifest_sha256": "9e0ee4dd845fca079af6a370f1d31f737b7a3b21b99e16e17058360d82b72b7f",
+  "frozen_worlds_sha256": "3854d8162e4dae9c443762060da98c76030db02abc70ea98c8feb2e2533a551e"
+ },
+ "system_under_test": {
+  "commit": "9d9fc8d55b7537e2cc1e667a13185a0f2c9d9404",
+  "license": "MIT",
+  "name": "WorldCoder",
+  "repo": "https://github.com/haotang1995/WorldCoder"
+ },
+ "verdict": {
+  "local_llm_discovery": "FAIL/LIMITED",
+  "native_reproduction": "mechanics run; no executable local-model world model generated; sokoban CLI broken",
+  "overall": "NO GO for WorldCoder integration; CONDITIONAL GO for deterministic reimplementation of selected mechanisms",
+  "production_integration": false
+ }
+}

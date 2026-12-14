@@ -1,0 +1,62 @@
+{
+ "cache_dir": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/cache/synthesis_plan_by_bandits/c46a61be6c5dfec3bf081e66c544e2dd",
+ "condition": "black_box",
+ "elapsed_sec": 45.6811249256134,
+ "error": null,
+ "fitness": 1.0,
+ "guard": {
+  "calls": 4,
+  "elapsed_sec": 45.681249141693115,
+  "max_requests": 4,
+  "network_calls": 4,
+  "tokens": {
+   "completion_tokens": 2710,
+   "prompt_tokens": 3534,
+   "total_tokens": 6244
+  },
+  "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/ls_g_tr-1-0_warm_start.jsonl"
+ },
+ "mission": "trigger the alarm counter",
+ "model": "qwen2.5-coder:1.5b",
+ "n_experiences": 6,
+ "ok": true,
+ "revisions": [
+  {
+   "action": "RefineTransitAction",
+   "costs": {
+    "completion_tokens": 624,
+    "prompt_tokens": 765,
+    "requests": 1,
+    "total_tokens": 1389
+   },
+   "file": "step1_logs_94.4_RefineTransitAction_94.4.pkl",
+   "reward_code": {
+    "trigger the alarm counter": "def transition(state, action):\n    s = dict(state)\n    if action == \"inc\":\n        s[\"n\"] = s[\"n\"] + 1\n    elif action == \"reset\":\n        s[\"n\"] = 0\n    s[\"alarm\"] = 1 if s[\"n\"] >= 3 else 0\n    return s\ndef reward_func(state, action, next_state):\n    return float(next_state[\"alarm\"]), False\n"
+   },
+   "reward_success_ratio": 1.0,
+   "step": 1,
+   "success_flag": false,
+   "success_ratio": 0.9444444444444445,
+   "transit_code": "def transition(state, action):\n    s = dict(state)\n    if action == \"inc\":\n        s[\"n\"] = s[\"n\"] + 1\n        if s[\"n\"] >= 3:\n            s[\"alarm\"] = 1\n    elif action == \"reset\":\n        s[\"n\"] = 0\n        s[\"alarm\"] = 0\n    return s\ndef reward_func(state, action, next_state):\n    return float(next_state[\"alarm\"]), False\ndef main():\n    state = {\"alarm\": 0, \"n\": 1}\n    action = \"inc\"\n    next_state = transition(state, action)\n    print(\"State:\", state)\n    print(\"Next State:\", next_state)\n    state = {\"alarm\": 0, \"n\": 2}\n    action = \"inc\"\n    next_state = transition(state, action)\n    print(\"State:\", state)\n    print(\"Next State:\", next_state)\n    state = {\"alarm\": 0, \"n\": 2}\n    action = \"reset\"\n    next_state = transition(state, action)\n    print(\"State:\", state)\n    print(\"Next State:\", next_state)",
+   "transit_success_ratio": 0.8333333333333334
+  }
+ ],
+ "reward_bytes": 293,
+ "reward_code": "def transition(state, action):\n    s = dict(state)\n    if action == \"inc\":\n        s[\"n\"] = s[\"n\"] + 1\n    elif action == \"reset\":\n        s[\"n\"] = 0\n    s[\"alarm\"] = 1 if s[\"n\"] >= 3 else 0\n    return s\ndef reward_func(state, action, next_state):\n    return float(next_state[\"alarm\"]), False\n",
+ "reward_lines": 11,
+ "reward_success_flag": true,
+ "reward_success_ratio": 1.0,
+ "run_id": "ls_g_tr-1-0_warm_start",
+ "success_flag": true,
+ "success_ratio": 1.0,
+ "total_costs_sum": {
+  "completion_tokens": 1942.0,
+  "prompt_tokens": 2625.0,
+  "requests": 3.0,
+  "total_tokens": 4567.0
+ },
+ "transit_bytes": 1938,
+ "transit_lines": 43,
+ "transit_success_flag": true,
+ "transit_success_ratio": 1.0
+}

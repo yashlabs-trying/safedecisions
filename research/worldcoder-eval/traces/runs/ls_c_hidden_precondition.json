@@ -1,0 +1,62 @@
+{
+ "cache_dir": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/upstream/WorldCoder/worldcoder/agent/synthesizer/cache/synthesis_plan_by_bandits/d73d1674548910eda07c0bdf9a0411ee",
+ "condition": "black_box",
+ "elapsed_sec": 18.97610092163086,
+ "error": null,
+ "fitness": 0.9166666666666666,
+ "guard": {
+  "calls": 2,
+  "elapsed_sec": 18.976202964782715,
+  "max_requests": 3,
+  "network_calls": 2,
+  "tokens": {
+   "completion_tokens": 1346,
+   "prompt_tokens": 1614,
+   "total_tokens": 2960
+  },
+  "trace_path": "/Users/harshvardhansinghshekhawat/worldcoder-research-20261214/safedecisions-wc-eval/research/worldcoder-eval/traces/llm_calls/ls_c_hidden_precondition.jsonl"
+ },
+ "mission": "maximize active output",
+ "model": "qwen2.5-coder:1.5b",
+ "n_experiences": 4,
+ "ok": true,
+ "revisions": [
+  {
+   "action": "InitAction",
+   "costs": {
+    "completion_tokens": 1532,
+    "prompt_tokens": 1508,
+    "requests": 2,
+    "total_tokens": 3040
+   },
+   "file": "step1_logs_91.7_InitAction_0.0.pkl",
+   "reward_code": {
+    "maximize active output": "def transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        new_state: the new state of the environment\n    \"\"\"\n    if action == \"pickup\":\n        new_state = {\"x\": state[\"x\"]}\n    elif action == \"toggle\":\n        new_state = {\"x\": 1 - state[\"x\"]}\n    else:\n        raise ValueError(\"Invalid action\")\n    return new_state\ndef reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the current state of the environment\n        action: the action taken by the agent\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward for the action\n        done: whether the episode is done\n    \"\"\"\n    if action == \"pickup\":\n        reward = 0.0\n        done = False\n    elif action == \"toggle\":\n        reward = 1.0 if state[\"x\"] == 0 else 0.0\n        done = False\n    else:\n        raise ValueError(\"Invalid action\")\n    return reward, done\n# Example usage\nstate = {\"x\": 0}\naction = \"pickup\"\nnext_state = transition(state, action)\nreward, done = reward_func(state, action, next_state)"
+   },
+   "reward_success_ratio": 0.75,
+   "step": 1,
+   "success_flag": false,
+   "success_ratio": 0.9166666666666666,
+   "transit_code": "# Define the State and Action Types\nState = dict\nAction = str\n# Define the Transition Function\ndef transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        next_state: the next state of the environment\n    \"\"\"\n    if action == \"toggle\":\n        return {\"x\": 1 - state[\"x\"]}\n    elif action == \"pickup\":\n        return state\n    else:\n        raise ValueError(f\"Unknown action: {action}\")\n# Define the Reward Function\ndef reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the current state of the environment\n        action: the action taken\n        next_state: the next state of the environment\n    Returns:\n        (reward: float, done: bool)\n    \"\"\"\n    if action == \"toggle\":\n        if state[\"x\"] == 1:\n            return -1.0, True  # Toggle from 1 to 0\n        else:\n            return 1.0, True   # Toggle from 0 to 1\n    elif action == \"pickup\":\n        if state[\"x\"] == 1:\n            return 1.0, True   # Pickup from 1\n        else:\n            return -1.0, True  # Pickup from 0\n    else:\n        raise ValueError(f\"Unknown action: {action}\")\nstate = {\"x\": 0}\naction = \"pickup\"\nnext_state = transition(state, action)",
+   "transit_success_ratio": 1.0
+  }
+ ],
+ "reward_bytes": 1125,
+ "reward_code": "def transition(state, action):\n    \"\"\"\n    Args:\n        state: the state of the environment\n        action: the action to be executed\n    Returns:\n        new_state: the new state of the environment\n    \"\"\"\n    if action == \"pickup\":\n        new_state = {\"x\": state[\"x\"]}\n    elif action == \"toggle\":\n        new_state = {\"x\": 1 - state[\"x\"]}\n    else:\n        raise ValueError(\"Invalid action\")\n    return new_state\ndef reward_func(state, action, next_state):\n    \"\"\"\n    Args:\n        state: the current state of the environment\n        action: the action taken by the agent\n        next_state: the next state of the environment\n    Returns:\n        reward: the reward for the action\n        done: whether the episode is done\n    \"\"\"\n    if action == \"pickup\":\n        reward = 0.0\n        done = False\n    elif action == \"toggle\":\n        reward = 1.0 if state[\"x\"] == 0 else 0.0\n        done = False\n    else:\n        raise ValueError(\"Invalid action\")\n    return reward, done\n# Example usage\nstate = {\"x\": 0}\naction = \"pickup\"\nnext_state = transition(state, action)\nreward, done = reward_func(state, action, next_state)",
+ "reward_lines": 39,
+ "reward_success_flag": false,
+ "reward_success_ratio": 0.75,
+ "run_id": "ls_c_hidden_precondition",
+ "success_flag": false,
+ "success_ratio": 0.9166666666666666,
+ "total_costs_sum": {
+  "completion_tokens": 1532.0,
+  "prompt_tokens": 1508.0,
+  "requests": 2.0,
+  "total_tokens": 3040.0
+ },
+ "transit_bytes": 1245,
+ "transit_lines": 43,
+ "transit_success_flag": true,
+ "transit_success_ratio": 1.0
+}
