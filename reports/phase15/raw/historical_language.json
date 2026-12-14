@@ -1,0 +1,49 @@
+[
+ {
+  "text": "Make cache work again without touching settings or records, quickly.",
+  "intent": {
+   "entity": "cache",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "outcome": "ready",
+   "objective": "unit steps",
+   "preference": "time"
+  },
+  "expected": "time"
+ },
+ {
+  "text": "Revive cache as cheaply as possible, leaving records and settings alone.",
+  "intent": {
+   "entity": "cache",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "outcome": "ready",
+   "objective": "unit steps",
+   "preference": "cost"
+  },
+  "expected": "cost"
+ },
+ {
+  "text": "Return cache to service at minimum latency while preserving data and settings.",
+  "intent": {
+   "entity": "cache",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "outcome": "ready",
+   "objective": "unit steps",
+   "preference": "time"
+  },
+  "expected": "time"
+ },
+ {
+  "text": "Get cache online at lowest cost without changing settings or saved records.",
+  "intent": null,
+  "expected": "cost"
+ }
+]
