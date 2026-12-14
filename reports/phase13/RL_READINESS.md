@@ -1,0 +1,7 @@
+# Counterfactual experience
+
+The [JSON Lines export](raw/experience.jsonl) contains one record for each final request. Each binds the initial revision, proposed advance and length, initial forecast, separately observed endpoint if supported, alternative lengths with step cost bounds, change in revision, status, uncertainty, frozen implementation version and evidence location. The source tuple selects the final log, configuration, epoch and zero-based request. Resolve the environment and policy metadata through the frozen manifest.
+
+Positive means the trajectory completed under this fixture. Negative means rejection, possibly after partial progress. Unsupported has no confirmed target. Alternatives marked unconfirmed have an optimistic endpoint assuming no rejection. These are approximate estimates, carry no trusted label and do not represent measured costs. The cost bound is in steps. Estimated progress alone cannot establish success. The simulator does not grade itself.
+
+All training_reward fields are null. Even an independently repeated execution here shares fixture code with the observation adapter. Independent task predicates, a trustworthy external observation boundary and qualification on the intended training distribution remain necessary. Suitable for supervised replay and ingestion tests only. No cheapRL runtime integration or training was run. Trusted reward generation is NO GO.
