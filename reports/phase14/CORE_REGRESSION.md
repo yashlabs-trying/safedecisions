@@ -1,0 +1,10 @@
+# Stable runtime qualification
+
+No changes in src, Cargo.toml or Cargo.lock relative to Phase 11 bdcb0d3. The separate Python experiment has no import or dispatch on the Rust simulation-only path. No model calls or tokens there. The Phase 13 archive hashes, including earlier experiment source, are checked by review.py.
+
+* Phase 10 kernel, 750 samples. Median adaptive latency at 100,000 slots was 8.643 µs for one local change and 114.82 ms at full fan-out. The Phase 13 rerun measured 8.506 µs and 179.60 ms respectively. [Kernel log](raw/kernel.jsonl).
+* Phase 11 profiles A and F completed. F snapshot at one million slots used no allocations in 1,000 repetitions, median 34 ns and p95 45 ns. Median write was 28.92 µs. All paired sustained runs used the same checked binary and digest. [Profile](raw/core/F.jsonl).
+* Fresh offline release build finished in 4m52s. Release tests passed 68/68, Phase 12 tests 10/10 and Phase 13 tests 7/7. Differential checks matched 1,299/1,299 permitted transitions (descriptive Wilson 99.71–100%) and all 10,000 assignment cases (99.96–100%). The previous task archive audit also passed. Tests are fixed assertions, not independent samples of deployment safety. [Release log](raw/core/tests.txt), [discovery](raw/tests.txt), [session checks](raw/tests13.txt), [archive verification](raw/archive_check.txt).
+* The [control](raw/control/) interleaved five pairs of one-million-episode runs per worker count. Median throughput before and after for one worker was 310,556 and 283,102 episodes/s (91.16%). For two workers it was 484,166 and 477,936 (98.71%). One worker missed a 95% floor. Both labels execute identical binaries. The variability cannot identify a causal Phase 14 regression or certify a sub-5% performance bound.
+
+Source preservation passed. Timing qualification is conditional. These are selected performance and correctness regressions, not fresh re-execution of every historical model benchmark. See [machine-checkable summary](raw/regression.json).

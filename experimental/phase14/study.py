@@ -1,6 +1,6 @@
 """Paired disposable repair trials. Execution authority belongs to the harness."""
 
-import tempfile, time, sys, random, json
+import tempfile, sys, random, json
 from pathlib import Path
 from base import P, stamp, cost, client, rows, save, server
 from engine import Scope, Session
