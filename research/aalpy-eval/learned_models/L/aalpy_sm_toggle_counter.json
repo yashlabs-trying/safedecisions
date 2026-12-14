@@ -1,0 +1,85 @@
+{
+ "actions": [
+  {
+   "description": "grounded symbol: inc",
+   "effects": [
+    {
+     "target": "q",
+     "value": "if q == 0 then 2 else if q == 1 then 3 else if q == 2 then 4 else if q == 3 then 5 else if q == 4 then 0 else if q == 5 then 1 else 0"
+    },
+    {
+     "target": "obs",
+     "value": "if q == 0 then 5 else if q == 1 then 6 else if q == 2 then 9 else if q == 3 then 10 else if q == 4 then 0 else if q == 5 then 1 else 0"
+    }
+   ],
+   "name": "a0",
+   "params": [],
+   "pre": [],
+   "requires": []
+  },
+  {
+   "description": "grounded symbol: reset",
+   "effects": [
+    {
+     "target": "q",
+     "value": "if q == 0 then 0 else if q == 1 then 0 else if q == 2 then 0 else if q == 3 then 0 else if q == 4 then 0 else if q == 5 then 0 else 0"
+    },
+    {
+     "target": "obs",
+     "value": "if q == 0 then 2 else if q == 1 then 2 else if q == 2 then 2 else if q == 3 then 2 else if q == 4 then 2 else if q == 5 then 2 else 0"
+    }
+   ],
+   "name": "a1",
+   "params": [],
+   "pre": [],
+   "requires": []
+  },
+  {
+   "description": "grounded symbol: toggle",
+   "effects": [
+    {
+     "target": "q",
+     "value": "if q == 0 then 1 else if q == 1 then 0 else if q == 2 then 3 else if q == 3 then 2 else if q == 4 then 5 else if q == 5 then 4 else 0"
+    },
+    {
+     "target": "obs",
+     "value": "if q == 0 then 4 else if q == 1 then 3 else if q == 2 then 8 else if q == 3 then 7 else if q == 4 then 12 else if q == 5 then 11 else 0"
+    }
+   ],
+   "name": "a2",
+   "params": [],
+   "pre": [],
+   "requires": []
+  }
+ ],
+ "description": "{\"action_label_format\": \"aN()\", \"action_symbols\": {\"a0\": \"inc\", \"a1\": \"reset\", \"a2\": \"toggle\"}, \"output_ids\": {\"0\": \"{\\\"count\\\":0,\\\"last\\\":\\\"incremented\\\",\\\"toggle\\\":false}\", \"1\": \"{\\\"count\\\":0,\\\"last\\\":\\\"incremented\\\",\\\"toggle\\\":true}\", \"10\": \"{\\\"count\\\":2,\\\"last\\\":\\\"incremented\\\",\\\"toggle\\\":true}\", \"11\": \"{\\\"count\\\":2,\\\"last\\\":\\\"toggled\\\",\\\"toggle\\\":false}\", \"12\": \"{\\\"count\\\":2,\\\"last\\\":\\\"toggled\\\",\\\"toggle\\\":true}\", \"2\": \"{\\\"count\\\":0,\\\"last\\\":\\\"reset\\\",\\\"toggle\\\":false}\", \"3\": \"{\\\"count\\\":0,\\\"last\\\":\\\"toggled\\\",\\\"toggle\\\":false}\", \"4\": \"{\\\"count\\\":0,\\\"last\\\":\\\"toggled\\\",\\\"toggle\\\":true}\", \"5\": \"{\\\"count\\\":1,\\\"last\\\":\\\"incremented\\\",\\\"toggle\\\":false}\", \"6\": \"{\\\"count\\\":1,\\\"last\\\":\\\"incremented\\\",\\\"toggle\\\":true}\", \"7\": \"{\\\"count\\\":1,\\\"last\\\":\\\"toggled\\\",\\\"toggle\\\":false}\", \"8\": \"{\\\"count\\\":1,\\\"last\\\":\\\"toggled\\\",\\\"toggle\\\":true}\", \"9\": \"{\\\"count\\\":2,\\\"last\\\":\\\"incremented\\\",\\\"toggle\\\":false}\"}, \"semantics\": \"Mealy transition/output encoded as simultaneous state updates over pre-state q\", \"source\": \"AALpy Mealy model sm_toggle_counter\"}",
+ "horizon": 0,
+ "invariants": [],
+ "name": "aalpy_sm_toggle_counter",
+ "rules": [],
+ "terminations": [],
+ "variables": [
+  {
+   "default": 0,
+   "description": "AALpy hypothesis state index",
+   "init": "0",
+   "kind": "state",
+   "max": 5,
+   "min": 0,
+   "name": "q",
+   "provenance": "learned-aalpy",
+   "type": "int"
+  },
+  {
+   "default": 0,
+   "description": "AALpy observable output id",
+   "kind": "state",
+   "max": 12,
+   "min": 0,
+   "name": "obs",
+   "provenance": "learned-aalpy",
+   "type": "int"
+  }
+ ],
+ "version": 1
+}

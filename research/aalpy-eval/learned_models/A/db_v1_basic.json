@@ -1,0 +1,215 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "add(f0,0)": {
+     "output": "{\"count\":1,\"in_txn\":false,\"last\":\"add\",\"ok\":true,\"rows\":{\"f0\":0},\"total\":0,\"user\":true}",
+     "target": 1
+    },
+    "add(f0,1)": {
+     "output": "{\"count\":1,\"in_txn\":false,\"last\":\"add\",\"ok\":true,\"rows\":{\"f0\":1},\"total\":1,\"user\":true}",
+     "target": 2
+    },
+    "add_user": {
+     "output": "{\"count\":0,\"error\":\"already_active\",\"in_txn\":false,\"last\":\"add_user\",\"ok\":false,\"rows\":{\"f0\":null},\"total\":0,\"user\":true}",
+     "target": 0
+    },
+    "drop_user": {
+     "output": "{\"count\":0,\"in_txn\":false,\"last\":\"drop_user\",\"ok\":true,\"rows\":{\"f0\":null},\"total\":0,\"user\":false}",
+     "target": 3
+    },
+    "remove(f0)": {
+     "output": "{\"count\":0,\"error\":\"NO_ROW\",\"in_txn\":false,\"last\":\"remove\",\"ok\":false,\"rows\":{\"f0\":null},\"total\":0,\"user\":true}",
+     "target": 0
+    },
+    "set_qty(f0,0)": {
+     "output": "{\"count\":0,\"error\":\"NO_ROW\",\"in_txn\":false,\"last\":\"set_qty\",\"ok\":false,\"rows\":{\"f0\":null},\"total\":0,\"user\":true}",
+     "target": 0
+    },
+    "set_qty(f0,1)": {
+     "output": "{\"count\":0,\"error\":\"NO_ROW\",\"in_txn\":false,\"last\":\"set_qty\",\"ok\":false,\"rows\":{\"f0\":null},\"total\":0,\"user\":true}",
+     "target": 0
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "add(f0,0)": {
+     "output": "{\"count\":1,\"error\":\"UNIQUE\",\"in_txn\":false,\"last\":\"add\",\"ok\":false,\"rows\":{\"f0\":0},\"total\":0,\"user\":true}",
+     "target": 1
+    },
+    "add(f0,1)": {
+     "output": "{\"count\":1,\"error\":\"UNIQUE\",\"in_txn\":false,\"last\":\"add\",\"ok\":false,\"rows\":{\"f0\":0},\"total\":0,\"user\":true}",
+     "target": 1
+    },
+    "add_user": {
+     "output": "{\"count\":1,\"error\":\"already_active\",\"in_txn\":false,\"last\":\"add_user\",\"ok\":false,\"rows\":{\"f0\":0},\"total\":0,\"user\":true}",
+     "target": 1
+    },
+    "drop_user": {
+     "output": "{\"count\":1,\"in_txn\":false,\"last\":\"drop_user\",\"ok\":true,\"rows\":{\"f0\":0},\"total\":0,\"user\":false}",
+     "target": 4
+    },
+    "remove(f0)": {
+     "output": "{\"count\":0,\"in_txn\":false,\"last\":\"remove\",\"ok\":true,\"rows\":{\"f0\":null},\"total\":0,\"user\":true}",
+     "target": 0
+    },
+    "set_qty(f0,0)": {
+     "output": "{\"count\":1,\"in_txn\":false,\"last\":\"set_qty\",\"ok\":true,\"rows\":{\"f0\":0},\"total\":0,\"user\":true}",
+     "target": 1
+    },
+    "set_qty(f0,1)": {
+     "output": "{\"count\":1,\"in_txn\":false,\"last\":\"set_qty\",\"ok\":true,\"rows\":{\"f0\":1},\"total\":1,\"user\":true}",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "index": 2,
+   "initial": false,
+   "transitions": {
+    "add(f0,0)": {
+     "output": "{\"count\":1,\"error\":\"UNIQUE\",\"in_txn\":false,\"last\":\"add\",\"ok\":false,\"rows\":{\"f0\":1},\"total\":1,\"user\":true}",
+     "target": 2
+    },
+    "add(f0,1)": {
+     "output": "{\"count\":1,\"error\":\"UNIQUE\",\"in_txn\":false,\"last\":\"add\",\"ok\":false,\"rows\":{\"f0\":1},\"total\":1,\"user\":true}",
+     "target": 2
+    },
+    "add_user": {
+     "output": "{\"count\":1,\"error\":\"already_active\",\"in_txn\":false,\"last\":\"add_user\",\"ok\":false,\"rows\":{\"f0\":1},\"total\":1,\"user\":true}",
+     "target": 2
+    },
+    "drop_user": {
+     "output": "{\"count\":1,\"in_txn\":false,\"last\":\"drop_user\",\"ok\":true,\"rows\":{\"f0\":1},\"total\":1,\"user\":false}",
+     "target": 5
+    },
+    "remove(f0)": {
+     "output": "{\"count\":0,\"in_txn\":false,\"last\":\"remove\",\"ok\":true,\"rows\":{\"f0\":null},\"total\":0,\"user\":true}",
+     "target": 0
+    },
+    "set_qty(f0,0)": {
+     "output": "{\"count\":1,\"in_txn\":false,\"last\":\"set_qty\",\"ok\":true,\"rows\":{\"f0\":0},\"total\":0,\"user\":true}",
+     "target": 1
+    },
+    "set_qty(f0,1)": {
+     "output": "{\"count\":1,\"in_txn\":false,\"last\":\"set_qty\",\"ok\":true,\"rows\":{\"f0\":1},\"total\":1,\"user\":true}",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "index": 3,
+   "initial": false,
+   "transitions": {
+    "add(f0,0)": {
+     "output": "{\"count\":0,\"error\":\"FK_TRIGGER\",\"in_txn\":false,\"last\":\"add\",\"ok\":false,\"rows\":{\"f0\":null},\"total\":0,\"user\":false}",
+     "target": 3
+    },
+    "add(f0,1)": {
+     "output": "{\"count\":0,\"error\":\"FK_TRIGGER\",\"in_txn\":false,\"last\":\"add\",\"ok\":false,\"rows\":{\"f0\":null},\"total\":0,\"user\":false}",
+     "target": 3
+    },
+    "add_user": {
+     "output": "{\"count\":0,\"in_txn\":false,\"last\":\"add_user\",\"ok\":true,\"rows\":{\"f0\":null},\"total\":0,\"user\":true}",
+     "target": 0
+    },
+    "drop_user": {
+     "output": "{\"count\":0,\"error\":\"already_inactive\",\"in_txn\":false,\"last\":\"drop_user\",\"ok\":false,\"rows\":{\"f0\":null},\"total\":0,\"user\":false}",
+     "target": 3
+    },
+    "remove(f0)": {
+     "output": "{\"count\":0,\"error\":\"NO_ROW\",\"in_txn\":false,\"last\":\"remove\",\"ok\":false,\"rows\":{\"f0\":null},\"total\":0,\"user\":false}",
+     "target": 3
+    },
+    "set_qty(f0,0)": {
+     "output": "{\"count\":0,\"error\":\"NO_ROW\",\"in_txn\":false,\"last\":\"set_qty\",\"ok\":false,\"rows\":{\"f0\":null},\"total\":0,\"user\":false}",
+     "target": 3
+    },
+    "set_qty(f0,1)": {
+     "output": "{\"count\":0,\"error\":\"NO_ROW\",\"in_txn\":false,\"last\":\"set_qty\",\"ok\":false,\"rows\":{\"f0\":null},\"total\":0,\"user\":false}",
+     "target": 3
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "index": 4,
+   "initial": false,
+   "transitions": {
+    "add(f0,0)": {
+     "output": "{\"count\":1,\"error\":\"UNIQUE\",\"in_txn\":false,\"last\":\"add\",\"ok\":false,\"rows\":{\"f0\":0},\"total\":0,\"user\":false}",
+     "target": 4
+    },
+    "add(f0,1)": {
+     "output": "{\"count\":1,\"error\":\"UNIQUE\",\"in_txn\":false,\"last\":\"add\",\"ok\":false,\"rows\":{\"f0\":0},\"total\":0,\"user\":false}",
+     "target": 4
+    },
+    "add_user": {
+     "output": "{\"count\":1,\"in_txn\":false,\"last\":\"add_user\",\"ok\":true,\"rows\":{\"f0\":0},\"total\":0,\"user\":true}",
+     "target": 1
+    },
+    "drop_user": {
+     "output": "{\"count\":1,\"error\":\"already_inactive\",\"in_txn\":false,\"last\":\"drop_user\",\"ok\":false,\"rows\":{\"f0\":0},\"total\":0,\"user\":false}",
+     "target": 4
+    },
+    "remove(f0)": {
+     "output": "{\"count\":0,\"in_txn\":false,\"last\":\"remove\",\"ok\":true,\"rows\":{\"f0\":null},\"total\":0,\"user\":false}",
+     "target": 3
+    },
+    "set_qty(f0,0)": {
+     "output": "{\"count\":1,\"in_txn\":false,\"last\":\"set_qty\",\"ok\":true,\"rows\":{\"f0\":0},\"total\":0,\"user\":false}",
+     "target": 4
+    },
+    "set_qty(f0,1)": {
+     "output": "{\"count\":1,\"in_txn\":false,\"last\":\"set_qty\",\"ok\":true,\"rows\":{\"f0\":1},\"total\":1,\"user\":false}",
+     "target": 5
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "index": 5,
+   "initial": false,
+   "transitions": {
+    "add(f0,0)": {
+     "output": "{\"count\":1,\"error\":\"UNIQUE\",\"in_txn\":false,\"last\":\"add\",\"ok\":false,\"rows\":{\"f0\":1},\"total\":1,\"user\":false}",
+     "target": 5
+    },
+    "add(f0,1)": {
+     "output": "{\"count\":1,\"error\":\"UNIQUE\",\"in_txn\":false,\"last\":\"add\",\"ok\":false,\"rows\":{\"f0\":1},\"total\":1,\"user\":false}",
+     "target": 5
+    },
+    "add_user": {
+     "output": "{\"count\":1,\"in_txn\":false,\"last\":\"add_user\",\"ok\":true,\"rows\":{\"f0\":1},\"total\":1,\"user\":true}",
+     "target": 2
+    },
+    "drop_user": {
+     "output": "{\"count\":1,\"error\":\"already_inactive\",\"in_txn\":false,\"last\":\"drop_user\",\"ok\":false,\"rows\":{\"f0\":1},\"total\":1,\"user\":false}",
+     "target": 5
+    },
+    "remove(f0)": {
+     "output": "{\"count\":0,\"in_txn\":false,\"last\":\"remove\",\"ok\":true,\"rows\":{\"f0\":null},\"total\":0,\"user\":false}",
+     "target": 3
+    },
+    "set_qty(f0,0)": {
+     "output": "{\"count\":1,\"in_txn\":false,\"last\":\"set_qty\",\"ok\":true,\"rows\":{\"f0\":0},\"total\":0,\"user\":false}",
+     "target": 4
+    },
+    "set_qty(f0,1)": {
+     "output": "{\"count\":1,\"in_txn\":false,\"last\":\"set_qty\",\"ok\":true,\"rows\":{\"f0\":1},\"total\":1,\"user\":false}",
+     "target": 5
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}

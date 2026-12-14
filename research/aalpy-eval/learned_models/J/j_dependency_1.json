@@ -1,0 +1,65 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "poll": {
+     "output": "{\"status\":\"idle\"}",
+     "target": 0
+    },
+    "request": {
+     "output": "{\"status\":\"pending\"}",
+     "target": 1
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "poll": {
+     "output": "{\"status\":\"pending\"}",
+     "target": 2
+    },
+    "request": {
+     "output": "{\"status\":\"pending\"}",
+     "target": 1
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "index": 2,
+   "initial": false,
+   "transitions": {
+    "poll": {
+     "output": "{\"status\":\"done\"}",
+     "target": 3
+    },
+    "request": {
+     "output": "{\"status\":\"pending\"}",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "index": 3,
+   "initial": false,
+   "transitions": {
+    "poll": {
+     "output": "{\"status\":\"done\"}",
+     "target": 3
+    },
+    "request": {
+     "output": "{\"status\":\"pending\"}",
+     "target": 1
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}

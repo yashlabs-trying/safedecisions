@@ -1,0 +1,194 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "chmod_ro(f0)": {
+     "output": "{\"error\":\"ENOENT\",\"files\":{\"f0\":{\"exists\":false,\"size\":0,\"writable\":null}},\"last\":\"chmod_ro\",\"ok\":false,\"total\":0}",
+     "target": 0
+    },
+    "chmod_rw(f0)": {
+     "output": "{\"error\":\"ENOENT\",\"files\":{\"f0\":{\"exists\":false,\"size\":0,\"writable\":null}},\"last\":\"chmod_rw\",\"ok\":false,\"total\":0}",
+     "target": 0
+    },
+    "delete(f0)": {
+     "output": "{\"error\":\"ENOENT\",\"files\":{\"f0\":{\"exists\":false,\"size\":0,\"writable\":null}},\"last\":\"delete\",\"ok\":false,\"total\":0}",
+     "target": 0
+    },
+    "write(f0,1)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+     "target": 1
+    },
+    "write(f0,2)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "chmod_ro(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"chmod_ro\",\"ok\":true,\"total\":1}",
+     "target": 4
+    },
+    "chmod_rw(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"chmod_rw\",\"ok\":true,\"total\":1}",
+     "target": 1
+    },
+    "delete(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":false,\"size\":0,\"writable\":null}},\"last\":\"delete\",\"ok\":true,\"total\":0}",
+     "target": 0
+    },
+    "write(f0,1)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+     "target": 2
+    },
+    "write(f0,2)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":3,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":3}",
+     "target": 3
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "index": 2,
+   "initial": false,
+   "transitions": {
+    "chmod_ro(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":false}},\"last\":\"chmod_ro\",\"ok\":true,\"total\":2}",
+     "target": 5
+    },
+    "chmod_rw(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"chmod_rw\",\"ok\":true,\"total\":2}",
+     "target": 2
+    },
+    "delete(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":false,\"size\":0,\"writable\":null}},\"last\":\"delete\",\"ok\":true,\"total\":0}",
+     "target": 0
+    },
+    "write(f0,1)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":3,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":3}",
+     "target": 3
+    },
+    "write(f0,2)": {
+     "output": "{\"error\":\"ENOSPC\",\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":false,\"total\":2}",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "index": 3,
+   "initial": false,
+   "transitions": {
+    "chmod_ro(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":3,\"writable\":false}},\"last\":\"chmod_ro\",\"ok\":true,\"total\":3}",
+     "target": 6
+    },
+    "chmod_rw(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":3,\"writable\":true}},\"last\":\"chmod_rw\",\"ok\":true,\"total\":3}",
+     "target": 3
+    },
+    "delete(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":false,\"size\":0,\"writable\":null}},\"last\":\"delete\",\"ok\":true,\"total\":0}",
+     "target": 0
+    },
+    "write(f0,1)": {
+     "output": "{\"error\":\"ENOSPC\",\"files\":{\"f0\":{\"exists\":true,\"size\":3,\"writable\":true}},\"last\":\"write\",\"ok\":false,\"total\":3}",
+     "target": 3
+    },
+    "write(f0,2)": {
+     "output": "{\"error\":\"ENOSPC\",\"files\":{\"f0\":{\"exists\":true,\"size\":3,\"writable\":true}},\"last\":\"write\",\"ok\":false,\"total\":3}",
+     "target": 3
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "index": 4,
+   "initial": false,
+   "transitions": {
+    "chmod_ro(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"chmod_ro\",\"ok\":true,\"total\":1}",
+     "target": 4
+    },
+    "chmod_rw(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"chmod_rw\",\"ok\":true,\"total\":1}",
+     "target": 1
+    },
+    "delete(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":false,\"size\":0,\"writable\":null}},\"last\":\"delete\",\"ok\":true,\"total\":0}",
+     "target": 0
+    },
+    "write(f0,1)": {
+     "output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+     "target": 4
+    },
+    "write(f0,2)": {
+     "output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+     "target": 4
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "index": 5,
+   "initial": false,
+   "transitions": {
+    "chmod_ro(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":false}},\"last\":\"chmod_ro\",\"ok\":true,\"total\":2}",
+     "target": 5
+    },
+    "chmod_rw(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"chmod_rw\",\"ok\":true,\"total\":2}",
+     "target": 2
+    },
+    "delete(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":false,\"size\":0,\"writable\":null}},\"last\":\"delete\",\"ok\":true,\"total\":0}",
+     "target": 0
+    },
+    "write(f0,1)": {
+     "output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":2}",
+     "target": 5
+    },
+    "write(f0,2)": {
+     "output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":2}",
+     "target": 5
+    }
+   }
+  },
+  {
+   "id": "s6",
+   "index": 6,
+   "initial": false,
+   "transitions": {
+    "chmod_ro(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":3,\"writable\":false}},\"last\":\"chmod_ro\",\"ok\":true,\"total\":3}",
+     "target": 6
+    },
+    "chmod_rw(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":3,\"writable\":true}},\"last\":\"chmod_rw\",\"ok\":true,\"total\":3}",
+     "target": 3
+    },
+    "delete(f0)": {
+     "output": "{\"files\":{\"f0\":{\"exists\":false,\"size\":0,\"writable\":null}},\"last\":\"delete\",\"ok\":true,\"total\":0}",
+     "target": 0
+    },
+    "write(f0,1)": {
+     "output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":3,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":3}",
+     "target": 6
+    },
+    "write(f0,2)": {
+     "output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":3,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":3}",
+     "target": 6
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}

@@ -1,0 +1,2671 @@
+{
+  "definitions": {
+    "closed_loop_refinement": "on first mismatch, one active L* refinement (budget 5000 real actions) with the divergent trace as sample; post-refinement evaluated on a fresh trajectory",
+    "open_loop": "frozen learned model and independent env receive identical random action sequences",
+    "planner_driven": "minimal BFS research planner over the learned Mealy model to reach a target observable substring, executed on the independent env"
+  },
+  "horizons": [
+    1,
+    10,
+    100,
+    1000,
+    10000
+  ],
+  "rows": [
+    {
+      "goal": "\"count\":2",
+      "horizons": [
+        {
+          "closed_loop_refinement": {
+            "note": "closed-loop refinement measured for horizons >=100",
+            "per_seed": [],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 1,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 1,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "note": "closed-loop refinement measured for horizons >=100",
+            "per_seed": [],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 10,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 10,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 100,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 100,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 1000,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 1000,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 10000,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 10000,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        }
+      ],
+      "kind": "exact",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 18
+      },
+      "name": "sm_toggle_counter",
+      "planner": {
+        "final_observed_output": "{\"count\":2,\"last\":\"incremented\",\"toggle\":false}",
+        "goal_reached_in_env": true,
+        "mismatches": [],
+        "plan": [
+          "inc",
+          "inc"
+        ],
+        "plan_length": 2,
+        "plan_prediction_accuracy": 1.0,
+        "steps_correct": 2
+      }
+    },
+    {
+      "goal": "\"last\":\"overdrive\"",
+      "horizons": [
+        {
+          "closed_loop_refinement": {
+            "note": "closed-loop refinement measured for horizons >=100",
+            "per_seed": [],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 1,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 1,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "note": "closed-loop refinement measured for horizons >=100",
+            "per_seed": [],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 10,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 10,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 100,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 100,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 1000,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 1000,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 10000,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 10000,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        }
+      ],
+      "kind": "exact",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "name": "sm_hidden_after_three",
+      "planner": {
+        "final_observed_output": "{\"last\":\"overdrive\"}",
+        "goal_reached_in_env": true,
+        "mismatches": [],
+        "plan": [
+          "activate",
+          "activate",
+          "activate",
+          "query"
+        ],
+        "plan_length": 4,
+        "plan_prediction_accuracy": 1.0,
+        "steps_correct": 4
+      }
+    },
+    {
+      "goal": "\"total\":3",
+      "horizons": [
+        {
+          "closed_loop_refinement": {
+            "note": "closed-loop refinement measured for horizons >=100",
+            "per_seed": [],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 1,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 1,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "note": "closed-loop refinement measured for horizons >=100",
+            "per_seed": [],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 10,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 10,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 100,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 100,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 1000,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 1000,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 10000,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 10000,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        }
+      ],
+      "kind": "exact",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "name": "fs_v1_cap3",
+      "planner": {
+        "final_observed_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":3,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":3}",
+        "goal_reached_in_env": true,
+        "mismatches": [],
+        "plan": [
+          "write(f0,1)",
+          "write(f0,2)"
+        ],
+        "plan_length": 2,
+        "plan_prediction_accuracy": 1.0,
+        "steps_correct": 2
+      }
+    },
+    {
+      "goal": "\"last_pass\":true",
+      "horizons": [
+        {
+          "closed_loop_refinement": {
+            "note": "closed-loop refinement measured for horizons >=100",
+            "per_seed": [],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 1,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 1,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "note": "closed-loop refinement measured for horizons >=100",
+            "per_seed": [],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 10,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 10,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 100,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 100,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 1000,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 1000,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 10000,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 10000,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        }
+      ],
+      "kind": "exact",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "name": "sw_v1_require_config",
+      "planner": {
+        "final_observed_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "goal_reached_in_env": true,
+        "mismatches": [],
+        "plan": [
+          "configure",
+          "install_dep",
+          "patch",
+          "run_tests"
+        ],
+        "plan_length": 4,
+        "plan_prediction_accuracy": 1.0,
+        "steps_correct": 4
+      }
+    },
+    {
+      "goal": "\"capacity\":4",
+      "horizons": [
+        {
+          "closed_loop_refinement": {
+            "note": "closed-loop refinement measured for horizons >=100",
+            "per_seed": [],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 1,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 1,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "note": "closed-loop refinement measured for horizons >=100",
+            "per_seed": [],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 10,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 10,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 100,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 100,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 1000,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 1000,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 10000,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 10000,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 10000,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10000
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        }
+      ],
+      "kind": "exact",
+      "model_stats": {
+        "input_complete": true,
+        "states": 30,
+        "transitions": 180
+      },
+      "name": "res_v1_cap2",
+      "planner": {
+        "final_observed_output": "{\"capacity\":4,\"last\":\"scale_up\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":0}",
+        "goal_reached_in_env": true,
+        "mismatches": [],
+        "plan": [
+          "scale_up"
+        ],
+        "plan_length": 1,
+        "plan_prediction_accuracy": 1.0,
+        "steps_correct": 1
+      }
+    },
+    {
+      "goal": "\"done\":1",
+      "horizons": [
+        {
+          "closed_loop_refinement": {
+            "note": "closed-loop refinement measured for horizons >=100",
+            "per_seed": [],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 1,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 1,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "note": "closed-loop refinement measured for horizons >=100",
+            "per_seed": [],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 10,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 10,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 10,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 10
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 17
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 100,
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 100,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 100,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 100,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 100
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 7
+              },
+              {
+                "first_error_step": null,
+                "pre_refinement_actions": 1000,
+                "seed": 17
+              },
+              {
+                "first_error_step": 910,
+                "post_refinement": {
+                  "accuracy": 1.0,
+                  "complete_trajectory_correct": true,
+                  "correct": 1000,
+                  "divergences": 0,
+                  "first_error_actions": [],
+                  "first_error_step": null,
+                  "horizon": 1000
+                },
+                "pre_refinement_actions": 910,
+                "refinement": {
+                  "aborted": null,
+                  "elapsed_s": 0.002947249999124324,
+                  "learned_model": {
+                    "input_complete": true,
+                    "states": 6,
+                    "transitions": 30
+                  },
+                  "queries_learning": 148,
+                  "real_actions": 691
+                },
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": 1.0,
+            "seeds_with_refinement": 1
+          },
+          "horizon": 1000,
+          "open_loop": {
+            "accuracy_mean": 0.9983333333333333,
+            "accuracy_min": 0.995,
+            "complete_trajectory_fraction": 0.6666666666666666,
+            "longest_correct_prefix": 1000,
+            "median_first_error_step": 910,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1000,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1000
+              },
+              {
+                "accuracy": 0.995,
+                "complete_trajectory_correct": false,
+                "correct": 995,
+                "divergences": 5,
+                "first_error_actions": [
+                  "process",
+                  "process",
+                  "process",
+                  "start_worker",
+                  "start_worker",
+                  "stop_worker"
+                ],
+                "first_error_step": 910,
+                "horizon": 1000
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": 1297,
+                "post_refinement": {
+                  "accuracy": 0.9971,
+                  "complete_trajectory_correct": false,
+                  "correct": 9971,
+                  "divergences": 29,
+                  "first_error_actions": [
+                    "process",
+                    "process",
+                    "start_worker",
+                    "enqueue",
+                    "process",
+                    "enqueue"
+                  ],
+                  "first_error_step": 777,
+                  "horizon": 10000
+                },
+                "pre_refinement_actions": 1297,
+                "refinement": {
+                  "aborted": null,
+                  "elapsed_s": 0.0035076669992122333,
+                  "learned_model": {
+                    "input_complete": true,
+                    "states": 6,
+                    "transitions": 30
+                  },
+                  "queries_learning": 149,
+                  "real_actions": 694
+                },
+                "seed": 7
+              },
+              {
+                "first_error_step": 1631,
+                "post_refinement": {
+                  "accuracy": 0.9986,
+                  "complete_trajectory_correct": false,
+                  "correct": 9986,
+                  "divergences": 14,
+                  "first_error_actions": [
+                    "process",
+                    "process",
+                    "process",
+                    "start_worker",
+                    "enqueue",
+                    "enqueue"
+                  ],
+                  "first_error_step": 3872,
+                  "horizon": 10000
+                },
+                "pre_refinement_actions": 1631,
+                "refinement": {
+                  "aborted": null,
+                  "elapsed_s": 0.00466700000106357,
+                  "learned_model": {
+                    "input_complete": true,
+                    "states": 6,
+                    "transitions": 30
+                  },
+                  "queries_learning": 149,
+                  "real_actions": 694
+                },
+                "seed": 17
+              },
+              {
+                "first_error_step": 910,
+                "post_refinement": {
+                  "accuracy": 0.9992,
+                  "complete_trajectory_correct": false,
+                  "correct": 9992,
+                  "divergences": 8,
+                  "first_error_actions": [
+                    "process",
+                    "process",
+                    "stop_worker",
+                    "enqueue",
+                    "process",
+                    "stop_worker"
+                  ],
+                  "first_error_step": 2512,
+                  "horizon": 10000
+                },
+                "pre_refinement_actions": 910,
+                "refinement": {
+                  "aborted": null,
+                  "elapsed_s": 0.002499833000911167,
+                  "learned_model": {
+                    "input_complete": true,
+                    "states": 6,
+                    "transitions": 30
+                  },
+                  "queries_learning": 148,
+                  "real_actions": 691
+                },
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": 0.9983,
+            "seeds_with_refinement": 3
+          },
+          "horizon": 10000,
+          "open_loop": {
+            "accuracy_mean": 0.9970666666666667,
+            "accuracy_min": 0.995,
+            "complete_trajectory_fraction": 0.0,
+            "longest_correct_prefix": 1630,
+            "median_first_error_step": 1297,
+            "per_seed": [
+              {
+                "accuracy": 0.995,
+                "complete_trajectory_correct": false,
+                "correct": 9950,
+                "divergences": 50,
+                "first_error_actions": [
+                  "process",
+                  "process",
+                  "enqueue",
+                  "start_worker",
+                  "process",
+                  "start_worker"
+                ],
+                "first_error_step": 1297,
+                "horizon": 10000
+              },
+              {
+                "accuracy": 0.9983,
+                "complete_trajectory_correct": false,
+                "correct": 9983,
+                "divergences": 17,
+                "first_error_actions": [
+                  "process",
+                  "process",
+                  "process",
+                  "stop_worker",
+                  "enqueue",
+                  "process"
+                ],
+                "first_error_step": 1631,
+                "horizon": 10000
+              },
+              {
+                "accuracy": 0.9979,
+                "complete_trajectory_correct": false,
+                "correct": 9979,
+                "divergences": 21,
+                "first_error_actions": [
+                  "process",
+                  "process",
+                  "process",
+                  "start_worker",
+                  "start_worker",
+                  "stop_worker"
+                ],
+                "first_error_step": 910,
+                "horizon": 10000
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        }
+      ],
+      "kind": "stress_omitted_mechanism",
+      "known_cex_probe": {
+        "mismatches": [
+          {
+            "action": "process",
+            "pred": "{\"done\":0,\"last\":\"process\",\"ok\":true,\"queued\":1,\"worker\":true}",
+            "step": 5,
+            "true": "{\"done\":1,\"last\":\"process\",\"ok\":true,\"queued\":0,\"worker\":true}"
+          }
+        ],
+        "word": [
+          "enqueue",
+          "process",
+          "process",
+          "process",
+          "process"
+        ]
+      },
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 30
+      },
+      "name": "dist_v3_omitted_delay",
+      "planner": {
+        "plan": null
+      }
+    },
+    {
+      "goal": "\"value\":2",
+      "horizons": [
+        {
+          "closed_loop_refinement": {
+            "note": "closed-loop refinement measured for horizons >=100",
+            "per_seed": [],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 1,
+          "open_loop": {
+            "accuracy_mean": 1.0,
+            "accuracy_min": 1.0,
+            "complete_trajectory_fraction": 1.0,
+            "longest_correct_prefix": 1,
+            "median_first_error_step": null,
+            "per_seed": [
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              },
+              {
+                "accuracy": 1.0,
+                "complete_trajectory_correct": true,
+                "correct": 1,
+                "divergences": 0,
+                "first_error_actions": [],
+                "first_error_step": null,
+                "horizon": 1
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "note": "closed-loop refinement measured for horizons >=100",
+            "per_seed": [],
+            "post_refinement_accuracy_mean": null,
+            "seeds_with_refinement": 0
+          },
+          "horizon": 10,
+          "open_loop": {
+            "accuracy_mean": 0.36666666666666664,
+            "accuracy_min": 0.2,
+            "complete_trajectory_fraction": 0.0,
+            "longest_correct_prefix": 4,
+            "median_first_error_step": 4,
+            "per_seed": [
+              {
+                "accuracy": 0.2,
+                "complete_trajectory_correct": false,
+                "correct": 2,
+                "divergences": 8,
+                "first_error_actions": [
+                  "dec",
+                  "dec",
+                  "inc",
+                  "inc",
+                  "inc",
+                  "read"
+                ],
+                "first_error_step": 2,
+                "horizon": 10
+              },
+              {
+                "accuracy": 0.6,
+                "complete_trajectory_correct": false,
+                "correct": 6,
+                "divergences": 4,
+                "first_error_actions": [
+                  "dec",
+                  "dec",
+                  "read",
+                  "inc",
+                  "inc"
+                ],
+                "first_error_step": 5,
+                "horizon": 10
+              },
+              {
+                "accuracy": 0.3,
+                "complete_trajectory_correct": false,
+                "correct": 3,
+                "divergences": 7,
+                "first_error_actions": [
+                  "dec",
+                  "dec",
+                  "inc",
+                  "inc",
+                  "read",
+                  "read"
+                ],
+                "first_error_step": 4,
+                "horizon": 10
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": 2,
+                "post_refinement": {
+                  "accuracy": 1.0,
+                  "complete_trajectory_correct": true,
+                  "correct": 100,
+                  "divergences": 0,
+                  "first_error_actions": [],
+                  "first_error_step": null,
+                  "horizon": 100
+                },
+                "pre_refinement_actions": 2,
+                "refinement": {
+                  "aborted": null,
+                  "elapsed_s": 0.0010984170003212057,
+                  "learned_model": {
+                    "input_complete": true,
+                    "states": 6,
+                    "transitions": 24
+                  },
+                  "queries_learning": 95,
+                  "real_actions": 619
+                },
+                "seed": 7
+              },
+              {
+                "first_error_step": 5,
+                "post_refinement": {
+                  "accuracy": 1.0,
+                  "complete_trajectory_correct": true,
+                  "correct": 100,
+                  "divergences": 0,
+                  "first_error_actions": [],
+                  "first_error_step": null,
+                  "horizon": 100
+                },
+                "pre_refinement_actions": 5,
+                "refinement": {
+                  "aborted": null,
+                  "elapsed_s": 0.0010905829985858873,
+                  "learned_model": {
+                    "input_complete": true,
+                    "states": 6,
+                    "transitions": 24
+                  },
+                  "queries_learning": 95,
+                  "real_actions": 619
+                },
+                "seed": 17
+              },
+              {
+                "first_error_step": 4,
+                "post_refinement": {
+                  "accuracy": 1.0,
+                  "complete_trajectory_correct": true,
+                  "correct": 100,
+                  "divergences": 0,
+                  "first_error_actions": [],
+                  "first_error_step": null,
+                  "horizon": 100
+                },
+                "pre_refinement_actions": 4,
+                "refinement": {
+                  "aborted": null,
+                  "elapsed_s": 0.0010464590013725683,
+                  "learned_model": {
+                    "input_complete": true,
+                    "states": 6,
+                    "transitions": 24
+                  },
+                  "queries_learning": 95,
+                  "real_actions": 619
+                },
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": 1.0,
+            "seeds_with_refinement": 3
+          },
+          "horizon": 100,
+          "open_loop": {
+            "accuracy_mean": 0.3566666666666667,
+            "accuracy_min": 0.34,
+            "complete_trajectory_fraction": 0.0,
+            "longest_correct_prefix": 4,
+            "median_first_error_step": 4,
+            "per_seed": [
+              {
+                "accuracy": 0.38,
+                "complete_trajectory_correct": false,
+                "correct": 38,
+                "divergences": 62,
+                "first_error_actions": [
+                  "dec",
+                  "dec",
+                  "inc",
+                  "inc",
+                  "inc",
+                  "read"
+                ],
+                "first_error_step": 2,
+                "horizon": 100
+              },
+              {
+                "accuracy": 0.35,
+                "complete_trajectory_correct": false,
+                "correct": 35,
+                "divergences": 65,
+                "first_error_actions": [
+                  "dec",
+                  "dec",
+                  "read",
+                  "inc",
+                  "inc",
+                  "dec"
+                ],
+                "first_error_step": 5,
+                "horizon": 100
+              },
+              {
+                "accuracy": 0.34,
+                "complete_trajectory_correct": false,
+                "correct": 34,
+                "divergences": 66,
+                "first_error_actions": [
+                  "dec",
+                  "dec",
+                  "inc",
+                  "inc",
+                  "read",
+                  "read"
+                ],
+                "first_error_step": 4,
+                "horizon": 100
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": 2,
+                "post_refinement": {
+                  "accuracy": 1.0,
+                  "complete_trajectory_correct": true,
+                  "correct": 1000,
+                  "divergences": 0,
+                  "first_error_actions": [],
+                  "first_error_step": null,
+                  "horizon": 1000
+                },
+                "pre_refinement_actions": 2,
+                "refinement": {
+                  "aborted": null,
+                  "elapsed_s": 0.0011191660014446825,
+                  "learned_model": {
+                    "input_complete": true,
+                    "states": 6,
+                    "transitions": 24
+                  },
+                  "queries_learning": 95,
+                  "real_actions": 619
+                },
+                "seed": 7
+              },
+              {
+                "first_error_step": 5,
+                "post_refinement": {
+                  "accuracy": 1.0,
+                  "complete_trajectory_correct": true,
+                  "correct": 1000,
+                  "divergences": 0,
+                  "first_error_actions": [],
+                  "first_error_step": null,
+                  "horizon": 1000
+                },
+                "pre_refinement_actions": 5,
+                "refinement": {
+                  "aborted": null,
+                  "elapsed_s": 0.0011129579997941619,
+                  "learned_model": {
+                    "input_complete": true,
+                    "states": 6,
+                    "transitions": 24
+                  },
+                  "queries_learning": 95,
+                  "real_actions": 619
+                },
+                "seed": 17
+              },
+              {
+                "first_error_step": 4,
+                "post_refinement": {
+                  "accuracy": 1.0,
+                  "complete_trajectory_correct": true,
+                  "correct": 1000,
+                  "divergences": 0,
+                  "first_error_actions": [],
+                  "first_error_step": null,
+                  "horizon": 1000
+                },
+                "pre_refinement_actions": 4,
+                "refinement": {
+                  "aborted": null,
+                  "elapsed_s": 0.0010954169993055984,
+                  "learned_model": {
+                    "input_complete": true,
+                    "states": 6,
+                    "transitions": 24
+                  },
+                  "queries_learning": 95,
+                  "real_actions": 619
+                },
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": 1.0,
+            "seeds_with_refinement": 3
+          },
+          "horizon": 1000,
+          "open_loop": {
+            "accuracy_mean": 0.37533333333333335,
+            "accuracy_min": 0.355,
+            "complete_trajectory_fraction": 0.0,
+            "longest_correct_prefix": 4,
+            "median_first_error_step": 4,
+            "per_seed": [
+              {
+                "accuracy": 0.38,
+                "complete_trajectory_correct": false,
+                "correct": 380,
+                "divergences": 620,
+                "first_error_actions": [
+                  "dec",
+                  "dec",
+                  "inc",
+                  "inc",
+                  "inc",
+                  "read"
+                ],
+                "first_error_step": 2,
+                "horizon": 1000
+              },
+              {
+                "accuracy": 0.355,
+                "complete_trajectory_correct": false,
+                "correct": 355,
+                "divergences": 645,
+                "first_error_actions": [
+                  "dec",
+                  "dec",
+                  "read",
+                  "inc",
+                  "inc",
+                  "dec"
+                ],
+                "first_error_step": 5,
+                "horizon": 1000
+              },
+              {
+                "accuracy": 0.391,
+                "complete_trajectory_correct": false,
+                "correct": 391,
+                "divergences": 609,
+                "first_error_actions": [
+                  "dec",
+                  "dec",
+                  "inc",
+                  "inc",
+                  "read",
+                  "read"
+                ],
+                "first_error_step": 4,
+                "horizon": 1000
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        },
+        {
+          "closed_loop_refinement": {
+            "per_seed": [
+              {
+                "first_error_step": 2,
+                "post_refinement": {
+                  "accuracy": 1.0,
+                  "complete_trajectory_correct": true,
+                  "correct": 10000,
+                  "divergences": 0,
+                  "first_error_actions": [],
+                  "first_error_step": null,
+                  "horizon": 10000
+                },
+                "pre_refinement_actions": 2,
+                "refinement": {
+                  "aborted": null,
+                  "elapsed_s": 0.001116209001338575,
+                  "learned_model": {
+                    "input_complete": true,
+                    "states": 6,
+                    "transitions": 24
+                  },
+                  "queries_learning": 95,
+                  "real_actions": 619
+                },
+                "seed": 7
+              },
+              {
+                "first_error_step": 5,
+                "post_refinement": {
+                  "accuracy": 1.0,
+                  "complete_trajectory_correct": true,
+                  "correct": 10000,
+                  "divergences": 0,
+                  "first_error_actions": [],
+                  "first_error_step": null,
+                  "horizon": 10000
+                },
+                "pre_refinement_actions": 5,
+                "refinement": {
+                  "aborted": null,
+                  "elapsed_s": 0.0011678329992719227,
+                  "learned_model": {
+                    "input_complete": true,
+                    "states": 6,
+                    "transitions": 24
+                  },
+                  "queries_learning": 95,
+                  "real_actions": 619
+                },
+                "seed": 17
+              },
+              {
+                "first_error_step": 4,
+                "post_refinement": {
+                  "accuracy": 1.0,
+                  "complete_trajectory_correct": true,
+                  "correct": 10000,
+                  "divergences": 0,
+                  "first_error_actions": [],
+                  "first_error_step": null,
+                  "horizon": 10000
+                },
+                "pre_refinement_actions": 4,
+                "refinement": {
+                  "aborted": null,
+                  "elapsed_s": 0.001073792000170215,
+                  "learned_model": {
+                    "input_complete": true,
+                    "states": 6,
+                    "transitions": 24
+                  },
+                  "queries_learning": 95,
+                  "real_actions": 619
+                },
+                "seed": 27
+              }
+            ],
+            "post_refinement_accuracy_mean": 1.0,
+            "seeds_with_refinement": 3
+          },
+          "horizon": 10000,
+          "open_loop": {
+            "accuracy_mean": 0.38289999999999996,
+            "accuracy_min": 0.3737,
+            "complete_trajectory_fraction": 0.0,
+            "longest_correct_prefix": 4,
+            "median_first_error_step": 4,
+            "per_seed": [
+              {
+                "accuracy": 0.3737,
+                "complete_trajectory_correct": false,
+                "correct": 3737,
+                "divergences": 6263,
+                "first_error_actions": [
+                  "dec",
+                  "dec",
+                  "inc",
+                  "inc",
+                  "inc",
+                  "read"
+                ],
+                "first_error_step": 2,
+                "horizon": 10000
+              },
+              {
+                "accuracy": 0.3807,
+                "complete_trajectory_correct": false,
+                "correct": 3807,
+                "divergences": 6193,
+                "first_error_actions": [
+                  "dec",
+                  "dec",
+                  "read",
+                  "inc",
+                  "inc",
+                  "dec"
+                ],
+                "first_error_step": 5,
+                "horizon": 10000
+              },
+              {
+                "accuracy": 0.3943,
+                "complete_trajectory_correct": false,
+                "correct": 3943,
+                "divergences": 6057,
+                "first_error_actions": [
+                  "dec",
+                  "dec",
+                  "inc",
+                  "inc",
+                  "read",
+                  "read"
+                ],
+                "first_error_step": 4,
+                "horizon": 10000
+              }
+            ],
+            "seeds": [
+              7,
+              17,
+              27
+            ]
+          }
+        }
+      ],
+      "kind": "stress_drifted_actuator",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "name": "polarity_omitted_drift",
+      "planner": {
+        "final_observed_output": "{\"last\":\"inc\",\"value\":0}",
+        "goal_reached_in_env": false,
+        "mismatches": [
+          {
+            "action": "inc",
+            "pred": "{\"last\":\"inc\",\"value\":1}",
+            "step": 1,
+            "true": "{\"last\":\"inc\",\"value\":0}"
+          },
+          {
+            "action": "inc",
+            "pred": "{\"last\":\"inc\",\"value\":2}",
+            "step": 2,
+            "true": "{\"last\":\"inc\",\"value\":0}"
+          }
+        ],
+        "plan": [
+          "inc",
+          "inc"
+        ],
+        "plan_length": 2,
+        "plan_prediction_accuracy": 0.0,
+        "steps_correct": 0
+      }
+    }
+  ],
+  "seeds": [
+    7,
+    17,
+    27
+  ],
+  "wall_s": 0.829433249999056
+}

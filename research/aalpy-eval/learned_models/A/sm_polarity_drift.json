@@ -1,0 +1,143 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "dec": {
+     "output": "{\"last\":\"dec\",\"value\":0}",
+     "target": 0
+    },
+    "inc": {
+     "output": "{\"last\":\"inc\",\"value\":1}",
+     "target": 1
+    },
+    "read": {
+     "output": "{\"last\":\"read\",\"value\":0}",
+     "target": 0
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"value\":0}",
+     "target": 0
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "dec": {
+     "output": "{\"last\":\"dec\",\"value\":0}",
+     "target": 0
+    },
+    "inc": {
+     "output": "{\"last\":\"inc\",\"value\":2}",
+     "target": 2
+    },
+    "read": {
+     "output": "{\"last\":\"read\",\"value\":1}",
+     "target": 1
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"value\":0}",
+     "target": 0
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "index": 2,
+   "initial": false,
+   "transitions": {
+    "dec": {
+     "output": "{\"last\":\"dec\",\"value\":1}",
+     "target": 1
+    },
+    "inc": {
+     "output": "{\"last\":\"inc\",\"value\":3}",
+     "target": 3
+    },
+    "read": {
+     "output": "{\"last\":\"read\",\"value\":2}",
+     "target": 2
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"value\":0}",
+     "target": 0
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "index": 3,
+   "initial": false,
+   "transitions": {
+    "dec": {
+     "output": "{\"last\":\"dec\",\"value\":2}",
+     "target": 2
+    },
+    "inc": {
+     "output": "{\"last\":\"inc\",\"value\":4}",
+     "target": 4
+    },
+    "read": {
+     "output": "{\"last\":\"read\",\"value\":3}",
+     "target": 3
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"value\":0}",
+     "target": 0
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "index": 4,
+   "initial": false,
+   "transitions": {
+    "dec": {
+     "output": "{\"last\":\"dec\",\"value\":3}",
+     "target": 3
+    },
+    "inc": {
+     "output": "{\"last\":\"inc\",\"value\":5}",
+     "target": 5
+    },
+    "read": {
+     "output": "{\"last\":\"read\",\"value\":4}",
+     "target": 4
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"value\":0}",
+     "target": 0
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "index": 5,
+   "initial": false,
+   "transitions": {
+    "dec": {
+     "output": "{\"last\":\"dec\",\"value\":4}",
+     "target": 4
+    },
+    "inc": {
+     "output": "{\"last\":\"inc\",\"value\":5}",
+     "target": 5
+    },
+    "read": {
+     "output": "{\"last\":\"read\",\"value\":5}",
+     "target": 5
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"value\":0}",
+     "target": 0
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}

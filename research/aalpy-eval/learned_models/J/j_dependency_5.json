@@ -1,0 +1,35 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "poll": {
+     "output": "{\"status\":\"idle\"}",
+     "target": 0
+    },
+    "request": {
+     "output": "{\"status\":\"pending\"}",
+     "target": 1
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "poll": {
+     "output": "{\"status\":\"pending\"}",
+     "target": 1
+    },
+    "request": {
+     "output": "{\"status\":\"pending\"}",
+     "target": 1
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}

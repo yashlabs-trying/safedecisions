@@ -1,0 +1,119 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "inc": {
+     "output": "{\"count\":1,\"last\":\"incremented\",\"toggle\":false}",
+     "target": 2
+    },
+    "reset": {
+     "output": "{\"count\":0,\"last\":\"reset\",\"toggle\":false}",
+     "target": 0
+    },
+    "toggle": {
+     "output": "{\"count\":0,\"last\":\"toggled\",\"toggle\":true}",
+     "target": 1
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "inc": {
+     "output": "{\"count\":1,\"last\":\"incremented\",\"toggle\":true}",
+     "target": 3
+    },
+    "reset": {
+     "output": "{\"count\":0,\"last\":\"reset\",\"toggle\":false}",
+     "target": 0
+    },
+    "toggle": {
+     "output": "{\"count\":0,\"last\":\"toggled\",\"toggle\":false}",
+     "target": 0
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "index": 2,
+   "initial": false,
+   "transitions": {
+    "inc": {
+     "output": "{\"count\":2,\"last\":\"incremented\",\"toggle\":false}",
+     "target": 4
+    },
+    "reset": {
+     "output": "{\"count\":0,\"last\":\"reset\",\"toggle\":false}",
+     "target": 0
+    },
+    "toggle": {
+     "output": "{\"count\":1,\"last\":\"toggled\",\"toggle\":true}",
+     "target": 3
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "index": 3,
+   "initial": false,
+   "transitions": {
+    "inc": {
+     "output": "{\"count\":2,\"last\":\"incremented\",\"toggle\":true}",
+     "target": 5
+    },
+    "reset": {
+     "output": "{\"count\":0,\"last\":\"reset\",\"toggle\":false}",
+     "target": 0
+    },
+    "toggle": {
+     "output": "{\"count\":1,\"last\":\"toggled\",\"toggle\":false}",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "index": 4,
+   "initial": false,
+   "transitions": {
+    "inc": {
+     "output": "{\"count\":0,\"last\":\"incremented\",\"toggle\":false}",
+     "target": 0
+    },
+    "reset": {
+     "output": "{\"count\":0,\"last\":\"reset\",\"toggle\":false}",
+     "target": 0
+    },
+    "toggle": {
+     "output": "{\"count\":2,\"last\":\"toggled\",\"toggle\":true}",
+     "target": 5
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "index": 5,
+   "initial": false,
+   "transitions": {
+    "inc": {
+     "output": "{\"count\":0,\"last\":\"incremented\",\"toggle\":true}",
+     "target": 1
+    },
+    "reset": {
+     "output": "{\"count\":0,\"last\":\"reset\",\"toggle\":false}",
+     "target": 0
+    },
+    "toggle": {
+     "output": "{\"count\":2,\"last\":\"toggled\",\"toggle\":false}",
+     "target": 4
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}

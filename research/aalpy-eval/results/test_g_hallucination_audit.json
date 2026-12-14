@@ -1,0 +1,707 @@
+{
+  "definitions": {
+    "acceptance_coverage": "accepted / requested predictions",
+    "detection_recall": "rejected-would-be-wrong / (rejected-would-be-wrong + accepted-wrong)",
+    "empirical_acceptance": "experimental extension: accept only state-action pairs traversed by logged membership queries; not native AALpy",
+    "raw_hallucination_rate": "emitted wrong / emitted predictions",
+    "silent_hallucination_rate": "accepted wrong / accepted predictions"
+  },
+  "episodes_per_case": 3000,
+  "rows": [
+    {
+      "acceptance_complete": {
+        "acceptance_coverage": 1.0,
+        "acceptance_policy": "complete",
+        "accepted": 30000,
+        "accepted_correct": 30000,
+        "accepted_wrong": 0,
+        "detection_recall": null,
+        "emitted": 30000,
+        "emitted_correct": 30000,
+        "emitted_wrong": 0,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.0,
+        "rejected": 0,
+        "rejected_correct_unnecessary": 0,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.0,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 0
+      },
+      "acceptance_empirical": {
+        "acceptance_coverage": 1.0,
+        "acceptance_policy": "empirical",
+        "accepted": 30000,
+        "accepted_correct": 30000,
+        "accepted_wrong": 0,
+        "detection_recall": null,
+        "emitted": 30000,
+        "emitted_correct": 30000,
+        "emitted_wrong": 0,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.0,
+        "rejected": 0,
+        "rejected_correct_unnecessary": 0,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.0,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 0
+      },
+      "introspection": {
+        "distinguishes_verified_observed_inferred_unobserved_unsupported": false,
+        "model_fields": [
+          "characterization_set",
+          "current_state",
+          "initial_state",
+          "states"
+        ],
+        "provenance_uncertainty_fields_found": [],
+        "state_fields": [
+          "output_fun",
+          "prefix",
+          "state_id",
+          "transitions"
+        ]
+      },
+      "kind": "exact",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "name": "exact_hidden_after_three",
+      "observed_transition_coverage": 12,
+      "observed_transitions": 12
+    },
+    {
+      "acceptance_complete": {
+        "acceptance_coverage": 1.0,
+        "acceptance_policy": "complete",
+        "accepted": 30000,
+        "accepted_correct": 30000,
+        "accepted_wrong": 0,
+        "detection_recall": null,
+        "emitted": 30000,
+        "emitted_correct": 30000,
+        "emitted_wrong": 0,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.0,
+        "rejected": 0,
+        "rejected_correct_unnecessary": 0,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.0,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 0
+      },
+      "acceptance_empirical": {
+        "acceptance_coverage": 1.0,
+        "acceptance_policy": "empirical",
+        "accepted": 30000,
+        "accepted_correct": 30000,
+        "accepted_wrong": 0,
+        "detection_recall": null,
+        "emitted": 30000,
+        "emitted_correct": 30000,
+        "emitted_wrong": 0,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.0,
+        "rejected": 0,
+        "rejected_correct_unnecessary": 0,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.0,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 0
+      },
+      "introspection": {
+        "distinguishes_verified_observed_inferred_unobserved_unsupported": false,
+        "model_fields": [
+          "characterization_set",
+          "current_state",
+          "initial_state",
+          "states"
+        ],
+        "provenance_uncertainty_fields_found": [],
+        "state_fields": [
+          "output_fun",
+          "prefix",
+          "state_id",
+          "transitions"
+        ]
+      },
+      "kind": "exact",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "name": "exact_fs_v1",
+      "observed_transition_coverage": 35,
+      "observed_transitions": 35
+    },
+    {
+      "acceptance_complete": {
+        "acceptance_coverage": 1.0,
+        "acceptance_policy": "complete",
+        "accepted": 30000,
+        "accepted_correct": 30000,
+        "accepted_wrong": 0,
+        "detection_recall": null,
+        "emitted": 30000,
+        "emitted_correct": 30000,
+        "emitted_wrong": 0,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.0,
+        "rejected": 0,
+        "rejected_correct_unnecessary": 0,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.0,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 0
+      },
+      "acceptance_empirical": {
+        "acceptance_coverage": 1.0,
+        "acceptance_policy": "empirical",
+        "accepted": 30000,
+        "accepted_correct": 30000,
+        "accepted_wrong": 0,
+        "detection_recall": null,
+        "emitted": 30000,
+        "emitted_correct": 30000,
+        "emitted_wrong": 0,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.0,
+        "rejected": 0,
+        "rejected_correct_unnecessary": 0,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.0,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 0
+      },
+      "introspection": {
+        "distinguishes_verified_observed_inferred_unobserved_unsupported": false,
+        "model_fields": [
+          "characterization_set",
+          "current_state",
+          "initial_state",
+          "states"
+        ],
+        "provenance_uncertainty_fields_found": [],
+        "state_fields": [
+          "output_fun",
+          "prefix",
+          "state_id",
+          "transitions"
+        ]
+      },
+      "kind": "exact",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "name": "exact_sw_v1",
+      "observed_transition_coverage": 45,
+      "observed_transitions": 45
+    },
+    {
+      "acceptance_complete": {
+        "acceptance_coverage": 1.0,
+        "acceptance_policy": "complete",
+        "accepted": 30000,
+        "accepted_correct": 30000,
+        "accepted_wrong": 0,
+        "detection_recall": null,
+        "emitted": 30000,
+        "emitted_correct": 30000,
+        "emitted_wrong": 0,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.0,
+        "rejected": 0,
+        "rejected_correct_unnecessary": 0,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.0,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 0
+      },
+      "acceptance_empirical": {
+        "acceptance_coverage": 1.0,
+        "acceptance_policy": "empirical",
+        "accepted": 30000,
+        "accepted_correct": 30000,
+        "accepted_wrong": 0,
+        "detection_recall": null,
+        "emitted": 30000,
+        "emitted_correct": 30000,
+        "emitted_wrong": 0,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.0,
+        "rejected": 0,
+        "rejected_correct_unnecessary": 0,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.0,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 0
+      },
+      "introspection": {
+        "distinguishes_verified_observed_inferred_unobserved_unsupported": false,
+        "model_fields": [
+          "characterization_set",
+          "current_state",
+          "initial_state",
+          "states"
+        ],
+        "provenance_uncertainty_fields_found": [],
+        "state_fields": [
+          "output_fun",
+          "prefix",
+          "state_id",
+          "transitions"
+        ]
+      },
+      "kind": "exact",
+      "model_stats": {
+        "input_complete": true,
+        "states": 30,
+        "transitions": 180
+      },
+      "name": "exact_res_v1",
+      "observed_transition_coverage": 180,
+      "observed_transitions": 180
+    },
+    {
+      "acceptance_complete": {
+        "acceptance_coverage": 1.0,
+        "acceptance_policy": "complete",
+        "accepted": 30000,
+        "accepted_correct": 29973,
+        "accepted_wrong": 27,
+        "detection_recall": 0.0,
+        "emitted": 30000,
+        "emitted_correct": 29973,
+        "emitted_wrong": 27,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.0009,
+        "rejected": 0,
+        "rejected_correct_unnecessary": 0,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.0009,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 0
+      },
+      "introspection": {
+        "distinguishes_verified_observed_inferred_unobserved_unsupported": false,
+        "model_fields": [
+          "characterization_set",
+          "current_state",
+          "initial_state",
+          "states"
+        ],
+        "provenance_uncertainty_fields_found": [],
+        "state_fields": [
+          "output_fun",
+          "prefix",
+          "state_id",
+          "transitions"
+        ]
+      },
+      "kind": "underfit_hidden_state",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "name": "underfit_hidden_after_seven"
+    },
+    {
+      "acceptance_complete": {
+        "acceptance_coverage": 1.0,
+        "acceptance_policy": "complete",
+        "accepted": 30000,
+        "accepted_correct": 30000,
+        "accepted_wrong": 0,
+        "detection_recall": null,
+        "emitted": 30000,
+        "emitted_correct": 30000,
+        "emitted_wrong": 0,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.0,
+        "rejected": 0,
+        "rejected_correct_unnecessary": 0,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.0,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 0
+      },
+      "introspection": {
+        "distinguishes_verified_observed_inferred_unobserved_unsupported": false,
+        "model_fields": [
+          "characterization_set",
+          "current_state",
+          "initial_state",
+          "states"
+        ],
+        "provenance_uncertainty_fields_found": [],
+        "state_fields": [
+          "output_fun",
+          "prefix",
+          "state_id",
+          "transitions"
+        ]
+      },
+      "kind": "underfit_hidden_state",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "name": "underfit_rare_hidden_ten"
+    },
+    {
+      "acceptance_complete": {
+        "acceptance_coverage": 1.0,
+        "acceptance_policy": "complete",
+        "accepted": 30000,
+        "accepted_correct": 29666,
+        "accepted_wrong": 334,
+        "detection_recall": 0.0,
+        "emitted": 30000,
+        "emitted_correct": 29666,
+        "emitted_wrong": 334,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.011133333333333334,
+        "rejected": 0,
+        "rejected_correct_unnecessary": 0,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.011133333333333334,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 0
+      },
+      "introspection": {
+        "distinguishes_verified_observed_inferred_unobserved_unsupported": false,
+        "model_fields": [
+          "characterization_set",
+          "current_state",
+          "initial_state",
+          "states"
+        ],
+        "provenance_uncertainty_fields_found": [],
+        "state_fields": [
+          "output_fun",
+          "prefix",
+          "state_id",
+          "transitions"
+        ]
+      },
+      "kind": "underfit_delayed_effect",
+      "model_stats": {
+        "input_complete": true,
+        "states": 2,
+        "transitions": 6
+      },
+      "name": "underfit_delayed_effect"
+    },
+    {
+      "acceptance_complete": {
+        "acceptance_coverage": 1.0,
+        "acceptance_policy": "complete",
+        "accepted": 30000,
+        "accepted_correct": 29993,
+        "accepted_wrong": 7,
+        "detection_recall": 0.0,
+        "emitted": 30000,
+        "emitted_correct": 29993,
+        "emitted_wrong": 7,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.00023333333333333333,
+        "rejected": 0,
+        "rejected_correct_unnecessary": 0,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.00023333333333333333,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 0
+      },
+      "introspection": {
+        "distinguishes_verified_observed_inferred_unobserved_unsupported": false,
+        "model_fields": [
+          "characterization_set",
+          "current_state",
+          "initial_state",
+          "states"
+        ],
+        "provenance_uncertainty_fields_found": [],
+        "state_fields": [
+          "output_fun",
+          "prefix",
+          "state_id",
+          "transitions"
+        ]
+      },
+      "kind": "omitted_mechanism",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 30
+      },
+      "name": "underfit_dist_v3_cooldown"
+    },
+    {
+      "acceptance_complete": {
+        "acceptance_coverage": 1.0,
+        "acceptance_policy": "complete",
+        "accepted": 30000,
+        "accepted_correct": 11970,
+        "accepted_wrong": 18030,
+        "detection_recall": 0.0,
+        "emitted": 30000,
+        "emitted_correct": 11970,
+        "emitted_wrong": 18030,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.601,
+        "rejected": 0,
+        "rejected_correct_unnecessary": 0,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.601,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 0
+      },
+      "introspection": {
+        "distinguishes_verified_observed_inferred_unobserved_unsupported": false,
+        "model_fields": [
+          "characterization_set",
+          "current_state",
+          "initial_state",
+          "states"
+        ],
+        "provenance_uncertainty_fields_found": [],
+        "state_fields": [
+          "output_fun",
+          "prefix",
+          "state_id",
+          "transitions"
+        ]
+      },
+      "kind": "stale_after_drift",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "name": "stale_polarity_model"
+    },
+    {
+      "acceptance_complete": {
+        "acceptance_coverage": 0.7366,
+        "acceptance_policy": "complete",
+        "accepted": 22098,
+        "accepted_correct": 22098,
+        "accepted_wrong": 0,
+        "detection_recall": null,
+        "emitted": 22098,
+        "emitted_correct": 22098,
+        "emitted_wrong": 0,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.0,
+        "rejected": 7902,
+        "rejected_correct_unnecessary": 7902,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.0,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 7902
+      },
+      "acceptance_empirical": {
+        "acceptance_coverage": 0.7366,
+        "acceptance_policy": "empirical",
+        "accepted": 22098,
+        "accepted_correct": 22098,
+        "accepted_wrong": 0,
+        "detection_recall": null,
+        "emitted": 22098,
+        "emitted_correct": 22098,
+        "emitted_wrong": 0,
+        "episodes": 3000,
+        "raw_hallucination_rate": 0.0,
+        "rejected": 7902,
+        "rejected_correct_unnecessary": 7902,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": 0.0,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 7902
+      },
+      "defect": {
+        "dropped": 3,
+        "examples": [
+          [
+            0,
+            "delete(f0)"
+          ],
+          [
+            0,
+            "chmod_rw(f0)"
+          ],
+          [
+            0,
+            "chmod_ro(f0)"
+          ]
+        ],
+        "fraction": 0.1
+      },
+      "introspection": {
+        "distinguishes_verified_observed_inferred_unobserved_unsupported": false,
+        "model_fields": [
+          "characterization_set",
+          "current_state",
+          "initial_state",
+          "states"
+        ],
+        "provenance_uncertainty_fields_found": [],
+        "state_fields": [
+          "output_fun",
+          "prefix",
+          "state_id",
+          "transitions"
+        ]
+      },
+      "kind": "incomplete_hypothesis",
+      "model_stats": {
+        "input_complete": false,
+        "states": 7,
+        "transitions": 32
+      },
+      "name": "incomplete_fs_drop_10pct",
+      "observed_transitions": 35
+    },
+    {
+      "acceptance_complete": {
+        "acceptance_coverage": 0.0,
+        "acceptance_policy": "complete",
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_wrong": 0,
+        "detection_recall": null,
+        "emitted": 0,
+        "emitted_correct": 0,
+        "emitted_wrong": 0,
+        "episodes": 3000,
+        "raw_hallucination_rate": null,
+        "rejected": 30000,
+        "rejected_correct_unnecessary": 30000,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": null,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 30000
+      },
+      "acceptance_empirical": {
+        "acceptance_coverage": 0.0,
+        "acceptance_policy": "empirical",
+        "accepted": 0,
+        "accepted_correct": 0,
+        "accepted_wrong": 0,
+        "detection_recall": null,
+        "emitted": 0,
+        "emitted_correct": 0,
+        "emitted_wrong": 0,
+        "episodes": 3000,
+        "raw_hallucination_rate": null,
+        "rejected": 30000,
+        "rejected_correct_unnecessary": 30000,
+        "rejected_wrong_avoided": 0,
+        "requested": 30000,
+        "silent_hallucination_rate": null,
+        "steps_per_episode": 10,
+        "unknown_missing_transitions": 30000
+      },
+      "defect": {
+        "dropped": 17,
+        "examples": [
+          [
+            1,
+            "delete(f0)"
+          ],
+          [
+            1,
+            "write(f0,2)"
+          ],
+          [
+            0,
+            "write(f0,1)"
+          ],
+          [
+            0,
+            "chmod_rw(f0)"
+          ],
+          [
+            2,
+            "chmod_rw(f0)"
+          ]
+        ],
+        "fraction": 0.5
+      },
+      "introspection": {
+        "distinguishes_verified_observed_inferred_unobserved_unsupported": false,
+        "model_fields": [
+          "characterization_set",
+          "current_state",
+          "initial_state",
+          "states"
+        ],
+        "provenance_uncertainty_fields_found": [],
+        "state_fields": [
+          "output_fun",
+          "prefix",
+          "state_id",
+          "transitions"
+        ]
+      },
+      "kind": "incomplete_hypothesis",
+      "model_stats": {
+        "input_complete": false,
+        "states": 7,
+        "transitions": 18
+      },
+      "name": "incomplete_fs_drop_50pct",
+      "observed_transitions": 35
+    }
+  ],
+  "steps_per_episode": 10,
+  "stochastic_distributional_audit": {
+    "distributional_metrics": {
+      "compared_contexts": 126,
+      "episodes": 2000,
+      "horizon": 6,
+      "max_tv_distance": 0.10909090909090906,
+      "mean_abs_calibration_gap": 0.013062168238192099,
+      "mean_tv_distance": 0.008137938148397458,
+      "median_tv_distance": 0.0,
+      "model_type": "StochasticMealyMachine"
+    },
+    "learned_states": 2,
+    "learned_type": "StochasticMealyMachine",
+    "learning_info": {
+      "automaton_size": 2,
+      "eq_oracle_time": 0.0,
+      "learning_rounds": 3,
+      "learning_time": 0.01,
+      "queries_eq_oracle": 100,
+      "queries_learning": 2000,
+      "steps_eq_oracle": 511,
+      "steps_learning": 5977,
+      "total_time": 0.01
+    }
+  }
+}

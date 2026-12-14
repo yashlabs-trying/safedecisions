@@ -1,0 +1,43 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "enqueue": {
+     "output": "{\"done\":0,\"last\":\"enqueue\",\"ok\":true}",
+     "target": 1
+    },
+    "process": {
+     "output": "{\"done\":0,\"error\":\"EMPTY\",\"last\":\"process\",\"ok\":false}",
+     "target": 0
+    },
+    "reset": {
+     "output": "{\"done\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "enqueue": {
+     "output": "{\"done\":0,\"error\":\"FULL\",\"last\":\"enqueue\",\"ok\":false}",
+     "target": 1
+    },
+    "process": {
+     "output": "{\"done\":0,\"last\":\"process\",\"ok\":true}",
+     "target": 1
+    },
+    "reset": {
+     "output": "{\"done\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}

@@ -1,0 +1,373 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":0,\"last\":\"commit\",\"ok\":true}",
+     "target": 0
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":0,\"last\":\"rollback\",\"ok\":true}",
+     "target": 0
+    },
+    "stage": {
+     "output": "{\"committed\":0,\"last\":\"stage\",\"ok\":true}",
+     "target": 1
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":1,\"last\":\"commit\",\"ok\":true}",
+     "target": 3
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":0,\"last\":\"rollback\",\"ok\":true}",
+     "target": 0
+    },
+    "stage": {
+     "output": "{\"committed\":0,\"last\":\"stage\",\"ok\":true}",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "index": 2,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":2,\"last\":\"commit\",\"ok\":true}",
+     "target": 5
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":0,\"last\":\"rollback\",\"ok\":true}",
+     "target": 0
+    },
+    "stage": {
+     "output": "{\"committed\":0,\"last\":\"stage\",\"ok\":true}",
+     "target": 4
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "index": 3,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":1,\"last\":\"commit\",\"ok\":true}",
+     "target": 3
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":1,\"last\":\"rollback\",\"ok\":true}",
+     "target": 3
+    },
+    "stage": {
+     "output": "{\"committed\":1,\"last\":\"stage\",\"ok\":true}",
+     "target": 6
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "index": 4,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":3,\"last\":\"commit\",\"ok\":true}",
+     "target": 7
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":0,\"last\":\"rollback\",\"ok\":true}",
+     "target": 0
+    },
+    "stage": {
+     "output": "{\"committed\":0,\"last\":\"stage\",\"ok\":true}",
+     "target": 0
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "index": 5,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":2,\"last\":\"commit\",\"ok\":true}",
+     "target": 5
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":2,\"last\":\"rollback\",\"ok\":true}",
+     "target": 5
+    },
+    "stage": {
+     "output": "{\"committed\":2,\"last\":\"stage\",\"ok\":true}",
+     "target": 8
+    }
+   }
+  },
+  {
+   "id": "s6",
+   "index": 6,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":2,\"last\":\"commit\",\"ok\":true}",
+     "target": 5
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":1,\"last\":\"rollback\",\"ok\":true}",
+     "target": 3
+    },
+    "stage": {
+     "output": "{\"committed\":1,\"last\":\"stage\",\"ok\":true}",
+     "target": 9
+    }
+   }
+  },
+  {
+   "id": "s7",
+   "index": 7,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":3,\"last\":\"commit\",\"ok\":true}",
+     "target": 7
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":3,\"last\":\"rollback\",\"ok\":true}",
+     "target": 7
+    },
+    "stage": {
+     "output": "{\"committed\":3,\"last\":\"stage\",\"ok\":true}",
+     "target": 10
+    }
+   }
+  },
+  {
+   "id": "s8",
+   "index": 8,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":3,\"last\":\"commit\",\"ok\":true}",
+     "target": 7
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":2,\"last\":\"rollback\",\"ok\":true}",
+     "target": 5
+    },
+    "stage": {
+     "output": "{\"committed\":2,\"last\":\"stage\",\"ok\":true}",
+     "target": 11
+    }
+   }
+  },
+  {
+   "id": "s9",
+   "index": 9,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":3,\"last\":\"commit\",\"ok\":true}",
+     "target": 7
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":1,\"last\":\"rollback\",\"ok\":true}",
+     "target": 3
+    },
+    "stage": {
+     "output": "{\"committed\":1,\"last\":\"stage\",\"ok\":true}",
+     "target": 12
+    }
+   }
+  },
+  {
+   "id": "s10",
+   "index": 10,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":0,\"last\":\"commit\",\"ok\":true}",
+     "target": 0
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":3,\"last\":\"rollback\",\"ok\":true}",
+     "target": 7
+    },
+    "stage": {
+     "output": "{\"committed\":3,\"last\":\"stage\",\"ok\":true}",
+     "target": 13
+    }
+   }
+  },
+  {
+   "id": "s11",
+   "index": 11,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":0,\"last\":\"commit\",\"ok\":true}",
+     "target": 0
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":2,\"last\":\"rollback\",\"ok\":true}",
+     "target": 5
+    },
+    "stage": {
+     "output": "{\"committed\":2,\"last\":\"stage\",\"ok\":true}",
+     "target": 14
+    }
+   }
+  },
+  {
+   "id": "s12",
+   "index": 12,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":0,\"last\":\"commit\",\"ok\":true}",
+     "target": 0
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":1,\"last\":\"rollback\",\"ok\":true}",
+     "target": 3
+    },
+    "stage": {
+     "output": "{\"committed\":1,\"last\":\"stage\",\"ok\":true}",
+     "target": 3
+    }
+   }
+  },
+  {
+   "id": "s13",
+   "index": 13,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":1,\"last\":\"commit\",\"ok\":true}",
+     "target": 3
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":3,\"last\":\"rollback\",\"ok\":true}",
+     "target": 7
+    },
+    "stage": {
+     "output": "{\"committed\":3,\"last\":\"stage\",\"ok\":true}",
+     "target": 15
+    }
+   }
+  },
+  {
+   "id": "s14",
+   "index": 14,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":1,\"last\":\"commit\",\"ok\":true}",
+     "target": 3
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":2,\"last\":\"rollback\",\"ok\":true}",
+     "target": 5
+    },
+    "stage": {
+     "output": "{\"committed\":2,\"last\":\"stage\",\"ok\":true}",
+     "target": 5
+    }
+   }
+  },
+  {
+   "id": "s15",
+   "index": 15,
+   "initial": false,
+   "transitions": {
+    "commit": {
+     "output": "{\"committed\":2,\"last\":\"commit\",\"ok\":true}",
+     "target": 5
+    },
+    "reset": {
+     "output": "{\"committed\":0,\"last\":\"reset\",\"ok\":true}",
+     "target": 0
+    },
+    "rollback": {
+     "output": "{\"committed\":3,\"last\":\"rollback\",\"ok\":true}",
+     "target": 7
+    },
+    "stage": {
+     "output": "{\"committed\":3,\"last\":\"stage\",\"ok\":true}",
+     "target": 7
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}

@@ -1,0 +1,65 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "a_0": {
+     "output": "{\"s\":1,\"via\":0}",
+     "target": 1
+    },
+    "a_1": {
+     "output": "{\"s\":2,\"via\":1}",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "a_0": {
+     "output": "{\"s\":2,\"via\":0}",
+     "target": 2
+    },
+    "a_1": {
+     "output": "{\"s\":3,\"via\":1}",
+     "target": 3
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "index": 2,
+   "initial": false,
+   "transitions": {
+    "a_0": {
+     "output": "{\"s\":3,\"via\":0}",
+     "target": 3
+    },
+    "a_1": {
+     "output": "{\"s\":0,\"via\":1}",
+     "target": 0
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "index": 3,
+   "initial": false,
+   "transitions": {
+    "a_0": {
+     "output": "{\"s\":0,\"via\":0}",
+     "target": 0
+    },
+    "a_1": {
+     "output": "{\"s\":1,\"via\":1}",
+     "target": 1
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}

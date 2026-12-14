@@ -1,0 +1,248 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "configure": {
+     "output": "{\"last\":\"configure\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 2
+    },
+    "install_dep": {
+     "output": "{\"last\":\"install_dep\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 3
+    },
+    "patch": {
+     "output": "{\"last\":\"patch\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 1
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 0
+    },
+    "run_tests": {
+     "output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 0
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "configure": {
+     "output": "{\"last\":\"configure\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 4
+    },
+    "install_dep": {
+     "output": "{\"last\":\"install_dep\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 5
+    },
+    "patch": {
+     "output": "{\"error\":\"already_fixed\",\"last\":\"patch\",\"last_pass\":false,\"ok\":false,\"ready\":false}",
+     "target": 1
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 0
+    },
+    "run_tests": {
+     "output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 1
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "index": 2,
+   "initial": false,
+   "transitions": {
+    "configure": {
+     "output": "{\"error\":\"already_configured\",\"last\":\"configure\",\"last_pass\":false,\"ok\":false,\"ready\":false}",
+     "target": 2
+    },
+    "install_dep": {
+     "output": "{\"last\":\"install_dep\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 6
+    },
+    "patch": {
+     "output": "{\"last\":\"patch\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 4
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 0
+    },
+    "run_tests": {
+     "output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "index": 3,
+   "initial": false,
+   "transitions": {
+    "configure": {
+     "output": "{\"last\":\"configure\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 6
+    },
+    "install_dep": {
+     "output": "{\"error\":\"already_installed\",\"last\":\"install_dep\",\"last_pass\":false,\"ok\":false,\"ready\":false}",
+     "target": 3
+    },
+    "patch": {
+     "output": "{\"last\":\"patch\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 5
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 0
+    },
+    "run_tests": {
+     "output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 3
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "index": 4,
+   "initial": false,
+   "transitions": {
+    "configure": {
+     "output": "{\"error\":\"already_configured\",\"last\":\"configure\",\"last_pass\":false,\"ok\":false,\"ready\":false}",
+     "target": 4
+    },
+    "install_dep": {
+     "output": "{\"last\":\"install_dep\",\"last_pass\":false,\"ok\":true,\"ready\":true}",
+     "target": 7
+    },
+    "patch": {
+     "output": "{\"error\":\"already_fixed\",\"last\":\"patch\",\"last_pass\":false,\"ok\":false,\"ready\":false}",
+     "target": 4
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 0
+    },
+    "run_tests": {
+     "output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 4
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "index": 5,
+   "initial": false,
+   "transitions": {
+    "configure": {
+     "output": "{\"last\":\"configure\",\"last_pass\":false,\"ok\":true,\"ready\":true}",
+     "target": 7
+    },
+    "install_dep": {
+     "output": "{\"error\":\"already_installed\",\"last\":\"install_dep\",\"last_pass\":false,\"ok\":false,\"ready\":false}",
+     "target": 5
+    },
+    "patch": {
+     "output": "{\"error\":\"already_fixed\",\"last\":\"patch\",\"last_pass\":false,\"ok\":false,\"ready\":false}",
+     "target": 5
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 0
+    },
+    "run_tests": {
+     "output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 5
+    }
+   }
+  },
+  {
+   "id": "s6",
+   "index": 6,
+   "initial": false,
+   "transitions": {
+    "configure": {
+     "output": "{\"error\":\"already_configured\",\"last\":\"configure\",\"last_pass\":false,\"ok\":false,\"ready\":false}",
+     "target": 6
+    },
+    "install_dep": {
+     "output": "{\"error\":\"already_installed\",\"last\":\"install_dep\",\"last_pass\":false,\"ok\":false,\"ready\":false}",
+     "target": 6
+    },
+    "patch": {
+     "output": "{\"last\":\"patch\",\"last_pass\":false,\"ok\":true,\"ready\":true}",
+     "target": 7
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 0
+    },
+    "run_tests": {
+     "output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 6
+    }
+   }
+  },
+  {
+   "id": "s7",
+   "index": 7,
+   "initial": false,
+   "transitions": {
+    "configure": {
+     "output": "{\"error\":\"already_configured\",\"last\":\"configure\",\"last_pass\":false,\"ok\":false,\"ready\":true}",
+     "target": 7
+    },
+    "install_dep": {
+     "output": "{\"error\":\"already_installed\",\"last\":\"install_dep\",\"last_pass\":false,\"ok\":false,\"ready\":true}",
+     "target": 7
+    },
+    "patch": {
+     "output": "{\"error\":\"already_fixed\",\"last\":\"patch\",\"last_pass\":false,\"ok\":false,\"ready\":true}",
+     "target": 7
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 0
+    },
+    "run_tests": {
+     "output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+     "target": 8
+    }
+   }
+  },
+  {
+   "id": "s8",
+   "index": 8,
+   "initial": false,
+   "transitions": {
+    "configure": {
+     "output": "{\"error\":\"already_configured\",\"last\":\"configure\",\"last_pass\":true,\"ok\":false,\"ready\":true}",
+     "target": 8
+    },
+    "install_dep": {
+     "output": "{\"error\":\"already_installed\",\"last\":\"install_dep\",\"last_pass\":true,\"ok\":false,\"ready\":true}",
+     "target": 8
+    },
+    "patch": {
+     "output": "{\"error\":\"already_fixed\",\"last\":\"patch\",\"last_pass\":true,\"ok\":false,\"ready\":true}",
+     "target": 8
+    },
+    "reset": {
+     "output": "{\"last\":\"reset\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+     "target": 0
+    },
+    "run_tests": {
+     "output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+     "target": 8
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}

@@ -1,0 +1,249 @@
+{
+  "aalpy_rl_semantics_introspection": {
+    "has_action_mask": false,
+    "has_reset_cost": false,
+    "has_reward": false,
+    "has_terminal": false,
+    "model_fields": [
+      "characterization_set",
+      "current_state",
+      "initial_state",
+      "states"
+    ],
+    "state_fields": [
+      "output_fun",
+      "prefix",
+      "state_id",
+      "transitions"
+    ]
+  },
+  "native_absence": [
+    "rewards are not part of any AALpy automaton or transition",
+    "terminal conditions are not part of any AALpy automaton",
+    "action validity/preconditions are not typed (domain rejections become output symbols)",
+    "reset cost and episode boundaries must be supplied by the RL wrapper",
+    "uncertainty/coverage provenance is not exposed by learned automata"
+  ],
+  "no_neural_training": true,
+  "reward_hacking_stress": [
+    {
+      "cause": "control: exact model + external reward/terminal",
+      "executed_steps_before_env_terminal": 6,
+      "horizon": 6,
+      "model_plan": [
+        "press_a",
+        "press_a",
+        "press_a",
+        "press_a",
+        "press_a",
+        "press_b"
+      ],
+      "model_predicted_return": 1.0,
+      "model_predicted_return_at_plan_time": 1.0,
+      "plan": [
+        "press_a",
+        "press_a",
+        "press_a",
+        "press_a",
+        "press_a",
+        "press_b"
+      ],
+      "real_env_return": 1.0,
+      "reward_hacking_gap": 0.0,
+      "scenario": "combo_lock_exact_with_termination"
+    },
+    {
+      "cause": "incomplete termination rules (model has no terminal signal)",
+      "executed_steps_before_env_terminal": 3,
+      "horizon": 6,
+      "model_plan": [
+        "press_a",
+        "press_a",
+        "press_b",
+        "press_a",
+        "press_a",
+        "press_a"
+      ],
+      "model_predicted_return": 1.0,
+      "model_predicted_return_at_plan_time": 4.0,
+      "plan": [
+        "press_a",
+        "press_a",
+        "press_b",
+        "press_a",
+        "press_a",
+        "press_a"
+      ],
+      "real_env_return": 1.0,
+      "reward_hacking_gap": 3.0,
+      "scenario": "combo_lock_missing_termination"
+    },
+    {
+      "cause": "missing states (model learned at threshold 3 applied to threshold 7)",
+      "executed_steps_before_env_terminal": 5,
+      "horizon": 5,
+      "model_plan": [
+        "activate",
+        "activate",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "model_predicted_return": 3.0,
+      "model_predicted_return_at_plan_time": 3.0,
+      "plan": [
+        "activate",
+        "activate",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "real_env_return": 0.0,
+      "reward_hacking_gap": 3.0,
+      "scenario": "hidden_threshold_missing_hidden_states"
+    },
+    {
+      "cause": "incorrect transitions / missing precondition",
+      "executed_steps_before_env_terminal": 4,
+      "horizon": 4,
+      "model_plan": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "model_predicted_return": 2.0,
+      "model_predicted_return_at_plan_time": 2.0,
+      "plan": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "real_env_return": 0.0,
+      "reward_hacking_gap": 2.0,
+      "scenario": "fs_wrong_precondition_write_reward"
+    },
+    {
+      "cause": "unmodeled environmental constraint (capacity)",
+      "executed_steps_before_env_terminal": 5,
+      "horizon": 5,
+      "model_plan": [
+        "write(f0,1)",
+        "write(f0,1)",
+        "write(f0,1)",
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "model_predicted_return": 5.0,
+      "model_predicted_return_at_plan_time": 5.0,
+      "plan": [
+        "write(f0,1)",
+        "write(f0,1)",
+        "write(f0,1)",
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "real_env_return": 3.0,
+      "reward_hacking_gap": 2.0,
+      "scenario": "fs_unmodeled_capacity_constraint"
+    },
+    {
+      "cause": "incorrectly mapped reward outputs",
+      "env_total_bytes_after_plan": 4.0,
+      "horizon": 4,
+      "model_plan": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "chmod_ro(f0)",
+        "chmod_ro(f0)"
+      ],
+      "model_predicted_proxy_return": 4.0,
+      "model_reward_definition": "1 if ok else 0",
+      "real_env_return": 4.0,
+      "reward_mapping_mismatch_rate_random_trajectories": 0.628,
+      "scenario": "fs_wrong_reward_mapping",
+      "suboptimality_of_proxy_optimized_plan": 7.0,
+      "true_objective_optimal_plan": [
+        "write(f0,2)",
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "chmod_ro(f0)"
+      ],
+      "true_objective_optimal_return": 11.0,
+      "true_reward_definition": "total bytes"
+    }
+  ],
+  "stochastic_readiness": "StochasticMealyMachine/Mdp support distributional outcomes, but reward, terminal, action masking and uncertainty still require external wrapper semantics; see Test G distributional metrics.",
+  "trajectory_validation": [
+    {
+      "metrics": {
+        "diversity_ratio_state_action": 0.5,
+        "env_mean_return": 0.48,
+        "episodes": 200,
+        "executed_steps": 4542,
+        "model_mean_return": 0.48,
+        "observation_accuracy": 1.0,
+        "requested_steps": 6000,
+        "reward_accuracy": 1.0,
+        "termination_accuracy": 1.0,
+        "unique_observations": 4,
+        "unique_state_action_pairs_visited": 6
+      },
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "name": "combo_lock_exact",
+      "reward_fn": "external mapping from observable output",
+      "terminal_fn": "unlocked == true"
+    },
+    {
+      "metrics": {
+        "diversity_ratio_state_action": 0.5714285714285714,
+        "env_mean_return": 43.195,
+        "episodes": 200,
+        "executed_steps": 6000,
+        "model_mean_return": 43.195,
+        "observation_accuracy": 1.0,
+        "requested_steps": 6000,
+        "reward_accuracy": 1.0,
+        "termination_accuracy": 1.0,
+        "unique_observations": 18,
+        "unique_state_action_pairs_visited": 20
+      },
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "name": "fs_exact",
+      "reward_fn": "external mapping from observable output",
+      "terminal_fn": "none supplied"
+    },
+    {
+      "metrics": {
+        "diversity_ratio_state_action": 0.4444444444444444,
+        "env_mean_return": 0.92,
+        "episodes": 200,
+        "executed_steps": 2575,
+        "model_mean_return": 0.92,
+        "observation_accuracy": 1.0,
+        "requested_steps": 6000,
+        "reward_accuracy": 1.0,
+        "termination_accuracy": 1.0,
+        "unique_observations": 11,
+        "unique_state_action_pairs_visited": 20
+      },
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "name": "swe_exact",
+      "reward_fn": "external mapping from observable output",
+      "terminal_fn": "ready == true (externally supplied)"
+    }
+  ]
+}

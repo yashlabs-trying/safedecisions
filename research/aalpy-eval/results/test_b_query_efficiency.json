@@ -1,0 +1,3177 @@
+{
+  "budgets": [
+    0,
+    1,
+    5,
+    10,
+    20,
+    50,
+    100,
+    500,
+    1000
+  ],
+  "rows": [
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_hidden",
+      "method": "random+RPNI",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "random"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_hidden",
+      "method": "exhaustive+RPNI",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "exhaustive"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_hidden",
+      "method": "lstar",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "active"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_hidden",
+      "method": "kv",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "active"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_hidden",
+      "method": "lsharp",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "active"
+    },
+    {
+      "accuracy": 0.3365,
+      "budget": 1,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0025922500008164207,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 1
+      },
+      "real_actions": 1,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.272,
+      "budget": 1,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0026114579995919485,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 1
+      },
+      "real_actions": 1,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 1 exhausted on b_hidden",
+      "accuracy": null,
+      "budget": 1,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 0.00013529100033338182,
+      "environment": "b_hidden",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 0,
+      "real_actions": 1,
+      "recipe": "active",
+      "resets": 1
+    },
+    {
+      "aborted": "budget: action budget 1 exhausted on b_hidden",
+      "accuracy": null,
+      "budget": 1,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 4.516700028034393e-05,
+      "environment": "b_hidden",
+      "method": "kv",
+      "model_stats": null,
+      "queries_learning": 1,
+      "real_actions": 1,
+      "recipe": "active",
+      "resets": 2
+    },
+    {
+      "aborted": "budget: action budget 1 exhausted on b_hidden",
+      "accuracy": null,
+      "budget": 1,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 5.624999903375283e-05,
+      "environment": "b_hidden",
+      "method": "lsharp",
+      "model_stats": null,
+      "queries_learning": 1,
+      "real_actions": 1,
+      "recipe": "active",
+      "resets": 2
+    },
+    {
+      "accuracy": 0.6335,
+      "budget": 5,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.002547374999267049,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 2
+      },
+      "real_actions": 5,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.9055,
+      "budget": 5,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.0024820830003591254,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "real_actions": 5,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 5 exhausted on b_hidden",
+      "accuracy": null,
+      "budget": 5,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 5.579100070463028e-05,
+      "environment": "b_hidden",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 2,
+      "real_actions": 5,
+      "recipe": "active",
+      "resets": 3
+    },
+    {
+      "aborted": "budget: action budget 5 exhausted on b_hidden",
+      "accuracy": 0.9055,
+      "budget": 5,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.002555541999754496,
+      "environment": "b_hidden",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 3,
+      "real_actions": 5,
+      "recipe": "active",
+      "resets": 4
+    },
+    {
+      "aborted": "budget: action budget 5 exhausted on b_hidden",
+      "accuracy": 0.9055,
+      "budget": 5,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.0026010000001406297,
+      "environment": "b_hidden",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 3,
+      "real_actions": 5,
+      "recipe": "active",
+      "resets": 4
+    },
+    {
+      "accuracy": 0.9055,
+      "budget": 10,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.0032044170002336614,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "real_actions": 10,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.9055,
+      "budget": 10,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.002707665998968878,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "real_actions": 9,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 10 exhausted on b_hidden",
+      "accuracy": null,
+      "budget": 10,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 0.0001278750005440088,
+      "environment": "b_hidden",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 5,
+      "real_actions": 10,
+      "recipe": "active",
+      "resets": 6
+    },
+    {
+      "aborted": "budget: action budget 10 exhausted on b_hidden",
+      "accuracy": 0.9055,
+      "budget": 10,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.002666874999704305,
+      "environment": "b_hidden",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 3,
+      "real_actions": 10,
+      "recipe": "active",
+      "resets": 4
+    },
+    {
+      "aborted": "budget: action budget 10 exhausted on b_hidden",
+      "accuracy": 0.9055,
+      "budget": 10,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.0029147500008548377,
+      "environment": "b_hidden",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 3,
+      "real_actions": 10,
+      "recipe": "active",
+      "resets": 4
+    },
+    {
+      "accuracy": 0.9055,
+      "budget": 20,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.0026737090011010878,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "real_actions": 20,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.9055,
+      "budget": 20,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.002525791998778004,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "real_actions": 19,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 20 exhausted on b_hidden",
+      "accuracy": 0.9055,
+      "budget": 20,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.00263329199879081,
+      "environment": "b_hidden",
+      "method": "lstar",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 9,
+      "real_actions": 20,
+      "recipe": "active",
+      "resets": 10
+    },
+    {
+      "aborted": "budget: action budget 20 exhausted on b_hidden",
+      "accuracy": 0.9055,
+      "budget": 20,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.0026380420003988547,
+      "environment": "b_hidden",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 6,
+      "real_actions": 20,
+      "recipe": "active",
+      "resets": 8
+    },
+    {
+      "aborted": "budget: action budget 20 exhausted on b_hidden",
+      "accuracy": 0.9055,
+      "budget": 20,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.0026750839988380903,
+      "environment": "b_hidden",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 6,
+      "real_actions": 20,
+      "recipe": "active",
+      "resets": 8
+    },
+    {
+      "accuracy": 1.0,
+      "budget": 50,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.002680333000171231,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "real_actions": 50,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.929,
+      "budget": 50,
+      "complete_trajectory_accuracy": 0.4125,
+      "elapsed_s": 0.0025551669987180503,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "real_actions": 48,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 50 exhausted on b_hidden",
+      "accuracy": 0.9055,
+      "budget": 50,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.0025497919996269047,
+      "environment": "b_hidden",
+      "method": "lstar",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 13,
+      "real_actions": 50,
+      "recipe": "active",
+      "resets": 16
+    },
+    {
+      "aborted": "budget: action budget 50 exhausted on b_hidden",
+      "accuracy": 0.9055,
+      "budget": 50,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.0025567920001776656,
+      "environment": "b_hidden",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 11,
+      "real_actions": 50,
+      "recipe": "active",
+      "resets": 14
+    },
+    {
+      "aborted": "budget: action budget 50 exhausted on b_hidden",
+      "accuracy": 0.9055,
+      "budget": 50,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.002865708998797345,
+      "environment": "b_hidden",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 8,
+      "real_actions": 50,
+      "recipe": "active",
+      "resets": 13
+    },
+    {
+      "accuracy": 0.929,
+      "budget": 100,
+      "complete_trajectory_accuracy": 0.4125,
+      "elapsed_s": 0.0028567500012286473,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "real_actions": 100,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.929,
+      "budget": 100,
+      "complete_trajectory_accuracy": 0.4125,
+      "elapsed_s": 0.0027767499996116385,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "real_actions": 99,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 100 exhausted on b_hidden",
+      "accuracy": 0.9055,
+      "budget": 100,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.0026538340007391525,
+      "environment": "b_hidden",
+      "method": "lstar",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 24,
+      "real_actions": 100,
+      "recipe": "active",
+      "resets": 26
+    },
+    {
+      "aborted": "budget: action budget 100 exhausted on b_hidden",
+      "accuracy": 0.9055,
+      "budget": 100,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.00268770900038362,
+      "environment": "b_hidden",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 18,
+      "real_actions": 100,
+      "recipe": "active",
+      "resets": 20
+    },
+    {
+      "aborted": "budget: action budget 100 exhausted on b_hidden",
+      "accuracy": 1.0,
+      "budget": 100,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.002983791999213281,
+      "environment": "b_hidden",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "queries_learning": 16,
+      "real_actions": 100,
+      "recipe": "active",
+      "resets": 19
+    },
+    {
+      "accuracy": 1.0,
+      "budget": 500,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.004300791999412468,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "real_actions": 500,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 1.0,
+      "budget": 500,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.003321707999930368,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "real_actions": 496,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": null,
+      "accuracy": 0.9055,
+      "budget": 500,
+      "cache_saved": 3,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.0026256250002916204,
+      "environment": "b_hidden",
+      "method": "lstar",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 9,
+      "real_actions": 42,
+      "recipe": "active",
+      "resets": 12
+    },
+    {
+      "aborted": null,
+      "accuracy": 0.9055,
+      "budget": 500,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.0026188339998043375,
+      "environment": "b_hidden",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 3,
+      "real_actions": 27,
+      "recipe": "active",
+      "resets": 6
+    },
+    {
+      "aborted": null,
+      "accuracy": 0.9055,
+      "budget": 500,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.2875,
+      "elapsed_s": 0.0026492910001252312,
+      "environment": "b_hidden",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 3
+      },
+      "queries_learning": 3,
+      "real_actions": 27,
+      "recipe": "active",
+      "resets": 6
+    },
+    {
+      "accuracy": 1.0,
+      "budget": 1000,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.00527308299933793,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "real_actions": 1000,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 1.0,
+      "budget": 1000,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.003969291999965208,
+      "environment": "b_hidden",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "real_actions": 996,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": null,
+      "accuracy": 1.0,
+      "budget": 1000,
+      "cache_saved": 13,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.002907916999902227,
+      "environment": "b_hidden",
+      "method": "lstar",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "queries_learning": 44,
+      "real_actions": 279,
+      "recipe": "active",
+      "resets": 56
+    },
+    {
+      "aborted": null,
+      "accuracy": 1.0,
+      "budget": 1000,
+      "cache_saved": 45,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.0030215000006137416,
+      "environment": "b_hidden",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "queries_learning": 25,
+      "real_actions": 272,
+      "recipe": "active",
+      "resets": 37
+    },
+    {
+      "aborted": null,
+      "accuracy": 1.0,
+      "budget": 1000,
+      "cache_saved": 3,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.003327374999571475,
+      "environment": "b_hidden",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "queries_learning": 18,
+      "real_actions": 178,
+      "recipe": "active",
+      "resets": 30
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_fs_cap3",
+      "method": "random+RPNI",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "random"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_fs_cap3",
+      "method": "exhaustive+RPNI",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "exhaustive"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_fs_cap3",
+      "method": "lstar",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "active"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_fs_cap3",
+      "method": "kv",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "active"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_fs_cap3",
+      "method": "lsharp",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "active"
+    },
+    {
+      "accuracy": 0.079,
+      "budget": 1,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.004997000000003027,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 1
+      },
+      "real_actions": 1,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.0685,
+      "budget": 1,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0048023750005086185,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 1
+      },
+      "real_actions": 1,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 1 exhausted on b_fs_cap3",
+      "accuracy": null,
+      "budget": 1,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 6.145799852674827e-05,
+      "environment": "b_fs_cap3",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 0,
+      "real_actions": 1,
+      "recipe": "active",
+      "resets": 1
+    },
+    {
+      "aborted": "budget: action budget 1 exhausted on b_fs_cap3",
+      "accuracy": null,
+      "budget": 1,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 3.749999996216502e-05,
+      "environment": "b_fs_cap3",
+      "method": "kv",
+      "model_stats": null,
+      "queries_learning": 1,
+      "real_actions": 1,
+      "recipe": "active",
+      "resets": 2
+    },
+    {
+      "aborted": "budget: action budget 1 exhausted on b_fs_cap3",
+      "accuracy": null,
+      "budget": 1,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 4.391599941300228e-05,
+      "environment": "b_fs_cap3",
+      "method": "lsharp",
+      "model_stats": null,
+      "queries_learning": 1,
+      "real_actions": 1,
+      "recipe": "active",
+      "resets": 2
+    },
+    {
+      "accuracy": 0.3015,
+      "budget": 5,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.004927666999719804,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 4
+      },
+      "real_actions": 5,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.38,
+      "budget": 5,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.004808042000149726,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "real_actions": 5,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 5 exhausted on b_fs_cap3",
+      "accuracy": null,
+      "budget": 5,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 8.237499969254714e-05,
+      "environment": "b_fs_cap3",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 2,
+      "real_actions": 5,
+      "recipe": "active",
+      "resets": 3
+    },
+    {
+      "aborted": "budget: action budget 5 exhausted on b_fs_cap3",
+      "accuracy": 0.38,
+      "budget": 5,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.004777416001161328,
+      "environment": "b_fs_cap3",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 5,
+      "real_actions": 5,
+      "recipe": "active",
+      "resets": 6
+    },
+    {
+      "aborted": "budget: action budget 5 exhausted on b_fs_cap3",
+      "accuracy": 0.38,
+      "budget": 5,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.004804333000720362,
+      "environment": "b_fs_cap3",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 5,
+      "real_actions": 5,
+      "recipe": "active",
+      "resets": 6
+    },
+    {
+      "accuracy": 0.176,
+      "budget": 10,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0048504589994990965,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "real_actions": 10,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.307,
+      "budget": 10,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.004824874999030726,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 2,
+        "transitions": 10
+      },
+      "real_actions": 9,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 10 exhausted on b_fs_cap3",
+      "accuracy": null,
+      "budget": 10,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 8.812499982013833e-05,
+      "environment": "b_fs_cap3",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 5,
+      "real_actions": 10,
+      "recipe": "active",
+      "resets": 6
+    },
+    {
+      "aborted": "budget: action budget 10 exhausted on b_fs_cap3",
+      "accuracy": 0.38,
+      "budget": 10,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.004791375000422704,
+      "environment": "b_fs_cap3",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 5,
+      "real_actions": 10,
+      "recipe": "active",
+      "resets": 7
+    },
+    {
+      "aborted": "budget: action budget 10 exhausted on b_fs_cap3",
+      "accuracy": 0.38,
+      "budget": 10,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005195083000216982,
+      "environment": "b_fs_cap3",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 5,
+      "real_actions": 10,
+      "recipe": "active",
+      "resets": 7
+    },
+    {
+      "accuracy": 0.28,
+      "budget": 20,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.004953833000399754,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 20
+      },
+      "real_actions": 20,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.3955,
+      "budget": 20,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0048392090011475375,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 15
+      },
+      "real_actions": 19,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 20 exhausted on b_fs_cap3",
+      "accuracy": null,
+      "budget": 20,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 0.0001188749993161764,
+      "environment": "b_fs_cap3",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 10,
+      "real_actions": 20,
+      "recipe": "active",
+      "resets": 11
+    },
+    {
+      "aborted": "budget: action budget 20 exhausted on b_fs_cap3",
+      "accuracy": 0.38,
+      "budget": 20,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005016875000364962,
+      "environment": "b_fs_cap3",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 9,
+      "real_actions": 20,
+      "recipe": "active",
+      "resets": 11
+    },
+    {
+      "aborted": "budget: action budget 20 exhausted on b_fs_cap3",
+      "accuracy": 0.38,
+      "budget": 20,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.004988459000742296,
+      "environment": "b_fs_cap3",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 8,
+      "real_actions": 20,
+      "recipe": "active",
+      "resets": 10
+    },
+    {
+      "accuracy": 0.4555,
+      "budget": 50,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005198916000153986,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 8,
+        "transitions": 40
+      },
+      "real_actions": 50,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.5695,
+      "budget": 50,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.004944834001435083,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 15
+      },
+      "real_actions": 49,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 50 exhausted on b_fs_cap3",
+      "accuracy": null,
+      "budget": 50,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 0.0002177500009565847,
+      "environment": "b_fs_cap3",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 25,
+      "real_actions": 50,
+      "recipe": "active",
+      "resets": 26
+    },
+    {
+      "aborted": "budget: action budget 50 exhausted on b_fs_cap3",
+      "accuracy": 0.38,
+      "budget": 50,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0050737090004986385,
+      "environment": "b_fs_cap3",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 20,
+      "real_actions": 50,
+      "recipe": "active",
+      "resets": 22
+    },
+    {
+      "aborted": "budget: action budget 50 exhausted on b_fs_cap3",
+      "accuracy": 0.38,
+      "budget": 50,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005095083000924205,
+      "environment": "b_fs_cap3",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 19,
+      "real_actions": 50,
+      "recipe": "active",
+      "resets": 22
+    },
+    {
+      "accuracy": 0.4745,
+      "budget": 100,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005536417000257643,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 8,
+        "transitions": 40
+      },
+      "real_actions": 100,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.6135,
+      "budget": 100,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005201792000661953,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 5,
+        "transitions": 25
+      },
+      "real_actions": 100,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 100 exhausted on b_fs_cap3",
+      "accuracy": null,
+      "budget": 100,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 0.00035554199894249905,
+      "environment": "b_fs_cap3",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 41,
+      "real_actions": 100,
+      "recipe": "active",
+      "resets": 42
+    },
+    {
+      "aborted": "budget: action budget 100 exhausted on b_fs_cap3",
+      "accuracy": 0.6885,
+      "budget": 100,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005263291001028847,
+      "environment": "b_fs_cap3",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 20
+      },
+      "queries_learning": 28,
+      "real_actions": 100,
+      "recipe": "active",
+      "resets": 31
+    },
+    {
+      "aborted": "budget: action budget 100 exhausted on b_fs_cap3",
+      "accuracy": 0.912,
+      "budget": 100,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.325,
+      "elapsed_s": 0.0056590000003780005,
+      "environment": "b_fs_cap3",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 20
+      },
+      "queries_learning": 28,
+      "real_actions": 100,
+      "recipe": "active",
+      "resets": 33
+    },
+    {
+      "accuracy": 0.918,
+      "budget": 500,
+      "complete_trajectory_accuracy": 0.4875,
+      "elapsed_s": 0.007663209000384086,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 14,
+        "transitions": 70
+      },
+      "real_actions": 500,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.763,
+      "budget": 500,
+      "complete_trajectory_accuracy": 0.025,
+      "elapsed_s": 0.0064777919997141,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 30
+      },
+      "real_actions": 498,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 500 exhausted on b_fs_cap3",
+      "accuracy": null,
+      "budget": 500,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 0.0014388749987119809,
+      "environment": "b_fs_cap3",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 150,
+      "real_actions": 500,
+      "recipe": "active",
+      "resets": 151
+    },
+    {
+      "aborted": null,
+      "accuracy": 1.0,
+      "budget": 500,
+      "cache_saved": 59,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.006180000000313157,
+      "environment": "b_fs_cap3",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "queries_learning": 63,
+      "real_actions": 408,
+      "recipe": "active",
+      "resets": 84
+    },
+    {
+      "aborted": null,
+      "accuracy": 1.0,
+      "budget": 500,
+      "cache_saved": 2,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.006720458999552648,
+      "environment": "b_fs_cap3",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "queries_learning": 46,
+      "real_actions": 337,
+      "recipe": "active",
+      "resets": 67
+    },
+    {
+      "accuracy": 0.974,
+      "budget": 1000,
+      "complete_trajectory_accuracy": 0.7,
+      "elapsed_s": 0.009961791000023368,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 11,
+        "transitions": 55
+      },
+      "real_actions": 1000,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.881,
+      "budget": 1000,
+      "complete_trajectory_accuracy": 0.25,
+      "elapsed_s": 0.007897917001173482,
+      "environment": "b_fs_cap3",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "real_actions": 998,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": null,
+      "accuracy": 1.0,
+      "budget": 1000,
+      "cache_saved": 5,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.007285416999366134,
+      "environment": "b_fs_cap3",
+      "method": "lstar",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "queries_learning": 175,
+      "real_actions": 826,
+      "recipe": "active",
+      "resets": 196
+    },
+    {
+      "aborted": null,
+      "accuracy": 1.0,
+      "budget": 1000,
+      "cache_saved": 87,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.006009458000335144,
+      "environment": "b_fs_cap3",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "queries_learning": 62,
+      "real_actions": 405,
+      "recipe": "active",
+      "resets": 83
+    },
+    {
+      "aborted": null,
+      "accuracy": 1.0,
+      "budget": 1000,
+      "cache_saved": 2,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.006918916998984059,
+      "environment": "b_fs_cap3",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "queries_learning": 47,
+      "real_actions": 344,
+      "recipe": "active",
+      "resets": 68
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_db_basic",
+      "method": "random+RPNI",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "random"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_db_basic",
+      "method": "exhaustive+RPNI",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "exhaustive"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_db_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "active"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_db_basic",
+      "method": "kv",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "active"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_db_basic",
+      "method": "lsharp",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "active"
+    },
+    {
+      "accuracy": 0.044,
+      "budget": 1,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0052246659997763345,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 1
+      },
+      "real_actions": 1,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.0425,
+      "budget": 1,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.00510891699923377,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 1
+      },
+      "real_actions": 1,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 1 exhausted on b_db_basic",
+      "accuracy": null,
+      "budget": 1,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 7.120800000848249e-05,
+      "environment": "b_db_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 0,
+      "real_actions": 1,
+      "recipe": "active",
+      "resets": 1
+    },
+    {
+      "aborted": "budget: action budget 1 exhausted on b_db_basic",
+      "accuracy": null,
+      "budget": 1,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 3.8583000787184574e-05,
+      "environment": "b_db_basic",
+      "method": "kv",
+      "model_stats": null,
+      "queries_learning": 1,
+      "real_actions": 1,
+      "recipe": "active",
+      "resets": 2
+    },
+    {
+      "aborted": "budget: action budget 1 exhausted on b_db_basic",
+      "accuracy": null,
+      "budget": 1,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 4.645899934985209e-05,
+      "environment": "b_db_basic",
+      "method": "lsharp",
+      "model_stats": null,
+      "queries_learning": 1,
+      "real_actions": 1,
+      "recipe": "active",
+      "resets": 2
+    },
+    {
+      "accuracy": 0.198,
+      "budget": 5,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0049773749997257255,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "real_actions": 5,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.215,
+      "budget": 5,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005128000000695465,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "real_actions": 5,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 5 exhausted on b_db_basic",
+      "accuracy": null,
+      "budget": 5,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 5.97079997533001e-05,
+      "environment": "b_db_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 2,
+      "real_actions": 5,
+      "recipe": "active",
+      "resets": 3
+    },
+    {
+      "aborted": "budget: action budget 5 exhausted on b_db_basic",
+      "accuracy": null,
+      "budget": 5,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 4.887500108452514e-05,
+      "environment": "b_db_basic",
+      "method": "kv",
+      "model_stats": null,
+      "queries_learning": 5,
+      "real_actions": 5,
+      "recipe": "active",
+      "resets": 6
+    },
+    {
+      "aborted": "budget: action budget 5 exhausted on b_db_basic",
+      "accuracy": null,
+      "budget": 5,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 6.441699952119961e-05,
+      "environment": "b_db_basic",
+      "method": "lsharp",
+      "model_stats": null,
+      "queries_learning": 5,
+      "real_actions": 5,
+      "recipe": "active",
+      "resets": 6
+    },
+    {
+      "accuracy": 0.0845,
+      "budget": 10,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005091540999274002,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 2,
+        "transitions": 10
+      },
+      "real_actions": 10,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.213,
+      "budget": 10,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.004942790999848512,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 2,
+        "transitions": 14
+      },
+      "real_actions": 9,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 10 exhausted on b_db_basic",
+      "accuracy": null,
+      "budget": 10,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 9.383299948240165e-05,
+      "environment": "b_db_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 5,
+      "real_actions": 10,
+      "recipe": "active",
+      "resets": 6
+    },
+    {
+      "aborted": "budget: action budget 10 exhausted on b_db_basic",
+      "accuracy": 0.3005,
+      "budget": 10,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0048709170005167834,
+      "environment": "b_db_basic",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 7
+      },
+      "queries_learning": 7,
+      "real_actions": 10,
+      "recipe": "active",
+      "resets": 8
+    },
+    {
+      "aborted": "budget: action budget 10 exhausted on b_db_basic",
+      "accuracy": 0.3005,
+      "budget": 10,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.004988167000192334,
+      "environment": "b_db_basic",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 7
+      },
+      "queries_learning": 7,
+      "real_actions": 10,
+      "recipe": "active",
+      "resets": 8
+    },
+    {
+      "accuracy": 0.2595,
+      "budget": 20,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.00510750000103144,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 21
+      },
+      "real_actions": 20,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.351,
+      "budget": 20,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.00511295799879008,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 2,
+        "transitions": 14
+      },
+      "real_actions": 19,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 20 exhausted on b_db_basic",
+      "accuracy": null,
+      "budget": 20,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 0.00011658299990813248,
+      "environment": "b_db_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 10,
+      "real_actions": 20,
+      "recipe": "active",
+      "resets": 11
+    },
+    {
+      "aborted": "budget: action budget 20 exhausted on b_db_basic",
+      "accuracy": 0.3005,
+      "budget": 20,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.004965666999851237,
+      "environment": "b_db_basic",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 7
+      },
+      "queries_learning": 11,
+      "real_actions": 20,
+      "recipe": "active",
+      "resets": 13
+    },
+    {
+      "aborted": "budget: action budget 20 exhausted on b_db_basic",
+      "accuracy": 0.3005,
+      "budget": 20,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005234707999989041,
+      "environment": "b_db_basic",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 7
+      },
+      "queries_learning": 10,
+      "real_actions": 20,
+      "recipe": "active",
+      "resets": 12
+    },
+    {
+      "accuracy": 0.454,
+      "budget": 50,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005324332998497994,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 21
+      },
+      "real_actions": 50,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.415,
+      "budget": 50,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005195875000936212,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 21
+      },
+      "real_actions": 49,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 50 exhausted on b_db_basic",
+      "accuracy": null,
+      "budget": 50,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 0.00022870799875818193,
+      "environment": "b_db_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 25,
+      "real_actions": 50,
+      "recipe": "active",
+      "resets": 26
+    },
+    {
+      "aborted": "budget: action budget 50 exhausted on b_db_basic",
+      "accuracy": 0.3005,
+      "budget": 50,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005055666999396635,
+      "environment": "b_db_basic",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 7
+      },
+      "queries_learning": 22,
+      "real_actions": 50,
+      "recipe": "active",
+      "resets": 24
+    },
+    {
+      "aborted": "budget: action budget 50 exhausted on b_db_basic",
+      "accuracy": 0.3005,
+      "budget": 50,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005315458000040962,
+      "environment": "b_db_basic",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 7
+      },
+      "queries_learning": 22,
+      "real_actions": 50,
+      "recipe": "active",
+      "resets": 24
+    },
+    {
+      "accuracy": 0.409,
+      "budget": 100,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005931583000347018,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 8,
+        "transitions": 56
+      },
+      "real_actions": 100,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.474,
+      "budget": 100,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005402916000093683,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 28
+      },
+      "real_actions": 99,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 100 exhausted on b_db_basic",
+      "accuracy": null,
+      "budget": 100,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 0.00037162499938858673,
+      "environment": "b_db_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 49,
+      "real_actions": 100,
+      "recipe": "active",
+      "resets": 50
+    },
+    {
+      "aborted": "budget: action budget 100 exhausted on b_db_basic",
+      "accuracy": 0.3005,
+      "budget": 100,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005422207999799866,
+      "environment": "b_db_basic",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 7
+      },
+      "queries_learning": 34,
+      "real_actions": 100,
+      "recipe": "active",
+      "resets": 36
+    },
+    {
+      "aborted": "budget: action budget 100 exhausted on b_db_basic",
+      "accuracy": 0.3005,
+      "budget": 100,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.005795082999611623,
+      "environment": "b_db_basic",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 7
+      },
+      "queries_learning": 35,
+      "real_actions": 100,
+      "recipe": "active",
+      "resets": 39
+    },
+    {
+      "accuracy": 0.868,
+      "budget": 500,
+      "complete_trajectory_accuracy": 0.3875,
+      "elapsed_s": 0.007951457999297418,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 10,
+        "transitions": 70
+      },
+      "real_actions": 500,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.6395,
+      "budget": 500,
+      "complete_trajectory_accuracy": 0.05,
+      "elapsed_s": 0.006813209000029019,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 42
+      },
+      "real_actions": 498,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 500 exhausted on b_db_basic",
+      "accuracy": null,
+      "budget": 500,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 0.0015188330016826512,
+      "environment": "b_db_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 183,
+      "real_actions": 500,
+      "recipe": "active",
+      "resets": 184
+    },
+    {
+      "aborted": null,
+      "accuracy": 1.0,
+      "budget": 500,
+      "cache_saved": 46,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.005880250000700471,
+      "environment": "b_db_basic",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 42
+      },
+      "queries_learning": 48,
+      "real_actions": 297,
+      "recipe": "active",
+      "resets": 66
+    },
+    {
+      "aborted": null,
+      "accuracy": 1.0,
+      "budget": 500,
+      "cache_saved": 1,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.006592667001314112,
+      "environment": "b_db_basic",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 42
+      },
+      "queries_learning": 48,
+      "real_actions": 297,
+      "recipe": "active",
+      "resets": 66
+    },
+    {
+      "accuracy": 0.876,
+      "budget": 1000,
+      "complete_trajectory_accuracy": 0.425,
+      "elapsed_s": 0.011152999999467283,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 14,
+        "transitions": 98
+      },
+      "real_actions": 1000,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.8165,
+      "budget": 1000,
+      "complete_trajectory_accuracy": 0.25,
+      "elapsed_s": 0.008341291000760975,
+      "environment": "b_db_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 42
+      },
+      "real_actions": 999,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 1000 exhausted on b_db_basic",
+      "accuracy": 1.0,
+      "budget": 1000,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.007953874999657273,
+      "environment": "b_db_basic",
+      "method": "lstar",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 42
+      },
+      "queries_learning": 294,
+      "real_actions": 1000,
+      "recipe": "active",
+      "resets": 302
+    },
+    {
+      "aborted": null,
+      "accuracy": 1.0,
+      "budget": 1000,
+      "cache_saved": 91,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.006136666999736917,
+      "environment": "b_db_basic",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 42
+      },
+      "queries_learning": 71,
+      "real_actions": 399,
+      "recipe": "active",
+      "resets": 89
+    },
+    {
+      "aborted": null,
+      "accuracy": 1.0,
+      "budget": 1000,
+      "cache_saved": 2,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.007403666000755038,
+      "environment": "b_db_basic",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 42
+      },
+      "queries_learning": 63,
+      "real_actions": 359,
+      "recipe": "active",
+      "resets": 81
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_swe_basic",
+      "method": "random+RPNI",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "random"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_swe_basic",
+      "method": "exhaustive+RPNI",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "exhaustive"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_swe_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "active"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_swe_basic",
+      "method": "kv",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "active"
+    },
+    {
+      "accuracy": null,
+      "budget": 0,
+      "elapsed_s": 0.0,
+      "environment": "b_swe_basic",
+      "method": "lsharp",
+      "model_stats": null,
+      "real_actions": 0,
+      "recipe": "active"
+    },
+    {
+      "accuracy": 0.09,
+      "budget": 1,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0033100000000558794,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 1
+      },
+      "real_actions": 1,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.093,
+      "budget": 1,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.00327304200072831,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 1
+      },
+      "real_actions": 1,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 1 exhausted on b_swe_basic",
+      "accuracy": null,
+      "budget": 1,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 5.6999999287654646e-05,
+      "environment": "b_swe_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 0,
+      "real_actions": 1,
+      "recipe": "active",
+      "resets": 1
+    },
+    {
+      "aborted": "budget: action budget 1 exhausted on b_swe_basic",
+      "accuracy": null,
+      "budget": 1,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 3.320799987704959e-05,
+      "environment": "b_swe_basic",
+      "method": "kv",
+      "model_stats": null,
+      "queries_learning": 1,
+      "real_actions": 1,
+      "recipe": "active",
+      "resets": 2
+    },
+    {
+      "aborted": "budget: action budget 1 exhausted on b_swe_basic",
+      "accuracy": null,
+      "budget": 1,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 4.554200131678954e-05,
+      "environment": "b_swe_basic",
+      "method": "lsharp",
+      "model_stats": null,
+      "queries_learning": 1,
+      "real_actions": 1,
+      "recipe": "active",
+      "resets": 2
+    },
+    {
+      "accuracy": 0.55,
+      "budget": 5,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0032874999997147825,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 4
+      },
+      "real_actions": 5,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.6475,
+      "budget": 5,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.003141541999866604,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "real_actions": 5,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 5 exhausted on b_swe_basic",
+      "accuracy": null,
+      "budget": 5,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 6.995900002948474e-05,
+      "environment": "b_swe_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 2,
+      "real_actions": 5,
+      "recipe": "active",
+      "resets": 3
+    },
+    {
+      "aborted": "budget: action budget 5 exhausted on b_swe_basic",
+      "accuracy": 0.6475,
+      "budget": 5,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0030717910012754146,
+      "environment": "b_swe_basic",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 5,
+      "real_actions": 5,
+      "recipe": "active",
+      "resets": 6
+    },
+    {
+      "aborted": "budget: action budget 5 exhausted on b_swe_basic",
+      "accuracy": 0.6475,
+      "budget": 5,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0032437499994557584,
+      "environment": "b_swe_basic",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 5,
+      "real_actions": 5,
+      "recipe": "active",
+      "resets": 6
+    },
+    {
+      "accuracy": 0.3685,
+      "budget": 10,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0032439169990539085,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 2,
+        "transitions": 6
+      },
+      "real_actions": 10,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.528,
+      "budget": 10,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.003169707999404636,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 2,
+        "transitions": 10
+      },
+      "real_actions": 9,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 10 exhausted on b_swe_basic",
+      "accuracy": null,
+      "budget": 10,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 7.383299998764414e-05,
+      "environment": "b_swe_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 5,
+      "real_actions": 10,
+      "recipe": "active",
+      "resets": 6
+    },
+    {
+      "aborted": "budget: action budget 10 exhausted on b_swe_basic",
+      "accuracy": 0.6475,
+      "budget": 10,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0031725839999126038,
+      "environment": "b_swe_basic",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 5,
+      "real_actions": 10,
+      "recipe": "active",
+      "resets": 6
+    },
+    {
+      "aborted": "budget: action budget 10 exhausted on b_swe_basic",
+      "accuracy": 0.6475,
+      "budget": 10,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0031842499993217643,
+      "environment": "b_swe_basic",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 5,
+      "real_actions": 10,
+      "recipe": "active",
+      "resets": 6
+    },
+    {
+      "accuracy": 0.444,
+      "budget": 20,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0032861670006241184,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 20
+      },
+      "real_actions": 20,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.5475,
+      "budget": 20,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0034503750011936063,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 15
+      },
+      "real_actions": 19,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 20 exhausted on b_swe_basic",
+      "accuracy": null,
+      "budget": 20,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 0.00011141699906147551,
+      "environment": "b_swe_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 10,
+      "real_actions": 20,
+      "recipe": "active",
+      "resets": 11
+    },
+    {
+      "aborted": "budget: action budget 20 exhausted on b_swe_basic",
+      "accuracy": 0.6475,
+      "budget": 20,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.003238082999814651,
+      "environment": "b_swe_basic",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 9,
+      "real_actions": 20,
+      "recipe": "active",
+      "resets": 11
+    },
+    {
+      "aborted": "budget: action budget 20 exhausted on b_swe_basic",
+      "accuracy": 0.6475,
+      "budget": 20,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0033446249999542488,
+      "environment": "b_swe_basic",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 7,
+      "real_actions": 20,
+      "recipe": "active",
+      "resets": 9
+    },
+    {
+      "accuracy": 0.4295,
+      "budget": 50,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0034595830002217554,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 8,
+        "transitions": 40
+      },
+      "real_actions": 50,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.7035,
+      "budget": 50,
+      "complete_trajectory_accuracy": 0.0125,
+      "elapsed_s": 0.00328941699990537,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 20
+      },
+      "real_actions": 49,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 50 exhausted on b_swe_basic",
+      "accuracy": null,
+      "budget": 50,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 0.00014674999874841888,
+      "environment": "b_swe_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 25,
+      "real_actions": 50,
+      "recipe": "active",
+      "resets": 26
+    },
+    {
+      "aborted": "budget: action budget 50 exhausted on b_swe_basic",
+      "accuracy": 0.3915,
+      "budget": 50,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.003414375001739245,
+      "environment": "b_swe_basic",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 2,
+        "transitions": 10
+      },
+      "queries_learning": 17,
+      "real_actions": 50,
+      "recipe": "active",
+      "resets": 20
+    },
+    {
+      "aborted": "budget: action budget 50 exhausted on b_swe_basic",
+      "accuracy": 0.704,
+      "budget": 50,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0125,
+      "elapsed_s": 0.003583707999496255,
+      "environment": "b_swe_basic",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 2,
+        "transitions": 10
+      },
+      "queries_learning": 17,
+      "real_actions": 50,
+      "recipe": "active",
+      "resets": 20
+    },
+    {
+      "accuracy": 0.5115,
+      "budget": 100,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0039828339995438,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 11,
+        "transitions": 55
+      },
+      "real_actions": 100,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.719,
+      "budget": 100,
+      "complete_trajectory_accuracy": 0.0125,
+      "elapsed_s": 0.0034741250001388835,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 30
+      },
+      "real_actions": 100,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 100 exhausted on b_swe_basic",
+      "accuracy": null,
+      "budget": 100,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 0.00025395800003025215,
+      "environment": "b_swe_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 41,
+      "real_actions": 100,
+      "recipe": "active",
+      "resets": 42
+    },
+    {
+      "aborted": "budget: action budget 100 exhausted on b_swe_basic",
+      "accuracy": 0.6475,
+      "budget": 100,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.003368416999364854,
+      "environment": "b_swe_basic",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 21,
+      "real_actions": 100,
+      "recipe": "active",
+      "resets": 23
+    },
+    {
+      "aborted": "budget: action budget 100 exhausted on b_swe_basic",
+      "accuracy": 0.6475,
+      "budget": 100,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 0.0,
+      "elapsed_s": 0.0038651249997201376,
+      "environment": "b_swe_basic",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 1,
+        "transitions": 5
+      },
+      "queries_learning": 23,
+      "real_actions": 100,
+      "recipe": "active",
+      "resets": 27
+    },
+    {
+      "accuracy": 0.748,
+      "budget": 500,
+      "complete_trajectory_accuracy": 0.025,
+      "elapsed_s": 0.008437458000116749,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 25,
+        "transitions": 125
+      },
+      "real_actions": 500,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.781,
+      "budget": 500,
+      "complete_trajectory_accuracy": 0.0875,
+      "elapsed_s": 0.004390415999296238,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "real_actions": 498,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 500 exhausted on b_swe_basic",
+      "accuracy": null,
+      "budget": 500,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": null,
+      "elapsed_s": 0.0009476249997533159,
+      "environment": "b_swe_basic",
+      "method": "lstar",
+      "model_stats": null,
+      "queries_learning": 156,
+      "real_actions": 500,
+      "recipe": "active",
+      "resets": 157
+    },
+    {
+      "aborted": "budget: action budget 500 exhausted on b_swe_basic",
+      "accuracy": 1.0,
+      "budget": 500,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.004305832999307313,
+      "environment": "b_swe_basic",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "queries_learning": 77,
+      "real_actions": 500,
+      "recipe": "active",
+      "resets": 92
+    },
+    {
+      "aborted": "budget: action budget 500 exhausted on b_swe_basic",
+      "accuracy": 1.0,
+      "budget": 500,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.0061025840004731435,
+      "environment": "b_swe_basic",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "queries_learning": 63,
+      "real_actions": 500,
+      "recipe": "active",
+      "resets": 98
+    },
+    {
+      "accuracy": 0.9495,
+      "budget": 1000,
+      "complete_trajectory_accuracy": 0.675,
+      "elapsed_s": 0.007259166999574518,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "random+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 11,
+        "transitions": 55
+      },
+      "real_actions": 1000,
+      "recipe": "random"
+    },
+    {
+      "accuracy": 0.856,
+      "budget": 1000,
+      "complete_trajectory_accuracy": 0.2375,
+      "elapsed_s": 0.005572125000981032,
+      "environment": "b_swe_basic",
+      "error": null,
+      "method": "exhaustive+RPNI",
+      "model_stats": {
+        "input_complete": true,
+        "states": 8,
+        "transitions": 40
+      },
+      "real_actions": 998,
+      "recipe": "exhaustive"
+    },
+    {
+      "aborted": "budget: action budget 1000 exhausted on b_swe_basic",
+      "accuracy": 1.0,
+      "budget": 1000,
+      "cache_saved": 0,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.005224999998972635,
+      "environment": "b_swe_basic",
+      "method": "lstar",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "queries_learning": 225,
+      "real_actions": 1000,
+      "recipe": "active",
+      "resets": 240
+    },
+    {
+      "aborted": null,
+      "accuracy": 0.9315,
+      "budget": 1000,
+      "cache_saved": 85,
+      "complete_trajectory_accuracy": 0.3625,
+      "elapsed_s": 0.004327500000727014,
+      "environment": "b_swe_basic",
+      "method": "kv",
+      "model_stats": {
+        "input_complete": true,
+        "states": 8,
+        "transitions": 40
+      },
+      "queries_learning": 69,
+      "real_actions": 493,
+      "recipe": "active",
+      "resets": 93
+    },
+    {
+      "aborted": null,
+      "accuracy": 1.0,
+      "budget": 1000,
+      "cache_saved": 1,
+      "complete_trajectory_accuracy": 1.0,
+      "elapsed_s": 0.005646499999784282,
+      "environment": "b_swe_basic",
+      "method": "lsharp",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "queries_learning": 56,
+      "real_actions": 478,
+      "recipe": "active",
+      "resets": 83
+    }
+  ],
+  "summary": {
+    "b_db_basic": {
+      "exhaustive+RPNI": {
+        "best_accuracy": 0.8165,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 6,
+          "transitions": 42
+        },
+        "min_budget_ge_100": null,
+        "min_budget_ge_90": null,
+        "min_budget_ge_95": null,
+        "min_budget_ge_99": null
+      },
+      "kv": {
+        "best_accuracy": 1.0,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 6,
+          "transitions": 42
+        },
+        "min_budget_ge_100": 500,
+        "min_budget_ge_90": 500,
+        "min_budget_ge_95": 500,
+        "min_budget_ge_99": 500
+      },
+      "lsharp": {
+        "best_accuracy": 1.0,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 6,
+          "transitions": 42
+        },
+        "min_budget_ge_100": 500,
+        "min_budget_ge_90": 500,
+        "min_budget_ge_95": 500,
+        "min_budget_ge_99": 500
+      },
+      "lstar": {
+        "best_accuracy": 1.0,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 6,
+          "transitions": 42
+        },
+        "min_budget_ge_100": 1000,
+        "min_budget_ge_90": 1000,
+        "min_budget_ge_95": 1000,
+        "min_budget_ge_99": 1000
+      },
+      "random+RPNI": {
+        "best_accuracy": 0.876,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 14,
+          "transitions": 98
+        },
+        "min_budget_ge_100": null,
+        "min_budget_ge_90": null,
+        "min_budget_ge_95": null,
+        "min_budget_ge_99": null
+      }
+    },
+    "b_fs_cap3": {
+      "exhaustive+RPNI": {
+        "best_accuracy": 0.881,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 7,
+          "transitions": 35
+        },
+        "min_budget_ge_100": null,
+        "min_budget_ge_90": null,
+        "min_budget_ge_95": null,
+        "min_budget_ge_99": null
+      },
+      "kv": {
+        "best_accuracy": 1.0,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 7,
+          "transitions": 35
+        },
+        "min_budget_ge_100": 500,
+        "min_budget_ge_90": 500,
+        "min_budget_ge_95": 500,
+        "min_budget_ge_99": 500
+      },
+      "lsharp": {
+        "best_accuracy": 1.0,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 7,
+          "transitions": 35
+        },
+        "min_budget_ge_100": 500,
+        "min_budget_ge_90": 100,
+        "min_budget_ge_95": 500,
+        "min_budget_ge_99": 500
+      },
+      "lstar": {
+        "best_accuracy": 1.0,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 7,
+          "transitions": 35
+        },
+        "min_budget_ge_100": 1000,
+        "min_budget_ge_90": 1000,
+        "min_budget_ge_95": 1000,
+        "min_budget_ge_99": 1000
+      },
+      "random+RPNI": {
+        "best_accuracy": 0.974,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 11,
+          "transitions": 55
+        },
+        "min_budget_ge_100": null,
+        "min_budget_ge_90": 500,
+        "min_budget_ge_95": 1000,
+        "min_budget_ge_99": null
+      }
+    },
+    "b_hidden": {
+      "exhaustive+RPNI": {
+        "best_accuracy": 1.0,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 4,
+          "transitions": 12
+        },
+        "min_budget_ge_100": 500,
+        "min_budget_ge_90": 5,
+        "min_budget_ge_95": 500,
+        "min_budget_ge_99": 500
+      },
+      "kv": {
+        "best_accuracy": 1.0,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 4,
+          "transitions": 12
+        },
+        "min_budget_ge_100": 1000,
+        "min_budget_ge_90": 5,
+        "min_budget_ge_95": 1000,
+        "min_budget_ge_99": 1000
+      },
+      "lsharp": {
+        "best_accuracy": 1.0,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 4,
+          "transitions": 12
+        },
+        "min_budget_ge_100": 100,
+        "min_budget_ge_90": 5,
+        "min_budget_ge_95": 100,
+        "min_budget_ge_99": 100
+      },
+      "lstar": {
+        "best_accuracy": 1.0,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 4,
+          "transitions": 12
+        },
+        "min_budget_ge_100": 1000,
+        "min_budget_ge_90": 20,
+        "min_budget_ge_95": 1000,
+        "min_budget_ge_99": 1000
+      },
+      "random+RPNI": {
+        "best_accuracy": 1.0,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 4,
+          "transitions": 12
+        },
+        "min_budget_ge_100": 50,
+        "min_budget_ge_90": 10,
+        "min_budget_ge_95": 50,
+        "min_budget_ge_99": 50
+      }
+    },
+    "b_swe_basic": {
+      "exhaustive+RPNI": {
+        "best_accuracy": 0.856,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 8,
+          "transitions": 40
+        },
+        "min_budget_ge_100": null,
+        "min_budget_ge_90": null,
+        "min_budget_ge_95": null,
+        "min_budget_ge_99": null
+      },
+      "kv": {
+        "best_accuracy": 1.0,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 8,
+          "transitions": 40
+        },
+        "min_budget_ge_100": 500,
+        "min_budget_ge_90": 500,
+        "min_budget_ge_95": 500,
+        "min_budget_ge_99": 500
+      },
+      "lsharp": {
+        "best_accuracy": 1.0,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 9,
+          "transitions": 45
+        },
+        "min_budget_ge_100": 500,
+        "min_budget_ge_90": 500,
+        "min_budget_ge_95": 500,
+        "min_budget_ge_99": 500
+      },
+      "lstar": {
+        "best_accuracy": 1.0,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 9,
+          "transitions": 45
+        },
+        "min_budget_ge_100": 1000,
+        "min_budget_ge_90": 1000,
+        "min_budget_ge_95": 1000,
+        "min_budget_ge_99": 1000
+      },
+      "random+RPNI": {
+        "best_accuracy": 0.9495,
+        "best_model_stats": {
+          "input_complete": true,
+          "states": 11,
+          "transitions": 55
+        },
+        "min_budget_ge_100": null,
+        "min_budget_ge_90": 1000,
+        "min_budget_ge_95": null,
+        "min_budget_ge_99": null
+      }
+    }
+  }
+}

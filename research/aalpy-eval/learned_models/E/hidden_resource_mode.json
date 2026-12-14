@@ -1,0 +1,235 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "alloc": {
+     "output": "{\"last\":\"alloc\",\"ok\":true,\"used\":1}",
+     "target": 1
+    },
+    "free": {
+     "output": "{\"error\":\"EMPTY\",\"last\":\"free\",\"ok\":false,\"used\":0}",
+     "target": 0
+    },
+    "query": {
+     "output": "{\"headroom\":2,\"last\":\"query\",\"ok\":true,\"used\":0}",
+     "target": 0
+    },
+    "toggle_boost": {
+     "output": "{\"last\":\"toggle_boost\",\"ok\":true,\"used\":0}",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"last\":\"alloc\",\"ok\":true,\"used\":2}",
+     "target": 3
+    },
+    "free": {
+     "output": "{\"last\":\"free\",\"ok\":true,\"used\":0}",
+     "target": 0
+    },
+    "query": {
+     "output": "{\"headroom\":1,\"last\":\"query\",\"ok\":true,\"used\":1}",
+     "target": 1
+    },
+    "toggle_boost": {
+     "output": "{\"last\":\"toggle_boost\",\"ok\":true,\"used\":1}",
+     "target": 4
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "index": 2,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"last\":\"alloc\",\"ok\":true,\"used\":1}",
+     "target": 4
+    },
+    "free": {
+     "output": "{\"error\":\"EMPTY\",\"last\":\"free\",\"ok\":false,\"used\":0}",
+     "target": 2
+    },
+    "query": {
+     "output": "{\"headroom\":4,\"last\":\"query\",\"ok\":true,\"used\":0}",
+     "target": 2
+    },
+    "toggle_boost": {
+     "output": "{\"last\":\"toggle_boost\",\"ok\":true,\"used\":0}",
+     "target": 0
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "index": 3,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"error\":\"CAPACITY\",\"last\":\"alloc\",\"ok\":false,\"used\":2}",
+     "target": 3
+    },
+    "free": {
+     "output": "{\"last\":\"free\",\"ok\":true,\"used\":1}",
+     "target": 1
+    },
+    "query": {
+     "output": "{\"headroom\":0,\"last\":\"query\",\"ok\":true,\"used\":2}",
+     "target": 3
+    },
+    "toggle_boost": {
+     "output": "{\"last\":\"toggle_boost\",\"ok\":true,\"used\":2}",
+     "target": 5
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "index": 4,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"last\":\"alloc\",\"ok\":true,\"used\":2}",
+     "target": 5
+    },
+    "free": {
+     "output": "{\"last\":\"free\",\"ok\":true,\"used\":0}",
+     "target": 2
+    },
+    "query": {
+     "output": "{\"headroom\":3,\"last\":\"query\",\"ok\":true,\"used\":1}",
+     "target": 4
+    },
+    "toggle_boost": {
+     "output": "{\"last\":\"toggle_boost\",\"ok\":true,\"used\":1}",
+     "target": 1
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "index": 5,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"last\":\"alloc\",\"ok\":true,\"used\":3}",
+     "target": 6
+    },
+    "free": {
+     "output": "{\"last\":\"free\",\"ok\":true,\"used\":1}",
+     "target": 4
+    },
+    "query": {
+     "output": "{\"headroom\":2,\"last\":\"query\",\"ok\":true,\"used\":2}",
+     "target": 5
+    },
+    "toggle_boost": {
+     "output": "{\"last\":\"toggle_boost\",\"ok\":true,\"used\":2}",
+     "target": 3
+    }
+   }
+  },
+  {
+   "id": "s6",
+   "index": 6,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"last\":\"alloc\",\"ok\":true,\"used\":4}",
+     "target": 7
+    },
+    "free": {
+     "output": "{\"last\":\"free\",\"ok\":true,\"used\":2}",
+     "target": 5
+    },
+    "query": {
+     "output": "{\"headroom\":1,\"last\":\"query\",\"ok\":true,\"used\":3}",
+     "target": 6
+    },
+    "toggle_boost": {
+     "output": "{\"last\":\"toggle_boost\",\"ok\":true,\"used\":3}",
+     "target": 8
+    }
+   }
+  },
+  {
+   "id": "s7",
+   "index": 7,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"error\":\"CAPACITY\",\"last\":\"alloc\",\"ok\":false,\"used\":4}",
+     "target": 7
+    },
+    "free": {
+     "output": "{\"last\":\"free\",\"ok\":true,\"used\":3}",
+     "target": 6
+    },
+    "query": {
+     "output": "{\"headroom\":0,\"last\":\"query\",\"ok\":true,\"used\":4}",
+     "target": 7
+    },
+    "toggle_boost": {
+     "output": "{\"last\":\"toggle_boost\",\"ok\":true,\"used\":4}",
+     "target": 9
+    }
+   }
+  },
+  {
+   "id": "s8",
+   "index": 8,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"error\":\"CAPACITY\",\"last\":\"alloc\",\"ok\":false,\"used\":3}",
+     "target": 8
+    },
+    "free": {
+     "output": "{\"last\":\"free\",\"ok\":true,\"used\":2}",
+     "target": 3
+    },
+    "query": {
+     "output": "{\"headroom\":-1,\"last\":\"query\",\"ok\":true,\"used\":3}",
+     "target": 8
+    },
+    "toggle_boost": {
+     "output": "{\"last\":\"toggle_boost\",\"ok\":true,\"used\":3}",
+     "target": 6
+    }
+   }
+  },
+  {
+   "id": "s9",
+   "index": 9,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"error\":\"CAPACITY\",\"last\":\"alloc\",\"ok\":false,\"used\":4}",
+     "target": 9
+    },
+    "free": {
+     "output": "{\"last\":\"free\",\"ok\":true,\"used\":3}",
+     "target": 8
+    },
+    "query": {
+     "output": "{\"headroom\":-2,\"last\":\"query\",\"ok\":true,\"used\":4}",
+     "target": 9
+    },
+    "toggle_boost": {
+     "output": "{\"last\":\"toggle_boost\",\"ok\":true,\"used\":4}",
+     "target": 7
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}

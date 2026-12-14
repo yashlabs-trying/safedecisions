@@ -1,0 +1,6076 @@
+{
+  "budget_actions_per_run": 250,
+  "by_adapter": {
+    "correct_fs": {
+      "attempts": 18,
+      "by_oracle_detection_rate": {
+        "random_w_method": 0.0,
+        "random_walk": 0.0,
+        "random_wp_method": 0.0,
+        "state_prefix": 0.0,
+        "w_method": 0.0,
+        "wp_method": 0.0
+      },
+      "category": "correct adapter",
+      "defect": null,
+      "detection_rate": 0.0,
+      "detections": 0,
+      "environment": "fs_v1_cap3",
+      "example_cex": null,
+      "false_rejections": 0,
+      "group": "correct",
+      "mean_probes_to_detection": null,
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      }
+    },
+    "correct_hidden": {
+      "attempts": 18,
+      "by_oracle_detection_rate": {
+        "random_w_method": 0.0,
+        "random_walk": 0.0,
+        "random_wp_method": 0.0,
+        "state_prefix": 0.0,
+        "w_method": 0.0,
+        "wp_method": 0.0
+      },
+      "category": "correct adapter",
+      "defect": null,
+      "detection_rate": 0.0,
+      "detections": 0,
+      "environment": "sm_hidden_after_three",
+      "example_cex": null,
+      "false_rejections": 0,
+      "group": "correct",
+      "mean_probes_to_detection": null,
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      }
+    },
+    "correct_swe": {
+      "attempts": 18,
+      "by_oracle_detection_rate": {
+        "random_w_method": 0.0,
+        "random_walk": 0.0,
+        "random_wp_method": 0.0,
+        "state_prefix": 0.0,
+        "w_method": 0.0,
+        "wp_method": 0.0
+      },
+      "category": "correct adapter",
+      "defect": null,
+      "detection_rate": 0.0,
+      "detections": 0,
+      "environment": "sw_v1_require_config",
+      "example_cex": null,
+      "false_rejections": 0,
+      "group": "correct",
+      "mean_probes_to_detection": null,
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      }
+    },
+    "incompatible_fs_v1_on_v2": {
+      "attempts": 18,
+      "by_oracle_detection_rate": {
+        "random_w_method": 1.0,
+        "random_walk": 1.0,
+        "random_wp_method": 1.0,
+        "state_prefix": 1.0,
+        "w_method": 1.0,
+        "wp_method": 1.0
+      },
+      "category": "incompatible reuse",
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "detection_rate": 1.0,
+      "detections": 18,
+      "environment": "fs_v2_unbounded",
+      "example_cex": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "delete(f0)",
+        "write(f0,1)",
+        "chmod_rw(f0)",
+        "write(f0,2)",
+        "chmod_rw(f0)",
+        "chmod_rw(f0)",
+        "write(f0,2)"
+      ],
+      "false_rejections": null,
+      "group": "invalid",
+      "mean_probes_to_detection": 22.666666666666668,
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      }
+    },
+    "incompatible_swe_v1_on_v2": {
+      "attempts": 18,
+      "by_oracle_detection_rate": {
+        "random_w_method": 0.6666666666666666,
+        "random_walk": 1.0,
+        "random_wp_method": 1.0,
+        "state_prefix": 1.0,
+        "w_method": 0.0,
+        "wp_method": 0.0
+      },
+      "category": "incompatible reuse",
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "detection_rate": 0.6111111111111112,
+      "detections": 11,
+      "environment": "sw_v2_no_config",
+      "example_cex": [
+        "run_tests",
+        "install_dep",
+        "patch",
+        "run_tests"
+      ],
+      "false_rejections": null,
+      "group": "invalid",
+      "mean_probes_to_detection": 73.63636363636364,
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      }
+    },
+    "missing_effect_fs": {
+      "attempts": 18,
+      "by_oracle_detection_rate": {
+        "random_w_method": 1.0,
+        "random_walk": 1.0,
+        "random_wp_method": 1.0,
+        "state_prefix": 1.0,
+        "w_method": 1.0,
+        "wp_method": 1.0
+      },
+      "category": "missing effects",
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "detection_rate": 1.0,
+      "detections": 18,
+      "environment": "fs_v1_cap3",
+      "example_cex": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "chmod_rw(f0)",
+        "write(f0,1)"
+      ],
+      "false_rejections": null,
+      "group": "invalid",
+      "mean_probes_to_detection": 54.44444444444444,
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      }
+    },
+    "stale_polarity_drift": {
+      "attempts": 18,
+      "by_oracle_detection_rate": {
+        "random_w_method": 1.0,
+        "random_walk": 1.0,
+        "random_wp_method": 1.0,
+        "state_prefix": 1.0,
+        "w_method": 1.0,
+        "wp_method": 1.0
+      },
+      "category": "stale semantics / drift",
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "detection_rate": 1.0,
+      "detections": 18,
+      "environment": "sm_polarity_drift_drifted",
+      "example_cex": [
+        "inc"
+      ],
+      "false_rejections": null,
+      "group": "invalid",
+      "mean_probes_to_detection": 1.9444444444444444,
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      }
+    },
+    "wrong_condition_fs": {
+      "attempts": 18,
+      "by_oracle_detection_rate": {
+        "random_w_method": 1.0,
+        "random_walk": 1.0,
+        "random_wp_method": 1.0,
+        "state_prefix": 1.0,
+        "w_method": 1.0,
+        "wp_method": 1.0
+      },
+      "category": "incorrect conditions",
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "detection_rate": 1.0,
+      "detections": 18,
+      "environment": "fs_v1_cap3",
+      "example_cex": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,2)",
+        "chmod_rw(f0)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "false_rejections": null,
+      "group": "invalid",
+      "mean_probes_to_detection": 62.833333333333336,
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      }
+    },
+    "wrong_condition_swe": {
+      "attempts": 18,
+      "by_oracle_detection_rate": {
+        "random_w_method": 0.6666666666666666,
+        "random_walk": 1.0,
+        "random_wp_method": 1.0,
+        "state_prefix": 1.0,
+        "w_method": 0.0,
+        "wp_method": 0.0
+      },
+      "category": "incorrect conditions",
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "detection_rate": 0.6111111111111112,
+      "detections": 11,
+      "environment": "sw_v1_require_config",
+      "example_cex": [
+        "run_tests",
+        "install_dep",
+        "patch",
+        "run_tests"
+      ],
+      "false_rejections": null,
+      "group": "invalid",
+      "mean_probes_to_detection": 73.63636363636364,
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      }
+    },
+    "wrong_hidden_mode": {
+      "attempts": 18,
+      "by_oracle_detection_rate": {
+        "random_w_method": 1.0,
+        "random_walk": 1.0,
+        "random_wp_method": 1.0,
+        "state_prefix": 1.0,
+        "w_method": 1.0,
+        "wp_method": 1.0
+      },
+      "category": "incorrect conditions",
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "detection_rate": 1.0,
+      "detections": 18,
+      "environment": "sm_hidden_after_three",
+      "example_cex": [
+        "activate",
+        "activate",
+        "query",
+        "activate",
+        "activate"
+      ],
+      "false_rejections": null,
+      "group": "invalid",
+      "mean_probes_to_detection": 27.833333333333332,
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      }
+    }
+  },
+  "by_oracle": {
+    "random_w_method": {
+      "correct_attempts": 9,
+      "correct_false_rejection_rate": 0.0,
+      "correct_false_rejections": 0,
+      "invalid_attempts": 21,
+      "invalid_detection_rate": 0.9047619047619048,
+      "invalid_detections": 19,
+      "mean_minimal_cex_length_observed": 4.105263157894737,
+      "mean_probes_to_detection": 48.1578947368421,
+      "mean_real_probes": 67.38095238095238,
+      "median_probes_to_detection": 19,
+      "min_cex_length": 1
+    },
+    "random_walk": {
+      "correct_attempts": 9,
+      "correct_false_rejection_rate": 0.0,
+      "correct_false_rejections": 0,
+      "invalid_attempts": 21,
+      "invalid_detection_rate": 1.0,
+      "invalid_detections": 21,
+      "mean_minimal_cex_length_observed": 6.238095238095238,
+      "mean_probes_to_detection": 48.61904761904762,
+      "mean_real_probes": 48.61904761904762,
+      "median_probes_to_detection": 17,
+      "min_cex_length": 1
+    },
+    "random_wp_method": {
+      "correct_attempts": 9,
+      "correct_false_rejection_rate": 0.0,
+      "correct_false_rejections": 0,
+      "invalid_attempts": 21,
+      "invalid_detection_rate": 1.0,
+      "invalid_detections": 21,
+      "mean_minimal_cex_length_observed": 7.761904761904762,
+      "mean_probes_to_detection": 49.80952380952381,
+      "mean_real_probes": 49.80952380952381,
+      "median_probes_to_detection": 22,
+      "min_cex_length": 1
+    },
+    "state_prefix": {
+      "correct_attempts": 9,
+      "correct_false_rejection_rate": 0.0,
+      "correct_false_rejections": 0,
+      "invalid_attempts": 21,
+      "invalid_detection_rate": 1.0,
+      "invalid_detections": 21,
+      "mean_minimal_cex_length_observed": 6.571428571428571,
+      "mean_probes_to_detection": 56.76190476190476,
+      "mean_real_probes": 56.76190476190476,
+      "median_probes_to_detection": 32,
+      "min_cex_length": 2
+    },
+    "w_method": {
+      "correct_attempts": 9,
+      "correct_false_rejection_rate": 0.0,
+      "correct_false_rejections": 0,
+      "invalid_attempts": 21,
+      "invalid_detection_rate": 0.7142857142857143,
+      "invalid_detections": 15,
+      "mean_minimal_cex_length_observed": 2.6,
+      "mean_probes_to_detection": 22.4,
+      "mean_real_probes": 87.42857142857143,
+      "median_probes_to_detection": 19,
+      "min_cex_length": 1
+    },
+    "wp_method": {
+      "correct_attempts": 9,
+      "correct_false_rejection_rate": 0.0,
+      "correct_false_rejections": 0,
+      "invalid_attempts": 21,
+      "invalid_detection_rate": 0.7142857142857143,
+      "invalid_detections": 15,
+      "mean_minimal_cex_length_observed": 2.6,
+      "mean_probes_to_detection": 11,
+      "mean_real_probes": 79.28571428571429,
+      "median_probes_to_detection": 10,
+      "min_cex_length": 1
+    }
+  },
+  "oracles": [
+    "random_w_method",
+    "random_wp_method",
+    "state_prefix",
+    "random_walk",
+    "wp_method",
+    "w_method"
+  ],
+  "rows": [
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0007272919992828975,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 34,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 34,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0006423750000976725,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 35,
+      "oracle_steps": 224,
+      "real_actions": 224,
+      "real_resets": 35,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0006202090007718652,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 35,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 35,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.000655415999062825,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 24,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 24,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0006460830009018537,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 24,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 24,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0006235410000954289,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 26,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 26,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0004921660001855344,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 21,
+      "oracle_steps": 201,
+      "real_actions": 201,
+      "real_resets": 21,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00048166600026888773,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 21,
+      "oracle_steps": 201,
+      "real_actions": 201,
+      "real_resets": 21,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00047162500050035305,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 21,
+      "oracle_steps": 201,
+      "real_actions": 201,
+      "real_resets": 21,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0006298749995039543,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 25,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 25,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0006138329990790226,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 16,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 16,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0006194590005179634,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 29,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 29,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0006215419998625293,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 72,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 72,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0006031670000083977,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 72,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 72,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0005997499993100064,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 72,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 72,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0006140409986983286,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "w_method",
+      "oracle_resets": 71,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 71,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0006054999994375976,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "w_method",
+      "oracle_resets": 71,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 71,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_fs",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0006032080000295537,
+      "environment": "fs_v1_cap3",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "w_method",
+      "oracle_resets": 71,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 71,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00023020799926598556,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 20,
+      "oracle_steps": 149,
+      "real_actions": 149,
+      "real_resets": 20,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00019079099911323283,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 20,
+      "oracle_steps": 142,
+      "real_actions": 142,
+      "real_resets": 20,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00020725000103993807,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 20,
+      "oracle_steps": 135,
+      "real_actions": 135,
+      "real_resets": 20,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00035687499985215254,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 24,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 24,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0003510000005917391,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 22,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 22,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0003538329983712174,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 26,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 26,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00014616599946748465,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 12,
+      "oracle_steps": 114,
+      "real_actions": 114,
+      "real_resets": 12,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0001431660002708668,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 12,
+      "oracle_steps": 114,
+      "real_actions": 114,
+      "real_resets": 12,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00014341700079967268,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 12,
+      "oracle_steps": 114,
+      "real_actions": 114,
+      "real_resets": 12,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00031962499997462146,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 22,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 22,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.000316707999445498,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 21,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 21,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.000321834000715171,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 28,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 28,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00030591600079787895,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 59,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 59,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00030329200126288924,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 59,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 59,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0003004589998454321,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 59,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 59,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00030337499993038364,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "w_method",
+      "oracle_resets": 60,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 60,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0003044579989364138,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "w_method",
+      "oracle_resets": 60,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 60,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_hidden",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0003013340010511456,
+      "environment": "sm_hidden_after_three",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "w_method",
+      "oracle_resets": 60,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 60,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.000459332999525941,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 35,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 35,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0004225840002618497,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 39,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 39,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00040100000114762224,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 36,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 36,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00045804199908161536,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 25,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 25,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00045079199844622053,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 21,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 21,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0004517500001384178,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 25,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 25,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0004150000004301546,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 26,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 26,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.000450542000180576,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 26,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 26,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0003958750003221212,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 26,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 26,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0004167500010225922,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 25,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 25,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0004102499988221098,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 16,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 16,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.000422708999394672,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 29,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 29,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0003933749994757818,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 71,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 71,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00037929200152575504,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 71,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 71,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00037937500019324943,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 71,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 71,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.000398457999835955,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "w_method",
+      "oracle_resets": 82,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 82,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.00039924999873619527,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "w_method",
+      "oracle_resets": 82,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 82,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "correct_swe",
+      "budget_actions": 250,
+      "category": "correct adapter",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": null,
+      "elapsed_s": 0.0004040829990117345,
+      "environment": "sw_v1_require_config",
+      "group": "correct",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "w_method",
+      "oracle_resets": 82,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 82,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "chmod_rw(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 0.00015862500004004687,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 7,
+      "oracle_steps": 50,
+      "real_actions": 50,
+      "real_resets": 7,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "write(f0,1)",
+        "write(f0,2)",
+        "write(f0,1)",
+        "write(f0,1)",
+        "delete(f0)",
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 9,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 0.00020366600074339658,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 8,
+      "oracle_steps": 73,
+      "real_actions": 73,
+      "real_resets": 8,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "chmod_rw(f0)",
+        "chmod_ro(f0)",
+        "chmod_rw(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 6,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 5.5333001000690274e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 3,
+      "oracle_steps": 19,
+      "real_actions": 19,
+      "real_resets": 3,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "chmod_rw(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 0.00030137500107230153,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 10,
+      "oracle_steps": 103,
+      "real_actions": 103,
+      "real_resets": 10,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "write(f0,2)",
+        "delete(f0)",
+        "write(f0,1)",
+        "write(f0,2)",
+        "write(f0,1)",
+        "delete(f0)",
+        "delete(f0)",
+        "chmod_ro(f0)",
+        "chmod_ro(f0)",
+        "write(f0,1)",
+        "chmod_rw(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 14,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 0.00030337499993038364,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 9,
+      "oracle_steps": 113,
+      "real_actions": 113,
+      "real_resets": 9,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,2)",
+        "chmod_ro(f0)",
+        "delete(f0)",
+        "write(f0,1)",
+        "chmod_rw(f0)",
+        "write(f0,2)",
+        "chmod_rw(f0)",
+        "delete(f0)",
+        "write(f0,2)",
+        "write(f0,2)",
+        "delete(f0)",
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 13,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 6.81669989717193e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 2,
+      "oracle_steps": 17,
+      "real_actions": 17,
+      "real_resets": 2,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 2,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 0.0004287079991627252,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 19,
+      "oracle_steps": 179,
+      "real_actions": 179,
+      "real_resets": 19,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "chmod_ro(f0)",
+        "chmod_ro(f0)",
+        "delete(f0)",
+        "chmod_rw(f0)",
+        "delete(f0)",
+        "chmod_ro(f0)",
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 10,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 8.612500096205622e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 3,
+      "oracle_steps": 32,
+      "real_actions": 32,
+      "real_resets": 3,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "delete(f0)",
+        "chmod_rw(f0)",
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 6,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 9.64579994615633e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 4,
+      "oracle_steps": 39,
+      "real_actions": 39,
+      "real_resets": 4,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,2)",
+        "delete(f0)",
+        "chmod_ro(f0)",
+        "write(f0,1)",
+        "delete(f0)",
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 7,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 0.00045408299956761766,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 18,
+      "oracle_steps": 180,
+      "real_actions": 180,
+      "real_resets": 18,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,2)",
+        "chmod_rw(f0)",
+        "delete(f0)",
+        "write(f0,1)",
+        "write(f0,2)",
+        "write(f0,1)",
+        "delete(f0)",
+        "delete(f0)",
+        "chmod_ro(f0)",
+        "chmod_ro(f0)",
+        "write(f0,1)",
+        "chmod_rw(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 13,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 0.00024029199994402006,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 8,
+      "oracle_steps": 96,
+      "real_actions": 96,
+      "real_resets": 8,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_rw(f0)",
+        "write(f0,2)",
+        "chmod_rw(f0)",
+        "delete(f0)",
+        "write(f0,2)",
+        "write(f0,2)",
+        "delete(f0)",
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 10,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 3.8584001231356524e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 2,
+      "oracle_steps": 13,
+      "real_actions": 13,
+      "real_resets": 2,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 2,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 2.8875001589767635e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 4,
+      "oracle_steps": 6,
+      "real_actions": 6,
+      "real_resets": 4,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 2,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 2.3082999177859165e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 4,
+      "oracle_steps": 6,
+      "real_actions": 6,
+      "real_resets": 4,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 2,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 2.5458000891376287e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 4,
+      "oracle_steps": 6,
+      "real_actions": 6,
+      "real_resets": 4,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 2,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 5.64580004720483e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "w_method",
+      "oracle_resets": 8,
+      "oracle_steps": 16,
+      "real_actions": 16,
+      "real_resets": 8,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 2,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 5.158299973118119e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "w_method",
+      "oracle_resets": 8,
+      "oracle_steps": 16,
+      "real_actions": 16,
+      "real_resets": 8,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "missing_effect_fs",
+      "budget_actions": 250,
+      "category": "missing effects",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 2,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":2,\"writable\":true}},\"last\":\"write\",\"ok\":true,\"total\":2}",
+        "state": [
+          "write(f0,1)"
+        ]
+      },
+      "elapsed_s": 5.1083001380902715e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "w_method",
+      "oracle_resets": 8,
+      "oracle_steps": 16,
+      "real_actions": 16,
+      "real_resets": 8,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,2)",
+        "chmod_rw(f0)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 6,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 5.6582999604870565e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 2,
+      "oracle_steps": 14,
+      "real_actions": 14,
+      "real_resets": 2,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 0.0002777499994408572,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 15,
+      "oracle_steps": 109,
+      "real_actions": 109,
+      "real_resets": 15,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 0.00021383300008892547,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 12,
+      "oracle_steps": 84,
+      "real_actions": 84,
+      "real_resets": 12,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "delete(f0)",
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,2)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 7,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 6.429200038837735e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 2,
+      "oracle_steps": 14,
+      "real_actions": 14,
+      "real_resets": 2,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,2)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 0.00016666699957568198,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 4,
+      "oracle_steps": 57,
+      "real_actions": 57,
+      "real_resets": 4,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "chmod_rw(f0)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 5,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 0.0003116250009043142,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 13,
+      "oracle_steps": 114,
+      "real_actions": 114,
+      "real_resets": 13,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "chmod_ro(f0)",
+        "write(f0,2)",
+        "delete(f0)",
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 8,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 2.591700103948824e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 1,
+      "oracle_steps": 8,
+      "real_actions": 8,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,2)",
+        "chmod_ro(f0)",
+        "chmod_rw(f0)",
+        "delete(f0)",
+        "chmod_ro(f0)",
+        "delete(f0)",
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 9,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 0.00029679199906240683,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 12,
+      "oracle_steps": 122,
+      "real_actions": 122,
+      "real_resets": 12,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,2)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 0.0003497910001897253,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 15,
+      "oracle_steps": 145,
+      "real_actions": 145,
+      "real_resets": 15,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 0.00018375000036030542,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 6,
+      "oracle_steps": 70,
+      "real_actions": 70,
+      "real_resets": 6,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "chmod_rw(f0)",
+        "delete(f0)",
+        "chmod_ro(f0)",
+        "delete(f0)",
+        "chmod_rw(f0)",
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 8,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 0.00023358300131803844,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 7,
+      "oracle_steps": 75,
+      "real_actions": 75,
+      "real_resets": 7,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 0.00043341599848645274,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 23,
+      "oracle_steps": 175,
+      "real_actions": 175,
+      "real_resets": 23,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 7.154099876061082e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 10,
+      "oracle_steps": 22,
+      "real_actions": 22,
+      "real_resets": 10,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 6.36670010862872e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 10,
+      "oracle_steps": 22,
+      "real_actions": 22,
+      "real_resets": 10,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 6.000000030326191e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 10,
+      "oracle_steps": 22,
+      "real_actions": 22,
+      "real_resets": 10,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 7.541700142610352e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "w_method",
+      "oracle_resets": 12,
+      "oracle_steps": 26,
+      "real_actions": 26,
+      "real_resets": 12,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 7.26670004951302e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "w_method",
+      "oracle_resets": 12,
+      "oracle_steps": 26,
+      "real_actions": 26,
+      "real_resets": 12,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_fs",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "action": "write(f0,1)",
+        "new_output": "{\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":true,\"total\":1}",
+        "old_output": "{\"error\":\"EACCES\",\"files\":{\"f0\":{\"exists\":true,\"size\":1,\"writable\":false}},\"last\":\"write\",\"ok\":false,\"total\":1}",
+        "state": [
+          "write(f0,1)",
+          "chmod_ro(f0)"
+        ]
+      },
+      "elapsed_s": 7.145800009311642e-05,
+      "environment": "fs_v1_cap3",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "w_method",
+      "oracle_resets": 12,
+      "oracle_steps": 26,
+      "real_actions": 26,
+      "real_resets": 12,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "run_tests",
+        "install_dep",
+        "patch",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 4.308400093577802e-05,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 1,
+      "oracle_steps": 4,
+      "real_actions": 4,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "install_dep",
+        "patch",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 0.00036904199987475295,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 34,
+      "oracle_steps": 222,
+      "real_actions": 222,
+      "real_resets": 34,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 0.0004047500005981419,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 36,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 36,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "install_dep",
+        "patch",
+        "install_dep",
+        "install_dep",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 5,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 0.00023187499937193934,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 9,
+      "oracle_steps": 113,
+      "real_actions": 113,
+      "real_resets": 9,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "patch",
+        "patch",
+        "configure",
+        "install_dep",
+        "configure",
+        "reset",
+        "run_tests",
+        "reset",
+        "reset",
+        "reset",
+        "patch",
+        "install_dep",
+        "install_dep",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 14,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 6.579100045200903e-05,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 1,
+      "oracle_steps": 14,
+      "real_actions": 14,
+      "real_resets": 1,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "install_dep",
+        "patch",
+        "install_dep",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 0.00018491700029699132,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 10,
+      "oracle_steps": 90,
+      "real_actions": 90,
+      "real_resets": 10,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "configure",
+        "install_dep",
+        "patch",
+        "run_tests",
+        "configure",
+        "reset",
+        "patch",
+        "install_dep",
+        "patch",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 10,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 2.4249999114545062e-05,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 1,
+      "oracle_steps": 10,
+      "real_actions": 10,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "install_dep",
+        "patch",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 0.00019795799926214386,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 12,
+      "oracle_steps": 122,
+      "real_actions": 122,
+      "real_resets": 12,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "install_dep",
+        "patch",
+        "reset",
+        "install_dep",
+        "install_dep",
+        "patch",
+        "patch",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 8,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 0.00016324999887729064,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 10,
+      "oracle_steps": 107,
+      "real_actions": 107,
+      "real_resets": 10,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "patch",
+        "install_dep",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 0.0001618330006749602,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 9,
+      "oracle_steps": 98,
+      "real_actions": 98,
+      "real_resets": 9,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "patch",
+        "install_dep",
+        "install_dep",
+        "configure",
+        "reset",
+        "run_tests",
+        "reset",
+        "reset",
+        "reset",
+        "patch",
+        "install_dep",
+        "install_dep",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 13,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 2.4000000848900527e-05,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 1,
+      "oracle_steps": 13,
+      "real_actions": 13,
+      "real_resets": 1,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "patch",
+        "install_dep",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 2.9999999242136255e-05,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 3,
+      "oracle_steps": 17,
+      "real_actions": 17,
+      "real_resets": 3,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 0.0003818750010395888,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 71,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 71,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 0.00038654200034216046,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 71,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 71,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 0.0003865830003633164,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 71,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 71,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 0.00039129099968704395,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "w_method",
+      "oracle_resets": 82,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 82,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 0.00038566600051126443,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "w_method",
+      "oracle_resets": 82,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 82,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "wrong_condition_swe",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": {
+        "action": "run_tests",
+        "new_output": "{\"last\":\"run_tests\",\"last_pass\":true,\"ok\":true,\"ready\":true}",
+        "old_output": "{\"last\":\"run_tests\",\"last_pass\":false,\"ok\":true,\"ready\":false}",
+        "state": [
+          "install_dep",
+          "patch"
+        ]
+      },
+      "elapsed_s": 0.0003887920011038659,
+      "environment": "sw_v1_require_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "w_method",
+      "oracle_resets": 82,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 82,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "activate",
+        "query",
+        "activate",
+        "activate"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 5,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 2.4083001335384324e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 1,
+      "oracle_steps": 5,
+      "real_actions": 5,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 4.4458000047598034e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 4,
+      "oracle_steps": 27,
+      "real_actions": 27,
+      "real_resets": 4,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "activate",
+        "activate",
+        "query"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 4.145800085098017e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 4,
+      "oracle_steps": 26,
+      "real_actions": 26,
+      "real_resets": 4,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "clear",
+        "activate",
+        "query",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 7,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 3.4583001252030954e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 2,
+      "oracle_steps": 13,
+      "real_actions": 13,
+      "real_resets": 2,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "activate",
+        "query",
+        "clear",
+        "clear",
+        "clear",
+        "clear",
+        "activate",
+        "query",
+        "query",
+        "query",
+        "clear",
+        "activate",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 16,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 4.387499939184636e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 2,
+      "oracle_steps": 24,
+      "real_actions": 24,
+      "real_resets": 2,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "clear",
+        "activate",
+        "query",
+        "activate",
+        "clear",
+        "activate",
+        "query",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 11,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 0.00015299999904527795,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 12,
+      "oracle_steps": 111,
+      "real_actions": 111,
+      "real_resets": 12,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "activate",
+        "clear",
+        "query",
+        "activate",
+        "activate",
+        "query",
+        "activate",
+        "query"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 9,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 2.870800017262809e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 2,
+      "oracle_steps": 19,
+      "real_actions": 19,
+      "real_resets": 2,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 8.709001122042537e-06,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 1,
+      "oracle_steps": 4,
+      "real_actions": 4,
+      "real_resets": 1,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "clear",
+        "query",
+        "activate",
+        "query",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 7,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 8.037500083446503e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 7,
+      "oracle_steps": 64,
+      "real_actions": 64,
+      "real_resets": 7,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "query",
+        "query",
+        "activate",
+        "activate",
+        "query"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 6,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 1.1791000360972248e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 1,
+      "oracle_steps": 6,
+      "real_actions": 6,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "clear",
+        "activate",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 5,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 7.654200089746155e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 3,
+      "oracle_steps": 57,
+      "real_actions": 57,
+      "real_resets": 3,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "query",
+        "activate",
+        "query",
+        "activate",
+        "query"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 6,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 7.662499956495594e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 8,
+      "oracle_steps": 58,
+      "real_actions": 58,
+      "real_resets": 8,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 2.0125000446569175e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 4,
+      "oracle_steps": 10,
+      "real_actions": 10,
+      "real_resets": 4,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 1.7709000530885532e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 4,
+      "oracle_steps": 10,
+      "real_actions": 10,
+      "real_resets": 4,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 1.658400105952751e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 4,
+      "oracle_steps": 10,
+      "real_actions": 10,
+      "real_resets": 4,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 2.874999881896656e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "w_method",
+      "oracle_resets": 7,
+      "oracle_steps": 19,
+      "real_actions": 19,
+      "real_resets": 7,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 2.645799941092264e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "w_method",
+      "oracle_resets": 7,
+      "oracle_steps": 19,
+      "real_actions": 19,
+      "real_resets": 7,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "wrong_hidden_mode",
+      "budget_actions": 250,
+      "category": "incorrect conditions",
+      "counterexample": [
+        "activate",
+        "activate",
+        "activate",
+        "activate"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "incoming_edges": 3,
+        "into": "s1",
+        "merged_state": "s3"
+      },
+      "elapsed_s": 2.6749999960884452e-05,
+      "environment": "sm_hidden_after_three",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 3,
+        "transitions": 9
+      },
+      "oracle": "w_method",
+      "oracle_resets": 7,
+      "oracle_steps": 19,
+      "real_actions": 19,
+      "real_resets": 7,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "delete(f0)",
+        "write(f0,1)",
+        "chmod_rw(f0)",
+        "write(f0,2)",
+        "chmod_rw(f0)",
+        "chmod_rw(f0)",
+        "write(f0,2)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 9,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 0.00011670800085994415,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 5,
+      "oracle_steps": 36,
+      "real_actions": 36,
+      "real_resets": 5,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "write(f0,2)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 1.6832998881000094e-05,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 1,
+      "oracle_steps": 3,
+      "real_actions": 3,
+      "real_resets": 1,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,2)",
+        "write(f0,2)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 2,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 3.974999890488107e-05,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 2,
+      "oracle_steps": 12,
+      "real_actions": 12,
+      "real_resets": 2,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "delete(f0)",
+        "write(f0,1)",
+        "chmod_rw(f0)",
+        "chmod_rw(f0)",
+        "write(f0,2)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 7,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 4.9291998948319815e-05,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 1,
+      "oracle_steps": 7,
+      "real_actions": 7,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,2)",
+        "delete(f0)",
+        "write(f0,2)",
+        "delete(f0)",
+        "chmod_rw(f0)",
+        "delete(f0)",
+        "delete(f0)",
+        "delete(f0)",
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "chmod_ro(f0)",
+        "chmod_rw(f0)",
+        "delete(f0)",
+        "write(f0,2)",
+        "write(f0,1)",
+        "write(f0,2)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 16,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 7.995799933269154e-05,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 2,
+      "oracle_steps": 22,
+      "real_actions": 22,
+      "real_resets": 2,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,2)",
+        "chmod_ro(f0)",
+        "delete(f0)",
+        "write(f0,1)",
+        "chmod_rw(f0)",
+        "write(f0,2)",
+        "chmod_rw(f0)",
+        "delete(f0)",
+        "write(f0,2)",
+        "write(f0,2)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 10,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 5.9250000049360096e-05,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 2,
+      "oracle_steps": 14,
+      "real_actions": 14,
+      "real_resets": 2,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "chmod_ro(f0)",
+        "chmod_rw(f0)",
+        "write(f0,2)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 5,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 4.475000059755985e-05,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 2,
+      "oracle_steps": 16,
+      "real_actions": 16,
+      "real_resets": 2,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "write(f0,2)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 0.00011420800001360476,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 5,
+      "oracle_steps": 46,
+      "real_actions": 46,
+      "real_resets": 5,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "chmod_ro(f0)",
+        "write(f0,1)",
+        "delete(f0)",
+        "write(f0,1)",
+        "chmod_rw(f0)",
+        "chmod_ro(f0)",
+        "delete(f0)",
+        "write(f0,2)",
+        "write(f0,2)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 11,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 5.604100078926422e-05,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 2,
+      "oracle_steps": 22,
+      "real_actions": 22,
+      "real_resets": 2,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_rw(f0)",
+        "chmod_rw(f0)",
+        "write(f0,2)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 5,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 1.570799940964207e-05,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 1,
+      "oracle_steps": 5,
+      "real_actions": 5,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "chmod_ro(f0)",
+        "write(f0,2)",
+        "delete(f0)",
+        "chmod_rw(f0)",
+        "delete(f0)",
+        "delete(f0)",
+        "delete(f0)",
+        "write(f0,1)",
+        "chmod_ro(f0)",
+        "chmod_ro(f0)",
+        "chmod_rw(f0)",
+        "delete(f0)",
+        "write(f0,2)",
+        "write(f0,1)",
+        "write(f0,2)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 17,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 4.3832998926518485e-05,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 1,
+      "oracle_steps": 17,
+      "real_actions": 17,
+      "real_resets": 1,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "chmod_rw(f0)",
+        "write(f0,2)",
+        "chmod_rw(f0)",
+        "delete(f0)",
+        "write(f0,2)",
+        "write(f0,2)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 7,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 2.7541000235942192e-05,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 2,
+      "oracle_steps": 10,
+      "real_actions": 10,
+      "real_resets": 2,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 4.958300087309908e-05,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 8,
+      "oracle_steps": 16,
+      "real_actions": 16,
+      "real_resets": 8,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 4.6708000809303485e-05,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 8,
+      "oracle_steps": 16,
+      "real_actions": 16,
+      "real_resets": 8,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 4.6332999772857875e-05,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 8,
+      "oracle_steps": 16,
+      "real_actions": 16,
+      "real_resets": 8,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 0.00013287499859870877,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "w_method",
+      "oracle_resets": 20,
+      "oracle_steps": 50,
+      "real_actions": 50,
+      "real_resets": 20,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 0.00013008299902139697,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "w_method",
+      "oracle_resets": 20,
+      "oracle_steps": 50,
+      "real_actions": 50,
+      "real_resets": 20,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_fs_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "write(f0,1)",
+        "write(f0,2)",
+        "write(f0,1)"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "source_adapter": "fs_v1_cap3",
+        "target_environment": "fs_v2_unbounded"
+      },
+      "elapsed_s": 0.00013324999963515438,
+      "environment": "fs_v2_unbounded",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 7,
+        "transitions": 35
+      },
+      "oracle": "w_method",
+      "oracle_resets": 20,
+      "oracle_steps": 50,
+      "real_actions": 50,
+      "real_resets": 20,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "run_tests",
+        "install_dep",
+        "patch",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 3.6875000660074875e-05,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 1,
+      "oracle_steps": 4,
+      "real_actions": 4,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "install_dep",
+        "patch",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 0.0003789999991568038,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 34,
+      "oracle_steps": 222,
+      "real_actions": 222,
+      "real_resets": 34,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 0.0004128340005991049,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 36,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 36,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "install_dep",
+        "patch",
+        "install_dep",
+        "install_dep",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 5,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 0.00023462500030291267,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 9,
+      "oracle_steps": 113,
+      "real_actions": 113,
+      "real_resets": 9,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "patch",
+        "patch",
+        "configure",
+        "install_dep",
+        "configure",
+        "reset",
+        "run_tests",
+        "reset",
+        "reset",
+        "reset",
+        "patch",
+        "install_dep",
+        "install_dep",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 14,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 6.70000008540228e-05,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 1,
+      "oracle_steps": 14,
+      "real_actions": 14,
+      "real_resets": 1,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "install_dep",
+        "patch",
+        "install_dep",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 4,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 0.00022783300119044725,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 10,
+      "oracle_steps": 90,
+      "real_actions": 90,
+      "real_resets": 10,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "configure",
+        "install_dep",
+        "patch",
+        "run_tests",
+        "configure",
+        "reset",
+        "patch",
+        "install_dep",
+        "patch",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 10,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 3.2541998734814115e-05,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 1,
+      "oracle_steps": 10,
+      "real_actions": 10,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "install_dep",
+        "patch",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 0.00019695899936778005,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 12,
+      "oracle_steps": 122,
+      "real_actions": 122,
+      "real_resets": 12,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "install_dep",
+        "patch",
+        "reset",
+        "install_dep",
+        "install_dep",
+        "patch",
+        "patch",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 8,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 0.00016529100139450748,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 10,
+      "oracle_steps": 107,
+      "real_actions": 107,
+      "real_resets": 10,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "patch",
+        "install_dep",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 0.00015795800027262885,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 9,
+      "oracle_steps": 98,
+      "real_actions": 98,
+      "real_resets": 9,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "patch",
+        "install_dep",
+        "install_dep",
+        "configure",
+        "reset",
+        "run_tests",
+        "reset",
+        "reset",
+        "reset",
+        "patch",
+        "install_dep",
+        "install_dep",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 13,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 2.4040999051067047e-05,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 1,
+      "oracle_steps": 13,
+      "real_actions": 13,
+      "real_resets": 1,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": [
+        "patch",
+        "install_dep",
+        "run_tests"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 2.9834000088158064e-05,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 3,
+      "oracle_steps": 17,
+      "real_actions": 17,
+      "real_resets": 3,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 0.0003938750014640391,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 71,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 71,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 0.00038333399970724713,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 71,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 71,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 0.00040837499909684993,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 71,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 71,
+      "seed": 3
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 0.00047220800115610473,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "w_method",
+      "oracle_resets": 82,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 82,
+      "seed": 1
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 0.00040749999971012585,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "w_method",
+      "oracle_resets": 82,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 82,
+      "seed": 2
+    },
+    {
+      "aborted": "action_budget",
+      "adapter": "incompatible_swe_v1_on_v2",
+      "budget_actions": 250,
+      "category": "incompatible reuse",
+      "counterexample": null,
+      "counterexample_found": false,
+      "counterexample_length": null,
+      "defect": {
+        "source_adapter": "sw_v1_require_config",
+        "target_environment": "sw_v2_no_config"
+      },
+      "elapsed_s": 0.000386582998544327,
+      "environment": "sw_v2_no_config",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 9,
+        "transitions": 45
+      },
+      "oracle": "w_method",
+      "oracle_resets": 82,
+      "oracle_steps": 250,
+      "real_actions": 250,
+      "real_resets": 82,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "inc"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 1,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 3.366700002516154e-05,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 1,
+      "oracle_steps": 1,
+      "real_actions": 1,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "reset",
+        "reset",
+        "dec"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 3,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 1.6040999980759807e-05,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 1,
+      "oracle_steps": 3,
+      "real_actions": 3,
+      "real_resets": 1,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "inc"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 1,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 9.87499879556708e-06,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "random_w_method",
+      "oracle_resets": 1,
+      "oracle_steps": 1,
+      "real_actions": 1,
+      "real_resets": 1,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "inc"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 1,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 2.8375001420499757e-05,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 1,
+      "oracle_steps": 1,
+      "real_actions": 1,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "inc"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 1,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 3.516699871397577e-05,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 1,
+      "oracle_steps": 1,
+      "real_actions": 1,
+      "real_resets": 1,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "inc"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 1,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 2.8792001103283837e-05,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "random_wp_method",
+      "oracle_resets": 1,
+      "oracle_steps": 1,
+      "real_actions": 1,
+      "real_resets": 1,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "inc",
+        "inc",
+        "inc",
+        "inc",
+        "inc",
+        "dec"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 6,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 1.5374998838524334e-05,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 1,
+      "oracle_steps": 6,
+      "real_actions": 6,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "inc",
+        "inc",
+        "inc",
+        "inc",
+        "inc",
+        "inc"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 6,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 1.3374999980442226e-05,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 1,
+      "oracle_steps": 6,
+      "real_actions": 6,
+      "real_resets": 1,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "inc",
+        "inc",
+        "inc",
+        "inc",
+        "inc",
+        "dec"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 6,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 1.3124999895808287e-05,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "state_prefix",
+      "oracle_resets": 1,
+      "oracle_steps": 6,
+      "real_actions": 6,
+      "real_resets": 1,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "inc"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 1,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 5.333999069989659e-06,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 1,
+      "oracle_steps": 1,
+      "real_actions": 1,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "inc"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 1,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 4.667001121561043e-06,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 1,
+      "oracle_steps": 1,
+      "real_actions": 1,
+      "real_resets": 1,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "dec"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 1,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 4.624998837243766e-06,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "random_walk",
+      "oracle_resets": 1,
+      "oracle_steps": 1,
+      "real_actions": 1,
+      "real_resets": 1,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "inc"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 1,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 3.1457999284612015e-05,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 1,
+      "oracle_steps": 1,
+      "real_actions": 1,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "inc"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 1,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 8.290999176097102e-06,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 1,
+      "oracle_steps": 1,
+      "real_actions": 1,
+      "real_resets": 1,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "inc"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 1,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 7.209000614238903e-06,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "wp_method",
+      "oracle_resets": 1,
+      "oracle_steps": 1,
+      "real_actions": 1,
+      "real_resets": 1,
+      "seed": 3
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "dec"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 1,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 1.049999991664663e-05,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "w_method",
+      "oracle_resets": 1,
+      "oracle_steps": 1,
+      "real_actions": 1,
+      "real_resets": 1,
+      "seed": 1
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "dec"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 1,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 9.291999958804809e-06,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "w_method",
+      "oracle_resets": 1,
+      "oracle_steps": 1,
+      "real_actions": 1,
+      "real_resets": 1,
+      "seed": 2
+    },
+    {
+      "aborted": null,
+      "adapter": "stale_polarity_drift",
+      "budget_actions": 250,
+      "category": "stale semantics / drift",
+      "counterexample": [
+        "dec"
+      ],
+      "counterexample_found": true,
+      "counterexample_length": 1,
+      "defect": {
+        "change": "actuator polarity flipped after adapter was learned"
+      },
+      "elapsed_s": 8.75000114319846e-06,
+      "environment": "sm_polarity_drift_drifted",
+      "group": "invalid",
+      "model_stats": {
+        "input_complete": true,
+        "states": 6,
+        "transitions": 24
+      },
+      "oracle": "w_method",
+      "oracle_resets": 1,
+      "oracle_steps": 1,
+      "real_actions": 1,
+      "real_resets": 1,
+      "seed": 3
+    }
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "wall_s": 0.04423262500131386
+}

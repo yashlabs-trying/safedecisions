@@ -1,0 +1,339 @@
+{
+  "comparison_reference": {
+    "safedecisions_phase15_declared_graph_ir": {
+      "cpu_s_per_success": 0.235,
+      "limitations": "human adapters supply vocabulary/operations/most effect semantics; not from-scratch automata learning",
+      "lowering_total_ms_54": 4.81,
+      "model_tokens_per_success": 0,
+      "overall_success": "54/60",
+      "physical_operations_per_success": 3.83,
+      "probes_per_success": 1.33,
+      "source": "reports/phase15/FINAL_SCORECARD.md and reports/phase15/COMPUTE_ECONOMICS.md (commit 1da5337)",
+      "supported_success": "54/54 (adapter-convention family)",
+      "unit_graph_ir_mean_serialized_bytes": "approximately 902 (total 48,684 / 54)",
+      "wall_s_per_success": 0.2724
+    },
+    "schema_agent": {
+      "status": "concurrent schema research workspace had no completed report set at read time; results/bridge_episodes.jsonl only"
+    },
+    "worldcoder_agent": {
+      "intermediate_exact_open_loop_example": {
+        "errors": 0,
+        "first_error": null,
+        "horizon": 10000,
+        "note": "intermediate file shows a declared-model arm, not an end-to-end learned model cost"
+      },
+      "status": "concurrent research workspace at /Users/harshvardhansinghshekhawat/worldcoder-research-20261214 had no completed report set at read time (only intermediate test_e_long_horizon.json)"
+    }
+  },
+  "definitions": {
+    "break_even": "N where learn+verify wall cost + N*model_step_time < N*direct_env_step_time",
+    "end_to_end_cost": "learning + held-out verification (3000 real env predictions) divided by verified predictions; excludes manual interface construction and correction probes"
+  },
+  "representative_cases": [
+    {
+      "break_even_predictions_learning_only": 5709.470918392303,
+      "break_even_predictions_with_verification": 38737.064045771476,
+      "direct_environment_execution": {
+        "cpu_s": 0.011077000000000004,
+        "microseconds_per_step": 0.370666666700951,
+        "resets": 1000,
+        "steps": 30000,
+        "wall_s": 0.01112000000102853
+      },
+      "environment": "sm_toggle_counter",
+      "execution_speedup_env_over_model": 1.9663405992073035,
+      "learning": {
+        "aborted": null,
+        "actions_per_second": 346139.86754206335,
+        "cache_saved": 3,
+        "cpu_s": 0.0010399999999999993,
+        "model_stats": {
+          "input_complete": true,
+          "states": 6,
+          "transitions": 18
+        },
+        "queries_learning": 54,
+        "real_actions": 360,
+        "real_resets": 72,
+        "wall_s": 0.0010400419996585697
+      },
+      "model_execution": {
+        "cpu_s": 0.018786999999999998,
+        "microseconds_per_step": 0.18850582999220933,
+        "steps": 100000,
+        "steps_per_second": 5304875.716795224,
+        "wall_s": 0.018850582999220933
+      },
+      "process_peak_rss_kib": 26951680,
+      "serialized_model_bytes": 1862,
+      "total_cost": {
+        "cpu_s": 0.007053999999999991,
+        "end_to_end_cpu_s_per_verified_prediction": 2.3513333333333303e-06,
+        "end_to_end_ops_per_verified_prediction": 1.12,
+        "end_to_end_wall_s_per_verified_prediction": 2.3521253327392818e-06,
+        "learning_plus_verification_real_actions": 3360,
+        "real_env_operations": 33360,
+        "wall_s": 0.007056375998217845
+      },
+      "verification": {
+        "accuracy": 1.0,
+        "cpu_s": 0.006013999999999992,
+        "episodes": 100,
+        "real_actions": 3000,
+        "retained_correct_predictions": 3000,
+        "steps_per_episode": 30,
+        "wall_s": 0.006016333998559276
+      }
+    },
+    {
+      "break_even_predictions_learning_only": 5028.907405873568,
+      "break_even_predictions_with_verification": 35549.191802312314,
+      "direct_environment_execution": {
+        "cpu_s": 0.010660000000000003,
+        "microseconds_per_step": 0.3561541666689057,
+        "resets": 1000,
+        "steps": 30000,
+        "wall_s": 0.010684625000067172
+      },
+      "environment": "sm_hidden_after_three",
+      "execution_speedup_env_over_model": 1.9267762538397806,
+      "learning": {
+        "aborted": null,
+        "actions_per_second": 354033.66271379543,
+        "cache_saved": 10,
+        "cpu_s": 0.0008610000000000007,
+        "model_stats": {
+          "input_complete": true,
+          "states": 4,
+          "transitions": 12
+        },
+        "queries_learning": 46,
+        "real_actions": 305,
+        "real_resets": 58,
+        "wall_s": 0.0008614999987912597
+      },
+      "model_execution": {
+        "cpu_s": 0.018450000000000008,
+        "microseconds_per_step": 0.18484459000319475,
+        "steps": 100000,
+        "steps_per_second": 5409950.055788577,
+        "wall_s": 0.018484459000319475
+      },
+      "process_peak_rss_kib": 27017216,
+      "serialized_model_bytes": 895,
+      "total_cost": {
+        "cpu_s": 0.006090999999999999,
+        "end_to_end_cpu_s_per_verified_prediction": 2.0303333333333333e-06,
+        "end_to_end_ops_per_verified_prediction": 1.1016666666666666,
+        "end_to_end_wall_s_per_verified_prediction": 2.029972332820762e-06,
+        "learning_plus_verification_real_actions": 3305,
+        "real_env_operations": 33305,
+        "wall_s": 0.006089916998462286
+      },
+      "verification": {
+        "accuracy": 1.0,
+        "cpu_s": 0.0052299999999999985,
+        "episodes": 100,
+        "real_actions": 3000,
+        "retained_correct_predictions": 3000,
+        "steps_per_episode": 30,
+        "wall_s": 0.005228416999671026
+      }
+    },
+    {
+      "break_even_predictions_learning_only": 3931.5567383817593,
+      "break_even_predictions_with_verification": 16621.330355531853,
+      "direct_environment_execution": {
+        "cpu_s": 0.03170899999999999,
+        "microseconds_per_step": 1.058280533349413,
+        "resets": 1000,
+        "steps": 30000,
+        "wall_s": 0.03174841600048239
+      },
+      "environment": "fs_v1_cap3",
+      "execution_speedup_env_over_model": 4.936412875850375,
+      "learning": {
+        "aborted": null,
+        "actions_per_second": 248957.6781343422,
+        "cache_saved": 5,
+        "cpu_s": 0.0033170000000000144,
+        "model_stats": {
+          "input_complete": true,
+          "states": 7,
+          "transitions": 35
+        },
+        "queries_learning": 175,
+        "real_actions": 826,
+        "real_resets": 196,
+        "wall_s": 0.0033178329995280365
+      },
+      "model_execution": {
+        "cpu_s": 0.02133300000000002,
+        "microseconds_per_step": 0.21438249999846448,
+        "steps": 100000,
+        "steps_per_second": 4664559.840505463,
+        "wall_s": 0.021438249999846448
+      },
+      "process_peak_rss_kib": 27246592,
+      "serialized_model_bytes": 5960,
+      "total_cost": {
+        "cpu_s": 0.013953000000000021,
+        "end_to_end_cpu_s_per_verified_prediction": 4.651000000000007e-06,
+        "end_to_end_ops_per_verified_prediction": 1.2753333333333334,
+        "end_to_end_wall_s_per_verified_prediction": 4.675569332903251e-06,
+        "learning_plus_verification_real_actions": 3826,
+        "real_env_operations": 33826,
+        "wall_s": 0.014026707998709753
+      },
+      "verification": {
+        "accuracy": 1.0,
+        "cpu_s": 0.010636000000000007,
+        "episodes": 100,
+        "real_actions": 3000,
+        "retained_correct_predictions": 3000,
+        "steps_per_episode": 30,
+        "wall_s": 0.010708874999181717
+      }
+    },
+    {
+      "break_even_predictions_learning_only": 13682.467506031366,
+      "break_even_predictions_with_verification": 39560.414612868226,
+      "direct_environment_execution": {
+        "cpu_s": 0.013398999999999994,
+        "microseconds_per_step": 0.4468152666959213,
+        "resets": 1000,
+        "steps": 30000,
+        "wall_s": 0.01340445800087764
+      },
+      "environment": "sw_v1_require_config",
+      "execution_speedup_env_over_model": 2.298723093197469,
+      "learning": {
+        "aborted": null,
+        "actions_per_second": 322524.6091775438,
+        "cache_saved": 5,
+        "cpu_s": 0.003453999999999985,
+        "model_stats": {
+          "input_complete": true,
+          "states": 9,
+          "transitions": 45
+        },
+        "queries_learning": 225,
+        "real_actions": 1114,
+        "real_resets": 252,
+        "wall_s": 0.0034539999996923143
+      },
+      "model_execution": {
+        "cpu_s": 0.019422999999999996,
+        "microseconds_per_step": 0.1943754199965042,
+        "steps": 100000,
+        "steps_per_second": 5144683.417368229,
+        "wall_s": 0.01943754199965042
+      },
+      "process_peak_rss_kib": 27541504,
+      "serialized_model_bytes": 5773,
+      "total_cost": {
+        "cpu_s": 0.009986999999999996,
+        "end_to_end_cpu_s_per_verified_prediction": 3.3289999999999985e-06,
+        "end_to_end_ops_per_verified_prediction": 1.3713333333333333,
+        "end_to_end_wall_s_per_verified_prediction": 3.328875000079279e-06,
+        "learning_plus_verification_real_actions": 4114,
+        "real_env_operations": 34114,
+        "wall_s": 0.009986625000237837
+      },
+      "verification": {
+        "accuracy": 1.0,
+        "cpu_s": 0.006533000000000011,
+        "episodes": 100,
+        "real_actions": 3000,
+        "retained_correct_predictions": 3000,
+        "steps_per_episode": 30,
+        "wall_s": 0.006532625000545522
+      }
+    },
+    {
+      "break_even_predictions_learning_only": 57855.47623289345,
+      "break_even_predictions_with_verification": 81913.51173829443,
+      "direct_environment_execution": {
+        "cpu_s": 0.01622800000000002,
+        "microseconds_per_step": 0.5411305333230606,
+        "resets": 1000,
+        "steps": 30000,
+        "wall_s": 0.016233915999691817
+      },
+      "environment": "res_v1_cap2",
+      "execution_speedup_env_over_model": 2.68978294717773,
+      "learning": {
+        "aborted": null,
+        "actions_per_second": 330841.9768013372,
+        "cache_saved": 6,
+        "cpu_s": 0.01965200000000003,
+        "model_stats": {
+          "input_complete": true,
+          "states": 30,
+          "transitions": 180
+        },
+        "queries_learning": 1080,
+        "real_actions": 6507,
+        "real_resets": 1170,
+        "wall_s": 0.01966800000082003
+      },
+      "model_execution": {
+        "cpu_s": 0.020104999999999984,
+        "microseconds_per_step": 0.2011800000036601,
+        "steps": 100000,
+        "steps_per_second": 4970673.029037712,
+        "wall_s": 0.02011800000036601
+      },
+      "process_peak_rss_kib": 29163520,
+      "serialized_model_bytes": 27163,
+      "total_cost": {
+        "cpu_s": 0.027831000000000022,
+        "end_to_end_cpu_s_per_verified_prediction": 9.277000000000008e-06,
+        "end_to_end_ops_per_verified_prediction": 3.169,
+        "end_to_end_wall_s_per_verified_prediction": 9.282180667166054e-06,
+        "learning_plus_verification_real_actions": 9507,
+        "real_env_operations": 39507,
+        "wall_s": 0.027846542001498165
+      },
+      "verification": {
+        "accuracy": 1.0,
+        "cpu_s": 0.008178999999999992,
+        "episodes": 100,
+        "real_actions": 3000,
+        "retained_correct_predictions": 3000,
+        "steps_per_episode": 30,
+        "wall_s": 0.008178542000678135
+      }
+    }
+  ],
+  "test_a_all_run_economics": {
+    "all_36": {
+      "elapsed_s": 7.17211141199914,
+      "mean_real_actions": 11042.388888888889,
+      "median_elapsed_s": 0.19094720899920503,
+      "n": 36,
+      "queries_learning": 65535,
+      "real_actions": 397526,
+      "resets": 66305
+    },
+    "completed_accurate": {
+      "elapsed_s": 1.0494322880003892,
+      "mean_real_actions": 3194.8888888888887,
+      "median_elapsed_s": 0.02342983299968182,
+      "n": 18,
+      "queries_learning": 10754,
+      "real_actions": 57508,
+      "resets": 11507
+    },
+    "completed_or_model_available": {
+      "elapsed_s": 1.34827995500018,
+      "mean_real_actions": 4079.3684210526317,
+      "median_elapsed_s": 0.02342983299968182,
+      "n": 19,
+      "queries_learning": 12754,
+      "real_actions": 77508,
+      "resets": 13508
+    }
+  }
+}

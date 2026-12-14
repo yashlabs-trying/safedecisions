@@ -1,0 +1,286 @@
+b_hidden         b=   0 random+RPNI=NA exhaustive+RPNI=NA lstar=NA kv=NA lsharp=NA
+b_hidden         b=   1 random+RPNI=0.337 exhaustive+RPNI=0.272 lstar=NA kv=NA lsharp=NA
+b_hidden         b=   5 random+RPNI=0.633 exhaustive+RPNI=0.905 lstar=NA kv=0.905 lsharp=0.905
+b_hidden         b=  10 random+RPNI=0.905 exhaustive+RPNI=0.905 lstar=NA kv=0.905 lsharp=0.905
+b_hidden         b=  20 random+RPNI=0.905 exhaustive+RPNI=0.905 lstar=0.905 kv=0.905 lsharp=0.905
+b_hidden         b=  50 random+RPNI=1.000 exhaustive+RPNI=0.929 lstar=0.905 kv=0.905 lsharp=0.905
+b_hidden         b= 100 random+RPNI=0.929 exhaustive+RPNI=0.929 lstar=0.905 kv=0.905 lsharp=1.000
+b_hidden         b= 500 random+RPNI=1.000 exhaustive+RPNI=1.000 lstar=0.905 kv=0.905 lsharp=0.905
+b_hidden         b=1000 random+RPNI=1.000 exhaustive+RPNI=1.000 lstar=1.000 kv=1.000 lsharp=1.000
+b_fs_cap3        b=   0 random+RPNI=NA exhaustive+RPNI=NA lstar=NA kv=NA lsharp=NA
+b_fs_cap3        b=   1 random+RPNI=0.079 exhaustive+RPNI=0.069 lstar=NA kv=NA lsharp=NA
+b_fs_cap3        b=   5 random+RPNI=0.301 exhaustive+RPNI=0.380 lstar=NA kv=0.380 lsharp=0.380
+b_fs_cap3        b=  10 random+RPNI=0.176 exhaustive+RPNI=0.307 lstar=NA kv=0.380 lsharp=0.380
+b_fs_cap3        b=  20 random+RPNI=0.280 exhaustive+RPNI=0.396 lstar=NA kv=0.380 lsharp=0.380
+b_fs_cap3        b=  50 random+RPNI=0.456 exhaustive+RPNI=0.570 lstar=NA kv=0.380 lsharp=0.380
+b_fs_cap3        b= 100 random+RPNI=0.474 exhaustive+RPNI=0.614 lstar=NA kv=0.689 lsharp=0.912
+b_fs_cap3        b= 500 random+RPNI=0.918 exhaustive+RPNI=0.763 lstar=NA kv=1.000 lsharp=1.000
+b_fs_cap3        b=1000 random+RPNI=0.974 exhaustive+RPNI=0.881 lstar=1.000 kv=1.000 lsharp=1.000
+b_db_basic       b=   0 random+RPNI=NA exhaustive+RPNI=NA lstar=NA kv=NA lsharp=NA
+b_db_basic       b=   1 random+RPNI=0.044 exhaustive+RPNI=0.043 lstar=NA kv=NA lsharp=NA
+b_db_basic       b=   5 random+RPNI=0.198 exhaustive+RPNI=0.215 lstar=NA kv=NA lsharp=NA
+b_db_basic       b=  10 random+RPNI=0.085 exhaustive+RPNI=0.213 lstar=NA kv=0.300 lsharp=0.300
+b_db_basic       b=  20 random+RPNI=0.260 exhaustive+RPNI=0.351 lstar=NA kv=0.300 lsharp=0.300
+b_db_basic       b=  50 random+RPNI=0.454 exhaustive+RPNI=0.415 lstar=NA kv=0.300 lsharp=0.300
+b_db_basic       b= 100 random+RPNI=0.409 exhaustive+RPNI=0.474 lstar=NA kv=0.300 lsharp=0.300
+b_db_basic       b= 500 random+RPNI=0.868 exhaustive+RPNI=0.639 lstar=NA kv=1.000 lsharp=1.000
+b_db_basic       b=1000 random+RPNI=0.876 exhaustive+RPNI=0.817 lstar=1.000 kv=1.000 lsharp=1.000
+b_swe_basic      b=   0 random+RPNI=NA exhaustive+RPNI=NA lstar=NA kv=NA lsharp=NA
+b_swe_basic      b=   1 random+RPNI=0.090 exhaustive+RPNI=0.093 lstar=NA kv=NA lsharp=NA
+b_swe_basic      b=   5 random+RPNI=0.550 exhaustive+RPNI=0.647 lstar=NA kv=0.647 lsharp=0.647
+b_swe_basic      b=  10 random+RPNI=0.368 exhaustive+RPNI=0.528 lstar=NA kv=0.647 lsharp=0.647
+b_swe_basic      b=  20 random+RPNI=0.444 exhaustive+RPNI=0.547 lstar=NA kv=0.647 lsharp=0.647
+b_swe_basic      b=  50 random+RPNI=0.429 exhaustive+RPNI=0.704 lstar=NA kv=0.392 lsharp=0.704
+b_swe_basic      b= 100 random+RPNI=0.511 exhaustive+RPNI=0.719 lstar=NA kv=0.647 lsharp=0.647
+b_swe_basic      b= 500 random+RPNI=0.748 exhaustive+RPNI=0.781 lstar=NA kv=1.000 lsharp=1.000
+b_swe_basic      b=1000 random+RPNI=0.950 exhaustive+RPNI=0.856 lstar=1.000 kv=0.931 lsharp=1.000
+{
+  "b_hidden": {
+    "exhaustive+RPNI": {
+      "min_budget_ge_90": 5,
+      "min_budget_ge_95": 500,
+      "min_budget_ge_99": 500,
+      "min_budget_ge_100": 500,
+      "best_accuracy": 1.0,
+      "best_model_stats": {
+        "states": 4,
+        "transitions": 12,
+        "input_complete": true
+      }
+    },
+    "kv": {
+      "min_budget_ge_90": 5,
+      "min_budget_ge_95": 1000,
+      "min_budget_ge_99": 1000,
+      "min_budget_ge_100": 1000,
+      "best_accuracy": 1.0,
+      "best_model_stats": {
+        "states": 4,
+        "transitions": 12,
+        "input_complete": true
+      }
+    },
+    "lsharp": {
+      "min_budget_ge_90": 5,
+      "min_budget_ge_95": 100,
+      "min_budget_ge_99": 100,
+      "min_budget_ge_100": 100,
+      "best_accuracy": 1.0,
+      "best_model_stats": {
+        "states": 4,
+        "transitions": 12,
+        "input_complete": true
+      }
+    },
+    "lstar": {
+      "min_budget_ge_90": 20,
+      "min_budget_ge_95": 1000,
+      "min_budget_ge_99": 1000,
+      "min_budget_ge_100": 1000,
+      "best_accuracy": 1.0,
+      "best_model_stats": {
+        "states": 4,
+        "transitions": 12,
+        "input_complete": true
+      }
+    },
+    "random+RPNI": {
+      "min_budget_ge_90": 10,
+      "min_budget_ge_95": 50,
+      "min_budget_ge_99": 50,
+      "min_budget_ge_100": 50,
+      "best_accuracy": 1.0,
+      "best_model_stats": {
+        "states": 4,
+        "transitions": 12,
+        "input_complete": true
+      }
+    }
+  },
+  "b_fs_cap3": {
+    "exhaustive+RPNI": {
+      "min_budget_ge_90": null,
+      "min_budget_ge_95": null,
+      "min_budget_ge_99": null,
+      "min_budget_ge_100": null,
+      "best_accuracy": 0.881,
+      "best_model_stats": {
+        "states": 7,
+        "transitions": 35,
+        "input_complete": true
+      }
+    },
+    "kv": {
+      "min_budget_ge_90": 500,
+      "min_budget_ge_95": 500,
+      "min_budget_ge_99": 500,
+      "min_budget_ge_100": 500,
+      "best_accuracy": 1.0,
+      "best_model_stats": {
+        "states": 7,
+        "transitions": 35,
+        "input_complete": true
+      }
+    },
+    "lsharp": {
+      "min_budget_ge_90": 100,
+      "min_budget_ge_95": 500,
+      "min_budget_ge_99": 500,
+      "min_budget_ge_100": 500,
+      "best_accuracy": 1.0,
+      "best_model_stats": {
+        "states": 7,
+        "transitions": 35,
+        "input_complete": true
+      }
+    },
+    "lstar": {
+      "min_budget_ge_90": 1000,
+      "min_budget_ge_95": 1000,
+      "min_budget_ge_99": 1000,
+      "min_budget_ge_100": 1000,
+      "best_accuracy": 1.0,
+      "best_model_stats": {
+        "states": 7,
+        "transitions": 35,
+        "input_complete": true
+      }
+    },
+    "random+RPNI": {
+      "min_budget_ge_90": 500,
+      "min_budget_ge_95": 1000,
+      "min_budget_ge_99": null,
+      "min_budget_ge_100": null,
+      "best_accuracy": 0.974,
+      "best_model_stats": {
+        "states": 11,
+        "transitions": 55,
+        "input_complete": true
+      }
+    }
+  },
+  "b_db_basic": {
+    "exhaustive+RPNI": {
+      "min_budget_ge_90": null,
+      "min_budget_ge_95": null,
+      "min_budget_ge_99": null,
+      "min_budget_ge_100": null,
+      "best_accuracy": 0.8165,
+      "best_model_stats": {
+        "states": 6,
+        "transitions": 42,
+        "input_complete": true
+      }
+    },
+    "kv": {
+      "min_budget_ge_90": 500,
+      "min_budget_ge_95": 500,
+      "min_budget_ge_99": 500,
+      "min_budget_ge_100": 500,
+      "best_accuracy": 1.0,
+      "best_model_stats": {
+        "states": 6,
+        "transitions": 42,
+        "input_complete": true
+      }
+    },
+    "lsharp": {
+      "min_budget_ge_90": 500,
+      "min_budget_ge_95": 500,
+      "min_budget_ge_99": 500,
+      "min_budget_ge_100": 500,
+      "best_accuracy": 1.0,
+      "best_model_stats": {
+        "states": 6,
+        "transitions": 42,
+        "input_complete": true
+      }
+    },
+    "lstar": {
+      "min_budget_ge_90": 1000,
+      "min_budget_ge_95": 1000,
+      "min_budget_ge_99": 1000,
+      "min_budget_ge_100": 1000,
+      "best_accuracy": 1.0,
+      "best_model_stats": {
+        "states": 6,
+        "transitions": 42,
+        "input_complete": true
+      }
+    },
+    "random+RPNI": {
+      "min_budget_ge_90": null,
+      "min_budget_ge_95": null,
+      "min_budget_ge_99": null,
+      "min_budget_ge_100": null,
+      "best_accuracy": 0.876,
+      "best_model_stats": {
+        "states": 14,
+        "transitions": 98,
+        "input_complete": true
+      }
+    }
+  },
+  "b_swe_basic": {
+    "exhaustive+RPNI": {
+      "min_budget_ge_90": null,
+      "min_budget_ge_95": null,
+      "min_budget_ge_99": null,
+      "min_budget_ge_100": null,
+      "best_accuracy": 0.856,
+      "best_model_stats": {
+        "states": 8,
+        "transitions": 40,
+        "input_complete": true
+      }
+    },
+    "kv": {
+      "min_budget_ge_90": 500,
+      "min_budget_ge_95": 500,
+      "min_budget_ge_99": 500,
+      "min_budget_ge_100": 500,
+      "best_accuracy": 1.0,
+      "best_model_stats": {
+        "states": 8,
+        "transitions": 40,
+        "input_complete": true
+      }
+    },
+    "lsharp": {
+      "min_budget_ge_90": 500,
+      "min_budget_ge_95": 500,
+      "min_budget_ge_99": 500,
+      "min_budget_ge_100": 500,
+      "best_accuracy": 1.0,
+      "best_model_stats": {
+        "states": 9,
+        "transitions": 45,
+        "input_complete": true
+      }
+    },
+    "lstar": {
+      "min_budget_ge_90": 1000,
+      "min_budget_ge_95": 1000,
+      "min_budget_ge_99": 1000,
+      "min_budget_ge_100": 1000,
+      "best_accuracy": 1.0,
+      "best_model_stats": {
+        "states": 9,
+        "transitions": 45,
+        "input_complete": true
+      }
+    },
+    "random+RPNI": {
+      "min_budget_ge_90": 1000,
+      "min_budget_ge_95": null,
+      "min_budget_ge_99": null,
+      "min_budget_ge_100": null,
+      "best_accuracy": 0.9495,
+      "best_model_stats": {
+        "states": 11,
+        "transitions": 55,
+        "input_complete": true
+      }
+    }
+  }
+}

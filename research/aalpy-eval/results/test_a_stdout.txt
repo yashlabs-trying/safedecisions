@@ -1,0 +1,149 @@
+sm_toggle_counter                    actions= 3 states=6 real= 360 t=0.00s aborted=None acc=1.0
+sm_hidden_after_three                actions= 3 states=4 real= 305 t=0.00s aborted=None acc=1.0
+sm_combo_lock                        actions= 3 states=4 real= 278 t=0.00s aborted=None acc=1.0
+sm_unbounded_counter                 actions= 3 states=None real=20000 t=0.19s aborted=budget: action budget 20000 exhausted on sm_unbounded_counter acc=None
+sm_nondet_flaky                      actions= 3 states=None real=  18 t=0.00s aborted=NonDeterminismError: Non-determinism detected.
+Error inserting: ('send',)
+Conflict detected: {"last":"drop","mode":"good"} vs {"last":"ok","mode":"good"}
+Expected Output: ('{"last":"drop","mode":"good"}',)
+Received output: ('{"last":"ok","mode":"good"}',) acc=None
+sm_polarity_drift                    actions= 4 states=6 real= 621 t=0.01s aborted=None acc=1.0
+fs_frozen_reality_qual               actions=10 states=None real=20000 t=0.40s aborted=budget: action budget 20000 exhausted on fs_frozen_reality_qual acc=None
+fs_v1_cap3                           actions= 5 states=7 real= 826 t=0.02s aborted=None acc=1.0
+fs_v2_unbounded                      actions= 5 states=None real=20000 t=0.38s aborted=budget: action budget 20000 exhausted on fs_v2_unbounded acc=None
+fs_v3_two_files_cap4                 actions= 8 states=None real=20000 t=0.48s aborted=budget: action budget 20000 exhausted on fs_v3_two_files_cap4 acc=None
+fs_v4_two_files_unbounded            actions=10 states=None real=20000 t=0.54s aborted=budget: action budget 20000 exhausted on fs_v4_two_files_unbounded acc=None
+fs_v5_hidden_perms                   actions=10 states=None real=20000 t=0.46s aborted=budget: action budget 20000 exhausted on fs_v5_hidden_perms acc=None
+db_frozen_sqlite                     actions=29 states=None real=20000 t=0.43s aborted=budget: action budget 20000 exhausted on db_frozen_sqlite acc=None
+db_v1_basic                          actions= 7 states=6 real=1096 t=0.03s aborted=None acc=1.0
+db_v2_no_trigger                     actions= 9 states=8 real=2328 t=0.06s aborted=None acc=1.0
+db_v3_txn                            actions=10 states=None real=20000 t=0.45s aborted=budget: action budget 20000 exhausted on db_v3_txn acc=None
+db_v4_two_rows                       actions=12 states=18 real=10467 t=0.28s aborted=None acc=1.0
+db_v5_txn_no_trigger                 actions=12 states=None real=20000 t=0.49s aborted=budget: action budget 20000 exhausted on db_v5_txn_no_trigger acc=None
+sw_frozen_git                        actions= 7 states=None real=20000 t=0.28s aborted=budget: action budget 20000 exhausted on sw_frozen_git acc=None
+sw_frozen_swe                        actions= 4 states=None real=20000 t=0.23s aborted=budget: action budget 20000 exhausted on sw_frozen_swe acc=None
+sw_v1_require_config                 actions= 5 states=9 real=1114 t=0.01s aborted=None acc=1.0
+sw_v2_no_config                      actions= 5 states=10 real=1272 t=0.01s aborted=None acc=1.0
+sw_v3_two_deps                       actions= 5 states=13 real=2062 t=0.02s aborted=None acc=1.0
+sw_v4_order_matters                  actions= 5 states=8 real= 928 t=0.01s aborted=None acc=1.0
+res_frozen_infra                     actions=13 states=None real=20000 t=0.31s aborted=budget: action budget 20000 exhausted on res_frozen_infra acc=None
+res_v1_cap2                          actions= 6 states=30 real=6507 t=0.11s aborted=None acc=1.0
+res_v2_cap1                          actions= 6 states=28 real=5496 t=0.10s aborted=None acc=1.0
+res_v3_threshold                     actions= 6 states=16 real=2862 t=0.05s aborted=None acc=1.0
+res_v4_hidden_mode                   actions= 6 states=30 real=10135 t=0.14s aborted=None acc=1.0
+res_v5_high_cap                      actions= 6 states=42 real=10155 t=0.18s aborted=None acc=1.0
+dist_frozen_dist                     actions= 4 states=None real=20000 t=0.29s aborted=budget: action budget 20000 exhausted on dist_frozen_dist acc=None
+dist_v1_delay2                       actions= 5 states=None real=20000 t=0.30s aborted=budget: action budget 20000 exhausted on dist_v1_delay2 acc=None
+dist_v2_delay1                       actions= 5 states=80 real=20000 t=0.30s aborted=budget: action budget 20000 exhausted on dist_v2_delay1 acc=1.0
+dist_v3_delay3_hidden                actions= 5 states=6 real= 696 t=0.01s aborted=None acc=0.9996666666666667
+dist_v4_unbounded                    actions= 5 states=None real=20000 t=0.30s aborted=budget: action budget 20000 exhausted on dist_v4_unbounded acc=None
+dist_v5_worker_down                  actions= 5 states=None real=20000 t=0.29s aborted=budget: action budget 20000 exhausted on dist_v5_worker_down acc=None
+{
+  "suite_size": 36,
+  "completed": 18,
+  "model_available": 19,
+  "accuracy_ge_0_95": 19,
+  "accuracy_ge_0_99": 19,
+  "by_family": {
+    "databases": {
+      "n": 6,
+      "completed": 3,
+      "model_available": 3,
+      "exact_or_high_accuracy": 3
+    },
+    "distributed_workflows": {
+      "n": 6,
+      "completed": 1,
+      "model_available": 2,
+      "exact_or_high_accuracy": 2
+    },
+    "filesystems": {
+      "n": 6,
+      "completed": 1,
+      "model_available": 1,
+      "exact_or_high_accuracy": 1
+    },
+    "resource_management": {
+      "n": 6,
+      "completed": 5,
+      "model_available": 5,
+      "exact_or_high_accuracy": 5
+    },
+    "software_systems": {
+      "n": 6,
+      "completed": 4,
+      "model_available": 4,
+      "exact_or_high_accuracy": 4
+    },
+    "state_machines": {
+      "n": 6,
+      "completed": 4,
+      "model_available": 4,
+      "exact_or_high_accuracy": 4
+    }
+  },
+  "by_tag": {
+    "delayed_effect": {
+      "n": 5,
+      "completed": 1,
+      "accuracy_ge_0_95": 1
+    },
+    "drift": {
+      "n": 1,
+      "completed": 1,
+      "accuracy_ge_0_95": 1
+    },
+    "finite_small": {
+      "n": 29,
+      "completed": 18,
+      "accuracy_ge_0_95": 19
+    },
+    "frozen_reality_qual": {
+      "n": 6,
+      "completed": 0,
+      "accuracy_ge_0_95": 0
+    },
+    "hidden_state": {
+      "n": 2,
+      "completed": 2,
+      "accuracy_ge_0_95": 2
+    },
+    "large_alphabet": {
+      "n": 3,
+      "completed": 0,
+      "accuracy_ge_0_95": 0
+    },
+    "nondeterministic": {
+      "n": 1,
+      "completed": 0,
+      "accuracy_ge_0_95": 0
+    },
+    "parameterized": {
+      "n": 25,
+      "completed": 14,
+      "accuracy_ge_0_95": 15
+    },
+    "partial_obs": {
+      "n": 2,
+      "completed": 1,
+      "accuracy_ge_0_95": 1
+    },
+    "stochastic": {
+      "n": 1,
+      "completed": 0,
+      "accuracy_ge_0_95": 0
+    },
+    "transactional": {
+      "n": 2,
+      "completed": 0,
+      "accuracy_ge_0_95": 0
+    },
+    "unbounded": {
+      "n": 7,
+      "completed": 0,
+      "accuracy_ge_0_95": 0
+    }
+  },
+  "total_wall_s": 7.4390187919998425,
+  "process_peak_rss_kib": 48496640
+}

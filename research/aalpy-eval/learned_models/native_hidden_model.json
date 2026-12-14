@@ -1,0 +1,81 @@
+{
+  "type": "mealy",
+  "states": [
+    {
+      "id": "s0",
+      "index": 0,
+      "initial": true,
+      "transitions": {
+        "activate": {
+          "output": "{\"last\":\"tick\"}",
+          "target": 1
+        },
+        "query": {
+          "output": "{\"last\":\"normal\"}",
+          "target": 0
+        },
+        "clear": {
+          "output": "{\"last\":\"clear\"}",
+          "target": 0
+        }
+      }
+    },
+    {
+      "id": "s1",
+      "index": 1,
+      "initial": false,
+      "transitions": {
+        "activate": {
+          "output": "{\"last\":\"tick\"}",
+          "target": 2
+        },
+        "query": {
+          "output": "{\"last\":\"normal\"}",
+          "target": 1
+        },
+        "clear": {
+          "output": "{\"last\":\"clear\"}",
+          "target": 0
+        }
+      }
+    },
+    {
+      "id": "s2",
+      "index": 2,
+      "initial": false,
+      "transitions": {
+        "activate": {
+          "output": "{\"last\":\"alarm\"}",
+          "target": 3
+        },
+        "query": {
+          "output": "{\"last\":\"normal\"}",
+          "target": 2
+        },
+        "clear": {
+          "output": "{\"last\":\"clear\"}",
+          "target": 0
+        }
+      }
+    },
+    {
+      "id": "s3",
+      "index": 3,
+      "initial": false,
+      "transitions": {
+        "activate": {
+          "output": "{\"last\":\"alarm\"}",
+          "target": 3
+        },
+        "query": {
+          "output": "{\"last\":\"overdrive\"}",
+          "target": 3
+        },
+        "clear": {
+          "output": "{\"last\":\"clear\"}",
+          "target": 0
+        }
+      }
+    }
+  ]
+}

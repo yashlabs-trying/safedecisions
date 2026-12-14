@@ -1,0 +1,1307 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":3,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":1}",
+     "target": 1
+    },
+    "alloc2": {
+     "output": "{\"capacity\":3,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":2}",
+     "target": 2
+    },
+    "free": {
+     "output": "{\"capacity\":3,\"error\":\"EMPTY\",\"last\":\"free\",\"mode\":0,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":0}",
+     "target": 0
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":3,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":0}",
+     "target": 4
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"error\":\"MIN\",\"last\":\"scale_down\",\"mode\":0,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":0}",
+     "target": 0
+    },
+    "scale_up": {
+     "output": "{\"capacity\":6,\"last\":\"scale_up\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":0}",
+     "target": 3
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":3,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":2}",
+     "target": 2
+    },
+    "alloc2": {
+     "output": "{\"capacity\":3,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":3}",
+     "target": 5
+    },
+    "free": {
+     "output": "{\"capacity\":3,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":0}",
+     "target": 0
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":3,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":1}",
+     "target": 7
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"error\":\"MIN\",\"last\":\"scale_down\",\"mode\":0,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":1}",
+     "target": 1
+    },
+    "scale_up": {
+     "output": "{\"capacity\":6,\"last\":\"scale_up\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":1}",
+     "target": 6
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "index": 2,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":3,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":3}",
+     "target": 5
+    },
+    "alloc2": {
+     "output": "{\"capacity\":3,\"error\":\"CAPACITY\",\"last\":\"alloc2\",\"mode\":0,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":2}",
+     "target": 2
+    },
+    "free": {
+     "output": "{\"capacity\":3,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":1}",
+     "target": 1
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":3,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":2}",
+     "target": 9
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"error\":\"MIN\",\"last\":\"scale_down\",\"mode\":0,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":2}",
+     "target": 2
+    },
+    "scale_up": {
+     "output": "{\"capacity\":6,\"last\":\"scale_up\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":2}",
+     "target": 8
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "index": 3,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":6,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":1}",
+     "target": 6
+    },
+    "alloc2": {
+     "output": "{\"capacity\":6,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":2}",
+     "target": 8
+    },
+    "free": {
+     "output": "{\"capacity\":6,\"error\":\"EMPTY\",\"last\":\"free\",\"mode\":0,\"ok\":false,\"replicas\":2,\"sample\":0,\"used\":0}",
+     "target": 3
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":6,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":0}",
+     "target": 11
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"last\":\"scale_down\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":0}",
+     "target": 0
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"last\":\"scale_up\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":0}",
+     "target": 10
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "index": 4,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":3,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":1}",
+     "target": 7
+    },
+    "alloc2": {
+     "output": "{\"capacity\":3,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":2}",
+     "target": 9
+    },
+    "free": {
+     "output": "{\"capacity\":3,\"error\":\"EMPTY\",\"last\":\"free\",\"mode\":1,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":0}",
+     "target": 4
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":3,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":0}",
+     "target": 0
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"error\":\"MIN\",\"last\":\"scale_down\",\"mode\":1,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":0}",
+     "target": 4
+    },
+    "scale_up": {
+     "output": "{\"capacity\":6,\"last\":\"scale_up\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":0}",
+     "target": 11
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "index": 5,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":3,\"error\":\"CAPACITY\",\"last\":\"alloc\",\"mode\":0,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":3}",
+     "target": 5
+    },
+    "alloc2": {
+     "output": "{\"capacity\":3,\"error\":\"CAPACITY\",\"last\":\"alloc2\",\"mode\":0,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":3}",
+     "target": 5
+    },
+    "free": {
+     "output": "{\"capacity\":3,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":2}",
+     "target": 2
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":3,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":3}",
+     "target": 13
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"error\":\"MIN\",\"last\":\"scale_down\",\"mode\":0,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":3}",
+     "target": 5
+    },
+    "scale_up": {
+     "output": "{\"capacity\":6,\"last\":\"scale_up\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":3}",
+     "target": 12
+    }
+   }
+  },
+  {
+   "id": "s6",
+   "index": 6,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":6,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":2}",
+     "target": 8
+    },
+    "alloc2": {
+     "output": "{\"capacity\":6,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":3}",
+     "target": 12
+    },
+    "free": {
+     "output": "{\"capacity\":6,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":0}",
+     "target": 3
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":6,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":1}",
+     "target": 15
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"last\":\"scale_down\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":1}",
+     "target": 1
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"last\":\"scale_up\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":1}",
+     "target": 14
+    }
+   }
+  },
+  {
+   "id": "s7",
+   "index": 7,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":3,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":2}",
+     "target": 9
+    },
+    "alloc2": {
+     "output": "{\"capacity\":3,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":3}",
+     "target": 13
+    },
+    "free": {
+     "output": "{\"capacity\":3,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":0}",
+     "target": 4
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":3,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":1}",
+     "target": 1
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"error\":\"MIN\",\"last\":\"scale_down\",\"mode\":1,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":1}",
+     "target": 7
+    },
+    "scale_up": {
+     "output": "{\"capacity\":6,\"last\":\"scale_up\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":1}",
+     "target": 15
+    }
+   }
+  },
+  {
+   "id": "s8",
+   "index": 8,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":6,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":3}",
+     "target": 12
+    },
+    "alloc2": {
+     "output": "{\"capacity\":6,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":4}",
+     "target": 16
+    },
+    "free": {
+     "output": "{\"capacity\":6,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":1}",
+     "target": 6
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":6,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":2}",
+     "target": 18
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"last\":\"scale_down\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":2}",
+     "target": 2
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"last\":\"scale_up\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":2}",
+     "target": 17
+    }
+   }
+  },
+  {
+   "id": "s9",
+   "index": 9,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":3,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":3}",
+     "target": 13
+    },
+    "alloc2": {
+     "output": "{\"capacity\":3,\"error\":\"CAPACITY\",\"last\":\"alloc2\",\"mode\":1,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":2}",
+     "target": 9
+    },
+    "free": {
+     "output": "{\"capacity\":3,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":1}",
+     "target": 7
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":3,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":2}",
+     "target": 2
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"error\":\"MIN\",\"last\":\"scale_down\",\"mode\":1,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":2}",
+     "target": 9
+    },
+    "scale_up": {
+     "output": "{\"capacity\":6,\"last\":\"scale_up\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":2}",
+     "target": 18
+    }
+   }
+  },
+  {
+   "id": "s10",
+   "index": 10,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":1}",
+     "target": 14
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":2}",
+     "target": 17
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"error\":\"EMPTY\",\"last\":\"free\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":0}",
+     "target": 10
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":0}",
+     "target": 19
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"last\":\"scale_down\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":0}",
+     "target": 3
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":0}",
+     "target": 10
+    }
+   }
+  },
+  {
+   "id": "s11",
+   "index": 11,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":6,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":1}",
+     "target": 15
+    },
+    "alloc2": {
+     "output": "{\"capacity\":6,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":2}",
+     "target": 18
+    },
+    "free": {
+     "output": "{\"capacity\":6,\"error\":\"EMPTY\",\"last\":\"free\",\"mode\":1,\"ok\":false,\"replicas\":2,\"sample\":0,\"used\":0}",
+     "target": 11
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":6,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":0}",
+     "target": 3
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"last\":\"scale_down\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":0}",
+     "target": 4
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"last\":\"scale_up\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":0}",
+     "target": 19
+    }
+   }
+  },
+  {
+   "id": "s12",
+   "index": 12,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":6,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":4}",
+     "target": 16
+    },
+    "alloc2": {
+     "output": "{\"capacity\":6,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":5}",
+     "target": 20
+    },
+    "free": {
+     "output": "{\"capacity\":6,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":2}",
+     "target": 8
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":6,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":3}",
+     "target": 22
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"last\":\"scale_down\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":3}",
+     "target": 5
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"last\":\"scale_up\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":3}",
+     "target": 21
+    }
+   }
+  },
+  {
+   "id": "s13",
+   "index": 13,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":3,\"error\":\"CAPACITY\",\"last\":\"alloc\",\"mode\":1,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":3}",
+     "target": 13
+    },
+    "alloc2": {
+     "output": "{\"capacity\":3,\"error\":\"CAPACITY\",\"last\":\"alloc2\",\"mode\":1,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":3}",
+     "target": 13
+    },
+    "free": {
+     "output": "{\"capacity\":3,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":2}",
+     "target": 9
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":3,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":3}",
+     "target": 5
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"error\":\"MIN\",\"last\":\"scale_down\",\"mode\":1,\"ok\":false,\"replicas\":1,\"sample\":0,\"used\":3}",
+     "target": 13
+    },
+    "scale_up": {
+     "output": "{\"capacity\":6,\"last\":\"scale_up\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":3}",
+     "target": 22
+    }
+   }
+  },
+  {
+   "id": "s14",
+   "index": 14,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":2}",
+     "target": 17
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":3}",
+     "target": 21
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":0}",
+     "target": 10
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":1}",
+     "target": 23
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"last\":\"scale_down\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":1}",
+     "target": 6
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":1}",
+     "target": 14
+    }
+   }
+  },
+  {
+   "id": "s15",
+   "index": 15,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":6,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":2}",
+     "target": 18
+    },
+    "alloc2": {
+     "output": "{\"capacity\":6,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":3}",
+     "target": 22
+    },
+    "free": {
+     "output": "{\"capacity\":6,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":0}",
+     "target": 11
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":6,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":1}",
+     "target": 6
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"last\":\"scale_down\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":1}",
+     "target": 7
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"last\":\"scale_up\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":1}",
+     "target": 23
+    }
+   }
+  },
+  {
+   "id": "s16",
+   "index": 16,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":6,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":5}",
+     "target": 20
+    },
+    "alloc2": {
+     "output": "{\"capacity\":6,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":6}",
+     "target": 24
+    },
+    "free": {
+     "output": "{\"capacity\":6,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":3}",
+     "target": 12
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":6,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":4}",
+     "target": 26
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"error\":\"IN_USE\",\"last\":\"scale_down\",\"mode\":0,\"ok\":false,\"replicas\":2,\"sample\":0,\"used\":4}",
+     "target": 16
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"last\":\"scale_up\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":4}",
+     "target": 25
+    }
+   }
+  },
+  {
+   "id": "s17",
+   "index": 17,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":3}",
+     "target": 21
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":4}",
+     "target": 25
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":1}",
+     "target": 14
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":2}",
+     "target": 27
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"last\":\"scale_down\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":2}",
+     "target": 8
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":2}",
+     "target": 17
+    }
+   }
+  },
+  {
+   "id": "s18",
+   "index": 18,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":6,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":3}",
+     "target": 22
+    },
+    "alloc2": {
+     "output": "{\"capacity\":6,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":4}",
+     "target": 26
+    },
+    "free": {
+     "output": "{\"capacity\":6,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":1}",
+     "target": 15
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":6,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":2}",
+     "target": 8
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"last\":\"scale_down\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":2}",
+     "target": 9
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"last\":\"scale_up\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":2}",
+     "target": 27
+    }
+   }
+  },
+  {
+   "id": "s19",
+   "index": 19,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":1}",
+     "target": 23
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":2}",
+     "target": 27
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"error\":\"EMPTY\",\"last\":\"free\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":0}",
+     "target": 19
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":0}",
+     "target": 10
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"last\":\"scale_down\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":0}",
+     "target": 11
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":0}",
+     "target": 19
+    }
+   }
+  },
+  {
+   "id": "s20",
+   "index": 20,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":6,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":6}",
+     "target": 24
+    },
+    "alloc2": {
+     "output": "{\"capacity\":6,\"error\":\"CAPACITY\",\"last\":\"alloc2\",\"mode\":0,\"ok\":false,\"replicas\":2,\"sample\":0,\"used\":5}",
+     "target": 20
+    },
+    "free": {
+     "output": "{\"capacity\":6,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":4}",
+     "target": 16
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":6,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":5}",
+     "target": 29
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"error\":\"IN_USE\",\"last\":\"scale_down\",\"mode\":0,\"ok\":false,\"replicas\":2,\"sample\":0,\"used\":5}",
+     "target": 20
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"last\":\"scale_up\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":5}",
+     "target": 28
+    }
+   }
+  },
+  {
+   "id": "s21",
+   "index": 21,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":4}",
+     "target": 25
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":5}",
+     "target": 28
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":2}",
+     "target": 17
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":3}",
+     "target": 30
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"last\":\"scale_down\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":3}",
+     "target": 12
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":3}",
+     "target": 21
+    }
+   }
+  },
+  {
+   "id": "s22",
+   "index": 22,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":6,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":4}",
+     "target": 26
+    },
+    "alloc2": {
+     "output": "{\"capacity\":6,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":5}",
+     "target": 29
+    },
+    "free": {
+     "output": "{\"capacity\":6,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":2}",
+     "target": 18
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":6,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":3}",
+     "target": 12
+    },
+    "scale_down": {
+     "output": "{\"capacity\":3,\"last\":\"scale_down\",\"mode\":1,\"ok\":true,\"replicas\":1,\"sample\":0,\"used\":3}",
+     "target": 13
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"last\":\"scale_up\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":3}",
+     "target": 30
+    }
+   }
+  },
+  {
+   "id": "s23",
+   "index": 23,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":2}",
+     "target": 27
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":3}",
+     "target": 30
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":0}",
+     "target": 19
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":1}",
+     "target": 14
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"last\":\"scale_down\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":1}",
+     "target": 15
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":1}",
+     "target": 23
+    }
+   }
+  },
+  {
+   "id": "s24",
+   "index": 24,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":6,\"error\":\"CAPACITY\",\"last\":\"alloc\",\"mode\":0,\"ok\":false,\"replicas\":2,\"sample\":0,\"used\":6}",
+     "target": 24
+    },
+    "alloc2": {
+     "output": "{\"capacity\":6,\"error\":\"CAPACITY\",\"last\":\"alloc2\",\"mode\":0,\"ok\":false,\"replicas\":2,\"sample\":0,\"used\":6}",
+     "target": 24
+    },
+    "free": {
+     "output": "{\"capacity\":6,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":5}",
+     "target": 20
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":6,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":6}",
+     "target": 32
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"error\":\"IN_USE\",\"last\":\"scale_down\",\"mode\":0,\"ok\":false,\"replicas\":2,\"sample\":0,\"used\":6}",
+     "target": 24
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"last\":\"scale_up\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":6}",
+     "target": 31
+    }
+   }
+  },
+  {
+   "id": "s25",
+   "index": 25,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":5}",
+     "target": 28
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":6}",
+     "target": 31
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":3}",
+     "target": 21
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":4}",
+     "target": 33
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"last\":\"scale_down\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":4}",
+     "target": 16
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":4}",
+     "target": 25
+    }
+   }
+  },
+  {
+   "id": "s26",
+   "index": 26,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":6,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":5}",
+     "target": 29
+    },
+    "alloc2": {
+     "output": "{\"capacity\":6,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":6}",
+     "target": 32
+    },
+    "free": {
+     "output": "{\"capacity\":6,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":3}",
+     "target": 22
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":6,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":4}",
+     "target": 16
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"error\":\"IN_USE\",\"last\":\"scale_down\",\"mode\":1,\"ok\":false,\"replicas\":2,\"sample\":0,\"used\":4}",
+     "target": 26
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"last\":\"scale_up\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":4}",
+     "target": 33
+    }
+   }
+  },
+  {
+   "id": "s27",
+   "index": 27,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":3}",
+     "target": 30
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":4}",
+     "target": 33
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":1}",
+     "target": 23
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":2}",
+     "target": 17
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"last\":\"scale_down\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":2}",
+     "target": 18
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":2}",
+     "target": 27
+    }
+   }
+  },
+  {
+   "id": "s28",
+   "index": 28,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":6}",
+     "target": 31
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":7}",
+     "target": 34
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":4}",
+     "target": 25
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":5}",
+     "target": 35
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"last\":\"scale_down\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":5}",
+     "target": 20
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":5}",
+     "target": 28
+    }
+   }
+  },
+  {
+   "id": "s29",
+   "index": 29,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":6,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":6}",
+     "target": 32
+    },
+    "alloc2": {
+     "output": "{\"capacity\":6,\"error\":\"CAPACITY\",\"last\":\"alloc2\",\"mode\":1,\"ok\":false,\"replicas\":2,\"sample\":0,\"used\":5}",
+     "target": 29
+    },
+    "free": {
+     "output": "{\"capacity\":6,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":4}",
+     "target": 26
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":6,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":5}",
+     "target": 20
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"error\":\"IN_USE\",\"last\":\"scale_down\",\"mode\":1,\"ok\":false,\"replicas\":2,\"sample\":0,\"used\":5}",
+     "target": 29
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"last\":\"scale_up\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":5}",
+     "target": 35
+    }
+   }
+  },
+  {
+   "id": "s30",
+   "index": 30,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":4}",
+     "target": 33
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":5}",
+     "target": 35
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":2}",
+     "target": 27
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":3}",
+     "target": 21
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"last\":\"scale_down\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":3}",
+     "target": 22
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":3}",
+     "target": 30
+    }
+   }
+  },
+  {
+   "id": "s31",
+   "index": 31,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":7}",
+     "target": 34
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":8}",
+     "target": 36
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":5}",
+     "target": 28
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":6}",
+     "target": 37
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"last\":\"scale_down\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":6}",
+     "target": 24
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":6}",
+     "target": 31
+    }
+   }
+  },
+  {
+   "id": "s32",
+   "index": 32,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":6,\"error\":\"CAPACITY\",\"last\":\"alloc\",\"mode\":1,\"ok\":false,\"replicas\":2,\"sample\":0,\"used\":6}",
+     "target": 32
+    },
+    "alloc2": {
+     "output": "{\"capacity\":6,\"error\":\"CAPACITY\",\"last\":\"alloc2\",\"mode\":1,\"ok\":false,\"replicas\":2,\"sample\":0,\"used\":6}",
+     "target": 32
+    },
+    "free": {
+     "output": "{\"capacity\":6,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":5}",
+     "target": 29
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":6,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":6}",
+     "target": 24
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"error\":\"IN_USE\",\"last\":\"scale_down\",\"mode\":1,\"ok\":false,\"replicas\":2,\"sample\":0,\"used\":6}",
+     "target": 32
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"last\":\"scale_up\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":6}",
+     "target": 37
+    }
+   }
+  },
+  {
+   "id": "s33",
+   "index": 33,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":5}",
+     "target": 35
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":6}",
+     "target": 37
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":3}",
+     "target": 30
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":4}",
+     "target": 25
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"last\":\"scale_down\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":4}",
+     "target": 26
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":4}",
+     "target": 33
+    }
+   }
+  },
+  {
+   "id": "s34",
+   "index": 34,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":8}",
+     "target": 36
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":9}",
+     "target": 38
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":6}",
+     "target": 31
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":7}",
+     "target": 39
+    },
+    "scale_down": {
+     "output": "{\"capacity\":9,\"error\":\"IN_USE\",\"last\":\"scale_down\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":7}",
+     "target": 34
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":7}",
+     "target": 34
+    }
+   }
+  },
+  {
+   "id": "s35",
+   "index": 35,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":6}",
+     "target": 37
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":7}",
+     "target": 39
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":4}",
+     "target": 33
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":5}",
+     "target": 28
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"last\":\"scale_down\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":5}",
+     "target": 29
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":5}",
+     "target": 35
+    }
+   }
+  },
+  {
+   "id": "s36",
+   "index": 36,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":9}",
+     "target": 38
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"error\":\"CAPACITY\",\"last\":\"alloc2\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":8}",
+     "target": 36
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":7}",
+     "target": 34
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":8}",
+     "target": 40
+    },
+    "scale_down": {
+     "output": "{\"capacity\":9,\"error\":\"IN_USE\",\"last\":\"scale_down\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":8}",
+     "target": 36
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":8}",
+     "target": 36
+    }
+   }
+  },
+  {
+   "id": "s37",
+   "index": 37,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":7}",
+     "target": 39
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":8}",
+     "target": 40
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":5}",
+     "target": 35
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":6}",
+     "target": 31
+    },
+    "scale_down": {
+     "output": "{\"capacity\":6,\"last\":\"scale_down\",\"mode\":1,\"ok\":true,\"replicas\":2,\"sample\":0,\"used\":6}",
+     "target": 32
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":6}",
+     "target": 37
+    }
+   }
+  },
+  {
+   "id": "s38",
+   "index": 38,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"error\":\"CAPACITY\",\"last\":\"alloc\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":9}",
+     "target": 38
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"error\":\"CAPACITY\",\"last\":\"alloc2\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":9}",
+     "target": 38
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":8}",
+     "target": 36
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":9}",
+     "target": 41
+    },
+    "scale_down": {
+     "output": "{\"capacity\":9,\"error\":\"IN_USE\",\"last\":\"scale_down\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":9}",
+     "target": 38
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":0,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":9}",
+     "target": 38
+    }
+   }
+  },
+  {
+   "id": "s39",
+   "index": 39,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":8}",
+     "target": 40
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"last\":\"alloc2\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":9}",
+     "target": 41
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":6}",
+     "target": 37
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":7}",
+     "target": 34
+    },
+    "scale_down": {
+     "output": "{\"capacity\":9,\"error\":\"IN_USE\",\"last\":\"scale_down\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":7}",
+     "target": 39
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":7}",
+     "target": 39
+    }
+   }
+  },
+  {
+   "id": "s40",
+   "index": 40,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"last\":\"alloc\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":9}",
+     "target": 41
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"error\":\"CAPACITY\",\"last\":\"alloc2\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":8}",
+     "target": 40
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":7}",
+     "target": 39
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":8}",
+     "target": 36
+    },
+    "scale_down": {
+     "output": "{\"capacity\":9,\"error\":\"IN_USE\",\"last\":\"scale_down\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":8}",
+     "target": 40
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":8}",
+     "target": 40
+    }
+   }
+  },
+  {
+   "id": "s41",
+   "index": 41,
+   "initial": false,
+   "transitions": {
+    "alloc": {
+     "output": "{\"capacity\":9,\"error\":\"CAPACITY\",\"last\":\"alloc\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":9}",
+     "target": 41
+    },
+    "alloc2": {
+     "output": "{\"capacity\":9,\"error\":\"CAPACITY\",\"last\":\"alloc2\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":9}",
+     "target": 41
+    },
+    "free": {
+     "output": "{\"capacity\":9,\"last\":\"free\",\"mode\":1,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":8}",
+     "target": 40
+    },
+    "mode_toggle": {
+     "output": "{\"capacity\":9,\"last\":\"mode_toggle\",\"mode\":0,\"ok\":true,\"replicas\":3,\"sample\":0,\"used\":9}",
+     "target": 38
+    },
+    "scale_down": {
+     "output": "{\"capacity\":9,\"error\":\"IN_USE\",\"last\":\"scale_down\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":9}",
+     "target": 41
+    },
+    "scale_up": {
+     "output": "{\"capacity\":9,\"error\":\"MAX\",\"last\":\"scale_up\",\"mode\":1,\"ok\":false,\"replicas\":3,\"sample\":0,\"used\":9}",
+     "target": 41
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}

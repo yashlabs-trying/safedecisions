@@ -1,0 +1,121 @@
+state_count                      10 states_learned=10 actions=  495 t=0.00s peak=109KiB aborted= acc=1.0
+state_count                     100 states_learned=100 actions=20700 t=0.17s peak=1412KiB aborted= acc=1.0
+state_count                    1000 states_learned=None actions=30000 t=0.26s peak=2482KiB aborted=budget: action budget 30000 exhaust acc=None
+state_count                   10000 states_learned=None actions=30000 t=0.31s peak=2484KiB aborted=budget: action budget 30000 exhaust acc=None
+action_alphabet_size              2 states_learned=4 actions=  156 t=0.00s peak=44KiB aborted= acc=1.0
+action_alphabet_size              8 states_learned=4 actions=  809 t=0.01s peak=204KiB aborted= acc=1.0
+action_alphabet_size             32 states_learned=4 actions=11369 t=0.13s peak=2709KiB aborted= acc=1.0
+action_alphabet_size            128 states_learned=None actions=30000 t=0.41s peak=9019KiB aborted=budget: action budget 30000 exhaust acc=None
+independent_state_variables       2 states_learned=4 actions=  156 t=0.00s peak=47KiB aborted= acc=1.0
+independent_state_variables       4 states_learned=16 actions= 1504 t=0.02s peak=303KiB aborted= acc=1.0
+independent_state_variables       8 states_learned=None actions=30000 t=0.51s peak=5600KiB aborted=budget: action budget 30000 exhaust acc=None
+independent_state_variables      16 states_learned=None actions=30000 t=0.76s peak=6987KiB aborted=budget: action budget 30000 exhaust acc=None
+independent_state_variables      32 states_learned=None actions=30000 t=1.23s peak=8617KiB aborted=budget: action budget 30000 exhaust acc=None
+dependency_depth                  1 states_learned=4 actions=  236 t=0.00s peak=60KiB aborted= acc=1.0
+dependency_depth                  5 states_learned=2 actions=   71 t=0.00s peak=35KiB aborted= acc=0.9045
+dependency_depth                 10 states_learned=2 actions=   71 t=0.00s peak=35KiB aborted= acc=0.985
+dependency_depth                 50 states_learned=2 actions=   71 t=0.00s peak=35KiB aborted= acc=1.0
+dependency_long_walks             1 states_learned=4 actions=  236 t=0.00s aborted= acc=1.0 crit=1.0
+dependency_long_walks             5 states_learned=8 actions=  621 t=0.01s aborted= acc=1.0 crit=1.0
+dependency_long_walks            10 states_learned=2 actions=  113 t=0.00s aborted= acc=0.9775 crit=0.8461538461538461
+dependency_long_walks            50 states_learned=2 actions=  353 t=0.00s aborted= acc=1.0 crit=0.9622641509433962
+{
+  "state_count": {
+    "values_tested": [
+      10,
+      100,
+      1000,
+      10000
+    ],
+    "completed_values": [
+      10,
+      100
+    ],
+    "accurate_ge_0_99_values": [
+      10,
+      100
+    ],
+    "first_limit_value": 1000,
+    "max_completed_value": 100
+  },
+  "action_alphabet_size": {
+    "values_tested": [
+      2,
+      8,
+      32,
+      128
+    ],
+    "completed_values": [
+      2,
+      8,
+      32
+    ],
+    "accurate_ge_0_99_values": [
+      2,
+      8,
+      32
+    ],
+    "first_limit_value": 128,
+    "max_completed_value": 32
+  },
+  "independent_state_variables": {
+    "values_tested": [
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "completed_values": [
+      2,
+      4
+    ],
+    "accurate_ge_0_99_values": [
+      2,
+      4
+    ],
+    "first_limit_value": 8,
+    "max_completed_value": 4
+  },
+  "dependency_depth": {
+    "values_tested": [
+      1,
+      5,
+      10,
+      50
+    ],
+    "completed_values": [
+      1,
+      5,
+      10,
+      50
+    ],
+    "accurate_ge_0_99_values": [
+      1,
+      50
+    ],
+    "first_limit_value": null,
+    "max_completed_value": 50
+  },
+  "dependency_depth_long_walks": {
+    "values_tested": [
+      1,
+      5,
+      10,
+      50
+    ],
+    "completed_values": [
+      1,
+      5,
+      10,
+      50
+    ],
+    "accurate_ge_0_99_values": [
+      1,
+      5,
+      50
+    ],
+    "first_limit_value": null,
+    "max_completed_value": 50
+  }
+}

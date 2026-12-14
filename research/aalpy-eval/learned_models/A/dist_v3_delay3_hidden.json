@@ -1,0 +1,167 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "enqueue": {
+     "output": "{\"done\":0,\"last\":\"enqueue\",\"ok\":true,\"queued\":1,\"worker\":true}",
+     "target": 1
+    },
+    "process": {
+     "output": "{\"done\":0,\"error\":\"EMPTY\",\"last\":\"process\",\"ok\":false,\"queued\":0,\"worker\":true}",
+     "target": 0
+    },
+    "reset": {
+     "output": "{\"done\":0,\"last\":\"reset\",\"ok\":true,\"queued\":0,\"worker\":true}",
+     "target": 0
+    },
+    "start_worker": {
+     "output": "{\"done\":0,\"error\":\"ALREADY_UP\",\"last\":\"start_worker\",\"ok\":false,\"queued\":0,\"worker\":true}",
+     "target": 0
+    },
+    "stop_worker": {
+     "output": "{\"done\":0,\"last\":\"stop_worker\",\"ok\":true,\"queued\":0,\"worker\":false}",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "enqueue": {
+     "output": "{\"done\":0,\"last\":\"enqueue\",\"ok\":true,\"queued\":2,\"worker\":true}",
+     "target": 3
+    },
+    "process": {
+     "output": "{\"done\":0,\"last\":\"process\",\"ok\":true,\"queued\":1,\"worker\":true}",
+     "target": 1
+    },
+    "reset": {
+     "output": "{\"done\":0,\"last\":\"reset\",\"ok\":true,\"queued\":0,\"worker\":true}",
+     "target": 0
+    },
+    "start_worker": {
+     "output": "{\"done\":0,\"error\":\"ALREADY_UP\",\"last\":\"start_worker\",\"ok\":false,\"queued\":1,\"worker\":true}",
+     "target": 1
+    },
+    "stop_worker": {
+     "output": "{\"done\":0,\"last\":\"stop_worker\",\"ok\":true,\"queued\":1,\"worker\":false}",
+     "target": 4
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "index": 2,
+   "initial": false,
+   "transitions": {
+    "enqueue": {
+     "output": "{\"done\":0,\"last\":\"enqueue\",\"ok\":true,\"queued\":1,\"worker\":false}",
+     "target": 4
+    },
+    "process": {
+     "output": "{\"done\":0,\"error\":\"NO_WORKER\",\"last\":\"process\",\"ok\":false,\"queued\":0,\"worker\":false}",
+     "target": 2
+    },
+    "reset": {
+     "output": "{\"done\":0,\"last\":\"reset\",\"ok\":true,\"queued\":0,\"worker\":true}",
+     "target": 0
+    },
+    "start_worker": {
+     "output": "{\"done\":0,\"last\":\"start_worker\",\"ok\":true,\"queued\":0,\"worker\":true}",
+     "target": 0
+    },
+    "stop_worker": {
+     "output": "{\"done\":0,\"error\":\"ALREADY_DOWN\",\"last\":\"stop_worker\",\"ok\":false,\"queued\":0,\"worker\":false}",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "index": 3,
+   "initial": false,
+   "transitions": {
+    "enqueue": {
+     "output": "{\"done\":0,\"error\":\"QUEUE_FULL\",\"last\":\"enqueue\",\"ok\":false,\"queued\":2,\"worker\":true}",
+     "target": 3
+    },
+    "process": {
+     "output": "{\"done\":0,\"last\":\"process\",\"ok\":true,\"queued\":2,\"worker\":true}",
+     "target": 3
+    },
+    "reset": {
+     "output": "{\"done\":0,\"last\":\"reset\",\"ok\":true,\"queued\":0,\"worker\":true}",
+     "target": 0
+    },
+    "start_worker": {
+     "output": "{\"done\":0,\"error\":\"ALREADY_UP\",\"last\":\"start_worker\",\"ok\":false,\"queued\":2,\"worker\":true}",
+     "target": 3
+    },
+    "stop_worker": {
+     "output": "{\"done\":0,\"last\":\"stop_worker\",\"ok\":true,\"queued\":2,\"worker\":false}",
+     "target": 5
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "index": 4,
+   "initial": false,
+   "transitions": {
+    "enqueue": {
+     "output": "{\"done\":0,\"last\":\"enqueue\",\"ok\":true,\"queued\":2,\"worker\":false}",
+     "target": 5
+    },
+    "process": {
+     "output": "{\"done\":0,\"error\":\"NO_WORKER\",\"last\":\"process\",\"ok\":false,\"queued\":1,\"worker\":false}",
+     "target": 4
+    },
+    "reset": {
+     "output": "{\"done\":0,\"last\":\"reset\",\"ok\":true,\"queued\":0,\"worker\":true}",
+     "target": 0
+    },
+    "start_worker": {
+     "output": "{\"done\":0,\"last\":\"start_worker\",\"ok\":true,\"queued\":1,\"worker\":true}",
+     "target": 1
+    },
+    "stop_worker": {
+     "output": "{\"done\":0,\"error\":\"ALREADY_DOWN\",\"last\":\"stop_worker\",\"ok\":false,\"queued\":1,\"worker\":false}",
+     "target": 4
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "index": 5,
+   "initial": false,
+   "transitions": {
+    "enqueue": {
+     "output": "{\"done\":0,\"error\":\"QUEUE_FULL\",\"last\":\"enqueue\",\"ok\":false,\"queued\":2,\"worker\":false}",
+     "target": 5
+    },
+    "process": {
+     "output": "{\"done\":0,\"error\":\"NO_WORKER\",\"last\":\"process\",\"ok\":false,\"queued\":2,\"worker\":false}",
+     "target": 5
+    },
+    "reset": {
+     "output": "{\"done\":0,\"last\":\"reset\",\"ok\":true,\"queued\":0,\"worker\":true}",
+     "target": 0
+    },
+    "start_worker": {
+     "output": "{\"done\":0,\"last\":\"start_worker\",\"ok\":true,\"queued\":2,\"worker\":true}",
+     "target": 3
+    },
+    "stop_worker": {
+     "output": "{\"done\":0,\"error\":\"ALREADY_DOWN\",\"last\":\"stop_worker\",\"ok\":false,\"queued\":2,\"worker\":false}",
+     "target": 5
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}

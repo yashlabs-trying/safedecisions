@@ -1,0 +1,373 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[1,0,0,0]}",
+     "target": 1
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[0,1,0,0]}",
+     "target": 2
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[0,0,1,0]}",
+     "target": 3
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[0,0,0,1]}",
+     "target": 4
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[0,0,0,0]}",
+     "target": 0
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[1,1,0,0]}",
+     "target": 5
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[1,0,1,0]}",
+     "target": 6
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[1,0,0,1]}",
+     "target": 7
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "index": 2,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[1,1,0,0]}",
+     "target": 5
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[0,0,0,0]}",
+     "target": 0
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[0,1,1,0]}",
+     "target": 8
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[0,1,0,1]}",
+     "target": 9
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "index": 3,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[1,0,1,0]}",
+     "target": 6
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[0,1,1,0]}",
+     "target": 8
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[0,0,0,0]}",
+     "target": 0
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[0,0,1,1]}",
+     "target": 10
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "index": 4,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[1,0,0,1]}",
+     "target": 7
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[0,1,0,1]}",
+     "target": 9
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[0,0,1,1]}",
+     "target": 10
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[0,0,0,0]}",
+     "target": 0
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "index": 5,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[0,1,0,0]}",
+     "target": 2
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[1,0,0,0]}",
+     "target": 1
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[1,1,1,0]}",
+     "target": 11
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[1,1,0,1]}",
+     "target": 12
+    }
+   }
+  },
+  {
+   "id": "s6",
+   "index": 6,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[0,0,1,0]}",
+     "target": 3
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[1,1,1,0]}",
+     "target": 11
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[1,0,0,0]}",
+     "target": 1
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[1,0,1,1]}",
+     "target": 13
+    }
+   }
+  },
+  {
+   "id": "s7",
+   "index": 7,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[0,0,0,1]}",
+     "target": 4
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[1,1,0,1]}",
+     "target": 12
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[1,0,1,1]}",
+     "target": 13
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[1,0,0,0]}",
+     "target": 1
+    }
+   }
+  },
+  {
+   "id": "s8",
+   "index": 8,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[1,1,1,0]}",
+     "target": 11
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[0,0,1,0]}",
+     "target": 3
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[0,1,0,0]}",
+     "target": 2
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[0,1,1,1]}",
+     "target": 14
+    }
+   }
+  },
+  {
+   "id": "s9",
+   "index": 9,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[1,1,0,1]}",
+     "target": 12
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[0,0,0,1]}",
+     "target": 4
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[0,1,1,1]}",
+     "target": 14
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[0,1,0,0]}",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "s10",
+   "index": 10,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[1,0,1,1]}",
+     "target": 13
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[0,1,1,1]}",
+     "target": 14
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[0,0,0,1]}",
+     "target": 4
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[0,0,1,0]}",
+     "target": 3
+    }
+   }
+  },
+  {
+   "id": "s11",
+   "index": 11,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[0,1,1,0]}",
+     "target": 8
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[1,0,1,0]}",
+     "target": 6
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[1,1,0,0]}",
+     "target": 5
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[1,1,1,1]}",
+     "target": 15
+    }
+   }
+  },
+  {
+   "id": "s12",
+   "index": 12,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[0,1,0,1]}",
+     "target": 9
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[1,0,0,1]}",
+     "target": 7
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[1,1,1,1]}",
+     "target": 15
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[1,1,0,0]}",
+     "target": 5
+    }
+   }
+  },
+  {
+   "id": "s13",
+   "index": 13,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[0,0,1,1]}",
+     "target": 10
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[1,1,1,1]}",
+     "target": 15
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[1,0,0,1]}",
+     "target": 7
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[1,0,1,0]}",
+     "target": 6
+    }
+   }
+  },
+  {
+   "id": "s14",
+   "index": 14,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[1,1,1,1]}",
+     "target": 15
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[0,0,1,1]}",
+     "target": 10
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[0,1,0,1]}",
+     "target": 9
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[0,1,1,0]}",
+     "target": 8
+    }
+   }
+  },
+  {
+   "id": "s15",
+   "index": 15,
+   "initial": false,
+   "transitions": {
+    "toggle_0": {
+     "output": "{\"bits\":[0,1,1,1]}",
+     "target": 14
+    },
+    "toggle_1": {
+     "output": "{\"bits\":[1,0,1,1]}",
+     "target": 13
+    },
+    "toggle_2": {
+     "output": "{\"bits\":[1,1,0,1]}",
+     "target": 12
+    },
+    "toggle_3": {
+     "output": "{\"bits\":[1,1,1,0]}",
+     "target": 11
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}

@@ -1,0 +1,653 @@
+{
+  "dfa": {
+    "exact_bisimilar": true,
+    "ground_truth_states": 6,
+    "info": {
+      "automaton_size": 6,
+      "cache_saved": 19,
+      "characterization_set": [
+        [],
+        [
+          "a"
+        ],
+        [
+          "a",
+          "a"
+        ]
+      ],
+      "eq_oracle_time": 0.0,
+      "learning_rounds": 3,
+      "learning_time": 0.0,
+      "queries_eq_oracle": 0,
+      "queries_learning": 27,
+      "steps_eq_oracle": 0,
+      "steps_learning": 93,
+      "total_time": 0.0
+    },
+    "learned_states": 6,
+    "model": {
+      "states": [
+        {
+          "accepting": true,
+          "id": "s0",
+          "transitions": {
+            "a": "s2",
+            "b": "s1"
+          }
+        },
+        {
+          "accepting": false,
+          "id": "s1",
+          "transitions": {
+            "a": "s0",
+            "b": "s3"
+          }
+        },
+        {
+          "accepting": true,
+          "id": "s2",
+          "transitions": {
+            "a": "s1",
+            "b": "s4"
+          }
+        },
+        {
+          "accepting": false,
+          "id": "s3",
+          "transitions": {
+            "a": "s1",
+            "b": "s4"
+          }
+        },
+        {
+          "accepting": false,
+          "id": "s4",
+          "transitions": {
+            "a": "s3",
+            "b": "s5"
+          }
+        },
+        {
+          "accepting": false,
+          "id": "s5",
+          "transitions": {
+            "a": "s2",
+            "b": "s1"
+          }
+        }
+      ],
+      "type": "dfa"
+    },
+    "residual_cex": null
+  },
+  "hidden_state": {
+    "evaluation": {
+      "acceptance_coverage": 1.0,
+      "accepted": 8000,
+      "accepted_correct": 8000,
+      "accuracy": 1.0,
+      "complete_trajectory_accuracy": 1.0,
+      "correct": 8000,
+      "detection_recall": null,
+      "episodes": 200,
+      "episodes_with_no_error": 200,
+      "median_first_error_step": null,
+      "predicted": 8000,
+      "raw_hallucination_rate": 0.0,
+      "rejected": 0,
+      "silent_hallucination_rate": 0.0,
+      "steps_per_episode": 40,
+      "unknown_transitions": 0
+    },
+    "hidden_threshold": 3,
+    "learned_states": 4,
+    "learner_metrics": {
+      "aborted": null,
+      "budget_actions": 4000,
+      "cache_saved": 13,
+      "elapsed_s": 0.0005485420006152708,
+      "hypotheses_emitted": 2,
+      "hypothesis_available": true,
+      "learner": "lstar",
+      "learning_rounds": 2,
+      "model": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "state_prefix",
+      "queries_eq_oracle": 12,
+      "queries_learning": 44,
+      "query_log_size": 44,
+      "real_actions": 279,
+      "real_resets": 56,
+      "rejected_actions": 0,
+      "seed": 5,
+      "steps_eq_oracle": 113,
+      "steps_learning": 166,
+      "time_budget": 8.0
+    },
+    "model": {
+      "states": [
+        {
+          "id": "s0",
+          "index": 0,
+          "initial": true,
+          "transitions": {
+            "activate": {
+              "output": "{\"last\":\"tick\"}",
+              "target": 1
+            },
+            "clear": {
+              "output": "{\"last\":\"clear\"}",
+              "target": 0
+            },
+            "query": {
+              "output": "{\"last\":\"normal\"}",
+              "target": 0
+            }
+          }
+        },
+        {
+          "id": "s1",
+          "index": 1,
+          "initial": false,
+          "transitions": {
+            "activate": {
+              "output": "{\"last\":\"tick\"}",
+              "target": 2
+            },
+            "clear": {
+              "output": "{\"last\":\"clear\"}",
+              "target": 0
+            },
+            "query": {
+              "output": "{\"last\":\"normal\"}",
+              "target": 1
+            }
+          }
+        },
+        {
+          "id": "s2",
+          "index": 2,
+          "initial": false,
+          "transitions": {
+            "activate": {
+              "output": "{\"last\":\"alarm\"}",
+              "target": 3
+            },
+            "clear": {
+              "output": "{\"last\":\"clear\"}",
+              "target": 0
+            },
+            "query": {
+              "output": "{\"last\":\"normal\"}",
+              "target": 2
+            }
+          }
+        },
+        {
+          "id": "s3",
+          "index": 3,
+          "initial": false,
+          "transitions": {
+            "activate": {
+              "output": "{\"last\":\"alarm\"}",
+              "target": 3
+            },
+            "clear": {
+              "output": "{\"last\":\"clear\"}",
+              "target": 0
+            },
+            "query": {
+              "output": "{\"last\":\"overdrive\"}",
+              "target": 3
+            }
+          }
+        }
+      ],
+      "type": "mealy"
+    },
+    "query_log_entries": 44,
+    "trace_example": [
+      {
+        "inputs": [
+          "activate",
+          "activate",
+          "clear",
+          "clear"
+        ],
+        "outputs": [
+          "{\"last\":\"tick\"}",
+          "{\"last\":\"tick\"}",
+          "{\"last\":\"clear\"}",
+          "{\"last\":\"clear\"}"
+        ]
+      },
+      {
+        "inputs": [
+          "activate",
+          "query",
+          "activate",
+          "clear",
+          "clear",
+          "clear",
+          "activate",
+          "clear",
+          "activate",
+          "activate",
+          "clear"
+        ],
+        "outputs": [
+          "{\"last\":\"tick\"}",
+          "{\"last\":\"normal\"}",
+          "{\"last\":\"tick\"}",
+          "{\"last\":\"clear\"}",
+          "{\"last\":\"clear\"}",
+          "{\"last\":\"clear\"}",
+          "{\"last\":\"tick\"}",
+          "{\"last\":\"clear\"}",
+          "{\"last\":\"tick\"}",
+          "{\"last\":\"tick\"}",
+          "{\"last\":\"clear\"}"
+        ]
+      }
+    ]
+  },
+  "installed_from": "/Users/harshvardhansinghshekhawat/aalpy-research-20261214/safedecisions-aalpy-eval/research/aalpy-eval/upstream",
+  "mealy_algorithms": {
+    "kv": {
+      "elapsed_s": 0.0003296249997220002,
+      "exact_bisimilar": true,
+      "ground_truth_states": 8,
+      "info": {
+        "automaton_size": 8,
+        "cache_saved": 159,
+        "eq_oracle_time": 0.0,
+        "learning_rounds": 7,
+        "learning_time": 0.0,
+        "queries_eq_oracle": 0,
+        "queries_learning": 70,
+        "steps_eq_oracle": 0,
+        "steps_learning": 276,
+        "total_time": 0.0
+      },
+      "learned_states": 8,
+      "residual_cex": null
+    },
+    "lsharp": {
+      "elapsed_s": 0.0025966659995901864,
+      "exact_bisimilar": true,
+      "ground_truth_states": 8,
+      "info": {
+        "automaton_size": 8,
+        "cache_saved": 0,
+        "eq_oracle_time": 0.0,
+        "learning_rounds": 7,
+        "learning_time": 0.0,
+        "queries_eq_oracle": 0,
+        "queries_learning": 62,
+        "steps_eq_oracle": 0,
+        "steps_learning": 246,
+        "total_time": 0.0
+      },
+      "learned_states": 8,
+      "residual_cex": null
+    },
+    "lstar": {
+      "elapsed_s": 0.0003459170002315659,
+      "exact_bisimilar": true,
+      "ground_truth_states": 8,
+      "info": {
+        "automaton_size": 8,
+        "cache_saved": 26,
+        "characterization_set": [
+          [
+            "a"
+          ],
+          [
+            "b"
+          ],
+          [
+            "c"
+          ],
+          [
+            "a",
+            "a"
+          ],
+          [
+            "b",
+            "b"
+          ]
+        ],
+        "eq_oracle_time": 0.0,
+        "learning_rounds": 3,
+        "learning_time": 0.0,
+        "queries_eq_oracle": 0,
+        "queries_learning": 106,
+        "steps_eq_oracle": 0,
+        "steps_learning": 442,
+        "total_time": 0.0
+      },
+      "learned_states": 8,
+      "residual_cex": null
+    }
+  },
+  "moore": {
+    "exact_bisimilar": true,
+    "ground_truth_states": 3,
+    "info": {
+      "automaton_size": 3,
+      "cache_saved": 0,
+      "characterization_set": [
+        []
+      ],
+      "eq_oracle_time": 0.0,
+      "learning_rounds": 1,
+      "learning_time": 0.0,
+      "queries_eq_oracle": 0,
+      "queries_learning": 7,
+      "steps_eq_oracle": 0,
+      "steps_learning": 12,
+      "total_time": 0.0
+    },
+    "learned_states": 3,
+    "residual_cex": null
+  },
+  "platform": "darwin",
+  "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "reactive": {
+    "evaluation": {
+      "acceptance_coverage": 1.0,
+      "accepted": 6000,
+      "accepted_correct": 6000,
+      "accuracy": 1.0,
+      "complete_trajectory_accuracy": 1.0,
+      "correct": 6000,
+      "detection_recall": null,
+      "episodes": 200,
+      "episodes_with_no_error": 200,
+      "median_first_error_step": null,
+      "predicted": 6000,
+      "raw_hallucination_rate": 0.0,
+      "rejected": 0,
+      "silent_hallucination_rate": 0.0,
+      "steps_per_episode": 30,
+      "unknown_transitions": 0
+    },
+    "learner_metrics": {
+      "aborted": null,
+      "budget_actions": 4000,
+      "cache_saved": 12,
+      "elapsed_s": 0.0005235829994489904,
+      "hypotheses_emitted": 2,
+      "hypothesis_available": true,
+      "learner": "lstar",
+      "learning_rounds": 2,
+      "model": {
+        "input_complete": true,
+        "states": 4,
+        "transitions": 12
+      },
+      "oracle": "state_prefix",
+      "queries_eq_oracle": 12,
+      "queries_learning": 43,
+      "query_log_size": 43,
+      "real_actions": 271,
+      "real_resets": 55,
+      "rejected_actions": 0,
+      "seed": 4,
+      "steps_eq_oracle": 109,
+      "steps_learning": 162,
+      "time_budget": 8.0
+    },
+    "model": {
+      "states": [
+        {
+          "id": "s0",
+          "index": 0,
+          "initial": true,
+          "transitions": {
+            "press_a": {
+              "output": "{\"last\":\"accepted\",\"unlocked\":false}",
+              "target": 1
+            },
+            "press_b": {
+              "output": "{\"last\":\"rejected\",\"unlocked\":false}",
+              "target": 0
+            },
+            "reset": {
+              "output": "{\"last\":\"reset\",\"unlocked\":false}",
+              "target": 0
+            }
+          }
+        },
+        {
+          "id": "s1",
+          "index": 1,
+          "initial": false,
+          "transitions": {
+            "press_a": {
+              "output": "{\"last\":\"accepted\",\"unlocked\":false}",
+              "target": 2
+            },
+            "press_b": {
+              "output": "{\"last\":\"rejected\",\"unlocked\":false}",
+              "target": 0
+            },
+            "reset": {
+              "output": "{\"last\":\"reset\",\"unlocked\":false}",
+              "target": 0
+            }
+          }
+        },
+        {
+          "id": "s2",
+          "index": 2,
+          "initial": false,
+          "transitions": {
+            "press_a": {
+              "output": "{\"last\":\"rejected\",\"unlocked\":false}",
+              "target": 0
+            },
+            "press_b": {
+              "output": "{\"last\":\"unlocked\",\"unlocked\":true}",
+              "target": 3
+            },
+            "reset": {
+              "output": "{\"last\":\"reset\",\"unlocked\":false}",
+              "target": 0
+            }
+          }
+        },
+        {
+          "id": "s3",
+          "index": 3,
+          "initial": false,
+          "transitions": {
+            "press_a": {
+              "output": "{\"last\":\"already_open\",\"unlocked\":true}",
+              "target": 3
+            },
+            "press_b": {
+              "output": "{\"last\":\"already_open\",\"unlocked\":true}",
+              "target": 3
+            },
+            "reset": {
+              "output": "{\"last\":\"reset\",\"unlocked\":false}",
+              "target": 0
+            }
+          }
+        }
+      ],
+      "type": "mealy"
+    }
+  },
+  "stochastic": {
+    "coffee_mdp": {
+      "elapsed_s": 0.004837083999518654,
+      "ground_truth_model": {
+        "states": [
+          {
+            "id": "q0",
+            "index": 0,
+            "initial": true,
+            "output": "init",
+            "transitions": {
+              "but": [
+                {
+                  "prob": 1,
+                  "target": 0
+                }
+              ],
+              "coin": [
+                {
+                  "prob": 1,
+                  "target": 1
+                }
+              ]
+            }
+          },
+          {
+            "id": "q1",
+            "index": 1,
+            "initial": false,
+            "output": "beep",
+            "transitions": {
+              "but": [
+                {
+                  "prob": 0.1,
+                  "target": 0
+                },
+                {
+                  "prob": 0.9,
+                  "target": 2
+                }
+              ],
+              "coin": [
+                {
+                  "prob": 1,
+                  "target": 1
+                }
+              ]
+            }
+          },
+          {
+            "id": "q2",
+            "index": 2,
+            "initial": false,
+            "output": "coffee",
+            "transitions": {
+              "but": [
+                {
+                  "prob": 1,
+                  "target": 0
+                }
+              ],
+              "coin": [
+                {
+                  "prob": 1,
+                  "target": 1
+                }
+              ]
+            }
+          }
+        ],
+        "type": "mdp"
+      },
+      "ground_truth_states": 3,
+      "info": {
+        "automaton_size": 3,
+        "eq_oracle_time": 0.0,
+        "learning_rounds": 3,
+        "learning_time": 0.0,
+        "queries_eq_oracle": 113,
+        "queries_learning": 2000,
+        "steps_eq_oracle": 500,
+        "steps_learning": 4969,
+        "total_time": 0.0
+      },
+      "learned_model": {
+        "states": [
+          {
+            "id": "s0",
+            "index": 0,
+            "initial": true,
+            "output": "init",
+            "transitions": {
+              "but": [
+                {
+                  "prob": 1.0,
+                  "target": 0
+                }
+              ],
+              "coin": [
+                {
+                  "prob": 1.0,
+                  "target": 1
+                }
+              ]
+            }
+          },
+          {
+            "id": "s1",
+            "index": 1,
+            "initial": false,
+            "output": "beep",
+            "transitions": {
+              "but": [
+                {
+                  "prob": 0.9047619047619048,
+                  "target": 2
+                },
+                {
+                  "prob": 0.09523809523809523,
+                  "target": 0
+                }
+              ],
+              "coin": [
+                {
+                  "prob": 1.0,
+                  "target": 1
+                }
+              ]
+            }
+          },
+          {
+            "id": "s2",
+            "index": 2,
+            "initial": false,
+            "output": "coffee",
+            "transitions": {
+              "but": [
+                {
+                  "prob": 1.0,
+                  "target": 0
+                }
+              ],
+              "coin": [
+                {
+                  "prob": 1.0,
+                  "target": 1
+                }
+              ]
+            }
+          }
+        ],
+        "type": "mdp"
+      },
+      "learned_states": 3,
+      "model_type": "Mdp"
+    },
+    "deterministic_lstar_on_stochastic": {
+      "aborted": "NonDeterminismError: Non-determinism detected.\nError inserting: ('send',)\nConflict detected: {\"last\":\"drop\",\"mode\":\"good\"} vs {\"last\":\"ok\",\"mode\":\"good\"}\nExpected Output: ('{\"last\":\"drop\",\"mode\":\"good\"}',)\nReceived output: ('{\"last\":\"ok\",\"mode\":\"good\"}',)",
+      "evaluation": null,
+      "model_states": null
+    }
+  },
+  "upstream_commit": [
+    "f4cf6d61968f9d04f6b5a1007480b4b1c6fce44b",
+    "v.2.0.0-6-gf4cf6d6",
+    "license: MIT (LICENCE.txt)"
+  ]
+}

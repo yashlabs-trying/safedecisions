@@ -1,0 +1,155 @@
+{
+ "states": [
+  {
+   "id": "s0",
+   "index": 0,
+   "initial": true,
+   "transitions": {
+    "back": {
+     "output": "{\"v\":9}",
+     "target": 2
+    },
+    "next": {
+     "output": "{\"v\":1}",
+     "target": 1
+    }
+   }
+  },
+  {
+   "id": "s1",
+   "index": 1,
+   "initial": false,
+   "transitions": {
+    "back": {
+     "output": "{\"v\":0}",
+     "target": 0
+    },
+    "next": {
+     "output": "{\"v\":2}",
+     "target": 3
+    }
+   }
+  },
+  {
+   "id": "s2",
+   "index": 2,
+   "initial": false,
+   "transitions": {
+    "back": {
+     "output": "{\"v\":8}",
+     "target": 4
+    },
+    "next": {
+     "output": "{\"v\":0}",
+     "target": 0
+    }
+   }
+  },
+  {
+   "id": "s3",
+   "index": 3,
+   "initial": false,
+   "transitions": {
+    "back": {
+     "output": "{\"v\":1}",
+     "target": 1
+    },
+    "next": {
+     "output": "{\"v\":3}",
+     "target": 5
+    }
+   }
+  },
+  {
+   "id": "s4",
+   "index": 4,
+   "initial": false,
+   "transitions": {
+    "back": {
+     "output": "{\"v\":7}",
+     "target": 6
+    },
+    "next": {
+     "output": "{\"v\":9}",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "s5",
+   "index": 5,
+   "initial": false,
+   "transitions": {
+    "back": {
+     "output": "{\"v\":2}",
+     "target": 3
+    },
+    "next": {
+     "output": "{\"v\":4}",
+     "target": 7
+    }
+   }
+  },
+  {
+   "id": "s6",
+   "index": 6,
+   "initial": false,
+   "transitions": {
+    "back": {
+     "output": "{\"v\":6}",
+     "target": 8
+    },
+    "next": {
+     "output": "{\"v\":8}",
+     "target": 4
+    }
+   }
+  },
+  {
+   "id": "s7",
+   "index": 7,
+   "initial": false,
+   "transitions": {
+    "back": {
+     "output": "{\"v\":3}",
+     "target": 5
+    },
+    "next": {
+     "output": "{\"v\":5}",
+     "target": 9
+    }
+   }
+  },
+  {
+   "id": "s8",
+   "index": 8,
+   "initial": false,
+   "transitions": {
+    "back": {
+     "output": "{\"v\":5}",
+     "target": 9
+    },
+    "next": {
+     "output": "{\"v\":7}",
+     "target": 6
+    }
+   }
+  },
+  {
+   "id": "s9",
+   "index": 9,
+   "initial": false,
+   "transitions": {
+    "back": {
+     "output": "{\"v\":4}",
+     "target": 7
+    },
+    "next": {
+     "output": "{\"v\":6}",
+     "target": 8
+    }
+   }
+  }
+ ],
+ "type": "mealy"
+}
