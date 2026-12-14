@@ -1,0 +1,1 @@
+1/2/3/4 UDLR turn face 9 even blocked; move own width (4 or 2) on 2 track to enter a socket. 4 gate blocks. Click black 3x3 buttons in large bottom panel to match small colored pattern (toggle 0->e); completion consumes (2). f cross shrinks 4x4 to 2x2 same top left. b pattern teleports to b corner marks. Meter 2*floor(n*32/limit) limit L0 50 L1 ~24. Model L0/1 only.

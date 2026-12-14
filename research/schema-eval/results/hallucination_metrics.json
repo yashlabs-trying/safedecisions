@@ -1,0 +1,36 @@
+{
+ "bridge_36_heldout_100": {
+  "emitted": 3600,
+  "required": 3600,
+  "wrong_emitted": 2746,
+  "raw_hallucination_rate": 0.7627777777777778,
+  "silent_hallucination_rate": 0.7627777777777778,
+  "acceptance_coverage": 1.0,
+  "detection_recall": 0.0,
+  "note": "frozen models evaluated offline; no step-level verifier used in this arm"
+ },
+ "bridge_extended_7_heldout_100": {
+  "emitted": 700,
+  "required": 700,
+  "wrong_emitted": 196,
+  "raw_hallucination_rate": 0.28,
+  "silent_hallucination_rate": 0.28,
+  "acceptance_coverage": 1.0,
+  "detection_recall": 0.0
+ },
+ "native_arc_executed_steps": {
+  "ls20": {
+   "actions": 30,
+   "mispredictions_detected": 4
+  },
+  "vc33": {
+   "actions": 30,
+   "mispredictions_detected": 8
+  },
+  "sc25": {
+   "actions": 40,
+   "mispredictions_detected": 18
+  },
+  "note": "Schema detects a committed step mismatch after executing it via _model_step_ok; detection recall is 100% for mismatches that occur on executed actions, but these are detected only after one wrong physical action and model backtest does not establish held-out validity."
+ }
+}

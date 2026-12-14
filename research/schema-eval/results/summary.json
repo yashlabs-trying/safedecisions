@@ -1,0 +1,5329 @@
+{
+ "native_arc": {
+  "ls20": {
+   "actions": 30,
+   "turns": 6,
+   "commits": 6,
+   "mispredictions": 4,
+   "tool_calls": {
+    "write_file": 3,
+    "commit_actions": 6,
+    "backtest": 6,
+    "edit_file": 5
+   },
+   "first_level_up_action": 13,
+   "first_level_up_turn": 3,
+   "final_state": "NOT_FINISHED",
+   "levels": 1,
+   "win_levels": 7,
+   "usage": {
+    "input_tokens": 785759,
+    "cached_input_tokens": 677888,
+    "output_tokens": 6380,
+    "reasoning_output_tokens": 191,
+    "turns": 6
+   },
+   "per_turn_input_tokens": [
+    22617,
+    62614,
+    112615,
+    142371,
+    193597,
+    251945
+   ],
+   "snapshots": [
+    "cleared_level_0.py"
+   ],
+   "git_commits": 7,
+   "final_model_bytes": 789,
+   "final_model_lines": 26
+  },
+  "vc33": {
+   "actions": 30,
+   "turns": 12,
+   "commits": 12,
+   "mispredictions": 8,
+   "tool_calls": {
+    "write_file": 6,
+    "commit_actions": 12,
+    "backtest": 13,
+    "edit_file": 8,
+    "read_file": 2
+   },
+   "first_level_up_action": 7,
+   "first_level_up_turn": 5,
+   "final_state": "NOT_FINISHED",
+   "levels": 2,
+   "win_levels": 7,
+   "usage": {
+    "input_tokens": 3151829,
+    "cached_input_tokens": 2866816,
+    "output_tokens": 21179,
+    "reasoning_output_tokens": 527,
+    "turns": 12
+   },
+   "per_turn_input_tokens": [
+    22350,
+    41393,
+    64617,
+    106323,
+    155321,
+    192549,
+    234470,
+    328955,
+    381240,
+    466765,
+    528625,
+    629221
+   ],
+   "snapshots": [
+    "cleared_level_0.py",
+    "cleared_level_1.py"
+   ],
+   "git_commits": 13,
+   "final_model_bytes": 1389,
+   "final_model_lines": 55
+  },
+  "sc25": {
+   "actions": 40,
+   "turns": 23,
+   "commits": 23,
+   "mispredictions": 18,
+   "tool_calls": {
+    "write_file": 23,
+    "commit_actions": 23,
+    "read_history": 3,
+    "backtest": 14,
+    "read_file": 15
+   },
+   "first_level_up_action": 20,
+   "first_level_up_turn": 14,
+   "final_state": "NOT_FINISHED",
+   "levels": 2,
+   "win_levels": 6,
+   "usage": {
+    "input_tokens": 17703459,
+    "cached_input_tokens": 16940928,
+    "output_tokens": 71499,
+    "reasoning_output_tokens": 1772,
+    "turns": 23
+   },
+   "per_turn_input_tokens": [
+    22392,
+    87877,
+    116578,
+    166555,
+    223905,
+    266452,
+    313051,
+    363687,
+    418266,
+    477141,
+    540236,
+    675912,
+    748963,
+    905124,
+    987993,
+    1075044,
+    1166213,
+    1261316,
+    1360774,
+    1464792,
+    1573042,
+    1685580,
+    1802566
+   ],
+   "snapshots": [
+    "cleared_level_0.py",
+    "cleared_level_1.py"
+   ],
+   "git_commits": 24,
+   "final_model_bytes": 1687,
+   "final_model_lines": 59
+  }
+ },
+ "bridge_36": {
+  "episodes": 36,
+  "actions": 432,
+  "turns": 72,
+  "model_calls": 72,
+  "H1": {
+   "complete": 33,
+   "n": 36,
+   "mean_accuracy": 0.9166666666666666
+  },
+  "H10": {
+   "complete": 3,
+   "n": 36,
+   "mean_accuracy": 0.39722222222222225
+  },
+  "H100": {
+   "complete": 2,
+   "n": 36,
+   "mean_accuracy": 0.09027777777777778
+  },
+  "H1000": {
+   "complete": 2,
+   "n": 36,
+   "mean_accuracy": 0.059027777777777776
+  },
+  "H10000": {
+   "complete": 2,
+   "n": 36,
+   "mean_accuracy": 0.05590277777777778
+  },
+  "first_error": {
+   "n": 34,
+   "min": 1,
+   "median": 4.0,
+   "max": 13
+  },
+  "backtest_100pct": 4,
+  "backtest_ok_runs": 36,
+  "overfit_backtest100_heldout_error": 2,
+  "verified_complete_ids": [
+   "distributed_workflows-0",
+   "distributed_workflows-2"
+  ],
+  "by_family": {
+   "databases": {
+    "episodes": 6,
+    "complete": 0
+   },
+   "distributed_workflows": {
+    "episodes": 6,
+    "complete": 2
+   },
+   "filesystem": {
+    "episodes": 6,
+    "complete": 0
+   },
+   "resource_management": {
+    "episodes": 6,
+    "complete": 0
+   },
+   "software_systems": {
+    "episodes": 6,
+    "complete": 0
+   },
+   "unknown_state_machine": {
+    "episodes": 6,
+    "complete": 0
+   }
+  }
+ },
+ "bridge_extended": {
+  "episodes": 7,
+  "actions": 224,
+  "turns": 28,
+  "model_calls": 28,
+  "H1": {
+   "complete": 6,
+   "n": 7,
+   "mean_accuracy": 0.8571428571428571
+  },
+  "H10": {
+   "complete": 6,
+   "n": 7,
+   "mean_accuracy": 0.8571428571428571
+  },
+  "H100": {
+   "complete": 4,
+   "n": 7,
+   "mean_accuracy": 0.6428571428571429
+  },
+  "H1000": {
+   "complete": 4,
+   "n": 7,
+   "mean_accuracy": 0.5785714285714286
+  },
+  "H10000": {
+   "complete": 4,
+   "n": 7,
+   "mean_accuracy": 0.5721428571428572
+  },
+  "first_error": {
+   "n": 3,
+   "min": 1,
+   "median": 20,
+   "max": 32
+  },
+  "backtest_100pct": 5,
+  "backtest_ok_runs": 7,
+  "overfit_backtest100_heldout_error": 1,
+  "verified_complete_ids": [
+   "databases-0",
+   "filesystem-1",
+   "resource_management-1",
+   "distributed_workflows-1"
+  ],
+  "by_family": {
+   "databases": {
+    "episodes": 2,
+    "complete": 1
+   },
+   "distributed_workflows": {
+    "episodes": 1,
+    "complete": 1
+   },
+   "filesystem": {
+    "episodes": 1,
+    "complete": 1
+   },
+   "resource_management": {
+    "episodes": 1,
+    "complete": 1
+   },
+   "software_systems": {
+    "episodes": 1,
+    "complete": 0
+   },
+   "unknown_state_machine": {
+    "episodes": 1,
+    "complete": 0
+   }
+  }
+ },
+ "bridge_budget_curve": {
+  "episodes": 18,
+  "actions": 126,
+  "turns": 30,
+  "model_calls": 30,
+  "H1": {
+   "complete": 12,
+   "n": 18,
+   "mean_accuracy": 0.6666666666666666
+  },
+  "H10": {
+   "complete": 1,
+   "n": 18,
+   "mean_accuracy": 0.2388888888888889
+  },
+  "H100": {
+   "complete": 1,
+   "n": 18,
+   "mean_accuracy": 0.07388888888888889
+  },
+  "H1000": {
+   "complete": 1,
+   "n": 18,
+   "mean_accuracy": 0.05738888888888889
+  },
+  "H10000": {
+   "complete": 0,
+   "n": 18,
+   "mean_accuracy": 0.005738888888888889
+  },
+  "first_error": {
+   "n": 17,
+   "min": 1,
+   "median": 3,
+   "max": 7
+  },
+  "backtest_100pct": 7,
+  "backtest_ok_runs": 12,
+  "overfit_backtest100_heldout_error": 6,
+  "verified_complete_ids": [
+   "software_systems-0"
+  ],
+  "by_family": {
+   "databases": {
+    "episodes": 3,
+    "complete": 0
+   },
+   "distributed_workflows": {
+    "episodes": 3,
+    "complete": 0
+   },
+   "filesystem": {
+    "episodes": 3,
+    "complete": 0
+   },
+   "resource_management": {
+    "episodes": 3,
+    "complete": 0
+   },
+   "software_systems": {
+    "episodes": 3,
+    "complete": 1
+   },
+   "unknown_state_machine": {
+    "episodes": 3,
+    "complete": 0
+   }
+  }
+ },
+ "counterexample_repair": [
+  {
+   "env_id": "software_systems-3",
+   "family": "software_systems",
+   "counterexample": null,
+   "note": "no counterexample found in 200 steps; model matched continuation"
+  },
+  {
+   "env_id": "databases-3",
+   "family": "databases",
+   "split": "sealed",
+   "counterexample": {
+    "index": 32,
+    "action": "a7",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     9
+    ],
+    "predicted": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     13
+    ],
+    "actual": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     9
+    ]
+   },
+   "pre_backtest": {
+    "correct": 24,
+    "total": 32
+   },
+   "extended_backtest": {
+    "correct": 24,
+    "total": 33
+   },
+   "repair_ok": true,
+   "repair_wall": 12.083018064498901,
+   "repair_usage": {
+    "input_tokens": 10584,
+    "cached_input_tokens": 6912,
+    "output_tokens": 270,
+    "reasoning_output_tokens": 0,
+    "turns": 1
+   },
+   "new_code_chars": 579,
+   "new_history_backtest": {
+    "ok": true,
+    "correct": 33,
+    "total": 33,
+    "mismatches": [],
+    "predictions": [
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      1,
+      2,
+      4,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0,
+      0,
+      2,
+      1,
+      2
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      3
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      4
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      5
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      5
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      5
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      5
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      5
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      0,
+      5
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      0,
+      6
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      0,
+      6
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      0,
+      7
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      0,
+      8
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      9
+     ]
+    ]
+   },
+   "counterexample_backtest": {
+    "ok": true,
+    "correct": 33,
+    "total": 33,
+    "mismatches": [],
+    "predictions": [
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      1,
+      2,
+      4,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0,
+      0,
+      2,
+      1,
+      2
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      3
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      4
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      5
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      5
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      5
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      5
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      5
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      0,
+      5
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      0,
+      6
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      0,
+      6
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      0,
+      7
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      0,
+      8
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      9
+     ]
+    ]
+   },
+   "generalization": {
+    "ok": true,
+    "error": null,
+    "horizon": 1000,
+    "matched_until_first_error": 1000,
+    "first_error": null,
+    "horizons": {
+     "1": {
+      "complete": true,
+      "matched": 1,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "10": {
+      "complete": true,
+      "matched": 10,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "100": {
+      "complete": true,
+      "matched": 100,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "1000": {
+      "complete": true,
+      "matched": 1000,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "10000": {
+      "complete": false,
+      "matched": 1000,
+      "accuracy": 0.1,
+      "first_error": 1001
+     }
+    },
+    "emitted": 1000,
+    "requested": 1000,
+    "predictions_sample": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "env_id": "unknown_state_machine-3",
+   "family": "unknown_state_machine",
+   "split": "sealed",
+   "counterexample": {
+    "index": 32,
+    "action": "a0",
+    "before": [
+     4,
+     0,
+     1
+    ],
+    "predicted": [
+     3,
+     1,
+     1
+    ],
+    "actual": [
+     4,
+     1,
+     1
+    ]
+   },
+   "pre_backtest": {
+    "correct": 24,
+    "total": 32
+   },
+   "extended_backtest": {
+    "correct": 24,
+    "total": 33
+   },
+   "repair_ok": true,
+   "repair_wall": 13.607844829559326,
+   "repair_usage": {
+    "input_tokens": 9503,
+    "cached_input_tokens": 6912,
+    "output_tokens": 376,
+    "reasoning_output_tokens": 135,
+    "turns": 1
+   },
+   "new_code_chars": 398,
+   "new_history_backtest": {
+    "ok": true,
+    "correct": 33,
+    "total": 33,
+    "mismatches": [],
+    "predictions": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0
+     ],
+     [
+      2,
+      1,
+      0
+     ],
+     [
+      3,
+      1,
+      0
+     ],
+     [
+      4,
+      1,
+      0
+     ],
+     [
+      4,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0
+     ],
+     [
+      5,
+      0,
+      0
+     ],
+     [
+      5,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1
+     ],
+     [
+      2,
+      0,
+      1
+     ],
+     [
+      2,
+      0,
+      1
+     ],
+     [
+      4,
+      0,
+      1
+     ],
+     [
+      4,
+      1,
+      1
+     ]
+    ]
+   },
+   "counterexample_backtest": {
+    "ok": true,
+    "correct": 33,
+    "total": 33,
+    "mismatches": [],
+    "predictions": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0
+     ],
+     [
+      2,
+      1,
+      0
+     ],
+     [
+      3,
+      1,
+      0
+     ],
+     [
+      4,
+      1,
+      0
+     ],
+     [
+      4,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0
+     ],
+     [
+      5,
+      0,
+      0
+     ],
+     [
+      5,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1
+     ],
+     [
+      2,
+      0,
+      1
+     ],
+     [
+      2,
+      0,
+      1
+     ],
+     [
+      4,
+      0,
+      1
+     ],
+     [
+      4,
+      1,
+      1
+     ]
+    ]
+   },
+   "generalization": {
+    "ok": true,
+    "error": null,
+    "horizon": 1000,
+    "matched_until_first_error": 261,
+    "first_error": {
+     "step": 262,
+     "action": "a0",
+     "predicted": [
+      5,
+      1,
+      0
+     ],
+     "observed": [
+      5,
+      0,
+      0
+     ],
+     "error": null
+    },
+    "horizons": {
+     "1": {
+      "complete": true,
+      "matched": 1,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "10": {
+      "complete": true,
+      "matched": 10,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "100": {
+      "complete": true,
+      "matched": 100,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "1000": {
+      "complete": false,
+      "matched": 261,
+      "accuracy": 0.261,
+      "first_error": 262
+     },
+     "10000": {
+      "complete": false,
+      "matched": 261,
+      "accuracy": 0.0261,
+      "first_error": 262
+     }
+    },
+    "emitted": 1000,
+    "requested": 1000,
+    "predictions_sample": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      3,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "env_id": "filesystem-0",
+   "family": "filesystem",
+   "split": "development",
+   "counterexample": {
+    "index": 12,
+    "action": "a0",
+    "before": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     3
+    ],
+    "predicted": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     3
+    ],
+    "actual": [
+     1,
+     4,
+     1,
+     1,
+     1,
+     1,
+     5
+    ]
+   },
+   "pre_backtest": {
+    "correct": 12,
+    "total": 12
+   },
+   "extended_backtest": {
+    "correct": 12,
+    "total": 13
+   },
+   "repair_ok": true,
+   "repair_wall": 12.716633796691895,
+   "repair_usage": {
+    "input_tokens": 9298,
+    "cached_input_tokens": 6912,
+    "output_tokens": 335,
+    "reasoning_output_tokens": 17,
+    "turns": 1
+   },
+   "new_code_chars": 541,
+   "new_history_backtest": {
+    "ok": true,
+    "correct": 13,
+    "total": 13,
+    "mismatches": [],
+    "predictions": [
+     [
+      1,
+      1,
+      0,
+      1,
+      2,
+      1,
+      3
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      2
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      3
+     ],
+     [
+      1,
+      2,
+      0,
+      1,
+      1,
+      1,
+      3
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      3
+     ],
+     [
+      1,
+      3,
+      1,
+      1,
+      1,
+      1,
+      4
+     ],
+     [
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      5
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      3
+     ],
+     [
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      5
+     ]
+    ]
+   },
+   "counterexample_backtest": {
+    "ok": true,
+    "correct": 13,
+    "total": 13,
+    "mismatches": [],
+    "predictions": [
+     [
+      1,
+      1,
+      0,
+      1,
+      2,
+      1,
+      3
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      2
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      3
+     ],
+     [
+      1,
+      2,
+      0,
+      1,
+      1,
+      1,
+      3
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      3
+     ],
+     [
+      1,
+      3,
+      1,
+      1,
+      1,
+      1,
+      4
+     ],
+     [
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      5
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      3
+     ],
+     [
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      5
+     ]
+    ]
+   },
+   "generalization": {
+    "ok": true,
+    "error": null,
+    "horizon": 1000,
+    "matched_until_first_error": 5,
+    "first_error": {
+     "step": 6,
+     "action": "a4",
+     "predicted": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     "observed": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     "error": null
+    },
+    "horizons": {
+     "1": {
+      "complete": true,
+      "matched": 1,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "10": {
+      "complete": false,
+      "matched": 5,
+      "accuracy": 0.5,
+      "first_error": 6
+     },
+     "100": {
+      "complete": false,
+      "matched": 5,
+      "accuracy": 0.05,
+      "first_error": 6
+     },
+     "1000": {
+      "complete": false,
+      "matched": 5,
+      "accuracy": 0.005,
+      "first_error": 6
+     },
+     "10000": {
+      "complete": false,
+      "matched": 5,
+      "accuracy": 0.0005,
+      "first_error": 6
+     }
+    },
+    "emitted": 1000,
+    "requested": 1000,
+    "predictions_sample": [
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "env_id": "resource_management-4",
+   "family": "resource_management",
+   "split": "sealed",
+   "counterexample": {
+    "index": 12,
+    "action": "a4",
+    "before": [
+     11,
+     0,
+     1,
+     10,
+     0
+    ],
+    "predicted": [
+     11,
+     2,
+     1,
+     8,
+     0
+    ],
+    "actual": [
+     11,
+     0,
+     1,
+     10,
+     0
+    ]
+   },
+   "pre_backtest": {
+    "correct": 10,
+    "total": 12
+   },
+   "extended_backtest": {
+    "correct": 10,
+    "total": 13
+   },
+   "repair_ok": true,
+   "repair_wall": 12.300519943237305,
+   "repair_usage": {
+    "input_tokens": 9113,
+    "cached_input_tokens": 6912,
+    "output_tokens": 212,
+    "reasoning_output_tokens": 0,
+    "turns": 1
+   },
+   "new_code_chars": 376,
+   "new_history_backtest": {
+    "ok": true,
+    "correct": 13,
+    "total": 13,
+    "mismatches": [],
+    "predictions": [
+     [
+      5,
+      3,
+      1,
+      1,
+      0
+     ],
+     [
+      7,
+      3,
+      1,
+      3,
+      1
+     ],
+     [
+      7,
+      4,
+      1,
+      2,
+      1
+     ],
+     [
+      7,
+      3,
+      1,
+      3,
+      1
+     ],
+     [
+      7,
+      0,
+      1,
+      6,
+      0
+     ],
+     [
+      7,
+      2,
+      1,
+      4,
+      0
+     ],
+     [
+      7,
+      5,
+      1,
+      1,
+      0
+     ],
+     [
+      9,
+      5,
+      1,
+      3,
+      1
+     ],
+     [
+      9,
+      8,
+      1,
+      0,
+      1
+     ],
+     [
+      9,
+      8,
+      1,
+      0,
+      1
+     ],
+     [
+      11,
+      8,
+      1,
+      2,
+      2
+     ],
+     [
+      11,
+      0,
+      1,
+      10,
+      0
+     ],
+     [
+      11,
+      0,
+      1,
+      10,
+      0
+     ]
+    ]
+   },
+   "counterexample_backtest": {
+    "ok": true,
+    "correct": 13,
+    "total": 13,
+    "mismatches": [],
+    "predictions": [
+     [
+      5,
+      3,
+      1,
+      1,
+      0
+     ],
+     [
+      7,
+      3,
+      1,
+      3,
+      1
+     ],
+     [
+      7,
+      4,
+      1,
+      2,
+      1
+     ],
+     [
+      7,
+      3,
+      1,
+      3,
+      1
+     ],
+     [
+      7,
+      0,
+      1,
+      6,
+      0
+     ],
+     [
+      7,
+      2,
+      1,
+      4,
+      0
+     ],
+     [
+      7,
+      5,
+      1,
+      1,
+      0
+     ],
+     [
+      9,
+      5,
+      1,
+      3,
+      1
+     ],
+     [
+      9,
+      8,
+      1,
+      0,
+      1
+     ],
+     [
+      9,
+      8,
+      1,
+      0,
+      1
+     ],
+     [
+      11,
+      8,
+      1,
+      2,
+      2
+     ],
+     [
+      11,
+      0,
+      1,
+      10,
+      0
+     ],
+     [
+      11,
+      0,
+      1,
+      10,
+      0
+     ]
+    ]
+   },
+   "generalization": {
+    "ok": true,
+    "error": null,
+    "horizon": 1000,
+    "matched_until_first_error": 1000,
+    "first_error": null,
+    "horizons": {
+     "1": {
+      "complete": true,
+      "matched": 1,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "10": {
+      "complete": true,
+      "matched": 10,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "100": {
+      "complete": true,
+      "matched": 100,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "1000": {
+      "complete": true,
+      "matched": 1000,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "10000": {
+      "complete": false,
+      "matched": 1000,
+      "accuracy": 0.1,
+      "first_error": 1001
+     }
+    },
+    "emitted": 1000,
+    "requested": 1000,
+    "predictions_sample": [
+     [
+      5,
+      3,
+      1,
+      1,
+      0
+     ],
+     [
+      7,
+      3,
+      1,
+      3,
+      1
+     ],
+     [
+      7,
+      5,
+      1,
+      1,
+      1
+     ],
+     [
+      9,
+      5,
+      1,
+      3,
+      2
+     ],
+     [
+      11,
+      5,
+      1,
+      5,
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "env_id": "distributed_workflows-3",
+   "family": "distributed_workflows",
+   "split": "sealed",
+   "counterexample": {
+    "index": 12,
+    "action": "a4",
+    "before": [
+     2,
+     0,
+     1,
+     0,
+     0
+    ],
+    "predicted": [
+     1,
+     0,
+     1,
+     0,
+     0
+    ],
+    "actual": [
+     3,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   "pre_backtest": {
+    "correct": 10,
+    "total": 12
+   },
+   "extended_backtest": {
+    "correct": 10,
+    "total": 13
+   },
+   "repair_ok": true,
+   "repair_wall": 8.568162202835083,
+   "repair_usage": {
+    "input_tokens": 9040,
+    "cached_input_tokens": 6912,
+    "output_tokens": 119,
+    "reasoning_output_tokens": 0,
+    "turns": 1
+   },
+   "new_code_chars": 189,
+   "new_history_backtest": {
+    "ok": true,
+    "correct": 13,
+    "total": 13,
+    "mismatches": [],
+    "predictions": [
+     [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "counterexample_backtest": {
+    "ok": true,
+    "correct": 13,
+    "total": 13,
+    "mismatches": [],
+    "predictions": [
+     [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "generalization": {
+    "ok": true,
+    "error": null,
+    "horizon": 1000,
+    "matched_until_first_error": 1000,
+    "first_error": null,
+    "horizons": {
+     "1": {
+      "complete": true,
+      "matched": 1,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "10": {
+      "complete": true,
+      "matched": 10,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "100": {
+      "complete": true,
+      "matched": 100,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "1000": {
+      "complete": true,
+      "matched": 1000,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "10000": {
+      "complete": false,
+      "matched": 1000,
+      "accuracy": 0.1,
+      "first_error": 1001
+     }
+    },
+    "emitted": 1000,
+    "requested": 1000,
+    "predictions_sample": [
+     [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "drift_repair": [
+  {
+   "env_id": "databases-0",
+   "family": "databases",
+   "split": "development",
+   "swapped_labels": [
+    "a0",
+    "a1"
+   ],
+   "pre_drift_heldout100": 1.0,
+   "detection": {
+    "step_after_drift": 8,
+    "action": "a1",
+    "predicted": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     12
+    ],
+    "observed": [
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     11
+    ],
+    "executed_wrong_actions_before_detection": 7,
+    "wrong_action_executed": 8,
+    "model_error": null
+   },
+   "detected": true,
+   "repair_ok": true,
+   "repair_wall": 13.395395040512085,
+   "repair_usage": {
+    "input_tokens": 10653,
+    "cached_input_tokens": 6912,
+    "output_tokens": 305,
+    "reasoning_output_tokens": 0,
+    "turns": 1
+   },
+   "repaired_extended_backtest": {
+    "ok": true,
+    "correct": 40,
+    "total": 40,
+    "mismatches": [],
+    "predictions": [
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1,
+      3,
+      5,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      2
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      3
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      3
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      3
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      4
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      4
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      4
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      4
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      5
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      1,
+      5
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      1,
+      6
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      1,
+      7
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      7
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      7
+     ],
+     [
+      1,
+      2,
+      0,
+      0,
+      2,
+      1,
+      7
+     ],
+     [
+      1,
+      2,
+      1,
+      3,
+      5,
+      1,
+      7
+     ],
+     [
+      1,
+      2,
+      1,
+      3,
+      5,
+      1,
+      7
+     ],
+     [
+      1,
+      2,
+      1,
+      3,
+      5,
+      0,
+      7
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      0,
+      8
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      0,
+      9
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      9
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      9
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      9
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      9
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      10
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      10
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      11
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      11
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      11
+     ]
+    ]
+   },
+   "post_repair": {
+    "ok": true,
+    "error": null,
+    "horizon": 1000,
+    "matched_until_first_error": 8,
+    "first_error": {
+     "step": 9,
+     "action": "a0",
+     "predicted": [
+      1,
+      1,
+      1,
+      3,
+      4,
+      0,
+      2
+     ],
+     "observed": [
+      0,
+      0,
+      1,
+      3,
+      3,
+      1,
+      3
+     ],
+     "error": null
+    },
+    "horizons": {
+     "1": {
+      "complete": true,
+      "matched": 1,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "10": {
+      "complete": false,
+      "matched": 8,
+      "accuracy": 0.8,
+      "first_error": 9
+     },
+     "100": {
+      "complete": false,
+      "matched": 8,
+      "accuracy": 0.08,
+      "first_error": 9
+     },
+     "1000": {
+      "complete": false,
+      "matched": 8,
+      "accuracy": 0.008,
+      "first_error": 9
+     },
+     "10000": {
+      "complete": false,
+      "matched": 8,
+      "accuracy": 0.0008,
+      "first_error": 9
+     }
+    },
+    "emitted": 1000,
+    "requested": 1000,
+    "predictions_sample": [
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "env_id": "filesystem-1",
+   "family": "filesystem",
+   "split": "development",
+   "swapped_labels": [
+    "a0",
+    "a1"
+   ],
+   "pre_drift_heldout100": 1.0,
+   "detection": {
+    "step_after_drift": 1,
+    "action": "a0",
+    "predicted": [
+     1,
+     9,
+     1,
+     0,
+     0,
+     0,
+     9
+    ],
+    "observed": [
+     1,
+     10,
+     1,
+     0,
+     0,
+     0,
+     10
+    ],
+    "executed_wrong_actions_before_detection": 0,
+    "wrong_action_executed": 1,
+    "model_error": null
+   },
+   "detected": true,
+   "repair_ok": true,
+   "repair_wall": 12.071614027023315,
+   "repair_usage": {
+    "input_tokens": 10308,
+    "cached_input_tokens": 6912,
+    "output_tokens": 296,
+    "reasoning_output_tokens": 0,
+    "turns": 1
+   },
+   "repaired_extended_backtest": {
+    "ok": true,
+    "correct": 33,
+    "total": 33,
+    "mismatches": [],
+    "predictions": [
+     [
+      1,
+      2,
+      1,
+      0,
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      4,
+      1,
+      0,
+      0,
+      1,
+      4
+     ],
+     [
+      1,
+      4,
+      1,
+      0,
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      2
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      2
+     ],
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      2,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      4
+     ],
+     [
+      1,
+      3,
+      1,
+      1,
+      2,
+      1,
+      5
+     ],
+     [
+      1,
+      4,
+      1,
+      1,
+      2,
+      1,
+      6
+     ],
+     [
+      1,
+      4,
+      0,
+      1,
+      2,
+      1,
+      6
+     ],
+     [
+      1,
+      4,
+      1,
+      1,
+      2,
+      1,
+      6
+     ],
+     [
+      1,
+      4,
+      0,
+      1,
+      2,
+      1,
+      6
+     ],
+     [
+      1,
+      4,
+      0,
+      1,
+      2,
+      1,
+      6
+     ],
+     [
+      1,
+      4,
+      0,
+      1,
+      2,
+      1,
+      6
+     ],
+     [
+      1,
+      4,
+      0,
+      1,
+      2,
+      1,
+      6
+     ],
+     [
+      1,
+      4,
+      1,
+      1,
+      2,
+      1,
+      6
+     ],
+     [
+      1,
+      6,
+      1,
+      1,
+      2,
+      1,
+      8
+     ],
+     [
+      1,
+      8,
+      1,
+      1,
+      2,
+      1,
+      10
+     ],
+     [
+      1,
+      8,
+      1,
+      1,
+      3,
+      1,
+      11
+     ],
+     [
+      1,
+      8,
+      1,
+      1,
+      4,
+      1,
+      12
+     ],
+     [
+      1,
+      8,
+      1,
+      0,
+      0,
+      0,
+      8
+     ],
+     [
+      1,
+      10,
+      1,
+      0,
+      0,
+      0,
+      10
+     ]
+    ]
+   },
+   "post_repair": {
+    "ok": true,
+    "error": null,
+    "horizon": 1000,
+    "matched_until_first_error": 2,
+    "first_error": {
+     "step": 3,
+     "action": "a1",
+     "predicted": [
+      1,
+      3,
+      1,
+      0,
+      0,
+      1,
+      3
+     ],
+     "observed": [
+      1,
+      2,
+      1,
+      0,
+      0,
+      1,
+      2
+     ],
+     "error": null
+    },
+    "horizons": {
+     "1": {
+      "complete": true,
+      "matched": 1,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "10": {
+      "complete": false,
+      "matched": 2,
+      "accuracy": 0.2,
+      "first_error": 3
+     },
+     "100": {
+      "complete": false,
+      "matched": 2,
+      "accuracy": 0.02,
+      "first_error": 3
+     },
+     "1000": {
+      "complete": false,
+      "matched": 2,
+      "accuracy": 0.002,
+      "first_error": 3
+     },
+     "10000": {
+      "complete": false,
+      "matched": 2,
+      "accuracy": 0.0002,
+      "first_error": 3
+     }
+    },
+    "emitted": 1000,
+    "requested": 1000,
+    "predictions_sample": [
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      3,
+      1,
+      0,
+      0,
+      1,
+      3
+     ],
+     [
+      1,
+      5,
+      1,
+      0,
+      0,
+      1,
+      5
+     ],
+     [
+      1,
+      5,
+      1,
+      0,
+      0,
+      1,
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "env_id": "resource_management-1",
+   "family": "resource_management",
+   "split": "development",
+   "swapped_labels": [
+    "a0",
+    "a1"
+   ],
+   "pre_drift_heldout100": 1.0,
+   "detection": {
+    "step_after_drift": 1,
+    "action": "a0",
+    "predicted": [
+     24,
+     3,
+     2,
+     19,
+     1
+    ],
+    "observed": [
+     24,
+     2,
+     2,
+     20,
+     1
+    ],
+    "executed_wrong_actions_before_detection": 0,
+    "wrong_action_executed": 1,
+    "model_error": null
+   },
+   "detected": true,
+   "repair_ok": true,
+   "repair_wall": 11.15757417678833,
+   "repair_usage": {
+    "input_tokens": 9813,
+    "cached_input_tokens": 6912,
+    "output_tokens": 261,
+    "reasoning_output_tokens": 8,
+    "turns": 1
+   },
+   "repaired_extended_backtest": {
+    "ok": true,
+    "correct": 33,
+    "total": 33,
+    "mismatches": [],
+    "predictions": [
+     [
+      4,
+      3,
+      1,
+      0,
+      0
+     ],
+     [
+      4,
+      3,
+      1,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      1,
+      3,
+      0
+     ],
+     [
+      6,
+      0,
+      2,
+      4,
+      1
+     ],
+     [
+      6,
+      1,
+      2,
+      3,
+      1
+     ],
+     [
+      6,
+      0,
+      2,
+      4,
+      1
+     ],
+     [
+      6,
+      3,
+      2,
+      1,
+      1
+     ],
+     [
+      6,
+      3,
+      2,
+      1,
+      1
+     ],
+     [
+      6,
+      3,
+      2,
+      1,
+      1
+     ],
+     [
+      6,
+      3,
+      2,
+      1,
+      1
+     ],
+     [
+      6,
+      3,
+      2,
+      1,
+      1
+     ],
+     [
+      6,
+      0,
+      1,
+      5,
+      0
+     ],
+     [
+      6,
+      2,
+      1,
+      3,
+      0
+     ],
+     [
+      8,
+      2,
+      2,
+      4,
+      1
+     ],
+     [
+      10,
+      2,
+      2,
+      6,
+      2
+     ],
+     [
+      10,
+      0,
+      1,
+      9,
+      0
+     ],
+     [
+      10,
+      3,
+      1,
+      6,
+      0
+     ],
+     [
+      10,
+      6,
+      1,
+      3,
+      0
+     ],
+     [
+      10,
+      8,
+      1,
+      1,
+      0
+     ],
+     [
+      10,
+      7,
+      1,
+      2,
+      0
+     ],
+     [
+      10,
+      7,
+      1,
+      2,
+      0
+     ],
+     [
+      12,
+      7,
+      2,
+      3,
+      1
+     ],
+     [
+      14,
+      7,
+      2,
+      5,
+      2
+     ],
+     [
+      14,
+      0,
+      1,
+      13,
+      0
+     ],
+     [
+      14,
+      0,
+      1,
+      13,
+      0
+     ],
+     [
+      16,
+      0,
+      2,
+      14,
+      1
+     ],
+     [
+      18,
+      0,
+      2,
+      16,
+      2
+     ],
+     [
+      20,
+      0,
+      2,
+      18,
+      3
+     ],
+     [
+      22,
+      0,
+      2,
+      20,
+      4
+     ],
+     [
+      22,
+      3,
+      2,
+      17,
+      4
+     ],
+     [
+      22,
+      0,
+      1,
+      21,
+      0
+     ],
+     [
+      24,
+      0,
+      2,
+      22,
+      1
+     ],
+     [
+      24,
+      2,
+      2,
+      20,
+      1
+     ]
+    ]
+   },
+   "post_repair": {
+    "ok": true,
+    "error": null,
+    "horizon": 1000,
+    "matched_until_first_error": 2,
+    "first_error": {
+     "step": 3,
+     "action": "a0",
+     "predicted": [
+      6,
+      3,
+      1,
+      2,
+      0
+     ],
+     "observed": [
+      6,
+      2,
+      1,
+      3,
+      0
+     ],
+     "error": null
+    },
+    "horizons": {
+     "1": {
+      "complete": true,
+      "matched": 1,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "10": {
+      "complete": false,
+      "matched": 2,
+      "accuracy": 0.2,
+      "first_error": 3
+     },
+     "100": {
+      "complete": false,
+      "matched": 2,
+      "accuracy": 0.02,
+      "first_error": 3
+     },
+     "1000": {
+      "complete": false,
+      "matched": 2,
+      "accuracy": 0.002,
+      "first_error": 3
+     },
+     "10000": {
+      "complete": false,
+      "matched": 2,
+      "accuracy": 0.0002,
+      "first_error": 3
+     }
+    },
+    "emitted": 1000,
+    "requested": 1000,
+    "predictions_sample": [
+     [
+      6,
+      0,
+      2,
+      4,
+      1
+     ],
+     [
+      6,
+      0,
+      1,
+      5,
+      0
+     ],
+     [
+      6,
+      3,
+      1,
+      2,
+      0
+     ],
+     [
+      6,
+      5,
+      1,
+      0,
+      0
+     ],
+     [
+      8,
+      5,
+      2,
+      1,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "env_id": "distributed_workflows-1",
+   "family": "distributed_workflows",
+   "split": "development",
+   "swapped_labels": [
+    "a0",
+    "a1"
+   ],
+   "pre_drift_heldout100": 1.0,
+   "detection": {
+    "step_after_drift": 5,
+    "action": "a1",
+    "predicted": [
+     11,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": [
+     11,
+     0,
+     1,
+     0,
+     0
+    ],
+    "executed_wrong_actions_before_detection": 4,
+    "wrong_action_executed": 5,
+    "model_error": null
+   },
+   "detected": true,
+   "repair_ok": true,
+   "repair_wall": 8.678956031799316,
+   "repair_usage": {
+    "input_tokens": 9861,
+    "cached_input_tokens": 6912,
+    "output_tokens": 129,
+    "reasoning_output_tokens": 0,
+    "turns": 1
+   },
+   "repaired_extended_backtest": {
+    "ok": true,
+    "correct": 37,
+    "total": 37,
+    "mismatches": [],
+    "predictions": [
+     [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      5,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      8,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      9,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      10,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      11,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      11,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      11,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      11,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      11,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      11,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      11,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      11,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      11,
+      0,
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "post_repair": {
+    "ok": true,
+    "error": null,
+    "horizon": 1000,
+    "matched_until_first_error": 2,
+    "first_error": {
+     "step": 3,
+     "action": "a1",
+     "predicted": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "observed": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "error": null
+    },
+    "horizons": {
+     "1": {
+      "complete": true,
+      "matched": 1,
+      "accuracy": 1.0,
+      "first_error": null
+     },
+     "10": {
+      "complete": false,
+      "matched": 2,
+      "accuracy": 0.2,
+      "first_error": 3
+     },
+     "100": {
+      "complete": false,
+      "matched": 2,
+      "accuracy": 0.02,
+      "first_error": 3
+     },
+     "1000": {
+      "complete": false,
+      "matched": 2,
+      "accuracy": 0.002,
+      "first_error": 3
+     },
+     "10000": {
+      "complete": false,
+      "matched": 2,
+      "accuracy": 0.0002,
+      "first_error": 3
+     }
+    },
+    "emitted": 1000,
+    "requested": 1000,
+    "predictions_sample": [
+     [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "transfer_bridge": [
+  {
+   "env_id": "databases-3",
+   "initial_obs": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "actions": [
+    "a0",
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "a5",
+    "a6",
+    "a7"
+   ],
+   "backtest": {
+    "ok": true,
+    "correct": 32,
+    "total": 32,
+    "mismatches": [],
+    "predictions": [
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      1,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0,
+      0,
+      2,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0,
+      0,
+      2,
+      0,
+      2
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      3
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      4
+     ],
+     [
+      1,
+      2,
+      0,
+      0,
+      2,
+      1,
+      4
+     ],
+     [
+      1,
+      2,
+      1,
+      3,
+      5,
+      1,
+      4
+     ],
+     [
+      1,
+      2,
+      1,
+      2,
+      4,
+      1,
+      5
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      6
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      6
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      6
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      6
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      0,
+      6
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      0,
+      7
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      0,
+      8
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      8
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ]
+    ]
+   },
+   "actions_used": 32,
+   "family": "databases",
+   "split": "sealed",
+   "seed": 20261465,
+   "condition": "transferred_valid",
+   "source_env": "databases-0",
+   "model": "gpt-6.3-astra",
+   "budget_turns": 4,
+   "budget_actions": 32,
+   "heldout_h100": {
+    "complete": true,
+    "matched": 100,
+    "accuracy": 1.0,
+    "first_error": null
+   }
+  },
+  {
+   "env_id": "databases-3",
+   "initial_obs": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "actions": [
+    "a0",
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "a5",
+    "a6",
+    "a7"
+   ],
+   "backtest": {
+    "ok": true,
+    "correct": 26,
+    "total": 32,
+    "mismatches": [
+     {
+      "index": 24,
+      "action": "a7",
+      "before": [
+       1,
+       1,
+       1,
+       2,
+       3,
+       0,
+       7
+      ],
+      "predicted": [
+       0,
+       0,
+       1,
+       2,
+       2,
+       0,
+       8
+      ],
+      "actual": [
+       1,
+       1,
+       1,
+       2,
+       3,
+       0,
+       8
+      ]
+     },
+     {
+      "index": 25,
+      "action": "a5",
+      "before": [
+       1,
+       1,
+       1,
+       2,
+       3,
+       0,
+       8
+      ],
+      "predicted": [
+       0,
+       0,
+       1,
+       2,
+       2,
+       0,
+       8
+      ],
+      "actual": [
+       1,
+       1,
+       1,
+       2,
+       3,
+       0,
+       8
+      ]
+     },
+     {
+      "index": 26,
+      "action": "a3",
+      "before": [
+       1,
+       1,
+       1,
+       2,
+       3,
+       0,
+       8
+      ],
+      "predicted": [
+       0,
+       0,
+       1,
+       2,
+       2,
+       1,
+       8
+      ],
+      "actual": [
+       1,
+       1,
+       1,
+       2,
+       3,
+       1,
+       8
+      ]
+     },
+     {
+      "index": 27,
+      "action": "a5",
+      "before": [
+       1,
+       1,
+       1,
+       2,
+       3,
+       1,
+       8
+      ],
+      "predicted": [
+       1,
+       2,
+       1,
+       2,
+       4,
+       1,
+       8
+      ],
+      "actual": [
+       1,
+       1,
+       1,
+       2,
+       3,
+       1,
+       8
+      ]
+     },
+     {
+      "index": 28,
+      "action": "a6",
+      "before": [
+       1,
+       1,
+       1,
+       2,
+       3,
+       1,
+       8
+      ],
+      "predicted": [
+       1,
+       2,
+       0,
+       0,
+       2,
+       1,
+       8
+      ],
+      "actual": [
+       1,
+       1,
+       0,
+       0,
+       1,
+       1,
+       8
+      ]
+     },
+     {
+      "index": 31,
+      "action": "a0",
+      "before": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       9
+      ],
+      "predicted": [
+       0,
+       0,
+       1,
+       3,
+       3,
+       0,
+       9
+      ],
+      "actual": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       9
+      ]
+     }
+    ],
+    "predictions": [
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      1,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      3,
+      4,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      1,
+      2
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      1,
+      2
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      1,
+      3
+     ],
+     [
+      1,
+      2,
+      1,
+      2,
+      4,
+      1,
+      3
+     ],
+     [
+      1,
+      2,
+      1,
+      2,
+      4,
+      1,
+      4
+     ],
+     [
+      1,
+      2,
+      1,
+      2,
+      4,
+      1,
+      5
+     ],
+     [
+      1,
+      2,
+      1,
+      2,
+      4,
+      1,
+      5
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      6
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      0,
+      6
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      3,
+      0,
+      7
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      8
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      0,
+      8
+     ],
+     [
+      0,
+      0,
+      1,
+      2,
+      2,
+      1,
+      8
+     ],
+     [
+      1,
+      2,
+      1,
+      2,
+      4,
+      1,
+      8
+     ],
+     [
+      1,
+      2,
+      0,
+      0,
+      2,
+      1,
+      8
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      9
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+     ],
+     [
+      0,
+      0,
+      1,
+      3,
+      3,
+      0,
+      9
+     ]
+    ]
+   },
+   "actions_used": 32,
+   "family": "databases",
+   "split": "sealed",
+   "seed": 20261465,
+   "condition": "transferred_misleading",
+   "source_env": "filesystem-1",
+   "model": "gpt-6.3-astra",
+   "budget_turns": 4,
+   "budget_actions": 32,
+   "heldout_h100": {
+    "complete": false,
+    "matched": 19,
+    "accuracy": 0.19,
+    "first_error": 20
+   }
+  }
+ ],
+ "model_compare": {
+  "episodes": 2,
+  "actions": 64,
+  "turns": 8,
+  "model_calls": 8,
+  "H1": {
+   "complete": 2,
+   "n": 2,
+   "mean_accuracy": 1.0
+  },
+  "H10": {
+   "complete": 2,
+   "n": 2,
+   "mean_accuracy": 1.0
+  },
+  "H100": {
+   "complete": 0,
+   "n": 2,
+   "mean_accuracy": 0.45499999999999996
+  },
+  "H1000": {
+   "complete": 0,
+   "n": 2,
+   "mean_accuracy": 0.0455
+  },
+  "H10000": {
+   "complete": 0,
+   "n": 2,
+   "mean_accuracy": 0.00455
+  },
+  "first_error": {
+   "n": 2,
+   "min": 30,
+   "median": 46.5,
+   "max": 63
+  },
+  "backtest_100pct": 0,
+  "backtest_ok_runs": 2,
+  "overfit_backtest100_heldout_error": 0,
+  "verified_complete_ids": [],
+  "by_family": {
+   "databases": {
+    "episodes": 1,
+    "complete": 0
+   },
+   "filesystem": {
+    "episodes": 1,
+    "complete": 0
+   }
+  }
+ },
+ "mechanism_audit": {
+  "backtest_exact_index1": true,
+  "backtest_mismatch_index2": true,
+  "bfs_len": 3,
+  "bfs_optimal_3": true,
+  "bfs_termination": "found",
+  "import_os_blocked": true,
+  "sandbox_escape_read_file": true,
+  "sandbox_escape_exec": false
+ }
+}

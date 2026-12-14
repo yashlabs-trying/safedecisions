@@ -1,0 +1,1 @@
+Confirmed 1234 UDLR 5px, black/white cross rotates HUD clockwise, reappears on leaving. Enter matching exit. L1 need 3 rotations at (51,47), then grab b ring (41,52) likely refill, up to y12, left x16, down through ring to exit (16,42). Meter likely rounding ceil(42*n/50) L0; check L1.

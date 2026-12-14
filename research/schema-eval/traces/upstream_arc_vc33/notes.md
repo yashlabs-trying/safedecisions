@@ -1,0 +1,1 @@
+9 buttons transfer 4 pixels of width from clicked lane to adjacent lane across 5 divider. Marker moves with lane edge. Goal likely align b marker with b on divider. Timer round(64*clicks/50).

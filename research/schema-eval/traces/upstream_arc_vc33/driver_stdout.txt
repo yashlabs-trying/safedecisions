@@ -1,0 +1,266 @@
+INFO:arc_agi.scorecard:Initialized ScorecardManager with idle_for=0:15:00 and max_open_for=3 days, 0:00:00
+2026-12-14 22:33:33 | INFO | Created new scorecard: ce9e412d-5bb6-479c-88ea-a8146b053da4
+2026-12-14 22:33:33 | INFO | Successfully loaded game class Vc33 from /Users/harshvardhansinghshekhawat/schema-research-20261214/safedecisions-schema-eval/research/schema-eval/upstream/arc-agi-3/env/assets/vc33/5430563c/vc33.py
+world_model solve vc33-5430563c with codex-cli; max steps=30
+workdir: /Users/harshvardhansinghshekhawat/schema-research-20261214/safedecisions-schema-eval/research/schema-eval/traces/upstream_arc_vc33
+──── world_model  vc33-5430563c  ·  codex-cli/gpt-6.3-astra  ·  ≤30 actions ────
+
+turn 1  ·  step 0  ·  NOT_FINISHED  ·  level 0/7  ·  legal [6]  ·  model — ─────
+  ⚙ write_file  path=notes.md, content=L0: Probe lower 4/b switch (49,47). M…
+    ✓ OK: wrote 137 bytes to notes.md.
+  ⚙ commit_actions  actions=[{'action': 6, 'x': 49, 'y': 47}], reason=Test whether the lower switch moves t…
+    ✓ Committed 1 action(s). Stop now — end your turn, do not call more tools.
+Clicked the lower switch at (49, 47) to test its effect.
+  ✔ commit [[6, 49, 47]]  — Test whether the lower switch moves the matching striped barrier.
+  ▶ [0] click@(49,47)  → NOT_FINISHED L0
+
+turn 2  ·  step 1  ·  NOT_FINISHED  ·  level 0/7  ·  legal [6]  ·  model — ─────
+  ⚙ write_file  path=world_model.py, content=import numpy as np def step(grid,acti…
+    ✓ OK: wrote 110 bytes to world_model.py. Installed as the live world model [stateless (step)]; no goal predicate (BFS stops only on flag-predicted level_ups). Run backtest to check it against history.
+  ⚙ commit_actions  actions=[{'action': 6, 'x': 51, 'y': 47}, {'a…, reason=Probe both b stripes, both 9 blocks a…
+    ✓ Committed 5 action(s). Stop now — end your turn, do not call more tools.
+Tested both stripes, both blocks, and the bar.
+  ✔ commit [[6, 51, 47], [6, 38, 29], [6, 61, 26], [6, 61, 34], [6, 54, 29]]  — Probe both b stripes, both 9 blocks and bar until something besides timer changes.
+  ▶ [1] click@(51,47)  → NOT_FINISHED L0
+  ✗ misprediction world model MISPREDICTED the step just taken (action 6 
+@(51,47)); the rest of the committed plan was dropped. Run backtest to see the 
+mismatch and fix the model before planning again.
+
+turn 3  ·  step 2  ·  NOT_FINISHED  ·  level 0/7  ·  legal [6]  ·  model ✓ ─────
+⚠ world model MISPREDICTED the step just taken (action 6 @(51,47)); the rest of 
+the committed plan was dropped. Run backtest to see the mismatch and fix the 
+model before planning again.
+  ⚙ write_file  path=world_model.py, content=import numpy as np def step(grid,acti…
+    ✓ OK: wrote 141 bytes to world_model.py. Installed as the live world model [stateless (step)]; no goal predicate (BFS stops only on flag-predicted level_ups). Run backtest to check it against history.
+  ⚙ backtest
+    ✓ backtest [all transitions]: 1/1 transitions fully correct (grid on non-terminal steps + level_up/dead/win flags on EVERY step); 0 mismatch(es), 1 skipped (resets / no prior grid).
+Model speed: predict ≈ 0.16 ms/call → ≈ 3,844,083 nodes fit in one 10-min run_bfs.
+Model predicts ALL checkable transitions in scope exactly …
+  ⚙ commit_actions  actions=[{'action': 6, 'x': 61, 'y': 26}, {'a…, reason=Try the 9 blocks as controls, then th…
+    ✓ Committed 4 action(s). Stop now — end your turn, do not call more tools.
+Queued tests of the two 9 blocks and the bar.
+  ✔ commit [[6, 61, 26], [6, 61, 34], [6, 38, 29], [6, 54, 29]]  — Try the 9 blocks as controls, then the bar.
+  ▶ [2] click@(61,26)  → NOT_FINISHED L0
+  ✗ misprediction world model MISPREDICTED the step just taken (action 6 
+@(61,26)); the rest of the committed plan was dropped. Run backtest to see the 
+mismatch and fix the model before planning again.
+
+turn 4  ·  step 3  ·  NOT_FINISHED  ·  level 0/7  ·  legal [6]  ·  model ✓ ─────
+⚠ world model MISPREDICTED the step just taken (action 6 @(61,26)); the rest of 
+the committed plan was dropped. Run backtest to see the mismatch and fix the 
+model before planning again.
+  ⚙ write_file  path=world_model.py, content=import math import numpy as np def st…
+    ✓ OK: wrote 382 bytes to world_model.py. Installed as the live world model [stateless (step)]; no goal predicate (BFS stops only on flag-predicted level_ups). Run backtest to check it against history.
+  ⚙ backtest
+    ✓ backtest [all transitions]: 2/2 transitions fully correct (grid on non-terminal steps + level_up/dead/win flags on EVERY step); 0 mismatch(es), 1 skipped (resets / no prior grid).
+Model speed: predict ≈ 0.17 ms/call → ≈ 3,515,618 nodes fit in one 10-min run_bfs.
+Model predicts ALL checkable transitions in scope exactly …
+  ⚙ commit_actions  actions=[{'action': 6, 'x': 61, 'y': 34}, {'a…, reason=Reverse transfer four times to align …
+    ✓ Committed 4 action(s). Stop now — end your turn, do not call more tools.
+Queued four lower-button clicks to align the two stripes.
+  ✔ commit [[6, 61, 34], [6, 61, 34], [6, 61, 34], [6, 61, 34]]  — Reverse transfer four times to align lower b with target x38.
+  ▶ [3] click@(61,34)  → NOT_FINISHED L0
+  ✗ misprediction world model MISPREDICTED the step just taken (action 6 
+@(61,34)); the rest of the committed plan was dropped. Run backtest to see the 
+mismatch and fix the model before planning again.
+
+turn 5  ·  step 4  ·  NOT_FINISHED  ·  level 0/7  ·  legal [6]  ·  model ✓ ─────
+⚠ world model MISPREDICTED the step just taken (action 6 @(61,34)); the rest of 
+the committed plan was dropped. Run backtest to see the mismatch and fix the 
+model before planning again.
+  ⚙ edit_file  path=world_model.py, old_string=int((math.ceil(n/1.6)+1)*1.6), new_string=round((round(n*50/64)…
+    ✓ OK: replaced 1 occurrence(s) in world_model.py. Installed as the live world model [stateless (step)]; no goal predicate (BFS stops only on flag-predicted level_ups). Run backtest to check it against history.
+  ⚙ backtest
+    ✓ backtest [all transitions]: 3/3 transitions fully correct (grid on non-terminal steps + level_up/dead/win flags on EVERY step); 0 mismatch(es), 1 skipped (resets / no prior grid).
+Model speed: predict ≈ 0.17 ms/call → ≈ 3,428,852 nodes fit in one 10-min run_bfs.
+Model predicts ALL checkable transitions in scope exactly …
+  ⚙ write_file  path=notes.md, content=9 buttons transfer 4 pixels of width …
+    ✓ OK: wrote 191 bytes to notes.md.
+  ⚙ commit_actions  actions=[{'action': 6, 'x': 61, 'y': 34}, {'a…, reason=Shrink lower lane by 12 for alignment.
+    ✓ Committed 3 action(s). Stop now — end your turn, do not call more tools.
+Queued three lower-button clicks to align the marker with the stripe.
+  ✔ commit [[6, 61, 34], [6, 61, 34], [6, 61, 34]]  — Shrink lower lane by 12 for alignment.
+  ▶ [4] click@(61,34)  → NOT_FINISHED L0
+  ▶ [5] click@(61,34)  → NOT_FINISHED L0
+  ▶ [6] click@(61,34)  → NOT_FINISHED L1  LEVEL-UP
+
+turn 6  ·  step 7  ·  NOT_FINISHED  ·  level 1/7  ·  legal [6]  ·  model ✓ ─────
+  ⚙ edit_file  path=world_model.py, old_string= if g[y,x]==9:, new_string= if g[20,0]==5:   if g[y,x]==9:    a…
+    ✓ OK: replaced 1 occurrence(s) in world_model.py. Installed as the live world model [stateless (step)]; no goal predicate (BFS stops only on flag-predicted level_ups). Run backtest to check it against history.
+  ⚙ backtest
+    ✓ backtest [all transitions]: 6/6 transitions fully correct (grid on non-terminal steps + level_up/dead/win flags on EVERY step); 0 mismatch(es), 1 skipped (resets / no prior grid).
+Model speed: predict ≈ 0.11 ms/call → ≈ 5,373,792 nodes fit in one 10-min run_bfs.
+Model predicts ALL checkable transitions in scope exactly …
+  ⚙ commit_actions  actions=[{'action': 6, 'x': 2, 'y': 26}, {'ac…, reason=Free 12 pixels of middle capacity the…
+    ✓ Committed 8 action(s). Stop now — end your turn, do not call more tools.
+Queued eight clicks to make room in the middle lane and align the bottom marker.
+  ✔ commit [[6, 2, 26], [6, 2, 26], [6, 2, 26], [6, 2, 46], [6, 2, 46], [6, 2, 
+46], [6, 2, 46], [6, 2, 46]]  — Free 12 pixels of middle capacity then transfer 20 from bottom to middle.
+  ▶ [7] click@(2,26)  → NOT_FINISHED L1
+  ▶ [8] click@(2,26)  → NOT_FINISHED L1
+  ▶ [9] click@(2,26)  → NOT_FINISHED L1
+  ▶ [10] click@(2,46)  → NOT_FINISHED L1
+  ▶ [11] click@(2,46)  → NOT_FINISHED L1
+  ▶ [12] click@(2,46)  → NOT_FINISHED L1
+  ▶ [13] click@(2,46)  → NOT_FINISHED L1
+  ▶ [14] click@(2,46)  → NOT_FINISHED L2  LEVEL-UP
+
+turn 7  ·  step 15  ·  NOT_FINISHED  ·  level 2/7  ·  legal [6]  ·  model ✓ ────
+  ⚙ edit_file  path=world_model.py, old_string= if g[20,0]==5:, new_string= if g[1,0]==4:   starts=[6,16,28,38…
+    ✓ OK: replaced 1 occurrence(s) in world_model.py. Installed as the live world model [stateless (step)]; no goal predicate (BFS stops only on flag-predicted level_ups). Run backtest to check it against history.
+  ⚙ backtest
+    ✓ backtest [all transitions]: 14/14 transitions fully correct (grid on non-terminal steps + level_up/dead/win flags on EVERY step); 0 mismatch(es), 1 skipped (resets / no prior grid).
+Model speed: predict ≈ 0.10 ms/call → ≈ 5,813,317 nodes fit in one 10-min run_bfs.
+Model predicts ALL checkable transitions in scope exact …
+  ⚙ commit_actions  actions=[{'action': 6, 'x': 46, 'y': 56}, {'a…, reason=Move rightmost marker down 18, then r…
+    ✓ Committed 22 action(s). Stop now — end your turn, do not call more tools.
+Queued 22 clicks to align all three markers.
+  ✔ commit [[6, 46, 56], [6, 46, 56], [6, 46, 56], [6, 46, 56], [6, 46, 56], [6,
+46, 56], [6, 46, 56], [6, 46, 56], [6, 46, 56], [6, 34, 56], [6, 34, 56], [6, 
+34, 56], [6, 24, 56], [6, 24, 56], [6, 24, 56], [6, 24, 56], [6, 12, 56], [6, 
+12, 56], [6, 12, 56], [6, 12, 56], [6, 12, 56], [6, 12, 56]]  — Move rightmost marker down 18, then redistribute capacity to raise both other markers 12.
+  ▶ [15] click@(46,56)  → NOT_FINISHED L2
+  ✗ misprediction world model MISPREDICTED the step just taken (action 6 
+@(46,56)); the rest of the committed plan was dropped. Run backtest to see the 
+mismatch and fix the model before planning again.
+
+turn 8  ·  step 16  ·  NOT_FINISHED  ·  level 2/7  ·  legal [6]  ·  model ✓ ────
+⚠ world model MISPREDICTED the step just taken (action 6 @(46,56)); the rest of 
+the committed plan was dropped. Run backtest to see the mismatch and fix the 
+model before planning again.
+  ⚙ backtest
+    ✓ backtest [all transitions]: 14/15 transitions fully correct (grid on non-terminal steps + level_up/dead/win flags on EVERY step); 1 mismatch(es), 1 skipped (resets / no prior grid).
+Model speed: predict ≈ 0.11 ms/call → ≈ 5,430,817 nodes fit in one 10-min run_bfs.
+Mismatched transitions (index:error-kind): #15:error …
+  ⚙ backtest
+    ✓ backtest [all transitions]: 14/15 transitions fully correct (grid on non-terminal steps + level_up/dead/win flags on EVERY step); 1 mismatch(es), 1 skipped (resets / no prior grid).
+Model speed: predict ≈ 0.12 ms/call → ≈ 5,184,451 nodes fit in one 10-min run_bfs.
+Mismatched transitions (index:error-kind): #15:error …
+  ⚙ edit_file  path=world_model.py, old_string=next(i for i in range(5) if starts[i]…, new_string=[i for i in …
+    ✓ OK: replaced 1 occurrence(s) in world_model.py. Installed as the live world model [stateless (step)]; no goal predicate (BFS stops only on flag-predicted level_ups). Run backtest to check it against history.
+  ⚙ backtest
+    ✓ backtest [all transitions]: 15/15 transitions fully correct (grid on non-terminal steps + level_up/dead/win flags on EVERY step); 0 mismatch(es), 1 skipped (resets / no prior grid).
+Model speed: predict ≈ 0.11 ms/call → ≈ 5,235,608 nodes fit in one 10-min run_bfs.
+Model predicts ALL checkable transitions in scope exact …
+  ⚙ commit_actions  actions=[{'action': 6, 'x': 46, 'y': 56}, {'a…, reason=Continue the alignment plan after cor…
+    ✓ Committed 21 action(s). Stop now — end your turn, do not call more tools.
+Fixed the model error, verified all 15 checkable transitions, and queued the remaining 21 clicks.
+  ✔ commit [[6, 46, 56], [6, 46, 56], [6, 46, 56], [6, 46, 56], [6, 46, 56], [6,
+46, 56], [6, 46, 56], [6, 46, 56], [6, 34, 56], [6, 34, 56], [6, 34, 56], [6, 
+24, 56], [6, 24, 56], [6, 24, 56], [6, 24, 56], [6, 12, 56], [6, 12, 56], [6, 
+12, 56], [6, 12, 56], [6, 12, 56], [6, 12, 56]]  — Continue the alignment plan after correcting model exception.
+  ▶ [16] click@(46,56)  → NOT_FINISHED L2
+  ✗ misprediction world model MISPREDICTED the step just taken (action 6 
+@(46,56)); the rest of the committed plan was dropped. Run backtest to see the 
+mismatch and fix the model before planning again.
+
+turn 9  ·  step 17  ·  NOT_FINISHED  ·  level 2/7  ·  legal [6]  ·  model ✓ ────
+⚠ world model MISPREDICTED the step just taken (action 6 @(46,56)); the rest of 
+the committed plan was dropped. Run backtest to see the mismatch and fix the 
+model before planning again.
+  ⚙ edit_file  path=world_model.py, old_string=  starts=, new_string=  g[0,:]=7   g[0,63-n:]=4   starts=
+    ✓ OK: replaced 1 occurrence(s) in world_model.py. Installed as the live world model [stateless (step)]; no goal predicate (BFS stops only on flag-predicted level_ups). Run backtest to check it against history.
+  ⚙ backtest
+    ✓ backtest [all transitions]: 16/16 transitions fully correct (grid on non-terminal steps + level_up/dead/win flags on EVERY step); 0 mismatch(es), 1 skipped (resets / no prior grid).
+Model speed: predict ≈ 0.10 ms/call → ≈ 5,853,958 nodes fit in one 10-min run_bfs.
+Model predicts ALL checkable transitions in scope exact …
+  ⚙ commit_actions  actions=[{'action': 6, 'x': 46, 'y': 56}, {'a…, reason=Test one timer pixel per click and co…
+    ✓ Committed 20 action(s). Stop now — end your turn, do not call more tools.
+Updated the timer model and queued the remaining 20 clicks.
+  ✔ commit [[6, 46, 56], [6, 46, 56], [6, 46, 56], [6, 46, 56], [6, 46, 56], [6,
+46, 56], [6, 46, 56], [6, 34, 56], [6, 34, 56], [6, 34, 56], [6, 24, 56], [6, 
+24, 56], [6, 24, 56], [6, 24, 56], [6, 12, 56], [6, 12, 56], [6, 12, 56], [6, 
+12, 56], [6, 12, 56], [6, 12, 56]]  — Test one timer pixel per click and continue alignment.
+  ▶ [17] click@(46,56)  → NOT_FINISHED L2
+  ▶ [18] click@(46,56)  → NOT_FINISHED L2
+  ✗ misprediction world model MISPREDICTED the step just taken (action 6 
+@(46,56)); the rest of the committed plan was dropped. Run backtest to see the 
+mismatch and fix the model before planning again.
+
+turn 10  ·  step 19  ·  NOT_FINISHED  ·  level 2/7  ·  legal [6]  ·  model ✓ ───
+⚠ world model MISPREDICTED the step just taken (action 6 @(46,56)); the rest of 
+the committed plan was dropped. Run backtest to see the mismatch and fix the 
+model before planning again.
+  ⚙ edit_file  path=world_model.py, old_string=g[0,63-n:]=4, new_string=t=1+(int(g[47,53]==11)*9 if False els…
+    ✓ OK: replaced 1 occurrence(s) in world_model.py. Installed as the live world model [stateless (step)]; no goal predicate (BFS stops only on flag-predicted level_ups). Run backtest to check it against history.
+  ⚙ backtest
+    ✓ backtest [all transitions]: 14/18 transitions fully correct (grid on non-terminal steps + level_up/dead/win flags on EVERY step); 4 mismatch(es), 1 skipped (resets / no prior grid).
+Model speed: predict ≈ 0.11 ms/call → ≈ 5,680,099 nodes fit in one 10-min run_bfs.
+Mismatched transitions (index:error-kind): #15:grid, #1 …
+  ⚙ edit_file  path=world_model.py, old_string=(54,19), new_string=(56,19)
+    ✓ OK: replaced 1 occurrence(s) in world_model.py. Installed as the live world model [stateless (step)]; no goal predicate (BFS stops only on flag-predicted level_ups). Run backtest to check it against history.
+  ⚙ backtest
+    ✓ backtest [all transitions]: 18/18 transitions fully correct (grid on non-terminal steps + level_up/dead/win flags on EVERY step); 0 mismatch(es), 1 skipped (resets / no prior grid).
+Model speed: predict ≈ 0.12 ms/call → ≈ 4,879,521 nodes fit in one 10-min run_bfs.
+Model predicts ALL checkable transitions in scope exact …
+  ⚙ commit_actions  actions=[{'action': 6, 'x': 46, 'y': 56}, {'a…, reason=Allow middle lanes to fill to y58; al…
+    ✓ Committed 19 action(s). Stop now — end your turn, do not call more tools.
+Verified all 18 checkable transitions and queued the revised alignment plan.
+  ✔ commit [[6, 46, 56], [6, 46, 56], [6, 46, 56], [6, 46, 56], [6, 46, 56], [6,
+34, 56], [6, 34, 56], [6, 34, 56], [6, 24, 56], [6, 24, 56], [6, 24, 56], [6, 
+24, 56], [6, 24, 56], [6, 12, 56], [6, 12, 56], [6, 12, 56], [6, 12, 56], [6, 
+12, 56], [6, 12, 56]]  — Allow middle lanes to fill to y58; align all three markers.
+  ▶ [19] click@(46,56)  → NOT_FINISHED L2
+  ▶ [20] click@(46,56)  → NOT_FINISHED L2
+  ▶ [21] click@(46,56)  → NOT_FINISHED L2
+  ▶ [22] click@(46,56)  → NOT_FINISHED L2
+  ▶ [23] click@(46,56)  → NOT_FINISHED L2
+  ✗ misprediction world model MISPREDICTED the step just taken (action 6 
+@(46,56)); the rest of the committed plan was dropped. Run backtest to see the 
+mismatch and fix the model before planning again.
+
+turn 11  ·  step 24  ·  NOT_FINISHED  ·  level 2/7  ·  legal [6]  ·  model ✓ ───
+⚠ world model MISPREDICTED the step just taken (action 6 @(46,56)); the rest of 
+the committed plan was dropped. Run backtest to see the mismatch and fix the 
+model before planning again.
+  ⚙ edit_file  path=world_model.py, old_string=  g[0,64-round(t*64/75):]=4, new_string=  blocked=x==46 and g[3…
+    ✓ OK: replaced 1 occurrence(s) in world_model.py. Installed as the live world model [stateless (step)]; no goal predicate (BFS stops only on flag-predicted level_ups). Run backtest to check it against history.
+  ⚙ backtest
+    ✓ backtest [all transitions]: 23/23 transitions fully correct (grid on non-terminal steps + level_up/dead/win flags on EVERY step); 0 mismatch(es), 1 skipped (resets / no prior grid).
+Model speed: predict ≈ 0.10 ms/call → ≈ 6,157,281 nodes fit in one 10-min run_bfs.
+Model predicts ALL checkable transitions in scope exact …
+  ⚙ commit_actions  actions=[{'action': 6, 'x': 34, 'y': 56}, {'a…, reason=Move f away from divider limit before…
+    ✓ Committed 15 action(s). Stop now — end your turn, do not call more tools.
+Queued a revised sequence to move the middle marker away from its limit first.
+  ✔ commit [[6, 34, 56], [6, 34, 56], [6, 34, 56], [6, 46, 56], [6, 24, 56], [6,
+24, 56], [6, 24, 56], [6, 24, 56], [6, 24, 56], [6, 12, 56], [6, 12, 56], [6, 
+12, 56], [6, 12, 56], [6, 12, 56], [6, 12, 56]]  — Move f away from divider limit before completing b.
+  ▶ [24] click@(34,56)  → NOT_FINISHED L2
+  ▶ [25] click@(34,56)  → NOT_FINISHED L2
+  ✗ misprediction world model MISPREDICTED the step just taken (action 6 
+@(34,56)); the rest of the committed plan was dropped. Run backtest to see the 
+mismatch and fix the model before planning again.
+
+turn 12  ·  step 26  ·  NOT_FINISHED  ·  level 2/7  ·  legal [6]  ·  model ✓ ───
+⚠ world model MISPREDICTED the step just taken (action 6 @(34,56)); the rest of 
+the committed plan was dropped. Run backtest to see the mismatch and fix the 
+model before planning again.
+  ⚙ read_file  path=world_model.py
+    ✓ world_model.py (52 lines):
+1       import math
+2       import numpy as np
+3       def step(grid,action,x=None,y=None): …
+  ⚙ read_file  path=world_model.py
+    ✓ world_model.py (52 lines):
+1       import math
+2       import numpy as np
+3       def step(grid,action,x=None,y=None): …
+  ⚙ write_file  path=world_model.py, content=import math import numpy as np def st…
+    ✓ OK: wrote 1389 bytes to world_model.py. Installed as the live world model [stateful (predict)]; no goal predicate (BFS stops only on flag-predicted level_ups). Run backtest to check it against history.
+  ⚙ backtest
+    ✓ backtest [all transitions]: 25/25 transitions fully correct (grid on non-terminal steps + level_up/dead/win flags on EVERY step); 0 mismatch(es), 1 skipped (resets / no prior grid).
+Model speed: predict ≈ 0.11 ms/call → ≈ 5,263,311 nodes fit in one 10-min run_bfs.
+Model predicts ALL checkable transitions in scope exact …
+  ⚙ commit_actions  actions=[{'action': 6, 'x': 24, 'y': 56}, {'a…, reason=Interleave transfers to keep third la…
+    ✓ Committed 14 action(s). Stop now — end your turn, do not call more tools.
+Verified all 25 checkable transitions and queued 14 interleaved clicks to avoid the lane limits.
+  ✔ commit [[6, 24, 56], [6, 34, 56], [6, 24, 56], [6, 34, 56], [6, 46, 56], [6,
+24, 56], [6, 24, 56], [6, 12, 56], [6, 24, 56], [6, 12, 56], [6, 12, 56], [6, 
+12, 56], [6, 12, 56], [6, 12, 56]]  — Interleave transfers to keep third lane at or below divider height.
+  ▶ [26] click@(24,56)  → NOT_FINISHED L2
+  ▶ [27] click@(34,56)  → NOT_FINISHED L2
+  ▶ [28] click@(24,56)  → NOT_FINISHED L2
+  ▶ [29] click@(34,56)  → NOT_FINISHED L2
+
+─ done  ·  NOT_FINISHED  ·  level 2/7  ·  30 actions  ·  30 transitions  ·  m… ─
+artifacts: /Users/harshvardhansinghshekhawat/schema-research-20261214/safedecisions-schema-eval/research/schema-eval/traces/upstream_arc_vc33/world_model.py, /Users/harshvardhansinghshekhawat/schema-research-20261214/safedecisions-schema-eval/research/schema-eval/traces/upstream_arc_vc33/notes.md, /Users/harshvardhansinghshekhawat/schema-research-20261214/safedecisions-schema-eval/research/schema-eval/traces/upstream_arc_vc33/events.jsonl
