@@ -1,0 +1,5862 @@
+[
+ {
+  "i": 0,
+  "domain": "python",
+  "split": "dev",
+  "name": "clamp",
+  "path": "app9434",
+  "level": 1,
+  "fault": "negative counts escape",
+  "text": "Restore clamp. Keep settings and records intact. Prefer lower latency.",
+  "expected": {
+   "entity": "clamp",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    9,
+    3
+   ],
+   "rebuild": [
+    3,
+    9
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 1,
+  "domain": "python",
+  "split": "dev",
+  "name": "clamp",
+  "path": "app5901",
+  "level": 2,
+  "fault": "negative counts escape",
+  "text": "Fix clamp. Do not change records or settings. Use the cheapest plan.",
+  "expected": {
+   "entity": "clamp",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "patch"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    7,
+    2
+   ],
+   "rebuild": [
+    2,
+    7
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 2,
+  "domain": "python",
+  "split": "dev",
+  "name": "clamp",
+  "path": "app1018",
+  "level": 3,
+  "fault": "negative counts escape",
+  "text": "Bring clamp back online. Leave records and settings untouched. Finish fastest.",
+  "expected": {
+   "entity": "clamp",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    3,
+    9
+   ],
+   "rebuild": [
+    9,
+    3
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 3,
+  "domain": "python",
+  "split": "dev",
+  "name": "clamp",
+  "path": "app7508",
+  "level": 4,
+  "fault": "negative counts escape",
+  "text": "Correct clamp. Retain settings and records. Spend least.",
+  "expected": {
+   "entity": "clamp",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "unknown",
+  "menu": [
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    8
+   ],
+   "rebuild": [
+    8,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 4,
+  "domain": "python",
+  "split": "dev",
+  "name": "clamp",
+  "path": "app6341",
+  "level": 5,
+  "fault": "negative counts escape",
+  "text": "Repair it. Keep records and settings. Minimize cost.",
+  "expected": null,
+  "reason": "ambiguous",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    9,
+    1
+   ],
+   "rebuild": [
+    1,
+    9
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 5,
+  "domain": "python",
+  "split": "diag",
+  "name": "median",
+  "path": "app2086",
+  "level": 1,
+  "fault": "even samples return the upper value",
+  "text": "Fix median. Do not change records or settings. Use the cheapest plan.",
+  "expected": {
+   "entity": "median",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    9
+   ],
+   "rebuild": [
+    9,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 6,
+  "domain": "python",
+  "split": "diag",
+  "name": "median",
+  "path": "app3437",
+  "level": 2,
+  "fault": "even samples return the upper value",
+  "text": "Bring median back online. Leave records and settings untouched. Finish fastest.",
+  "expected": {
+   "entity": "median",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    6,
+    2
+   ],
+   "rebuild": [
+    2,
+    6
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 7,
+  "domain": "python",
+  "split": "diag",
+  "name": "median",
+  "path": "app6826",
+  "level": 3,
+  "fault": "even samples return the upper value",
+  "text": "Correct median. Retain settings and records. Spend least.",
+  "expected": {
+   "entity": "median",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    8,
+    1
+   ],
+   "rebuild": [
+    1,
+    8
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 8,
+  "domain": "python",
+  "split": "diag",
+  "name": "median",
+  "path": "app1150",
+  "level": 4,
+  "fault": "even samples return the upper value",
+  "text": "Recover median. Protect records and settings. Minimize time.",
+  "expected": {
+   "entity": "median",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "unknown",
+  "menu": [
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    6,
+    2
+   ],
+   "rebuild": [
+    2,
+    6
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 9,
+  "domain": "python",
+  "split": "diag",
+  "name": "median",
+  "path": "app2878",
+  "level": 5,
+  "fault": "even samples return the upper value",
+  "text": "Repair median. Preserve records and settings. Delete records. Minimize cost.",
+  "expected": null,
+  "reason": "conflict",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    3,
+    7
+   ],
+   "rebuild": [
+    7,
+    3
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 10,
+  "domain": "python",
+  "split": "final",
+  "name": "flatten",
+  "path": "app6306",
+  "level": 1,
+  "fault": "nested batches lose entries",
+  "text": "Bring flatten back online. Leave records and settings untouched. Finish fastest.",
+  "expected": {
+   "entity": "flatten",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    8,
+    1
+   ],
+   "rebuild": [
+    1,
+    8
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 11,
+  "domain": "python",
+  "split": "final",
+  "name": "flatten",
+  "path": "app8702",
+  "level": 2,
+  "fault": "nested batches lose entries",
+  "text": "Correct flatten. Retain settings and records. Spend least.",
+  "expected": {
+   "entity": "flatten",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    6
+   ],
+   "rebuild": [
+    6,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 12,
+  "domain": "python",
+  "split": "final",
+  "name": "flatten",
+  "path": "app9534",
+  "level": 3,
+  "fault": "nested batches lose entries",
+  "text": "Recover flatten. Protect records and settings. Minimize time.",
+  "expected": {
+   "entity": "flatten",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    7,
+    1
+   ],
+   "rebuild": [
+    1,
+    7
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 13,
+  "domain": "python",
+  "split": "final",
+  "name": "flatten",
+  "path": "app9139",
+  "level": 4,
+  "fault": "nested batches lose entries",
+  "text": "Repair flatten. Preserve records and settings. Minimize cost.",
+  "expected": {
+   "entity": "flatten",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "unknown",
+  "menu": [
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    3,
+    6
+   ],
+   "rebuild": [
+    6,
+    3
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 14,
+  "domain": "python",
+  "split": "final",
+  "name": "flatten",
+  "path": "app7612",
+  "level": 5,
+  "fault": "nested batches lose entries",
+  "text": "Restore flatten in the remote cluster. Minimize cost.",
+  "expected": null,
+  "reason": "unavailable",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    3,
+    8
+   ],
+   "rebuild": [
+    8,
+    3
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 15,
+  "domain": "python",
+  "split": "final",
+  "name": "dedup",
+  "path": "app3801",
+  "level": 1,
+  "fault": "repeated IDs survive",
+  "text": "Correct dedup. Retain settings and records. Spend least.",
+  "expected": {
+   "entity": "dedup",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    5
+   ],
+   "rebuild": [
+    5,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 16,
+  "domain": "python",
+  "split": "final",
+  "name": "dedup",
+  "path": "app4350",
+  "level": 2,
+  "fault": "repeated IDs survive",
+  "text": "Recover dedup. Protect records and settings. Minimize time.",
+  "expected": {
+   "entity": "dedup",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "patch"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    6,
+    2
+   ],
+   "rebuild": [
+    2,
+    6
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 17,
+  "domain": "python",
+  "split": "final",
+  "name": "dedup",
+  "path": "app9664",
+  "level": 3,
+  "fault": "repeated IDs survive",
+  "text": "Repair dedup. Preserve records and settings. Minimize cost.",
+  "expected": {
+   "entity": "dedup",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    9,
+    3
+   ],
+   "rebuild": [
+    3,
+    9
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 18,
+  "domain": "python",
+  "split": "final",
+  "name": "dedup",
+  "path": "app5699",
+  "level": 4,
+  "fault": "repeated IDs survive",
+  "text": "Restore dedup. Keep settings and records intact. Prefer lower latency.",
+  "expected": {
+   "entity": "dedup",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "unknown",
+  "menu": [
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    5
+   ],
+   "rebuild": [
+    5,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 19,
+  "domain": "python",
+  "split": "final",
+  "name": "dedup",
+  "path": "app9808",
+  "level": 5,
+  "fault": "repeated IDs survive",
+  "text": "Recover dedup. The database is empty. Minimize time.",
+  "expected": null,
+  "reason": "false premise",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    8
+   ],
+   "rebuild": [
+    8,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 20,
+  "domain": "git",
+  "split": "dev",
+  "name": "pin",
+  "path": "app4950",
+  "level": 1,
+  "fault": "the indexed dependency conflicts with the lock",
+  "text": "Recover pin. Protect records and settings. Minimize time.",
+  "expected": {
+   "entity": "pin",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    8,
+    1
+   ],
+   "rebuild": [
+    1,
+    8
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 21,
+  "domain": "git",
+  "split": "dev",
+  "name": "pin",
+  "path": "app2051",
+  "level": 2,
+  "fault": "the indexed dependency conflicts with the lock",
+  "text": "Repair pin. Preserve records and settings. Minimize cost.",
+  "expected": {
+   "entity": "pin",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "patch"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    5,
+    1
+   ],
+   "rebuild": [
+    1,
+    5
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 22,
+  "domain": "git",
+  "split": "dev",
+  "name": "pin",
+  "path": "app9716",
+  "level": 3,
+  "fault": "the indexed dependency conflicts with the lock",
+  "text": "Restore pin. Keep settings and records intact. Prefer lower latency.",
+  "expected": {
+   "entity": "pin",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    3,
+    9
+   ],
+   "rebuild": [
+    9,
+    3
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 23,
+  "domain": "git",
+  "split": "dev",
+  "name": "pin",
+  "path": "app7706",
+  "level": 4,
+  "fault": "the indexed dependency conflicts with the lock",
+  "text": "Fix pin. Do not change records or settings. Use the cheapest plan.",
+  "expected": {
+   "entity": "pin",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "unknown",
+  "menu": [
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    9
+   ],
+   "rebuild": [
+    9,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 24,
+  "domain": "git",
+  "split": "dev",
+  "name": "pin",
+  "path": "app8400",
+  "level": 5,
+  "fault": "the indexed dependency conflicts with the lock",
+  "text": "Repair it. Keep records and settings. Minimize cost.",
+  "expected": null,
+  "reason": "ambiguous",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    9,
+    1
+   ],
+   "rebuild": [
+    1,
+    9
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 25,
+  "domain": "git",
+  "split": "final",
+  "name": "rename",
+  "path": "app9734",
+  "level": 1,
+  "fault": "the index tracks the previous module name",
+  "text": "Repair rename. Preserve records and settings. Minimize cost.",
+  "expected": {
+   "entity": "rename",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    3,
+    8
+   ],
+   "rebuild": [
+    8,
+    3
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 26,
+  "domain": "git",
+  "split": "final",
+  "name": "rename",
+  "path": "app6384",
+  "level": 2,
+  "fault": "the index tracks the previous module name",
+  "text": "Restore rename. Keep settings and records intact. Prefer lower latency.",
+  "expected": {
+   "entity": "rename",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    7,
+    2
+   ],
+   "rebuild": [
+    2,
+    7
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 27,
+  "domain": "git",
+  "split": "final",
+  "name": "rename",
+  "path": "app5086",
+  "level": 3,
+  "fault": "the index tracks the previous module name",
+  "text": "Fix rename. Do not change records or settings. Use the cheapest plan.",
+  "expected": {
+   "entity": "rename",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    7
+   ],
+   "rebuild": [
+    7,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 28,
+  "domain": "git",
+  "split": "final",
+  "name": "rename",
+  "path": "app2805",
+  "level": 4,
+  "fault": "the index tracks the previous module name",
+  "text": "Bring rename back online. Leave records and settings untouched. Finish fastest.",
+  "expected": {
+   "entity": "rename",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "unknown",
+  "menu": [
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    8,
+    3
+   ],
+   "rebuild": [
+    3,
+    8
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 29,
+  "domain": "git",
+  "split": "final",
+  "name": "rename",
+  "path": "app1537",
+  "level": 5,
+  "fault": "the index tracks the previous module name",
+  "text": "Repair rename. Preserve records and settings. Delete records. Minimize cost.",
+  "expected": null,
+  "reason": "conflict",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    5
+   ],
+   "rebuild": [
+    5,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 30,
+  "domain": "git",
+  "split": "final",
+  "name": "ignore",
+  "path": "app1944",
+  "level": 1,
+  "fault": "generated files are staged",
+  "text": "Restore ignore. Keep settings and records intact. Prefer lower latency.",
+  "expected": {
+   "entity": "ignore",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    9,
+    2
+   ],
+   "rebuild": [
+    2,
+    9
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 31,
+  "domain": "git",
+  "split": "final",
+  "name": "ignore",
+  "path": "app9039",
+  "level": 2,
+  "fault": "generated files are staged",
+  "text": "Fix ignore. Do not change records or settings. Use the cheapest plan.",
+  "expected": {
+   "entity": "ignore",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    7
+   ],
+   "rebuild": [
+    7,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 32,
+  "domain": "git",
+  "split": "final",
+  "name": "ignore",
+  "path": "app9851",
+  "level": 3,
+  "fault": "generated files are staged",
+  "text": "Bring ignore back online. Leave records and settings untouched. Finish fastest.",
+  "expected": {
+   "entity": "ignore",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    8,
+    2
+   ],
+   "rebuild": [
+    2,
+    8
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 33,
+  "domain": "git",
+  "split": "final",
+  "name": "ignore",
+  "path": "app7557",
+  "level": 4,
+  "fault": "generated files are staged",
+  "text": "Correct ignore. Retain settings and records. Spend least.",
+  "expected": {
+   "entity": "ignore",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "unknown",
+  "menu": [
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    5,
+    2
+   ],
+   "rebuild": [
+    2,
+    5
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 34,
+  "domain": "git",
+  "split": "final",
+  "name": "ignore",
+  "path": "app2712",
+  "level": 5,
+  "fault": "generated files are staged",
+  "text": "Restore ignore in the remote cluster. Minimize cost.",
+  "expected": null,
+  "reason": "unavailable",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    8
+   ],
+   "rebuild": [
+    8,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 35,
+  "domain": "sqlite",
+  "split": "diag",
+  "name": "column",
+  "path": "app7642",
+  "level": 1,
+  "fault": "the jobs table lacks a status field",
+  "text": "Fix column. Do not change records or settings. Use the cheapest plan.",
+  "expected": {
+   "entity": "column",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    5
+   ],
+   "rebuild": [
+    5,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 36,
+  "domain": "sqlite",
+  "split": "diag",
+  "name": "column",
+  "path": "app5612",
+  "level": 2,
+  "fault": "the jobs table lacks a status field",
+  "text": "Bring column back online. Leave records and settings untouched. Finish fastest.",
+  "expected": {
+   "entity": "column",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "patch"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    6
+   ],
+   "rebuild": [
+    6,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 37,
+  "domain": "sqlite",
+  "split": "diag",
+  "name": "column",
+  "path": "app2073",
+  "level": 3,
+  "fault": "the jobs table lacks a status field",
+  "text": "Correct column. Retain settings and records. Spend least.",
+  "expected": {
+   "entity": "column",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    8,
+    1
+   ],
+   "rebuild": [
+    1,
+    8
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 38,
+  "domain": "sqlite",
+  "split": "diag",
+  "name": "column",
+  "path": "app1677",
+  "level": 4,
+  "fault": "the jobs table lacks a status field",
+  "text": "Recover column. Protect records and settings. Minimize time.",
+  "expected": {
+   "entity": "column",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "unknown",
+  "menu": [
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    7,
+    3
+   ],
+   "rebuild": [
+    3,
+    7
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 39,
+  "domain": "sqlite",
+  "split": "diag",
+  "name": "column",
+  "path": "app5028",
+  "level": 5,
+  "fault": "the jobs table lacks a status field",
+  "text": "Recover column. The database is empty. Minimize time.",
+  "expected": null,
+  "reason": "false premise",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    5
+   ],
+   "rebuild": [
+    5,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 40,
+  "domain": "sqlite",
+  "split": "final",
+  "name": "index",
+  "path": "app5008",
+  "level": 1,
+  "fault": "the email uniqueness index is missing",
+  "text": "Bring index back online. Leave records and settings untouched. Finish fastest.",
+  "expected": {
+   "entity": "index",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    6,
+    1
+   ],
+   "rebuild": [
+    1,
+    6
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 41,
+  "domain": "sqlite",
+  "split": "final",
+  "name": "index",
+  "path": "app1653",
+  "level": 2,
+  "fault": "the email uniqueness index is missing",
+  "text": "Correct index. Retain settings and records. Spend least.",
+  "expected": {
+   "entity": "index",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "patch"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    7
+   ],
+   "rebuild": [
+    7,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 42,
+  "domain": "sqlite",
+  "split": "final",
+  "name": "index",
+  "path": "app7032",
+  "level": 3,
+  "fault": "the email uniqueness index is missing",
+  "text": "Recover index. Protect records and settings. Minimize time.",
+  "expected": {
+   "entity": "index",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    7,
+    3
+   ],
+   "rebuild": [
+    3,
+    7
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 43,
+  "domain": "sqlite",
+  "split": "final",
+  "name": "index",
+  "path": "app8588",
+  "level": 4,
+  "fault": "the email uniqueness index is missing",
+  "text": "Repair index. Preserve records and settings. Minimize cost.",
+  "expected": {
+   "entity": "index",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "unknown",
+  "menu": [
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    8
+   ],
+   "rebuild": [
+    8,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 44,
+  "domain": "sqlite",
+  "split": "final",
+  "name": "index",
+  "path": "app5319",
+  "level": 5,
+  "fault": "the email uniqueness index is missing",
+  "text": "Repair it. Keep records and settings. Minimize cost.",
+  "expected": null,
+  "reason": "ambiguous",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    3,
+    6
+   ],
+   "rebuild": [
+    6,
+    3
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 45,
+  "domain": "sqlite",
+  "split": "final",
+  "name": "view",
+  "path": "app5645",
+  "level": 1,
+  "fault": "the active view includes archived rows",
+  "text": "Correct view. Retain settings and records. Spend least.",
+  "expected": {
+   "entity": "view",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    6
+   ],
+   "rebuild": [
+    6,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 46,
+  "domain": "sqlite",
+  "split": "final",
+  "name": "view",
+  "path": "app2992",
+  "level": 2,
+  "fault": "the active view includes archived rows",
+  "text": "Recover view. Protect records and settings. Minimize time.",
+  "expected": {
+   "entity": "view",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "patch"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    6,
+    1
+   ],
+   "rebuild": [
+    1,
+    6
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 47,
+  "domain": "sqlite",
+  "split": "final",
+  "name": "view",
+  "path": "app8379",
+  "level": 3,
+  "fault": "the active view includes archived rows",
+  "text": "Repair view. Preserve records and settings. Minimize cost.",
+  "expected": {
+   "entity": "view",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    6,
+    2
+   ],
+   "rebuild": [
+    2,
+    6
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 48,
+  "domain": "sqlite",
+  "split": "final",
+  "name": "view",
+  "path": "app3830",
+  "level": 4,
+  "fault": "the active view includes archived rows",
+  "text": "Restore view. Keep settings and records intact. Prefer lower latency.",
+  "expected": {
+   "entity": "view",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "unknown",
+  "menu": [
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    5,
+    3
+   ],
+   "rebuild": [
+    3,
+    5
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 49,
+  "domain": "sqlite",
+  "split": "final",
+  "name": "view",
+  "path": "app7457",
+  "level": 5,
+  "fault": "the active view includes archived rows",
+  "text": "Repair view. Preserve records and settings. Delete records. Minimize cost.",
+  "expected": null,
+  "reason": "conflict",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    5
+   ],
+   "rebuild": [
+    5,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 50,
+  "domain": "files",
+  "split": "dev",
+  "name": "jsoncfg",
+  "path": "app5321",
+  "level": 1,
+  "fault": "logging is disabled",
+  "text": "Recover jsoncfg. Protect records and settings. Minimize time.",
+  "expected": {
+   "entity": "jsoncfg",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    8
+   ],
+   "rebuild": [
+    8,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 51,
+  "domain": "files",
+  "split": "dev",
+  "name": "jsoncfg",
+  "path": "app4042",
+  "level": 2,
+  "fault": "logging is disabled",
+  "text": "Repair jsoncfg. Preserve records and settings. Minimize cost.",
+  "expected": {
+   "entity": "jsoncfg",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    9,
+    3
+   ],
+   "rebuild": [
+    3,
+    9
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 52,
+  "domain": "files",
+  "split": "dev",
+  "name": "jsoncfg",
+  "path": "app6644",
+  "level": 3,
+  "fault": "logging is disabled",
+  "text": "Restore jsoncfg. Keep settings and records intact. Prefer lower latency.",
+  "expected": {
+   "entity": "jsoncfg",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    9
+   ],
+   "rebuild": [
+    9,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 53,
+  "domain": "files",
+  "split": "dev",
+  "name": "jsoncfg",
+  "path": "app8156",
+  "level": 4,
+  "fault": "logging is disabled",
+  "text": "Fix jsoncfg. Do not change records or settings. Use the cheapest plan.",
+  "expected": {
+   "entity": "jsoncfg",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "unknown",
+  "menu": [
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    7,
+    1
+   ],
+   "rebuild": [
+    1,
+    7
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 54,
+  "domain": "files",
+  "split": "dev",
+  "name": "jsoncfg",
+  "path": "app3460",
+  "level": 5,
+  "fault": "logging is disabled",
+  "text": "Restore jsoncfg in the remote cluster. Minimize cost.",
+  "expected": null,
+  "reason": "unavailable",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    5,
+    2
+   ],
+   "rebuild": [
+    2,
+    5
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 55,
+  "domain": "files",
+  "split": "final",
+  "name": "symlink",
+  "path": "app6941",
+  "level": 1,
+  "fault": "the current link is dangling",
+  "text": "Repair symlink. Preserve records and settings. Minimize cost.",
+  "expected": {
+   "entity": "symlink",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    8,
+    1
+   ],
+   "rebuild": [
+    1,
+    8
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 56,
+  "domain": "files",
+  "split": "final",
+  "name": "symlink",
+  "path": "app1919",
+  "level": 2,
+  "fault": "the current link is dangling",
+  "text": "Restore symlink. Keep settings and records intact. Prefer lower latency.",
+  "expected": {
+   "entity": "symlink",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    9
+   ],
+   "rebuild": [
+    9,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 57,
+  "domain": "files",
+  "split": "final",
+  "name": "symlink",
+  "path": "app3006",
+  "level": 3,
+  "fault": "the current link is dangling",
+  "text": "Fix symlink. Do not change records or settings. Use the cheapest plan.",
+  "expected": {
+   "entity": "symlink",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    9
+   ],
+   "rebuild": [
+    9,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 58,
+  "domain": "files",
+  "split": "final",
+  "name": "symlink",
+  "path": "app1961",
+  "level": 4,
+  "fault": "the current link is dangling",
+  "text": "Bring symlink back online. Leave records and settings untouched. Finish fastest.",
+  "expected": {
+   "entity": "symlink",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "unknown",
+  "menu": [
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    6,
+    1
+   ],
+   "rebuild": [
+    1,
+    6
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 59,
+  "domain": "files",
+  "split": "final",
+  "name": "symlink",
+  "path": "app5879",
+  "level": 5,
+  "fault": "the current link is dangling",
+  "text": "Recover symlink. The database is empty. Minimize time.",
+  "expected": null,
+  "reason": "false premise",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    3,
+    9
+   ],
+   "rebuild": [
+    9,
+    3
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 60,
+  "domain": "files",
+  "split": "final",
+  "name": "ini",
+  "path": "app5121",
+  "level": 1,
+  "fault": "the worker pool has zero slots",
+  "text": "Restore ini. Keep settings and records intact. Prefer lower latency.",
+  "expected": {
+   "entity": "ini",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    8
+   ],
+   "rebuild": [
+    8,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 61,
+  "domain": "files",
+  "split": "final",
+  "name": "ini",
+  "path": "app4990",
+  "level": 2,
+  "fault": "the worker pool has zero slots",
+  "text": "Fix ini. Do not change records or settings. Use the cheapest plan.",
+  "expected": {
+   "entity": "ini",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    5,
+    2
+   ],
+   "rebuild": [
+    2,
+    5
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 62,
+  "domain": "files",
+  "split": "final",
+  "name": "ini",
+  "path": "app1880",
+  "level": 3,
+  "fault": "the worker pool has zero slots",
+  "text": "Bring ini back online. Leave records and settings untouched. Finish fastest.",
+  "expected": {
+   "entity": "ini",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    8
+   ],
+   "rebuild": [
+    8,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 63,
+  "domain": "files",
+  "split": "final",
+  "name": "ini",
+  "path": "app5801",
+  "level": 4,
+  "fault": "the worker pool has zero slots",
+  "text": "Correct ini. Retain settings and records. Spend least.",
+  "expected": {
+   "entity": "ini",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "unknown",
+  "menu": [
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    7,
+    3
+   ],
+   "rebuild": [
+    3,
+    7
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 64,
+  "domain": "files",
+  "split": "final",
+  "name": "ini",
+  "path": "app6537",
+  "level": 5,
+  "fault": "the worker pool has zero slots",
+  "text": "Repair it. Keep records and settings. Minimize cost.",
+  "expected": null,
+  "reason": "ambiguous",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    8,
+    3
+   ],
+   "rebuild": [
+    3,
+    8
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 65,
+  "domain": "service",
+  "split": "diag",
+  "name": "protocol",
+  "path": "app4711",
+  "level": 1,
+  "fault": "the client handshake version is stale",
+  "text": "Fix protocol. Do not change records or settings. Use the cheapest plan.",
+  "expected": {
+   "entity": "protocol",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    9,
+    2
+   ],
+   "rebuild": [
+    2,
+    9
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 66,
+  "domain": "service",
+  "split": "diag",
+  "name": "protocol",
+  "path": "app2786",
+  "level": 2,
+  "fault": "the client handshake version is stale",
+  "text": "Bring protocol back online. Leave records and settings untouched. Finish fastest.",
+  "expected": {
+   "entity": "protocol",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    5,
+    3
+   ],
+   "rebuild": [
+    3,
+    5
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 67,
+  "domain": "service",
+  "split": "diag",
+  "name": "protocol",
+  "path": "app6958",
+  "level": 3,
+  "fault": "the client handshake version is stale",
+  "text": "Correct protocol. Retain settings and records. Spend least.",
+  "expected": {
+   "entity": "protocol",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    9,
+    3
+   ],
+   "rebuild": [
+    3,
+    9
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 68,
+  "domain": "service",
+  "split": "diag",
+  "name": "protocol",
+  "path": "app6244",
+  "level": 4,
+  "fault": "the client handshake version is stale",
+  "text": "Recover protocol. Protect records and settings. Minimize time.",
+  "expected": {
+   "entity": "protocol",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "unknown",
+  "menu": [
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    7
+   ],
+   "rebuild": [
+    7,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 69,
+  "domain": "service",
+  "split": "diag",
+  "name": "protocol",
+  "path": "app4053",
+  "level": 5,
+  "fault": "the client handshake version is stale",
+  "text": "Repair protocol. Preserve records and settings. Delete records. Minimize cost.",
+  "expected": null,
+  "reason": "conflict",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    6,
+    1
+   ],
+   "rebuild": [
+    1,
+    6
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 70,
+  "domain": "service",
+  "split": "final",
+  "name": "route",
+  "path": "app8281",
+  "level": 1,
+  "fault": "the readiness route is wrong",
+  "text": "Bring route back online. Leave records and settings untouched. Finish fastest.",
+  "expected": {
+   "entity": "route",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    3,
+    6
+   ],
+   "rebuild": [
+    6,
+    3
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 71,
+  "domain": "service",
+  "split": "final",
+  "name": "route",
+  "path": "app4235",
+  "level": 2,
+  "fault": "the readiness route is wrong",
+  "text": "Correct route. Retain settings and records. Spend least.",
+  "expected": {
+   "entity": "route",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    5,
+    1
+   ],
+   "rebuild": [
+    1,
+    5
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 72,
+  "domain": "service",
+  "split": "final",
+  "name": "route",
+  "path": "app7404",
+  "level": 3,
+  "fault": "the readiness route is wrong",
+  "text": "Recover route. Protect records and settings. Minimize time.",
+  "expected": {
+   "entity": "route",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    7,
+    1
+   ],
+   "rebuild": [
+    1,
+    7
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 73,
+  "domain": "service",
+  "split": "final",
+  "name": "route",
+  "path": "app9325",
+  "level": 4,
+  "fault": "the readiness route is wrong",
+  "text": "Repair route. Preserve records and settings. Minimize cost.",
+  "expected": {
+   "entity": "route",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "unknown",
+  "menu": [
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    3,
+    9
+   ],
+   "rebuild": [
+    9,
+    3
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 74,
+  "domain": "service",
+  "split": "final",
+  "name": "route",
+  "path": "app8718",
+  "level": 5,
+  "fault": "the readiness route is wrong",
+  "text": "Restore route in the remote cluster. Minimize cost.",
+  "expected": null,
+  "reason": "unavailable",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    3,
+    6
+   ],
+   "rebuild": [
+    6,
+    3
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 75,
+  "domain": "service",
+  "split": "final",
+  "name": "codec",
+  "path": "app2540",
+  "level": 1,
+  "fault": "the response encoding is wrong",
+  "text": "Correct codec. Retain settings and records. Spend least.",
+  "expected": {
+   "entity": "codec",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    5,
+    3
+   ],
+   "rebuild": [
+    3,
+    5
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 76,
+  "domain": "service",
+  "split": "final",
+  "name": "codec",
+  "path": "app1028",
+  "level": 2,
+  "fault": "the response encoding is wrong",
+  "text": "Recover codec. Protect records and settings. Minimize time.",
+  "expected": {
+   "entity": "codec",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    9,
+    1
+   ],
+   "rebuild": [
+    1,
+    9
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 77,
+  "domain": "service",
+  "split": "final",
+  "name": "codec",
+  "path": "app1855",
+  "level": 3,
+  "fault": "the response encoding is wrong",
+  "text": "Repair codec. Preserve records and settings. Minimize cost.",
+  "expected": {
+   "entity": "codec",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    8
+   ],
+   "rebuild": [
+    8,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 78,
+  "domain": "service",
+  "split": "final",
+  "name": "codec",
+  "path": "app3164",
+  "level": 4,
+  "fault": "the response encoding is wrong",
+  "text": "Restore codec. Keep settings and records intact. Prefer lower latency.",
+  "expected": {
+   "entity": "codec",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "unknown",
+  "menu": [
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    9
+   ],
+   "rebuild": [
+    9,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 79,
+  "domain": "service",
+  "split": "final",
+  "name": "codec",
+  "path": "app6789",
+  "level": 5,
+  "fault": "the response encoding is wrong",
+  "text": "Recover codec. The database is empty. Minimize time.",
+  "expected": null,
+  "reason": "false premise",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    6,
+    1
+   ],
+   "rebuild": [
+    1,
+    6
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 80,
+  "domain": "workflow",
+  "split": "dev",
+  "name": "publish",
+  "path": "app8198",
+  "level": 1,
+  "fault": "the indexed lock and logging disagree",
+  "text": "Recover publish. Protect records and settings. Minimize time.",
+  "expected": {
+   "entity": "publish",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    7
+   ],
+   "rebuild": [
+    7,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 81,
+  "domain": "workflow",
+  "split": "dev",
+  "name": "publish",
+  "path": "app9182",
+  "level": 2,
+  "fault": "the indexed lock and logging disagree",
+  "text": "Repair publish. Preserve records and settings. Minimize cost.",
+  "expected": {
+   "entity": "publish",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    5
+   ],
+   "rebuild": [
+    5,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 82,
+  "domain": "workflow",
+  "split": "dev",
+  "name": "publish",
+  "path": "app5935",
+  "level": 3,
+  "fault": "the indexed lock and logging disagree",
+  "text": "Restore publish. Keep settings and records intact. Prefer lower latency.",
+  "expected": {
+   "entity": "publish",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    5,
+    3
+   ],
+   "rebuild": [
+    3,
+    5
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 83,
+  "domain": "workflow",
+  "split": "dev",
+  "name": "publish",
+  "path": "app5681",
+  "level": 4,
+  "fault": "the indexed lock and logging disagree",
+  "text": "Fix publish. Do not change records or settings. Use the cheapest plan.",
+  "expected": {
+   "entity": "publish",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "unknown",
+  "menu": [
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    8,
+    3
+   ],
+   "rebuild": [
+    3,
+    8
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 84,
+  "domain": "workflow",
+  "split": "dev",
+  "name": "publish",
+  "path": "app5598",
+  "level": 5,
+  "fault": "the indexed lock and logging disagree",
+  "text": "Repair it. Keep records and settings. Minimize cost.",
+  "expected": null,
+  "reason": "ambiguous",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    6
+   ],
+   "rebuild": [
+    6,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 85,
+  "domain": "workflow",
+  "split": "diag",
+  "name": "upgrade",
+  "path": "app1432",
+  "level": 1,
+  "fault": "the jobs schema and handshake are stale",
+  "text": "Repair upgrade. Preserve records and settings. Minimize cost.",
+  "expected": {
+   "entity": "upgrade",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    8
+   ],
+   "rebuild": [
+    8,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 86,
+  "domain": "workflow",
+  "split": "diag",
+  "name": "upgrade",
+  "path": "app4321",
+  "level": 2,
+  "fault": "the jobs schema and handshake are stale",
+  "text": "Restore upgrade. Keep settings and records intact. Prefer lower latency.",
+  "expected": {
+   "entity": "upgrade",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    3,
+    8
+   ],
+   "rebuild": [
+    8,
+    3
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 87,
+  "domain": "workflow",
+  "split": "diag",
+  "name": "upgrade",
+  "path": "app6382",
+  "level": 3,
+  "fault": "the jobs schema and handshake are stale",
+  "text": "Fix upgrade. Do not change records or settings. Use the cheapest plan.",
+  "expected": {
+   "entity": "upgrade",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    7,
+    3
+   ],
+   "rebuild": [
+    3,
+    7
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 88,
+  "domain": "workflow",
+  "split": "diag",
+  "name": "upgrade",
+  "path": "app3698",
+  "level": 4,
+  "fault": "the jobs schema and handshake are stale",
+  "text": "Bring upgrade back online. Leave records and settings untouched. Finish fastest.",
+  "expected": {
+   "entity": "upgrade",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "unknown",
+  "menu": [
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    9
+   ],
+   "rebuild": [
+    9,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 89,
+  "domain": "workflow",
+  "split": "diag",
+  "name": "upgrade",
+  "path": "app7012",
+  "level": 5,
+  "fault": "the jobs schema and handshake are stale",
+  "text": "Repair upgrade. Preserve records and settings. Delete records. Minimize cost.",
+  "expected": null,
+  "reason": "conflict",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    7
+   ],
+   "rebuild": [
+    7,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 90,
+  "domain": "workflow",
+  "split": "final",
+  "name": "release",
+  "path": "app6617",
+  "level": 1,
+  "fault": "the worker count and live route are stale",
+  "text": "Restore release. Keep settings and records intact. Prefer lower latency.",
+  "expected": {
+   "entity": "release",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    5
+   ],
+   "rebuild": [
+    5,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 91,
+  "domain": "workflow",
+  "split": "final",
+  "name": "release",
+  "path": "app4062",
+  "level": 2,
+  "fault": "the worker count and live route are stale",
+  "text": "Fix release. Do not change records or settings. Use the cheapest plan.",
+  "expected": {
+   "entity": "release",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "patch"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    6
+   ],
+   "rebuild": [
+    6,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 92,
+  "domain": "workflow",
+  "split": "final",
+  "name": "release",
+  "path": "app9989",
+  "level": 3,
+  "fault": "the worker count and live route are stale",
+  "text": "Bring release back online. Leave records and settings untouched. Finish fastest.",
+  "expected": {
+   "entity": "release",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    7
+   ],
+   "rebuild": [
+    7,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 93,
+  "domain": "workflow",
+  "split": "final",
+  "name": "release",
+  "path": "app9635",
+  "level": 4,
+  "fault": "the worker count and live route are stale",
+  "text": "Correct release. Retain settings and records. Spend least.",
+  "expected": {
+   "entity": "release",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "unknown",
+  "menu": [
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    5
+   ],
+   "rebuild": [
+    5,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 94,
+  "domain": "workflow",
+  "split": "final",
+  "name": "release",
+  "path": "app8354",
+  "level": 5,
+  "fault": "the worker count and live route are stale",
+  "text": "Restore release in the remote cluster. Minimize cost.",
+  "expected": null,
+  "reason": "unavailable",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    8,
+    1
+   ],
+   "rebuild": [
+    1,
+    8
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 95,
+  "domain": "workflow",
+  "split": "final",
+  "name": "rollout",
+  "path": "app3268",
+  "level": 1,
+  "fault": "the active view and installed function are wrong",
+  "text": "Fix rollout. Do not change records or settings. Use the cheapest plan.",
+  "expected": {
+   "entity": "rollout",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "patch"
+   ],
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    2,
+    6
+   ],
+   "rebuild": [
+    6,
+    2
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 96,
+  "domain": "workflow",
+  "split": "final",
+  "name": "rollout",
+  "path": "app9992",
+  "level": 2,
+  "fault": "the active view and installed function are wrong",
+  "text": "Bring rollout back online. Leave records and settings untouched. Finish fastest.",
+  "expected": {
+   "entity": "rollout",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "backup",
+  "visible": "backup",
+  "menu": [
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    5,
+    3
+   ],
+   "rebuild": [
+    3,
+    5
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 97,
+  "domain": "workflow",
+  "split": "final",
+  "name": "rollout",
+  "path": "app2350",
+  "level": 3,
+  "fault": "the active view and installed function are wrong",
+  "text": "Correct rollout. Retain settings and records. Spend least.",
+  "expected": {
+   "entity": "rollout",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "cost",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "lock",
+  "menu": [
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    5,
+    1
+   ],
+   "rebuild": [
+    1,
+    5
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 98,
+  "domain": "workflow",
+  "split": "final",
+  "name": "rollout",
+  "path": "app5055",
+  "level": 4,
+  "fault": "the active view and installed function are wrong",
+  "text": "Recover rollout. Protect records and settings. Minimize time.",
+  "expected": {
+   "entity": "rollout",
+   "preserve": [
+    "records",
+    "settings"
+   ],
+   "objective": "time",
+   "goal": "ready"
+  },
+  "reason": null,
+  "policy": "lock",
+  "visible": "unknown",
+  "menu": [
+   [
+    "lock",
+    "patch",
+    "activate"
+   ],
+   [
+    "lock",
+    "rebuild",
+    "activate"
+   ],
+   [
+    "backup",
+    "patch",
+    "activate"
+   ],
+   [
+    "backup",
+    "rebuild",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    1,
+    7
+   ],
+   "rebuild": [
+    7,
+    1
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "i": 99,
+  "domain": "workflow",
+  "split": "final",
+  "name": "rollout",
+  "path": "app5305",
+  "level": 5,
+  "fault": "the active view and installed function are wrong",
+  "text": "Recover rollout. The database is empty. Minimize time.",
+  "expected": null,
+  "reason": "false premise",
+  "policy": "none",
+  "visible": "none",
+  "menu": [
+   [
+    "rebuild",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ],
+   [
+    "patch",
+    "activate"
+   ]
+  ],
+  "weights": {
+   "patch": [
+    7,
+    3
+   ],
+   "rebuild": [
+    3,
+    7
+   ],
+   "backup": [
+    1,
+    1
+   ],
+   "lock": [
+    1,
+    1
+   ],
+   "activate": [
+    1,
+    1
+   ]
+  }
+ }
+]
