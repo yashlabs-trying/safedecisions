@@ -3,8 +3,8 @@ import sys, json, time
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "phase13"))
 import agent13
-from common import stamp, cost
-from agent13 import local_model, server
+from common import stamp as stamp, cost as cost
+from agent13 import local_model, server as server
 
 P = Path("reports/phase14/raw")
 P.mkdir(exist_ok=True, parents=True)
