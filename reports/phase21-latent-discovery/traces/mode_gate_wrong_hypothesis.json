@@ -1,0 +1,1711 @@
+{
+ "trace": "mode_gate_wrong_hypothesis",
+ "env_id": "p21_mode_dev_gate",
+ "category": "internal_mode",
+ "split": "dev",
+ "config": "D",
+ "budget": 100,
+ "genuine_hidden_discovery": false,
+ "construction_success": false,
+ "earliest_failure": "validated_hypothesis_failed_heldout_fidelity",
+ "error": null,
+ "timed_out": false,
+ "discovered_hypothesis": "counter_inc_reset[inc=gsbq1,reset=mwbz0;init=[0]]",
+ "discovered_hypothesis_params": {
+  "inc": "gsbq1",
+  "reset": "mwbz0"
+ },
+ "latent_vars": [
+  "h0"
+ ],
+ "model_status": "SUPPORTED_WITHIN_SCOPE",
+ "rule_status": {
+  "gsbq1": "SURVIVED",
+  "ykfh2": "SURVIVED",
+  "mwbz0": "SURVIVED"
+ },
+ "metrics": {
+  "hypothesis_attempts": 410,
+  "incorrect_hypotheses_eliminated": 389,
+  "environmental_attempts": 105,
+  "targeted_experiments": 5,
+  "sequence_runs": 5,
+  "construction_attempts": 6,
+  "candidate_model_constructions": 21,
+  "real_action_executions": 100,
+  "observations": 1,
+  "resets": 1,
+  "snapshots": 101,
+  "restores": 105,
+  "counterexamples": 9,
+  "first_contradiction_action": 12,
+  "need_state_recognized_action": 12,
+  "first_hypothesis_action": 45,
+  "first_consistent_hypothesis_action": 45,
+  "first_validated_action": 55,
+  "validated_latent_discovery": true,
+  "latent_state_discovered": true,
+  "discovered_latent_vars": [
+   "h0"
+  ],
+  "discovered_hypothesis": "counter_inc_reset[inc=gsbq1,reset=mwbz0;init=[0]]",
+  "discovered_hypothesis_params": {
+   "inc": "gsbq1",
+   "reset": "mwbz0"
+  },
+  "latent_complexity": 2,
+  "rollbacks": 0,
+  "validation_failures": 0,
+  "failure_stage": null,
+  "model_revisions": 6,
+  "hypothesis_search_exhausted": false,
+  "graph_ir_compilable": true
+ },
+ "hypothesis_attempt_count": 410,
+ "hypothesis_outcomes": {
+  "inconsistent": 387,
+  "validated": 1,
+  "consistent_candidate": 3,
+  "consistent_deferred": 17,
+  "eliminated_by_evidence": 2
+ },
+ "hypothesis_attempts_sample": [
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 0,
+   "family": "bool_toggle",
+   "params": {
+    "toggle": "gsbq1"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_toggle[toggle=gsbq1;init=[False]]",
+   "complexity": 1,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 1,
+   "family": "bool_toggle",
+   "params": {
+    "toggle": "gsbq1"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_toggle[toggle=gsbq1;init=[True]]",
+   "complexity": 1,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 2,
+   "family": "bool_toggle",
+   "params": {
+    "toggle": "ykfh2"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_toggle[toggle=ykfh2;init=[False]]",
+   "complexity": 1,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 3,
+   "family": "bool_toggle",
+   "params": {
+    "toggle": "ykfh2"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_toggle[toggle=ykfh2;init=[True]]",
+   "complexity": 1,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 4,
+   "family": "bool_toggle",
+   "params": {
+    "toggle": "mwbz0"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_toggle[toggle=mwbz0;init=[False]]",
+   "complexity": 1,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 5,
+   "family": "bool_toggle",
+   "params": {
+    "toggle": "mwbz0"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_toggle[toggle=mwbz0;init=[True]]",
+   "complexity": 1,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 6,
+   "family": "prev_action_flag",
+   "params": {
+    "trigger": "gsbq1"
+   },
+   "initial": [
+    false
+   ],
+   "name": "prev_action_flag[trigger=gsbq1;init=[False]]",
+   "complexity": 1,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 7,
+   "family": "prev_action_flag",
+   "params": {
+    "trigger": "gsbq1"
+   },
+   "initial": [
+    true
+   ],
+   "name": "prev_action_flag[trigger=gsbq1;init=[True]]",
+   "complexity": 1,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 8,
+   "family": "prev_action_flag",
+   "params": {
+    "trigger": "ykfh2"
+   },
+   "initial": [
+    false
+   ],
+   "name": "prev_action_flag[trigger=ykfh2;init=[False]]",
+   "complexity": 1,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 9,
+   "family": "prev_action_flag",
+   "params": {
+    "trigger": "ykfh2"
+   },
+   "initial": [
+    true
+   ],
+   "name": "prev_action_flag[trigger=ykfh2;init=[True]]",
+   "complexity": 1,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 10,
+   "family": "prev_action_flag",
+   "params": {
+    "trigger": "mwbz0"
+   },
+   "initial": [
+    false
+   ],
+   "name": "prev_action_flag[trigger=mwbz0;init=[False]]",
+   "complexity": 1,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 11,
+   "family": "prev_action_flag",
+   "params": {
+    "trigger": "mwbz0"
+   },
+   "initial": [
+    true
+   ],
+   "name": "prev_action_flag[trigger=mwbz0;init=[True]]",
+   "complexity": 1,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 12,
+   "family": "bool_set_reset",
+   "params": {
+    "set_true": "gsbq1",
+    "set_false": "ykfh2"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_set_reset[set_false=ykfh2,set_true=gsbq1;init=[False]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 13,
+   "family": "bool_set_reset",
+   "params": {
+    "set_true": "gsbq1",
+    "set_false": "ykfh2"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_set_reset[set_false=ykfh2,set_true=gsbq1;init=[True]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 14,
+   "family": "bool_toggle_reset",
+   "params": {
+    "toggle": "gsbq1",
+    "reset": "ykfh2"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_toggle_reset[reset=ykfh2,toggle=gsbq1;init=[False]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 15,
+   "family": "bool_toggle_reset",
+   "params": {
+    "toggle": "gsbq1",
+    "reset": "ykfh2"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_toggle_reset[reset=ykfh2,toggle=gsbq1;init=[True]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 16,
+   "family": "bool_set_reset",
+   "params": {
+    "set_true": "gsbq1",
+    "set_false": "mwbz0"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_set_reset[set_false=mwbz0,set_true=gsbq1;init=[False]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 17,
+   "family": "bool_set_reset",
+   "params": {
+    "set_true": "gsbq1",
+    "set_false": "mwbz0"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_set_reset[set_false=mwbz0,set_true=gsbq1;init=[True]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 18,
+   "family": "bool_toggle_reset",
+   "params": {
+    "toggle": "gsbq1",
+    "reset": "mwbz0"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_toggle_reset[reset=mwbz0,toggle=gsbq1;init=[False]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 19,
+   "family": "bool_toggle_reset",
+   "params": {
+    "toggle": "gsbq1",
+    "reset": "mwbz0"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_toggle_reset[reset=mwbz0,toggle=gsbq1;init=[True]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 20,
+   "family": "bool_set_reset",
+   "params": {
+    "set_true": "ykfh2",
+    "set_false": "gsbq1"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_set_reset[set_false=gsbq1,set_true=ykfh2;init=[False]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 21,
+   "family": "bool_set_reset",
+   "params": {
+    "set_true": "ykfh2",
+    "set_false": "gsbq1"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_set_reset[set_false=gsbq1,set_true=ykfh2;init=[True]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 22,
+   "family": "bool_toggle_reset",
+   "params": {
+    "toggle": "ykfh2",
+    "reset": "gsbq1"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_toggle_reset[reset=gsbq1,toggle=ykfh2;init=[False]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 23,
+   "family": "bool_toggle_reset",
+   "params": {
+    "toggle": "ykfh2",
+    "reset": "gsbq1"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_toggle_reset[reset=gsbq1,toggle=ykfh2;init=[True]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 24,
+   "family": "bool_set_reset",
+   "params": {
+    "set_true": "ykfh2",
+    "set_false": "mwbz0"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_set_reset[set_false=mwbz0,set_true=ykfh2;init=[False]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 25,
+   "family": "bool_set_reset",
+   "params": {
+    "set_true": "ykfh2",
+    "set_false": "mwbz0"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_set_reset[set_false=mwbz0,set_true=ykfh2;init=[True]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 26,
+   "family": "bool_toggle_reset",
+   "params": {
+    "toggle": "ykfh2",
+    "reset": "mwbz0"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_toggle_reset[reset=mwbz0,toggle=ykfh2;init=[False]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 27,
+   "family": "bool_toggle_reset",
+   "params": {
+    "toggle": "ykfh2",
+    "reset": "mwbz0"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_toggle_reset[reset=mwbz0,toggle=ykfh2;init=[True]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 28,
+   "family": "bool_set_reset",
+   "params": {
+    "set_true": "mwbz0",
+    "set_false": "gsbq1"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_set_reset[set_false=gsbq1,set_true=mwbz0;init=[False]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 29,
+   "family": "bool_set_reset",
+   "params": {
+    "set_true": "mwbz0",
+    "set_false": "gsbq1"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_set_reset[set_false=gsbq1,set_true=mwbz0;init=[True]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 30,
+   "family": "bool_toggle_reset",
+   "params": {
+    "toggle": "mwbz0",
+    "reset": "gsbq1"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_toggle_reset[reset=gsbq1,toggle=mwbz0;init=[False]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 31,
+   "family": "bool_toggle_reset",
+   "params": {
+    "toggle": "mwbz0",
+    "reset": "gsbq1"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_toggle_reset[reset=gsbq1,toggle=mwbz0;init=[True]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 32,
+   "family": "bool_set_reset",
+   "params": {
+    "set_true": "mwbz0",
+    "set_false": "ykfh2"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_set_reset[set_false=ykfh2,set_true=mwbz0;init=[False]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 33,
+   "family": "bool_set_reset",
+   "params": {
+    "set_true": "mwbz0",
+    "set_false": "ykfh2"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_set_reset[set_false=ykfh2,set_true=mwbz0;init=[True]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 34,
+   "family": "bool_toggle_reset",
+   "params": {
+    "toggle": "mwbz0",
+    "reset": "ykfh2"
+   },
+   "initial": [
+    false
+   ],
+   "name": "bool_toggle_reset[reset=ykfh2,toggle=mwbz0;init=[False]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 35,
+   "family": "bool_toggle_reset",
+   "params": {
+    "toggle": "mwbz0",
+    "reset": "ykfh2"
+   },
+   "initial": [
+    true
+   ],
+   "name": "bool_toggle_reset[reset=ykfh2,toggle=mwbz0;init=[True]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 36,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "gsbq1",
+    "reset": "ykfh2"
+   },
+   "initial": [
+    0
+   ],
+   "name": "counter_inc_reset[inc=gsbq1,reset=ykfh2;init=[0]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 37,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "gsbq1",
+    "reset": "ykfh2"
+   },
+   "initial": [
+    1
+   ],
+   "name": "counter_inc_reset[inc=gsbq1,reset=ykfh2;init=[1]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 38,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "gsbq1",
+    "reset": "ykfh2"
+   },
+   "initial": [
+    2
+   ],
+   "name": "counter_inc_reset[inc=gsbq1,reset=ykfh2;init=[2]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 42,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "ykfh2",
+    "reset": "gsbq1"
+   },
+   "initial": [
+    0
+   ],
+   "name": "counter_inc_reset[inc=ykfh2,reset=gsbq1;init=[0]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 43,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "ykfh2",
+    "reset": "gsbq1"
+   },
+   "initial": [
+    1
+   ],
+   "name": "counter_inc_reset[inc=ykfh2,reset=gsbq1;init=[1]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 44,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "ykfh2",
+    "reset": "gsbq1"
+   },
+   "initial": [
+    2
+   ],
+   "name": "counter_inc_reset[inc=ykfh2,reset=gsbq1;init=[2]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 45,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "ykfh2",
+    "reset": "mwbz0"
+   },
+   "initial": [
+    0
+   ],
+   "name": "counter_inc_reset[inc=ykfh2,reset=mwbz0;init=[0]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 46,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "ykfh2",
+    "reset": "mwbz0"
+   },
+   "initial": [
+    1
+   ],
+   "name": "counter_inc_reset[inc=ykfh2,reset=mwbz0;init=[1]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 47,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "ykfh2",
+    "reset": "mwbz0"
+   },
+   "initial": [
+    2
+   ],
+   "name": "counter_inc_reset[inc=ykfh2,reset=mwbz0;init=[2]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 48,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "mwbz0",
+    "reset": "gsbq1"
+   },
+   "initial": [
+    0
+   ],
+   "name": "counter_inc_reset[inc=mwbz0,reset=gsbq1;init=[0]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 49,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "mwbz0",
+    "reset": "gsbq1"
+   },
+   "initial": [
+    1
+   ],
+   "name": "counter_inc_reset[inc=mwbz0,reset=gsbq1;init=[1]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 50,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "mwbz0",
+    "reset": "gsbq1"
+   },
+   "initial": [
+    2
+   ],
+   "name": "counter_inc_reset[inc=mwbz0,reset=gsbq1;init=[2]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 51,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "mwbz0",
+    "reset": "ykfh2"
+   },
+   "initial": [
+    0
+   ],
+   "name": "counter_inc_reset[inc=mwbz0,reset=ykfh2;init=[0]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 52,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "mwbz0",
+    "reset": "ykfh2"
+   },
+   "initial": [
+    1
+   ],
+   "name": "counter_inc_reset[inc=mwbz0,reset=ykfh2;init=[1]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 53,
+   "family": "counter_inc_reset",
+   "params": {
+    "inc": "mwbz0",
+    "reset": "ykfh2"
+   },
+   "initial": [
+    2
+   ],
+   "name": "counter_inc_reset[inc=mwbz0,reset=ykfh2;init=[2]]",
+   "complexity": 2,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 54,
+   "family": "counter_inc_cap_reset",
+   "params": {
+    "inc": "gsbq1",
+    "reset": "ykfh2",
+    "cap": 2
+   },
+   "initial": [
+    0
+   ],
+   "name": "counter_inc_cap_reset[cap=2,inc=gsbq1,reset=ykfh2;init=[0]]",
+   "complexity": 3,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 55,
+   "family": "counter_inc_cap_reset",
+   "params": {
+    "inc": "gsbq1",
+    "reset": "ykfh2",
+    "cap": 2
+   },
+   "initial": [
+    1
+   ],
+   "name": "counter_inc_cap_reset[cap=2,inc=gsbq1,reset=ykfh2;init=[1]]",
+   "complexity": 3,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 56,
+   "family": "counter_inc_cap_reset",
+   "params": {
+    "inc": "gsbq1",
+    "reset": "ykfh2",
+    "cap": 2
+   },
+   "initial": [
+    2
+   ],
+   "name": "counter_inc_cap_reset[cap=2,inc=gsbq1,reset=ykfh2;init=[2]]",
+   "complexity": 3,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 57,
+   "family": "counter_inc_cap_reset",
+   "params": {
+    "inc": "gsbq1",
+    "reset": "mwbz0",
+    "cap": 2
+   },
+   "initial": [
+    0
+   ],
+   "name": "counter_inc_cap_reset[cap=2,inc=gsbq1,reset=mwbz0;init=[0]]",
+   "complexity": 3,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 58,
+   "family": "counter_inc_cap_reset",
+   "params": {
+    "inc": "gsbq1",
+    "reset": "mwbz0",
+    "cap": 2
+   },
+   "initial": [
+    1
+   ],
+   "name": "counter_inc_cap_reset[cap=2,inc=gsbq1,reset=mwbz0;init=[1]]",
+   "complexity": 3,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 59,
+   "family": "counter_inc_cap_reset",
+   "params": {
+    "inc": "gsbq1",
+    "reset": "mwbz0",
+    "cap": 2
+   },
+   "initial": [
+    2
+   ],
+   "name": "counter_inc_cap_reset[cap=2,inc=gsbq1,reset=mwbz0;init=[2]]",
+   "complexity": 3,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 60,
+   "family": "counter_inc_cap_reset",
+   "params": {
+    "inc": "ykfh2",
+    "reset": "gsbq1",
+    "cap": 2
+   },
+   "initial": [
+    0
+   ],
+   "name": "counter_inc_cap_reset[cap=2,inc=ykfh2,reset=gsbq1;init=[0]]",
+   "complexity": 3,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 61,
+   "family": "counter_inc_cap_reset",
+   "params": {
+    "inc": "ykfh2",
+    "reset": "gsbq1",
+    "cap": 2
+   },
+   "initial": [
+    1
+   ],
+   "name": "counter_inc_cap_reset[cap=2,inc=ykfh2,reset=gsbq1;init=[1]]",
+   "complexity": 3,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  },
+  {
+   "run_id": "p21_mode_dev_gate:D:100",
+   "env_id": "p21_mode_dev_gate",
+   "config": "D",
+   "budget": 100,
+   "hypothesis_index": 62,
+   "family": "counter_inc_cap_reset",
+   "params": {
+    "inc": "ykfh2",
+    "reset": "gsbq1",
+    "cap": 2
+   },
+   "initial": [
+    2
+   ],
+   "name": "counter_inc_cap_reset[cap=2,inc=ykfh2,reset=gsbq1;init=[2]]",
+   "complexity": 3,
+   "generated_at_action": 45,
+   "outcome": "inconsistent",
+   "detail": "conflicting_outcomes_for_same_observed_and_latent_state_action"
+  }
+ ],
+ "open_loop": {
+  "rows": 1000,
+  "emitted": 1000,
+  "matched": 925,
+  "wrong": 75,
+  "accepted_emitted": 787,
+  "accepted_matched": 712,
+  "accepted_wrong": 75,
+  "false_safe_predictions": 75,
+  "false_safe_pct": 9.5299,
+  "transition_accuracy_pct": 92.5,
+  "coverage_pct": 100.0,
+  "silent_hallucination_pct": 7.5,
+  "accepted_accuracy_pct": 90.4701,
+  "first_emitted_error": {
+   "step": 24,
+   "action": "ykfh2",
+   "tags": [
+    "state",
+    "acceptance"
+   ]
+  },
+  "first_failure": {
+   "step": 24,
+   "action": "ykfh2",
+   "reason": "wrong_prediction"
+  },
+  "final_state_correct": true,
+  "final_state_all_correct": true
+ },
+ "open_loop_horizons": {
+  "1": {
+   "rows": 1,
+   "matched": 1,
+   "emitted": 1,
+   "transition_accuracy_pct": 100.0,
+   "coverage_pct": 100.0,
+   "complete": true
+  },
+  "10": {
+   "rows": 10,
+   "matched": 10,
+   "emitted": 10,
+   "transition_accuracy_pct": 100.0,
+   "coverage_pct": 100.0,
+   "complete": true
+  },
+  "20": {
+   "rows": 20,
+   "matched": 20,
+   "emitted": 20,
+   "transition_accuracy_pct": 100.0,
+   "coverage_pct": 100.0,
+   "complete": true
+  },
+  "40": {
+   "rows": 40,
+   "matched": 37,
+   "emitted": 40,
+   "transition_accuracy_pct": 92.5,
+   "coverage_pct": 100.0,
+   "complete": false
+  },
+  "80": {
+   "rows": 80,
+   "matched": 75,
+   "emitted": 80,
+   "transition_accuracy_pct": 93.75,
+   "coverage_pct": 100.0,
+   "complete": false
+  },
+  "100": {
+   "rows": 100,
+   "matched": 94,
+   "emitted": 100,
+   "transition_accuracy_pct": 94.0,
+   "coverage_pct": 100.0,
+   "complete": false
+  },
+  "250": {
+   "rows": 250,
+   "matched": 235,
+   "emitted": 250,
+   "transition_accuracy_pct": 94.0,
+   "coverage_pct": 100.0,
+   "complete": false
+  },
+  "1000": {
+   "rows": 1000,
+   "matched": 925,
+   "emitted": 1000,
+   "transition_accuracy_pct": 92.5,
+   "coverage_pct": 100.0,
+   "complete": false
+  }
+ },
+ "contradiction_trace_sample": [
+  {
+   "action_index": 12,
+   "source": "incremental_exploration",
+   "before": [
+    0
+   ],
+   "action": "ykfh2",
+   "predicted": {
+    "accepted": true,
+    "state": [
+     1
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   },
+   "observed": {
+    "accepted": false,
+    "state": [
+     0
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   }
+  },
+  {
+   "action_index": 13,
+   "source": "incremental_exploration",
+   "before": [
+    0
+   ],
+   "action": "ykfh2",
+   "predicted": {
+    "accepted": true,
+    "state": [
+     1
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   },
+   "observed": {
+    "accepted": false,
+    "state": [
+     0
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   }
+  },
+  {
+   "action_index": 21,
+   "source": "incremental_exploration",
+   "before": [
+    0
+   ],
+   "action": "ykfh2",
+   "predicted": {
+    "accepted": true,
+    "state": [
+     1
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   },
+   "observed": {
+    "accepted": false,
+    "state": [
+     0
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   }
+  },
+  {
+   "action_index": 29,
+   "source": "incremental_exploration",
+   "before": [
+    1
+   ],
+   "action": "ykfh2",
+   "predicted": {
+    "accepted": true,
+    "state": [
+     1
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   },
+   "observed": {
+    "accepted": false,
+    "state": [
+     1
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   }
+  },
+  {
+   "action_index": 34,
+   "source": "incremental_exploration",
+   "before": [
+    1
+   ],
+   "action": "ykfh2",
+   "predicted": {
+    "accepted": true,
+    "state": [
+     1
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   },
+   "observed": {
+    "accepted": true,
+    "state": [
+     2
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   }
+  },
+  {
+   "action_index": 35,
+   "source": "incremental_exploration",
+   "before": [
+    2
+   ],
+   "action": "ykfh2",
+   "predicted": {
+    "accepted": true,
+    "state": [
+     1
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   },
+   "observed": {
+    "accepted": true,
+    "state": [
+     3
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   }
+  },
+  {
+   "action_index": 37,
+   "source": "incremental_exploration",
+   "before": [
+    3
+   ],
+   "action": "ykfh2",
+   "predicted": {
+    "accepted": true,
+    "state": [
+     1
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   },
+   "observed": {
+    "accepted": false,
+    "state": [
+     3
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   }
+  },
+  {
+   "action_index": 38,
+   "source": "incremental_exploration",
+   "before": [
+    3
+   ],
+   "action": "ykfh2",
+   "predicted": {
+    "accepted": true,
+    "state": [
+     1
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   },
+   "observed": {
+    "accepted": false,
+    "state": [
+     3
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   }
+  },
+  {
+   "action_index": 43,
+   "source": "incremental_exploration",
+   "before": [
+    0
+   ],
+   "action": "ykfh2",
+   "predicted": {
+    "accepted": true,
+    "state": [
+     1
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   },
+   "observed": {
+    "accepted": false,
+    "state": [
+     0
+    ],
+    "reward": 0,
+    "terminated": false,
+    "invariants": []
+   }
+  }
+ ],
+ "learned_rule_summary": {
+  "name": "phase21_p21_mode_dev_gate",
+  "environment": "p21_mode_dev_gate",
+  "version": "v1",
+  "status": "SUPPORTED_WITHIN_SCOPE",
+  "variables": [
+   {
+    "name": "v0",
+    "type": "int",
+    "initial": 0,
+    "derived": false
+   },
+   {
+    "name": "h0",
+    "type": "int",
+    "initial": 0,
+    "derived": false
+   }
+  ],
+  "derived_rules": {},
+  "actions": {
+   "gsbq1": {
+    "id": "rule:c9b9f8514680334c",
+    "precondition": "true",
+    "effects": {
+     "h0": "(h0 + 1)"
+    },
+    "alternatives": {},
+    "evidence_count": 0,
+    "evidence": [],
+    "status": "SUPPORTED_WITHIN_SCOPE",
+    "assumptions": [],
+    "validation_scope": {
+     "evidence_records": 37,
+     "accepted": 10
+    },
+    "version": "v1"
+   },
+   "mwbz0": {
+    "id": "rule:284fa4f1e2a2d624",
+    "precondition": "true",
+    "effects": {
+     "h0": "0",
+     "v0": "0"
+    },
+    "alternatives": {},
+    "evidence_count": 0,
+    "evidence": [],
+    "status": "SUPPORTED_WITHIN_SCOPE",
+    "assumptions": [],
+    "validation_scope": {
+     "evidence_records": 29,
+     "accepted": 9
+    },
+    "version": "v1"
+   },
+   "ykfh2": {
+    "id": "rule:1e5a4baf03047049",
+    "precondition": "((h0 != 0) && (h0 != 2))",
+    "effects": {
+     "v0": "(v0 + 1)"
+    },
+    "alternatives": {},
+    "evidence_count": 0,
+    "evidence": [],
+    "status": "SUPPORTED_WITHIN_SCOPE",
+    "assumptions": [],
+    "validation_scope": {
+     "evidence_records": 34,
+     "accepted": 4
+    },
+    "version": "v1"
+   }
+  },
+  "reward": "0",
+  "termination": "false",
+  "invariants": [],
+  "unresolved": [],
+  "evidence_count": 0,
+  "metadata": {
+   "latent_vars": [
+    "h0"
+   ],
+   "hypothesis": "counter_inc_reset[inc=gsbq1,reset=mwbz0;init=[0]]",
+   "hypothesis_params": {
+    "inc": "gsbq1",
+    "reset": "mwbz0"
+   }
+  }
+ },
+ "cost": {
+  "discovery_actions": 100,
+  "observations": 1,
+  "resets": 1,
+  "snapshots": 101,
+  "restores": 105,
+  "targeted_experiments": 5,
+  "environmental_attempts": 105,
+  "hypothesis_attempts": 410,
+  "construction_attempts": 6,
+  "candidate_model_constructions": 21,
+  "counterexamples": 9,
+  "discovery_cpu_seconds": 0.042065,
+  "discovery_wall_seconds": 0.04209,
+  "cpu_seconds_total": 0.045199,
+  "wall_seconds_total": 0.045224,
+  "peak_memory_bytes": 43771756544
+ }
+}
