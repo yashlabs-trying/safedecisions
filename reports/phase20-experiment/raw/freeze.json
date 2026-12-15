@@ -1,0 +1,34 @@
+{
+ "phase": 20,
+ "purpose": "Freeze implementations and 24-environment benchmark before any held-out test run",
+ "frozen_commit": "973375030d9c8603d80e5d0bfcfb5b7e0278bed0",
+ "frozen_at_unix": 1797343807.270565,
+ "baseline_commit": "c80d505",
+ "phase19_audit_commit": "5704101",
+ "files_sha256": {
+  "phase20/__init__.py": "574644f25d554a8bfb32025ee492b0a25dc0feb207461193141e63e34cad3fa7",
+  "phase20/benchmark_manifest.json": "60188d7661e80dc0558f0bb29c146b23785726db9282b256b90e174a515f45e5",
+  "phase20/evaluate.py": "7832fc2f2d9b19db703c2c55e7e9e07a6774453bd702e0be7881be56b768db51",
+  "phase20/mechanisms.py": "e21035a9bc2acb216275f4adf507a27a3ce59c76d4cff3acb87b0575a5fb2cdc",
+  "phase20/run_experiment.py": "7dcbf1eaba15b2077be4222aca5daad44aca4068df0cc2b109ee8ad28a7ecf44",
+  "phase20/worlds.py": "90e98e18728e1617befdf42f9dee917bc0ca89a8a6d21bd9d8549aa78a2a7500"
+ },
+ "benchmark_manifest": "phase20/benchmark_manifest.json",
+ "manifest_sha256": "60188d7661e80dc0558f0bb29c146b23785726db9282b256b90e174a515f45e5",
+ "environment_count": 24,
+ "dev_count": 12,
+ "holdout_count": 12,
+ "configurations": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "budgets": [
+  10,
+  25,
+  50,
+  100
+ ],
+ "command": "python3 -m phase20.run_experiment --budgets 10,25,50,100 --configs A,B,C,D --splits dev,holdout --seed 2026 --out reports/phase20-experiment/raw/phase20_results.json"
+}
