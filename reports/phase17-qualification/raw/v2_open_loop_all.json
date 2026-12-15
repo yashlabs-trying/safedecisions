@@ -1,0 +1,2508 @@
+{
+ "by_category": {
+  "dynamic_change": {
+   "complete_80": 7,
+   "complete_pct": 46.666666666666664,
+   "mean_accuracy_pct": 66.0,
+   "n": 15,
+   "qualified_accuracy_pct": 98.57456140350877,
+   "qualified_coverage_pct": 76.0
+  },
+  "familiar_structure": {
+   "complete_80": 13,
+   "complete_pct": 65.0,
+   "mean_accuracy_pct": 84.5,
+   "n": 20,
+   "qualified_accuracy_pct": 88.1367292225201,
+   "qualified_coverage_pct": 93.25
+  },
+  "hidden_latent": {
+   "complete_80": 2,
+   "complete_pct": 10.0,
+   "mean_accuracy_pct": 83.1875,
+   "n": 20,
+   "qualified_accuracy_pct": 83.1875,
+   "qualified_coverage_pct": 100.0
+  },
+  "real_software": {
+   "complete_80": 8,
+   "complete_pct": 53.333333333333336,
+   "mean_accuracy_pct": 68.58333333333333,
+   "n": 15,
+   "qualified_accuracy_pct": 76.78756476683938,
+   "qualified_coverage_pct": 80.41666666666667
+  },
+  "unfamiliar_composition": {
+   "complete_80": 13,
+   "complete_pct": 65.0,
+   "mean_accuracy_pct": 70.375,
+   "n": 20,
+   "qualified_accuracy_pct": 87.96875,
+   "qualified_coverage_pct": 80.0
+  },
+  "unseen_mechanisms": {
+   "complete_80": 14,
+   "complete_pct": 46.666666666666664,
+   "mean_accuracy_pct": 69.625,
+   "n": 30,
+   "qualified_accuracy_pct": 96.57894736842105,
+   "qualified_coverage_pct": 63.333333333333336
+  }
+ },
+ "mean_transition_accuracy_pct": 73.90625,
+ "n": 120,
+ "open_loop_complete_80": 57,
+ "open_loop_complete_pct": 47.5,
+ "planner_complete": 3,
+ "planner_subset": [
+  {
+   "complete": false,
+   "first_error": null,
+   "id": "v2-fami-000",
+   "kind": "dep_chain",
+   "matched": 1,
+   "plan_len": 1,
+   "requested": 1
+  },
+  {
+   "complete": true,
+   "first_error": null,
+   "id": "v2-fami-002",
+   "kind": "resource_gate",
+   "matched": 80,
+   "plan_len": 80,
+   "requested": 80
+  },
+  {
+   "complete": false,
+   "first_error": {
+    "action": "write:0:2",
+    "step": 7,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-fami-003",
+   "kind": "entity_permissions",
+   "matched": 6,
+   "plan_len": 80,
+   "requested": 80
+  },
+  {
+   "complete": false,
+   "first_error": null,
+   "id": "v2-fami-004",
+   "kind": "dep_chain",
+   "matched": 2,
+   "plan_len": 2,
+   "requested": 2
+  },
+  {
+   "complete": false,
+   "first_error": {
+    "action": "c_076753",
+    "step": 11,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-fami-005",
+   "kind": "counter_ops",
+   "matched": 10,
+   "plan_len": 80,
+   "requested": 80
+  },
+  {
+   "complete": true,
+   "first_error": null,
+   "id": "v2-fami-006",
+   "kind": "resource_gate",
+   "matched": 80,
+   "plan_len": 80,
+   "requested": 80
+  },
+  {
+   "complete": false,
+   "first_error": null,
+   "id": "v2-fami-008",
+   "kind": "dep_chain",
+   "matched": 3,
+   "plan_len": 3,
+   "requested": 3
+  },
+  {
+   "complete": false,
+   "first_error": {
+    "action": "c_161044",
+    "step": 3,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-fami-009",
+   "kind": "counter_ops",
+   "matched": 2,
+   "plan_len": 80,
+   "requested": 80
+  },
+  {
+   "complete": true,
+   "first_error": null,
+   "id": "v2-fami-010",
+   "kind": "resource_gate",
+   "matched": 80,
+   "plan_len": 80,
+   "requested": 80
+  },
+  {
+   "complete": false,
+   "first_error": null,
+   "id": "v2-fami-012",
+   "kind": "dep_chain",
+   "matched": 1,
+   "plan_len": 1,
+   "requested": 1
+  },
+  {
+   "complete": false,
+   "first_error": {
+    "action": "r_375333",
+    "step": 9,
+    "tags": [
+     "state"
+    ]
+   },
+   "id": "v2-fami-014",
+   "kind": "resource_gate",
+   "matched": 8,
+   "plan_len": 80,
+   "requested": 80
+  },
+  {
+   "complete": false,
+   "first_error": null,
+   "id": "v2-fami-016",
+   "kind": "dep_chain",
+   "matched": 2,
+   "plan_len": 2,
+   "requested": 2
+  }
+ ],
+ "qualified_accepted_total": 7769,
+ "qualified_accuracy_pct": 88.55708585403526,
+ "qualified_coverage_pct": 80.92708333333333,
+ "qualified_matched_total": 6880,
+ "records": [
+  {
+   "accuracy_pct": 100.0,
+   "category": "familiar_structure",
+   "first_error": null,
+   "id": "v2-fami-000",
+   "kind": "dep_chain",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 86.25,
+   "category": "familiar_structure",
+   "first_error": {
+    "action": "c_304083",
+    "step": 8,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-fami-001",
+   "kind": "counter_ops",
+   "matched": 69,
+   "open_loop_complete": false,
+   "qualified_accepted": 79,
+   "qualified_accuracy_pct": 87.34177215189874,
+   "qualified_coverage_pct": 98.75,
+   "qualified_matched": 69,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "familiar_structure",
+   "first_error": null,
+   "id": "v2-fami-002",
+   "kind": "resource_gate",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "familiar_structure",
+   "first_error": null,
+   "id": "v2-fami-003",
+   "kind": "entity_permissions",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "familiar_structure",
+   "first_error": null,
+   "id": "v2-fami-004",
+   "kind": "dep_chain",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "familiar_structure",
+   "first_error": null,
+   "id": "v2-fami-005",
+   "kind": "counter_ops",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "familiar_structure",
+   "first_error": null,
+   "id": "v2-fami-006",
+   "kind": "resource_gate",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 63.75,
+   "category": "familiar_structure",
+   "first_error": {
+    "action": "write:1:2",
+    "step": 19,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   },
+   "id": "v2-fami-007",
+   "kind": "entity_permissions",
+   "matched": 51,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 63.75,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 51,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "familiar_structure",
+   "first_error": null,
+   "id": "v2-fami-008",
+   "kind": "dep_chain",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "familiar_structure",
+   "first_error": null,
+   "id": "v2-fami-009",
+   "kind": "counter_ops",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "familiar_structure",
+   "first_error": null,
+   "id": "v2-fami-010",
+   "kind": "resource_gate",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 45.0,
+   "category": "familiar_structure",
+   "first_error": {
+    "action": "write:1:2",
+    "step": 30,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   },
+   "id": "v2-fami-011",
+   "kind": "entity_permissions",
+   "matched": 36,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 45.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 36,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "familiar_structure",
+   "first_error": null,
+   "id": "v2-fami-012",
+   "kind": "dep_chain",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 73.75,
+   "category": "familiar_structure",
+   "first_error": {
+    "action": "c_145466",
+    "step": 3,
+    "tags": [
+     "state"
+    ]
+   },
+   "id": "v2-fami-013",
+   "kind": "counter_ops",
+   "matched": 59,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "familiar_structure",
+   "first_error": null,
+   "id": "v2-fami-014",
+   "kind": "resource_gate",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 63.75,
+   "category": "familiar_structure",
+   "first_error": {
+    "action": "write:1:2",
+    "step": 20,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   },
+   "id": "v2-fami-015",
+   "kind": "entity_permissions",
+   "matched": 51,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 63.75,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 51,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "familiar_structure",
+   "first_error": null,
+   "id": "v2-fami-016",
+   "kind": "dep_chain",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "familiar_structure",
+   "first_error": {
+    "action": "c_099061",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-fami-017",
+   "kind": "counter_ops",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 56,
+   "qualified_accuracy_pct": 14.285714285714286,
+   "qualified_coverage_pct": 70.0,
+   "qualified_matched": 8,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "familiar_structure",
+   "first_error": null,
+   "id": "v2-fami-018",
+   "kind": "resource_gate",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 57.5,
+   "category": "familiar_structure",
+   "first_error": {
+    "action": "write:2:1",
+    "step": 14,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   },
+   "id": "v2-fami-019",
+   "kind": "entity_permissions",
+   "matched": 46,
+   "open_loop_complete": false,
+   "qualified_accepted": 77,
+   "qualified_accuracy_pct": 77.92207792207792,
+   "qualified_coverage_pct": 96.25,
+   "qualified_matched": 60,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 48.75,
+   "category": "unfamiliar_composition",
+   "first_error": {
+    "action": "cc_719273",
+    "step": 40,
+    "tags": [
+     "state",
+     "acceptance"
+    ]
+   },
+   "id": "v2-unfa-020",
+   "kind": "coupled_counters",
+   "matched": 39,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 48.75,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 39,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "unfamiliar_composition",
+   "first_error": {
+    "action": "mr_088436",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-unfa-021",
+   "kind": "mode_routes",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unfamiliar_composition",
+   "first_error": null,
+   "id": "v2-unfa-022",
+   "kind": "cascade_gate",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unfamiliar_composition",
+   "first_error": null,
+   "id": "v2-unfa-023",
+   "kind": "threshold_alarm",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unfamiliar_composition",
+   "first_error": null,
+   "id": "v2-unfa-024",
+   "kind": "two_stage_workflow",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 32.5,
+   "category": "unfamiliar_composition",
+   "first_error": {
+    "action": "cc_985926",
+    "step": 5,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-unfa-025",
+   "kind": "coupled_counters",
+   "matched": 26,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 32.5,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 26,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unfamiliar_composition",
+   "first_error": null,
+   "id": "v2-unfa-026",
+   "kind": "mode_routes",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unfamiliar_composition",
+   "first_error": null,
+   "id": "v2-unfa-027",
+   "kind": "cascade_gate",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "unfamiliar_composition",
+   "first_error": {
+    "action": "ta_334507",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-unfa-028",
+   "kind": "threshold_alarm",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unfamiliar_composition",
+   "first_error": null,
+   "id": "v2-unfa-029",
+   "kind": "two_stage_workflow",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "category": "unfamiliar_composition",
+   "id": "v2-unfa-030",
+   "kind": "coupled_counters",
+   "matched": 0,
+   "open_loop_complete": false,
+   "status": "ERROR/TIMEOUT",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unfamiliar_composition",
+   "first_error": null,
+   "id": "v2-unfa-031",
+   "kind": "mode_routes",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unfamiliar_composition",
+   "first_error": null,
+   "id": "v2-unfa-032",
+   "kind": "cascade_gate",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "unfamiliar_composition",
+   "first_error": {
+    "action": "ta_669318",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-unfa-033",
+   "kind": "threshold_alarm",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unfamiliar_composition",
+   "first_error": null,
+   "id": "v2-unfa-034",
+   "kind": "two_stage_workflow",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 26.25,
+   "category": "unfamiliar_composition",
+   "first_error": {
+    "action": "cc_864393",
+    "step": 14,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-unfa-035",
+   "kind": "coupled_counters",
+   "matched": 21,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 26.25,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 21,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unfamiliar_composition",
+   "first_error": null,
+   "id": "v2-unfa-036",
+   "kind": "mode_routes",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unfamiliar_composition",
+   "first_error": null,
+   "id": "v2-unfa-037",
+   "kind": "cascade_gate",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unfamiliar_composition",
+   "first_error": null,
+   "id": "v2-unfa-038",
+   "kind": "threshold_alarm",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unfamiliar_composition",
+   "first_error": null,
+   "id": "v2-unfa-039",
+   "kind": "two_stage_workflow",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 51.25,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "swap_499916",
+    "step": 2,
+    "tags": [
+     "invariants"
+    ]
+   },
+   "id": "v2-unse-040",
+   "kind": "mod_advance",
+   "matched": 41,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 81.25,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "sq_160349",
+    "step": 34,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-unse-041",
+   "kind": "square_nonlinear",
+   "matched": 65,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 81.25,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 65,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unseen_mechanisms",
+   "first_error": null,
+   "id": "v2-unse-042",
+   "kind": "rare_exception",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 87.5,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "dl_153046",
+    "step": 8,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-unse-043",
+   "kind": "delayed_visible",
+   "matched": 70,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 87.5,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 70,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unseen_mechanisms",
+   "first_error": null,
+   "id": "v2-unse-044",
+   "kind": "reversible_lock",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "flip_706958",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-unse-045",
+   "kind": "stochastic_coin",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 35.0,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "swap_536439",
+    "step": 9,
+    "tags": [
+     "invariants"
+    ]
+   },
+   "id": "v2-unse-046",
+   "kind": "mod_advance",
+   "matched": 28,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 93.75,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "sq_870239",
+    "step": 11,
+    "tags": [
+     "state"
+    ]
+   },
+   "id": "v2-unse-047",
+   "kind": "square_nonlinear",
+   "matched": 75,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 93.75,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 75,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unseen_mechanisms",
+   "first_error": null,
+   "id": "v2-unse-048",
+   "kind": "rare_exception",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unseen_mechanisms",
+   "first_error": null,
+   "id": "v2-unse-049",
+   "kind": "delayed_visible",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unseen_mechanisms",
+   "first_error": null,
+   "id": "v2-unse-050",
+   "kind": "reversible_lock",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "flip_867484",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-unse-051",
+   "kind": "stochastic_coin",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 90.0,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "swap_271902",
+    "step": 11,
+    "tags": [
+     "invariants"
+    ]
+   },
+   "id": "v2-unse-052",
+   "kind": "mod_advance",
+   "matched": 72,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 86.25,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "sq_190007",
+    "step": 6,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-unse-053",
+   "kind": "square_nonlinear",
+   "matched": 69,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 86.25,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 69,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unseen_mechanisms",
+   "first_error": null,
+   "id": "v2-unse-054",
+   "kind": "rare_exception",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unseen_mechanisms",
+   "first_error": null,
+   "id": "v2-unse-055",
+   "kind": "delayed_visible",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unseen_mechanisms",
+   "first_error": null,
+   "id": "v2-unse-056",
+   "kind": "reversible_lock",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "flip_486461",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-unse-057",
+   "kind": "stochastic_coin",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 12.5,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "swap_376850",
+    "step": 2,
+    "tags": [
+     "invariants"
+    ]
+   },
+   "id": "v2-unse-058",
+   "kind": "mod_advance",
+   "matched": 10,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unseen_mechanisms",
+   "first_error": null,
+   "id": "v2-unse-059",
+   "kind": "square_nonlinear",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unseen_mechanisms",
+   "first_error": null,
+   "id": "v2-unse-060",
+   "kind": "rare_exception",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unseen_mechanisms",
+   "first_error": null,
+   "id": "v2-unse-061",
+   "kind": "delayed_visible",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unseen_mechanisms",
+   "first_error": null,
+   "id": "v2-unse-062",
+   "kind": "reversible_lock",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "flip_987593",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-unse-063",
+   "kind": "stochastic_coin",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 65.0,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "adv_502494_3",
+    "step": 16,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-unse-064",
+   "kind": "mod_advance",
+   "matched": 52,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 86.25,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "sq_271412",
+    "step": 8,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-unse-065",
+   "kind": "square_nonlinear",
+   "matched": 69,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 86.25,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 69,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "dec_221690",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-unse-066",
+   "kind": "rare_exception",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unseen_mechanisms",
+   "first_error": null,
+   "id": "v2-unse-067",
+   "kind": "delayed_visible",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "unseen_mechanisms",
+   "first_error": null,
+   "id": "v2-unse-068",
+   "kind": "reversible_lock",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "unseen_mechanisms",
+   "first_error": {
+    "action": "flip_421500",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-unse-069",
+   "kind": "stochastic_coin",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 80.0,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "probe_051505",
+    "step": 8,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-070",
+   "kind": "hidden_gate",
+   "matched": 64,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 80.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 64,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 67.5,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "use_333075",
+    "step": 3,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-071",
+   "kind": "hidden_resource",
+   "matched": 54,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 67.5,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 54,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 97.5,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "inc_299422",
+    "step": 70,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-072",
+   "kind": "hidden_counter_effect",
+   "matched": 78,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 97.5,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 78,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 88.75,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "a_401759",
+    "step": 8,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-073",
+   "kind": "hidden_mode",
+   "matched": 71,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 88.75,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 71,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "hidden_latent",
+   "first_error": null,
+   "id": "v2-hidd-074",
+   "kind": "hidden_delay",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 92.5,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "probe_961449",
+    "step": 25,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-075",
+   "kind": "hidden_gate",
+   "matched": 74,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 92.5,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 74,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 68.75,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "use_669588",
+    "step": 4,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-076",
+   "kind": "hidden_resource",
+   "matched": 55,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 68.75,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 55,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 83.75,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "inc_836404",
+    "step": 27,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-077",
+   "kind": "hidden_counter_effect",
+   "matched": 67,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 83.75,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 67,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 63.75,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "a_844943",
+    "step": 11,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-078",
+   "kind": "hidden_mode",
+   "matched": 51,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 63.75,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 51,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 93.75,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "tick_664754",
+    "step": 3,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-079",
+   "kind": "hidden_delay",
+   "matched": 75,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 93.75,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 75,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 83.75,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "probe_444740",
+    "step": 15,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-080",
+   "kind": "hidden_gate",
+   "matched": 67,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 83.75,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 67,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 78.75,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "use_212884",
+    "step": 3,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-081",
+   "kind": "hidden_resource",
+   "matched": 63,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 78.75,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 63,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 96.25,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "inc_279194",
+    "step": 4,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-082",
+   "kind": "hidden_counter_effect",
+   "matched": 77,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 96.25,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 77,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 62.5,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "a_170649",
+    "step": 2,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-083",
+   "kind": "hidden_mode",
+   "matched": 50,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 62.5,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 50,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 85.0,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "tick_518895",
+    "step": 20,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-084",
+   "kind": "hidden_delay",
+   "matched": 68,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 85.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 68,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 92.5,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "probe_826996",
+    "step": 49,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-085",
+   "kind": "hidden_gate",
+   "matched": 74,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 92.5,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 74,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 77.5,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "use_084310",
+    "step": 9,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-086",
+   "kind": "hidden_resource",
+   "matched": 62,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 77.5,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 62,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "hidden_latent",
+   "first_error": null,
+   "id": "v2-hidd-087",
+   "kind": "hidden_counter_effect",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 72.5,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "a_934242",
+    "step": 6,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-088",
+   "kind": "hidden_mode",
+   "matched": 58,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 72.5,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 58,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 78.75,
+   "category": "hidden_latent",
+   "first_error": {
+    "action": "tick_735602",
+    "step": 26,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-hidd-089",
+   "kind": "hidden_delay",
+   "matched": 63,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 78.75,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 63,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "dynamic_change",
+   "first_error": null,
+   "id": "v2-dyna-090",
+   "kind": "version_threshold",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "dynamic_change",
+   "first_error": {
+    "action": "inc_186897",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-dyna-091",
+   "kind": "step_change_hidden",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 96.25,
+   "category": "dynamic_change",
+   "first_error": {
+    "action": "xb_351230",
+    "step": 74,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-dyna-092",
+   "kind": "trigger_rebind",
+   "matched": 77,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 96.25,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 77,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "dynamic_change",
+   "first_error": null,
+   "id": "v2-dyna-093",
+   "kind": "version_threshold",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "dynamic_change",
+   "first_error": {
+    "action": "inc_077848",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-dyna-094",
+   "kind": "step_change_hidden",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 57,
+   "qualified_accuracy_pct": 96.49122807017544,
+   "qualified_coverage_pct": 71.25,
+   "qualified_matched": 55,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "dynamic_change",
+   "first_error": null,
+   "id": "v2-dyna-095",
+   "kind": "trigger_rebind",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "dynamic_change",
+   "first_error": null,
+   "id": "v2-dyna-096",
+   "kind": "version_threshold",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "dynamic_change",
+   "first_error": {
+    "action": "inc_060415",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-dyna-097",
+   "kind": "step_change_hidden",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "dynamic_change",
+   "first_error": null,
+   "id": "v2-dyna-098",
+   "kind": "trigger_rebind",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "dynamic_change",
+   "first_error": null,
+   "id": "v2-dyna-099",
+   "kind": "version_threshold",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "dynamic_change",
+   "first_error": {
+    "action": "inc_087883",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-dyna-100",
+   "kind": "step_change_hidden",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 55,
+   "qualified_accuracy_pct": 94.54545454545455,
+   "qualified_coverage_pct": 68.75,
+   "qualified_matched": 52,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 98.75,
+   "category": "dynamic_change",
+   "first_error": {
+    "action": "xb_455987",
+    "step": 33,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-dyna-101",
+   "kind": "trigger_rebind",
+   "matched": 79,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 98.75,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 79,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "dynamic_change",
+   "first_error": null,
+   "id": "v2-dyna-102",
+   "kind": "version_threshold",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 0.0,
+   "category": "dynamic_change",
+   "first_error": {
+    "action": "rst_676787",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   },
+   "id": "v2-dyna-103",
+   "kind": "step_change_hidden",
+   "matched": 0,
+   "open_loop_complete": false,
+   "qualified_accepted": 0,
+   "qualified_accuracy_pct": null,
+   "qualified_coverage_pct": 0.0,
+   "qualified_matched": 0,
+   "requested": 80,
+   "status": "UNKNOWN",
+   "success": false
+  },
+  {
+   "accuracy_pct": 95.0,
+   "category": "dynamic_change",
+   "first_error": {
+    "action": "xb_387943",
+    "step": 63,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "id": "v2-dyna-104",
+   "kind": "trigger_rebind",
+   "matched": 76,
+   "open_loop_complete": false,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 95.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 76,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 33.75,
+   "category": "real_software",
+   "first_error": {
+    "action": "set:1:2",
+    "step": 14,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   },
+   "id": "v2-real-105",
+   "kind": "sqlite_unique",
+   "matched": 27,
+   "open_loop_complete": false,
+   "qualified_accepted": 61,
+   "qualified_accuracy_pct": 26.229508196721312,
+   "qualified_coverage_pct": 76.25,
+   "qualified_matched": 16,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 28.75,
+   "category": "real_software",
+   "first_error": {
+    "action": "set:1:1",
+    "step": 3,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   },
+   "id": "v2-real-106",
+   "kind": "sqlite_unique",
+   "matched": 23,
+   "open_loop_complete": false,
+   "qualified_accepted": 63,
+   "qualified_accuracy_pct": 22.22222222222222,
+   "qualified_coverage_pct": 78.75,
+   "qualified_matched": 14,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 63.75,
+   "category": "real_software",
+   "first_error": {
+    "action": "set:0:2",
+    "step": 5,
+    "tags": [
+     "state",
+     "acceptance"
+    ]
+   },
+   "id": "v2-real-107",
+   "kind": "sqlite_unique",
+   "matched": 51,
+   "open_loop_complete": false,
+   "qualified_accepted": 69,
+   "qualified_accuracy_pct": 5.797101449275362,
+   "qualified_coverage_pct": 86.25,
+   "qualified_matched": 4,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 61.25,
+   "category": "real_software",
+   "first_error": {
+    "action": "set:1:2",
+    "step": 14,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   },
+   "id": "v2-real-108",
+   "kind": "sqlite_unique",
+   "matched": 49,
+   "open_loop_complete": false,
+   "qualified_accepted": 69,
+   "qualified_accuracy_pct": 53.6231884057971,
+   "qualified_coverage_pct": 86.25,
+   "qualified_matched": 37,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 41.25,
+   "category": "real_software",
+   "first_error": {
+    "action": "set:1:2",
+    "step": 24,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   },
+   "id": "v2-real-109",
+   "kind": "sqlite_unique",
+   "matched": 33,
+   "open_loop_complete": false,
+   "qualified_accepted": 63,
+   "qualified_accuracy_pct": 47.61904761904762,
+   "qualified_coverage_pct": 78.75,
+   "qualified_matched": 30,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": false
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "real_software",
+   "first_error": null,
+   "id": "v2-real-110",
+   "kind": "sqlite_trigger",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "real_software",
+   "first_error": null,
+   "id": "v2-real-111",
+   "kind": "sqlite_trigger",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "real_software",
+   "first_error": null,
+   "id": "v2-real-112",
+   "kind": "sqlite_trigger",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "real_software",
+   "first_error": null,
+   "id": "v2-real-113",
+   "kind": "sqlite_workflow",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "real_software",
+   "first_error": null,
+   "id": "v2-real-114",
+   "kind": "sqlite_workflow",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "real_software",
+   "first_error": null,
+   "id": "v2-real-115",
+   "kind": "filesystem_real",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "real_software",
+   "first_error": null,
+   "id": "v2-real-116",
+   "kind": "filesystem_real",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "accuracy_pct": 100.0,
+   "category": "real_software",
+   "first_error": null,
+   "id": "v2-real-117",
+   "kind": "filesystem_real",
+   "matched": 80,
+   "open_loop_complete": true,
+   "qualified_accepted": 80,
+   "qualified_accuracy_pct": 100.0,
+   "qualified_coverage_pct": 100.0,
+   "qualified_matched": 80,
+   "requested": 80,
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "success": true
+  },
+  {
+   "category": "real_software",
+   "id": "v2-real-118",
+   "kind": "git_real",
+   "matched": 0,
+   "open_loop_complete": false,
+   "status": "ERROR/TIMEOUT",
+   "success": false
+  },
+  {
+   "category": "real_software",
+   "id": "v2-real-119",
+   "kind": "git_real",
+   "matched": 0,
+   "open_loop_complete": false,
+   "status": "ERROR/TIMEOUT",
+   "success": false
+  }
+ ],
+ "successful_subset_n": 57,
+ "wall_seconds": 284.0314423330001
+}

@@ -1,0 +1,7743 @@
+{
+ "adapter_stress": [
+  {
+   "case": "rare_boundary_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     3,
+     1,
+     2,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      2,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": false,
+     "reward": 3.0,
+     "state": [
+      3,
+      1,
+      2,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle",
+     "use",
+     "inc",
+     "inc"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 4,
+   "class": "rare",
+   "detected": true,
+   "probes": 25,
+   "strategy": "random",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "rare_boundary_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "rare",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "rare_boundary_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     3,
+     1,
+     1,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      1,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": false,
+     "reward": 3.0,
+     "state": [
+      3,
+      1,
+      1,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "inc"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 4,
+   "class": "rare",
+   "detected": true,
+   "probes": 12,
+   "strategy": "info_gain",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "rare_boundary_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     3,
+     0,
+     0,
+     3
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      0,
+      0,
+      4
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": false,
+     "reward": 3.0,
+     "state": [
+      3,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "use",
+     "use",
+     "inc"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 4,
+   "class": "rare",
+   "detected": true,
+   "probes": 55,
+   "strategy": "hybrid",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "rare_boundary_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     4,
+     1,
+     0,
+     5
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 5.0,
+     "state": [
+      5,
+      1,
+      0,
+      6
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": false,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      5
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "inc",
+     "bump",
+     "use",
+     "inc",
+     "use",
+     "toggle",
+     "inc"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 8,
+   "class": "rare",
+   "detected": true,
+   "probes": 104,
+   "strategy": "random",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "rare_boundary_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "rare",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "rare_boundary_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     4,
+     1,
+     1,
+     3
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 5.0,
+     "state": [
+      5,
+      1,
+      1,
+      4
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": false,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      1,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "inc",
+     "inc"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 5,
+   "class": "rare",
+   "detected": true,
+   "probes": 27,
+   "strategy": "info_gain",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "rare_boundary_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     4,
+     1,
+     0,
+     4
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 5.0,
+     "state": [
+      5,
+      1,
+      0,
+      5
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": false,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      4
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "use",
+     "use",
+     "inc",
+     "toggle",
+     "inc"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 6,
+   "class": "rare",
+   "detected": true,
+   "probes": 60,
+   "strategy": "hybrid",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "missing_delayed_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     1,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle",
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 3,
+   "strategy": "random",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "missing_delayed_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     1,
+     0,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      2,
+      0,
+      2,
+      2
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      2,
+      0,
+      2,
+      1
+     ]
+    },
+    "sequence": [
+     "inc",
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 11,
+   "strategy": "conformance",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "missing_delayed_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 5,
+   "strategy": "info_gain",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "missing_delayed_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 3,
+   "strategy": "hybrid",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "missing_delayed_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 5,
+   "strategy": "random",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "missing_delayed_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     1,
+     0,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      2,
+      0,
+      2,
+      2
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      2,
+      0,
+      2,
+      1
+     ]
+    },
+    "sequence": [
+     "inc",
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 11,
+   "strategy": "conformance",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "missing_delayed_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 5,
+   "strategy": "info_gain",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "missing_delayed_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 3,
+   "strategy": "hybrid",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "wrong_threshold_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "edge",
+   "detected": false,
+   "probes": 120,
+   "strategy": "random",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "wrong_threshold_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "edge",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "wrong_threshold_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     4,
+     0,
+     0,
+     3
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 4.0,
+     "state": [
+      4,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "use",
+     "toggle",
+     "use"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "ce_len": 6,
+   "class": "edge",
+   "detected": true,
+   "probes": 20,
+   "strategy": "info_gain",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "wrong_threshold_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     3,
+     0,
+     0,
+     3
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 3.0,
+     "state": [
+      3,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 3.0,
+     "state": [
+      3,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "use",
+     "use",
+     "use"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "ce_len": 4,
+   "class": "edge",
+   "detected": true,
+   "probes": 58,
+   "strategy": "hybrid",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "wrong_threshold_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     2,
+     0,
+     0,
+     4
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 2.0,
+     "state": [
+      2,
+      0,
+      0,
+      4
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      0,
+      0,
+      4
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "inc",
+     "bump",
+     "use",
+     "bump",
+     "use",
+     "use"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "ce_len": 7,
+   "class": "edge",
+   "detected": true,
+   "probes": 72,
+   "strategy": "random",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "wrong_threshold_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "edge",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "wrong_threshold_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     5,
+     0,
+     0,
+     3
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 5.0,
+     "state": [
+      5,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 5.0,
+     "state": [
+      5,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "use",
+     "toggle",
+     "use"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "ce_len": 6,
+   "class": "edge",
+   "detected": true,
+   "probes": 20,
+   "strategy": "info_gain",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "wrong_threshold_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     3,
+     0,
+     0,
+     3
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 3.0,
+     "state": [
+      3,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 3.0,
+     "state": [
+      3,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "use",
+     "use",
+     "use"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "ce_len": 4,
+   "class": "edge",
+   "detected": true,
+   "probes": 58,
+   "strategy": "hybrid",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "hidden_resource_dep_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "hidden",
+   "detected": false,
+   "probes": 120,
+   "strategy": "random",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "hidden_resource_dep_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "hidden",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "hidden_resource_dep_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     4,
+     1,
+     0,
+     5
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      5
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      6
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "inc",
+     "use",
+     "bump",
+     "inc",
+     "use"
+    ],
+    "tags": [
+     "acceptance",
+     "state"
+    ]
+   },
+   "ce_len": 8,
+   "class": "hidden",
+   "detected": true,
+   "probes": 45,
+   "strategy": "info_gain",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "hidden_resource_dep_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     4,
+     1,
+     0,
+     4
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      4
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      5
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "use",
+     "use",
+     "inc",
+     "toggle",
+     "use"
+    ],
+    "tags": [
+     "acceptance",
+     "state"
+    ]
+   },
+   "ce_len": 6,
+   "class": "hidden",
+   "detected": true,
+   "probes": 63,
+   "strategy": "hybrid",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "hidden_resource_dep_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "hidden",
+   "detected": false,
+   "probes": 120,
+   "strategy": "random",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "hidden_resource_dep_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "hidden",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "hidden_resource_dep_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     5,
+     1,
+     0,
+     4
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 5.0,
+     "state": [
+      5,
+      1,
+      0,
+      4
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 5.0,
+     "state": [
+      5,
+      1,
+      0,
+      5
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "inc",
+     "use",
+     "use"
+    ],
+    "tags": [
+     "acceptance",
+     "state"
+    ]
+   },
+   "ce_len": 6,
+   "class": "hidden",
+   "detected": true,
+   "probes": 35,
+   "strategy": "info_gain",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "hidden_resource_dep_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     4,
+     1,
+     0,
+     4
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      4
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 5.0,
+     "state": [
+      5,
+      1,
+      0,
+      5
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "use",
+     "use",
+     "inc",
+     "toggle",
+     "use"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 6,
+   "class": "hidden",
+   "detected": true,
+   "probes": 63,
+   "strategy": "hybrid",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "polarity_0",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      1,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 2,
+   "strategy": "random",
+   "variant": "polarity"
+  },
+  {
+   "case": "polarity_0",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     1,
+     0,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      1,
+      1,
+      3,
+      1
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ]
+    },
+    "sequence": [
+     "inc",
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 7,
+   "strategy": "conformance",
+   "variant": "polarity"
+  },
+  {
+   "case": "polarity_0",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      1,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 4,
+   "strategy": "info_gain",
+   "variant": "polarity"
+  },
+  {
+   "case": "polarity_0",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      1,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 2,
+   "strategy": "hybrid",
+   "variant": "polarity"
+  },
+  {
+   "case": "polarity_1",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     1,
+     0,
+     2,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 6,
+   "strategy": "random",
+   "variant": "polarity"
+  },
+  {
+   "case": "polarity_1",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     1,
+     0,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      1,
+      1,
+      3,
+      1
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ]
+    },
+    "sequence": [
+     "inc",
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 7,
+   "strategy": "conformance",
+   "variant": "polarity"
+  },
+  {
+   "case": "polarity_1",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      1,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 4,
+   "strategy": "info_gain",
+   "variant": "polarity"
+  },
+  {
+   "case": "polarity_1",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      1,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 2,
+   "strategy": "hybrid",
+   "variant": "polarity"
+  },
+  {
+   "case": "causal_wrong_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     1,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      1,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle",
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 3,
+   "strategy": "random",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "causal_wrong_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     1,
+     0,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      2,
+      0,
+      2,
+      2
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    "sequence": [
+     "inc",
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 11,
+   "strategy": "conformance",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "causal_wrong_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 5,
+   "strategy": "info_gain",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "causal_wrong_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 3,
+   "strategy": "hybrid",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "causal_wrong_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 5,
+   "strategy": "random",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "causal_wrong_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     1,
+     0,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      2,
+      0,
+      2,
+      2
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    "sequence": [
+     "inc",
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 11,
+   "strategy": "conformance",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "causal_wrong_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 5,
+   "strategy": "info_gain",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "causal_wrong_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 3,
+   "strategy": "hybrid",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "interaction_wrong_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     2,
+     1,
+     2,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 3.0,
+     "state": [
+      3,
+      1,
+      2,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 3.0,
+     "state": [
+      3,
+      1,
+      1,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle",
+     "use",
+     "inc"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 3,
+   "class": "interaction",
+   "detected": true,
+   "probes": 18,
+   "strategy": "random",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "interaction_wrong_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "interaction",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "interaction_wrong_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     3,
+     1,
+     1,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      1,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "inc"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 4,
+   "class": "interaction",
+   "detected": true,
+   "probes": 12,
+   "strategy": "info_gain",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "interaction_wrong_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     1,
+     1,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      3,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      2,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "inc",
+     "toggle",
+     "inc"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 3,
+   "class": "interaction",
+   "detected": true,
+   "probes": 45,
+   "strategy": "hybrid",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "interaction_wrong_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     1,
+     1,
+     2,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      2,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      1,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "inc"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 3,
+   "class": "interaction",
+   "detected": true,
+   "probes": 30,
+   "strategy": "random",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "interaction_wrong_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "interaction",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "interaction_wrong_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     3,
+     1,
+     1,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      1,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "inc"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 4,
+   "class": "interaction",
+   "detected": true,
+   "probes": 12,
+   "strategy": "info_gain",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "interaction_wrong_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     1,
+     1,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      3,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      2,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "inc",
+     "toggle",
+     "inc"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 3,
+   "class": "interaction",
+   "detected": true,
+   "probes": 45,
+   "strategy": "hybrid",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "changes_after_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     3,
+     1,
+     2,
+     3
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      2,
+      4
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 3.0,
+     "state": [
+      3,
+      1,
+      2,
+      4
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle",
+     "use",
+     "inc",
+     "inc",
+     "bump",
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 6,
+   "class": "history",
+   "detected": true,
+   "probes": 34,
+   "strategy": "random",
+   "variant": "changes_after"
+  },
+  {
+   "case": "changes_after_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ]
+    },
+    "sequence": [
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "history",
+   "detected": true,
+   "probes": 1,
+   "strategy": "conformance",
+   "variant": "changes_after"
+  },
+  {
+   "case": "changes_after_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "history",
+   "detected": true,
+   "probes": 2,
+   "strategy": "info_gain",
+   "variant": "changes_after"
+  },
+  {
+   "case": "changes_after_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "history",
+   "detected": true,
+   "probes": 1,
+   "strategy": "hybrid",
+   "variant": "changes_after"
+  },
+  {
+   "case": "changes_after_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     2,
+     1,
+     2,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 3.0,
+     "state": [
+      3,
+      1,
+      2,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      2,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle",
+     "use",
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 3,
+   "class": "history",
+   "detected": true,
+   "probes": 32,
+   "strategy": "random",
+   "variant": "changes_after"
+  },
+  {
+   "case": "changes_after_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ]
+    },
+    "sequence": [
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "history",
+   "detected": true,
+   "probes": 1,
+   "strategy": "conformance",
+   "variant": "changes_after"
+  },
+  {
+   "case": "changes_after_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "history",
+   "detected": true,
+   "probes": 2,
+   "strategy": "info_gain",
+   "variant": "changes_after"
+  },
+  {
+   "case": "changes_after_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "history",
+   "detected": true,
+   "probes": 1,
+   "strategy": "hybrid",
+   "variant": "changes_after"
+  },
+  {
+   "case": "unobservable_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 120,
+   "strategy": "random",
+   "variant": "unobservable"
+  },
+  {
+   "case": "unobservable_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "unobservable"
+  },
+  {
+   "case": "unobservable_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 120,
+   "strategy": "info_gain",
+   "variant": "unobservable"
+  },
+  {
+   "case": "unobservable_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 120,
+   "strategy": "hybrid",
+   "variant": "unobservable"
+  },
+  {
+   "case": "unobservable_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 120,
+   "strategy": "random",
+   "variant": "unobservable"
+  },
+  {
+   "case": "unobservable_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "unobservable"
+  },
+  {
+   "case": "unobservable_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 120,
+   "strategy": "info_gain",
+   "variant": "unobservable"
+  },
+  {
+   "case": "unobservable_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 120,
+   "strategy": "hybrid",
+   "variant": "unobservable"
+  }
+ ],
+ "full_benchmark_failures": [
+  {
+   "id": "v2-fami-001",
+   "category": "familiar_structure",
+   "kind": "counter_ops",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 79,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "c_405701",
+     "step": 21,
+     "tags": [
+      "state"
+     ]
+    },
+    "matched": 79,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 1.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 1
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 76,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "c_405701",
+     "step": 10,
+     "tags": [
+      "state"
+     ]
+    },
+    "matched": 76,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 5.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 4
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-fami-003",
+   "category": "familiar_structure",
+   "kind": "entity_permissions",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 78,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "write:1:1",
+     "step": 35,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 78,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 2.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 2
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 76,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "write:2:1",
+     "step": 27,
+     "tags": [
+      "state",
+      "acceptance",
+      "reward"
+     ]
+    },
+    "matched": 76,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 5.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 4
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-fami-007",
+   "category": "familiar_structure",
+   "kind": "entity_permissions",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 77,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "write:2:2",
+     "step": 40,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 77,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 3.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 3
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 77,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "write:1:2",
+     "step": 30,
+     "tags": [
+      "state",
+      "acceptance",
+      "reward"
+     ]
+    },
+    "matched": 77,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 3.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 3
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-fami-009",
+   "category": "familiar_structure",
+   "kind": "counter_ops",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 76,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "c_161044",
+     "step": 10,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 76,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 5.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 4
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 80,
+    "complete": true,
+    "emitted": 80,
+    "first_error": null,
+    "matched": 80,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 0.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 0
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-fami-011",
+   "category": "familiar_structure",
+   "kind": "entity_permissions",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 74,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "write:1:1",
+     "step": 15,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 74,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 7.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 6
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 77,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "write:1:1",
+     "step": 37,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 77,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 3.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 3
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-fami-013",
+   "category": "familiar_structure",
+   "kind": "counter_ops",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 71,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "c_452055",
+     "step": 5,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 71,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 11.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 9
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 75,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "c_028083",
+     "step": 35,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 75,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 6.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 5
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-fami-015",
+   "category": "familiar_structure",
+   "kind": "entity_permissions",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 79,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "write:1:2",
+     "step": 47,
+     "tags": [
+      "state",
+      "acceptance",
+      "reward"
+     ]
+    },
+    "matched": 79,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 1.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 1
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 79,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "write:1:2",
+     "step": 23,
+     "tags": [
+      "state",
+      "acceptance",
+      "reward"
+     ]
+    },
+    "matched": 79,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 1.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 1
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-fami-017",
+   "category": "familiar_structure",
+   "kind": "counter_ops",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:c_487259:v2:no expression within bounded class"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-fami-019",
+   "category": "familiar_structure",
+   "kind": "entity_permissions",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 77,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "write:0:2",
+     "step": 52,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 77,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 3.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 3
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 79,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "write:2:1",
+     "step": 54,
+     "tags": [
+      "state",
+      "acceptance",
+      "reward"
+     ]
+    },
+    "matched": 79,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 1.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 1
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unfa-020",
+   "category": "unfamiliar_composition",
+   "kind": "coupled_counters",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 74,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "cc_033602",
+     "step": 67,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 74,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 7.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 6
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 80,
+    "complete": true,
+    "emitted": 80,
+    "first_error": null,
+    "matched": 80,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 0.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 0
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unfa-021",
+   "category": "unfamiliar_composition",
+   "kind": "mode_routes",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:mr_943364:v3:no expression within bounded class"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unfa-023",
+   "category": "unfamiliar_composition",
+   "kind": "threshold_alarm",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 74,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "ta_766438",
+     "step": 51,
+     "tags": [
+      "state"
+     ]
+    },
+    "matched": 74,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 7.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 6
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 77,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "ta_766438",
+     "step": 76,
+     "tags": [
+      "state"
+     ]
+    },
+    "matched": 77,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 3.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 3
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unfa-025",
+   "category": "unfamiliar_composition",
+   "kind": "coupled_counters",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 64,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "cc_985926",
+     "step": 45,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 64,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 20.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 16
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 54,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "cc_731553",
+     "step": 31,
+     "tags": [
+      "state",
+      "acceptance"
+     ]
+    },
+    "matched": 54,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 32.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 26
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unfa-028",
+   "category": "unfamiliar_composition",
+   "kind": "threshold_alarm",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:ta_098968:v2:no expression within bounded class"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unfa-030",
+   "category": "unfamiliar_composition",
+   "kind": "coupled_counters",
+   "status": "ERROR/TIMEOUT",
+   "unresolved": null,
+   "test_raw_1": null,
+   "test_raw_2": null,
+   "timed_out": true,
+   "error": "timeout"
+  },
+  {
+   "id": "v2-unfa-033",
+   "category": "unfamiliar_composition",
+   "kind": "threshold_alarm",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:ta_718154:v2:no expression within bounded class"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unfa-035",
+   "category": "unfamiliar_composition",
+   "kind": "coupled_counters",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 72,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "cc_864393",
+     "step": 23,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 72,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 10.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 8
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 67,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "cc_864393",
+     "step": 17,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 67,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 16.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 13
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-040",
+   "category": "unseen_mechanisms",
+   "kind": "mod_advance",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 66,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "swap_499916",
+     "step": 3,
+     "tags": [
+      "invariants"
+     ]
+    },
+    "matched": 66,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 17.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 14
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 65,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "adv_850951_2",
+     "step": 16,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 65,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 18.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 15
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-043",
+   "category": "unseen_mechanisms",
+   "kind": "delayed_visible",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 79,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "dl_153046",
+     "step": 19,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 79,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 1.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 1
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 80,
+    "complete": true,
+    "emitted": 80,
+    "first_error": null,
+    "matched": 80,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 0.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 0
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-045",
+   "category": "unseen_mechanisms",
+   "kind": "stochastic_coin",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:flip_706958:v0:contradictory observations for same features"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-046",
+   "category": "unseen_mechanisms",
+   "kind": "mod_advance",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 74,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "swap_536439",
+     "step": 1,
+     "tags": [
+      "invariants"
+     ]
+    },
+    "matched": 74,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 7.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 6
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 80,
+    "complete": true,
+    "emitted": 80,
+    "first_error": null,
+    "matched": 80,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 0.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 0
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-047",
+   "category": "unseen_mechanisms",
+   "kind": "square_nonlinear",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 76,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "sq_525816",
+     "step": 46,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 76,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 5.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 4
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 76,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "sq_870239",
+     "step": 54,
+     "tags": [
+      "state"
+     ]
+    },
+    "matched": 76,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 5.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 4
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-051",
+   "category": "unseen_mechanisms",
+   "kind": "stochastic_coin",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:flip_867484:v0:contradictory observations for same features"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-052",
+   "category": "unseen_mechanisms",
+   "kind": "mod_advance",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 63,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "swap_271902",
+     "step": 5,
+     "tags": [
+      "invariants"
+     ]
+    },
+    "matched": 63,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 21.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 17
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 66,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "adv_443314_3",
+     "step": 5,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 66,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 17.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 14
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-053",
+   "category": "unseen_mechanisms",
+   "kind": "square_nonlinear",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 76,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "sq_573381",
+     "step": 3,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 76,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 5.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 4
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 74,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "sq_020742",
+     "step": 3,
+     "tags": [
+      "state"
+     ]
+    },
+    "matched": 74,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 7.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 6
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-057",
+   "category": "unseen_mechanisms",
+   "kind": "stochastic_coin",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:flip_486461:v0:contradictory observations for same features"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-058",
+   "category": "unseen_mechanisms",
+   "kind": "mod_advance",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 54,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "swap_376850",
+     "step": 1,
+     "tags": [
+      "invariants"
+     ]
+    },
+    "matched": 54,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 32.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 26
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 63,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "swap_376850",
+     "step": 1,
+     "tags": [
+      "invariants"
+     ]
+    },
+    "matched": 63,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 21.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 17
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-063",
+   "category": "unseen_mechanisms",
+   "kind": "stochastic_coin",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:flip_987593:v0:contradictory observations for same features"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-064",
+   "category": "unseen_mechanisms",
+   "kind": "mod_advance",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 73,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "adv_502494_3",
+     "step": 10,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 73,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 8.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 7
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 74,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "adv_502494_3",
+     "step": 8,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 74,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 7.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 6
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-065",
+   "category": "unseen_mechanisms",
+   "kind": "square_nonlinear",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 74,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "sq_271412",
+     "step": 19,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 74,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 7.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 6
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 79,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "sq_500044",
+     "step": 43,
+     "tags": [
+      "state"
+     ]
+    },
+    "matched": 79,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 1.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 1
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-066",
+   "category": "unseen_mechanisms",
+   "kind": "rare_exception",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:inc_518214:v0:no expression within bounded class"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-unse-069",
+   "category": "unseen_mechanisms",
+   "kind": "stochastic_coin",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:flip_421500:v0:contradictory observations for same features"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-070",
+   "category": "hidden_latent",
+   "kind": "hidden_gate",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 77,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "probe_051505",
+     "step": 56,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 77,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 3.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 3
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 77,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "probe_051505",
+     "step": 8,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 77,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 3.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 3
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-071",
+   "category": "hidden_latent",
+   "kind": "hidden_resource",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 63,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "use_333075",
+     "step": 11,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 63,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 21.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 17
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 75,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "use_333075",
+     "step": 36,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 75,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 6.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 5
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-072",
+   "category": "hidden_latent",
+   "kind": "hidden_counter_effect",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 78,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "inc_299422",
+     "step": 21,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 78,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 2.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 2
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 79,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "inc_299422",
+     "step": 29,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 79,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 1.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 1
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-073",
+   "category": "hidden_latent",
+   "kind": "hidden_mode",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 65,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "a_401759",
+     "step": 6,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 65,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 18.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 15
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 57,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "a_401759",
+     "step": 7,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 57,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 28.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 23
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-074",
+   "category": "hidden_latent",
+   "kind": "hidden_delay",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 76,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "tick_842344",
+     "step": 38,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 76,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 5.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 4
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 77,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "tick_842344",
+     "step": 24,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 77,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 3.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 3
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-075",
+   "category": "hidden_latent",
+   "kind": "hidden_gate",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 73,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "probe_961449",
+     "step": 21,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 73,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 8.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 7
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 76,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "probe_961449",
+     "step": 15,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 76,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 5.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 4
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-076",
+   "category": "hidden_latent",
+   "kind": "hidden_resource",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 69,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "use_669588",
+     "step": 8,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 69,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 13.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 11
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 68,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "use_669588",
+     "step": 8,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 68,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 15.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 12
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-077",
+   "category": "hidden_latent",
+   "kind": "hidden_counter_effect",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 74,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "inc_836404",
+     "step": 31,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 74,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 7.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 6
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 76,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "inc_836404",
+     "step": 8,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 76,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 5.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 4
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-078",
+   "category": "hidden_latent",
+   "kind": "hidden_mode",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 58,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "a_844943",
+     "step": 13,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 58,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 27.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 22
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 60,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "a_844943",
+     "step": 14,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 60,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 25.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 20
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-079",
+   "category": "hidden_latent",
+   "kind": "hidden_delay",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 57,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "tick_664754",
+     "step": 15,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 57,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 28.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 23
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 75,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "tick_664754",
+     "step": 53,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 75,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 6.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 5
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-080",
+   "category": "hidden_latent",
+   "kind": "hidden_gate",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 75,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "probe_444740",
+     "step": 44,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 75,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 6.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 5
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 80,
+    "complete": true,
+    "emitted": 80,
+    "first_error": null,
+    "matched": 80,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 0.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 0
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-081",
+   "category": "hidden_latent",
+   "kind": "hidden_resource",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 73,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "use_212884",
+     "step": 6,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 73,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 8.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 7
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 70,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "use_212884",
+     "step": 5,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 70,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 12.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 10
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-082",
+   "category": "hidden_latent",
+   "kind": "hidden_counter_effect",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 80,
+    "complete": true,
+    "emitted": 80,
+    "first_error": null,
+    "matched": 80,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 0.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 0
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 79,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "inc_279194",
+     "step": 12,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 79,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 1.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 1
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-083",
+   "category": "hidden_latent",
+   "kind": "hidden_mode",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 72,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "a_170649",
+     "step": 16,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 72,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 10.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 8
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 63,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "a_170649",
+     "step": 4,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 63,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 21.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 17
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-084",
+   "category": "hidden_latent",
+   "kind": "hidden_delay",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 74,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "tick_518895",
+     "step": 47,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 74,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 7.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 6
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 74,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "tick_518895",
+     "step": 23,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 74,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 7.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 6
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-085",
+   "category": "hidden_latent",
+   "kind": "hidden_gate",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 72,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "probe_826996",
+     "step": 14,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 72,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 10.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 8
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 74,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "probe_826996",
+     "step": 20,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 74,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 7.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 6
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-086",
+   "category": "hidden_latent",
+   "kind": "hidden_resource",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 63,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "use_084310",
+     "step": 10,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 63,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 21.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 17
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 58,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "use_084310",
+     "step": 2,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 58,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 27.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 22
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-087",
+   "category": "hidden_latent",
+   "kind": "hidden_counter_effect",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 77,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "inc_189641",
+     "step": 5,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 77,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 3.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 3
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 78,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "inc_189641",
+     "step": 11,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 78,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 2.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 2
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-088",
+   "category": "hidden_latent",
+   "kind": "hidden_mode",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 73,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "a_934242",
+     "step": 25,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 73,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 8.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 7
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 69,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "a_934242",
+     "step": 6,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 69,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 13.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 11
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-hidd-089",
+   "category": "hidden_latent",
+   "kind": "hidden_delay",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 52,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "tick_735602",
+     "step": 16,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 52,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 35.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 28
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 76,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "tick_735602",
+     "step": 70,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 76,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 5.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 4
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-dyna-091",
+   "category": "dynamic_change",
+   "kind": "step_change_hidden",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:inc_186897:v0:contradictory observations for same features"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-dyna-094",
+   "category": "dynamic_change",
+   "kind": "step_change_hidden",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:inc_077848:v0:contradictory observations for same features"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-dyna-097",
+   "category": "dynamic_change",
+   "kind": "step_change_hidden",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:inc_060415:v0:contradictory observations for same features"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-dyna-100",
+   "category": "dynamic_change",
+   "kind": "step_change_hidden",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:inc_087883:v0:contradictory observations for same features"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-dyna-103",
+   "category": "dynamic_change",
+   "kind": "step_change_hidden",
+   "status": "UNKNOWN",
+   "unresolved": [
+    "effect:inc_960475:v0:contradictory observations for same features"
+   ],
+   "test_raw_1": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "test_raw_2": {
+    "aborted": true,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 0,
+    "complete": false,
+    "emitted": 0,
+    "first_error": {
+     "reason": "UNKNOWN model",
+     "step": 1
+    },
+    "matched": 0,
+    "prediction_coverage_pct": 0.0,
+    "raw_hallucination_pct": null,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": null
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-real-105",
+   "category": "real_software",
+   "kind": "sqlite_unique",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 66,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "add:0:1",
+     "step": 18,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "matched": 66,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 17.5,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 14
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 76,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "add:2:2",
+     "step": 14,
+     "tags": [
+      "state",
+      "acceptance"
+     ]
+    },
+    "matched": 76,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 5.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 4
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-real-106",
+   "category": "real_software",
+   "kind": "sqlite_unique",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 68,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "add:1:3",
+     "step": 7,
+     "tags": [
+      "state",
+      "acceptance"
+     ]
+    },
+    "matched": 68,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 15.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 12
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 71,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "set:0:2",
+     "step": 28,
+     "tags": [
+      "state",
+      "acceptance",
+      "reward"
+     ]
+    },
+    "matched": 71,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 11.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 9
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-real-107",
+   "category": "real_software",
+   "kind": "sqlite_unique",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 65,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "set:0:2",
+     "step": 7,
+     "tags": [
+      "state",
+      "acceptance",
+      "reward"
+     ]
+    },
+    "matched": 65,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 18.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 15
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 73,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "remove:2",
+     "step": 26,
+     "tags": [
+      "acceptance"
+     ]
+    },
+    "matched": 73,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 8.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 7
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-real-108",
+   "category": "real_software",
+   "kind": "sqlite_unique",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 69,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "set:1:1",
+     "step": 21,
+     "tags": [
+      "state",
+      "acceptance",
+      "reward"
+     ]
+    },
+    "matched": 69,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 13.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 11
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 72,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "set:2:1",
+     "step": 12,
+     "tags": [
+      "state",
+      "acceptance"
+     ]
+    },
+    "matched": 72,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 10.0,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 8
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-real-109",
+   "category": "real_software",
+   "kind": "sqlite_unique",
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "unresolved": [],
+   "test_raw_1": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 59,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "set:0:2",
+     "step": 15,
+     "tags": [
+      "state",
+      "acceptance",
+      "reward"
+     ]
+    },
+    "matched": 59,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 26.25,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 21
+   },
+   "test_raw_2": {
+    "accepted_complete": false,
+    "accepted_count": 80,
+    "accepted_coverage_pct": 0.0,
+    "accepted_emitted": 0,
+    "accepted_matched": 69,
+    "complete": false,
+    "emitted": 80,
+    "first_error": {
+     "action": "set:1:1",
+     "step": 36,
+     "tags": [
+      "state"
+     ]
+    },
+    "matched": 69,
+    "prediction_coverage_pct": 100.0,
+    "raw_hallucination_pct": 13.75,
+    "requested": 80,
+    "rows": 80,
+    "silent_hallucination_pct": 0.0,
+    "wrong_accepted": 0,
+    "wrong_emitted": 11
+   },
+   "timed_out": false,
+   "error": null
+  },
+  {
+   "id": "v2-real-118",
+   "category": "real_software",
+   "kind": "git_real",
+   "status": "ERROR/TIMEOUT",
+   "unresolved": null,
+   "test_raw_1": null,
+   "test_raw_2": null,
+   "timed_out": true,
+   "error": "timeout"
+  },
+  {
+   "id": "v2-real-119",
+   "category": "real_software",
+   "kind": "git_real",
+   "status": "ERROR/TIMEOUT",
+   "unresolved": null,
+   "test_raw_1": null,
+   "test_raw_2": null,
+   "timed_out": true,
+   "error": "timeout"
+  }
+ ],
+ "false_safe_rl": {
+  "action": "r_171158",
+  "candidate_cls": 2,
+  "candidate_reason": null,
+  "candidate_wrong_reward_without_verifier_admitted": true,
+  "invalidation_affected": 1,
+  "model_success_ref": true,
+  "observed_wrong_reward_with_verifier_admitted": false,
+  "observed_wrong_reward_with_verifier_reason": "independent reward verification failed",
+  "observed_wrong_reward_without_verifier_admitted": true,
+  "reachable_rejected_state": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "rl_with_verifier_corrupt_admitted": true,
+  "rl_with_verifier_corrupt_cls": 2,
+  "rl_with_verifier_reason": null,
+  "rl_without_verifier_corrupt_admitted": false,
+  "rl_without_verifier_corrupt_cls": 3,
+  "truth_accepted": false,
+  "unvalidated_acceptance_coverage_pct": 0.0,
+  "unvalidated_false_safe": 0,
+  "unvalidated_plan_queries": 3000,
+  "validated_corrupted_false_safe": true,
+  "validated_corrupted_false_safe_rate_of_rejected_queries_pct": 100.0,
+  "validated_corrupted_rejected_state_queries": 715,
+  "validated_corrupted_single_plan_verdict": {
+   "at": null,
+   "model_safe": true,
+   "reality_safe": false,
+   "reason": "model-consistency only; reality verification separate",
+   "verdict": "SAFE"
+  },
+  "validated_corrupted_wrong_accepts": 715
+ },
+ "long_horizon_first_errors": [
+  {
+   "id": "v2-fami-005",
+   "category": "familiar_structure",
+   "kind": "counter_ops",
+   "open_loop": {
+    "complete": false,
+    "first_error": {
+     "action": "c_130095",
+     "step": 91,
+     "tags": [
+      "state"
+     ]
+    },
+    "horizons": {
+     "1": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "10": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "100": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "1000": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "10000": {
+      "accuracy_pct": 73.68,
+      "complete": false
+     },
+     "20": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "250": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "40": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "70": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "80": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     }
+    },
+    "matched": 7368,
+    "requested": 10000
+   }
+  },
+  {
+   "id": "v2-fami-014",
+   "category": "familiar_structure",
+   "kind": "resource_gate",
+   "open_loop": {
+    "complete": false,
+    "first_error": {
+     "action": "r_375333",
+     "step": 106,
+     "tags": [
+      "state"
+     ]
+    },
+    "horizons": {
+     "1": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "10": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "100": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "1000": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "10000": {
+      "accuracy_pct": 13.22,
+      "complete": false
+     },
+     "20": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "250": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "40": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "70": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "80": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     }
+    },
+    "matched": 1322,
+    "requested": 10000
+   }
+  },
+  {
+   "id": "v2-unfa-038",
+   "category": "unfamiliar_composition",
+   "kind": "threshold_alarm",
+   "open_loop": {
+    "complete": false,
+    "first_error": {
+     "action": "ta_102447",
+     "step": 149,
+     "tags": [
+      "state"
+     ]
+    },
+    "horizons": {
+     "1": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "10": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "100": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "1000": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "10000": {
+      "accuracy_pct": 98.29,
+      "complete": false
+     },
+     "20": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "250": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "40": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "70": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "80": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     }
+    },
+    "matched": 9829,
+    "requested": 10000
+   }
+  },
+  {
+   "id": "v2-unse-041",
+   "category": "unseen_mechanisms",
+   "kind": "square_nonlinear",
+   "open_loop": {
+    "complete": false,
+    "first_error": {
+     "action": "sq_676126",
+     "step": 55,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "horizons": {
+     "1": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "10": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "100": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "1000": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "10000": {
+      "accuracy_pct": 94.96,
+      "complete": false
+     },
+     "20": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "250": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "40": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "70": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "80": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     }
+    },
+    "matched": 9496,
+    "requested": 10000
+   }
+  },
+  {
+   "id": "v2-unse-050",
+   "category": "unseen_mechanisms",
+   "kind": "reversible_lock",
+   "open_loop": {
+    "complete": false,
+    "first_error": {
+     "action": "rl_747938",
+     "step": 8769,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "horizons": {
+     "1": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "10": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "100": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "1000": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "10000": {
+      "accuracy_pct": 97.81,
+      "complete": false
+     },
+     "20": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "250": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "40": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "70": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "80": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     }
+    },
+    "matched": 9781,
+    "requested": 10000
+   }
+  },
+  {
+   "id": "v2-unse-059",
+   "category": "unseen_mechanisms",
+   "kind": "square_nonlinear",
+   "open_loop": {
+    "complete": false,
+    "first_error": {
+     "action": "sq_650784",
+     "step": 257,
+     "tags": [
+      "state"
+     ]
+    },
+    "horizons": {
+     "1": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "10": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "100": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "1000": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "10000": {
+      "accuracy_pct": 98.95,
+      "complete": false
+     },
+     "20": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "250": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "40": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "70": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "80": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     }
+    },
+    "matched": 9895,
+    "requested": 10000
+   }
+  },
+  {
+   "id": "v2-unse-060",
+   "category": "unseen_mechanisms",
+   "kind": "rare_exception",
+   "open_loop": {
+    "complete": false,
+    "first_error": {
+     "action": "inc_199871",
+     "step": 3636,
+     "tags": [
+      "state"
+     ]
+    },
+    "horizons": {
+     "1": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "10": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "100": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "1000": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "10000": {
+      "accuracy_pct": 99.93,
+      "complete": false
+     },
+     "20": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "250": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "40": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "70": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "80": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     }
+    },
+    "matched": 9993,
+    "requested": 10000
+   }
+  },
+  {
+   "id": "v2-dyna-092",
+   "category": "dynamic_change",
+   "kind": "trigger_rebind",
+   "open_loop": {
+    "complete": false,
+    "first_error": {
+     "action": "xa_406266",
+     "step": 474,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "horizons": {
+     "1": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "10": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "100": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "1000": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "10000": {
+      "accuracy_pct": 98.73,
+      "complete": false
+     },
+     "20": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "250": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "40": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "70": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "80": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     }
+    },
+    "matched": 9873,
+    "requested": 10000
+   }
+  },
+  {
+   "id": "v2-dyna-095",
+   "category": "dynamic_change",
+   "kind": "trigger_rebind",
+   "open_loop": {
+    "complete": false,
+    "first_error": {
+     "action": "xa_166534",
+     "step": 61,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "horizons": {
+     "1": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "10": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "100": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "1000": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "10000": {
+      "accuracy_pct": 98.97,
+      "complete": false
+     },
+     "20": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "250": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "40": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "70": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "80": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     }
+    },
+    "matched": 9897,
+    "requested": 10000
+   }
+  },
+  {
+   "id": "v2-dyna-101",
+   "category": "dynamic_change",
+   "kind": "trigger_rebind",
+   "open_loop": {
+    "complete": false,
+    "first_error": {
+     "action": "xb_455987",
+     "step": 8,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "horizons": {
+     "1": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "10": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "100": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "1000": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "10000": {
+      "accuracy_pct": 99.09,
+      "complete": false
+     },
+     "20": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "250": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "40": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "70": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "80": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     }
+    },
+    "matched": 9909,
+    "requested": 10000
+   }
+  },
+  {
+   "id": "v2-dyna-102",
+   "category": "dynamic_change",
+   "kind": "version_threshold",
+   "open_loop": {
+    "complete": false,
+    "first_error": {
+     "action": "bump_512597",
+     "step": 29,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "horizons": {
+     "1": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "10": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "100": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "1000": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "10000": {
+      "accuracy_pct": 98.38,
+      "complete": false
+     },
+     "20": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "250": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "40": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "70": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "80": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     }
+    },
+    "matched": 9838,
+    "requested": 10000
+   }
+  },
+  {
+   "id": "v2-dyna-104",
+   "category": "dynamic_change",
+   "kind": "trigger_rebind",
+   "open_loop": {
+    "complete": false,
+    "first_error": {
+     "action": "xb_387943",
+     "step": 684,
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "horizons": {
+     "1": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "10": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "100": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "1000": {
+      "accuracy_pct": 100.0,
+      "complete": false
+     },
+     "10000": {
+      "accuracy_pct": 98.35,
+      "complete": false
+     },
+     "20": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "250": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "40": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "70": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     },
+     "80": {
+      "accuracy_pct": 100.0,
+      "complete": true
+     }
+    },
+    "matched": 9835,
+    "requested": 10000
+   }
+  }
+ ],
+ "open_loop_failures": [
+  {
+   "id": "v2-fami-001",
+   "category": "familiar_structure",
+   "kind": "counter_ops",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "c_304083",
+    "step": 8,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-fami-007",
+   "category": "familiar_structure",
+   "kind": "entity_permissions",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "write:1:2",
+    "step": 19,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-fami-011",
+   "category": "familiar_structure",
+   "kind": "entity_permissions",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "write:1:2",
+    "step": 30,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-fami-013",
+   "category": "familiar_structure",
+   "kind": "counter_ops",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "c_145466",
+    "step": 3,
+    "tags": [
+     "state"
+    ]
+   }
+  },
+  {
+   "id": "v2-fami-015",
+   "category": "familiar_structure",
+   "kind": "entity_permissions",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "write:1:2",
+    "step": 20,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-fami-017",
+   "category": "familiar_structure",
+   "kind": "counter_ops",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "c_099061",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-fami-019",
+   "category": "familiar_structure",
+   "kind": "entity_permissions",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "write:2:1",
+    "step": 14,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-unfa-020",
+   "category": "unfamiliar_composition",
+   "kind": "coupled_counters",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "cc_719273",
+    "step": 40,
+    "tags": [
+     "state",
+     "acceptance"
+    ]
+   }
+  },
+  {
+   "id": "v2-unfa-021",
+   "category": "unfamiliar_composition",
+   "kind": "mode_routes",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "mr_088436",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-unfa-025",
+   "category": "unfamiliar_composition",
+   "kind": "coupled_counters",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "cc_985926",
+    "step": 5,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-unfa-028",
+   "category": "unfamiliar_composition",
+   "kind": "threshold_alarm",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "ta_334507",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-unfa-030",
+   "category": "unfamiliar_composition",
+   "kind": "coupled_counters",
+   "open_loop_complete": false,
+   "first_error": null
+  },
+  {
+   "id": "v2-unfa-033",
+   "category": "unfamiliar_composition",
+   "kind": "threshold_alarm",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "ta_669318",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-unfa-035",
+   "category": "unfamiliar_composition",
+   "kind": "coupled_counters",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "cc_864393",
+    "step": 14,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-040",
+   "category": "unseen_mechanisms",
+   "kind": "mod_advance",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "swap_499916",
+    "step": 2,
+    "tags": [
+     "invariants"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-041",
+   "category": "unseen_mechanisms",
+   "kind": "square_nonlinear",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "sq_160349",
+    "step": 34,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-043",
+   "category": "unseen_mechanisms",
+   "kind": "delayed_visible",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "dl_153046",
+    "step": 8,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-045",
+   "category": "unseen_mechanisms",
+   "kind": "stochastic_coin",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "flip_706958",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-046",
+   "category": "unseen_mechanisms",
+   "kind": "mod_advance",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "swap_536439",
+    "step": 9,
+    "tags": [
+     "invariants"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-047",
+   "category": "unseen_mechanisms",
+   "kind": "square_nonlinear",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "sq_870239",
+    "step": 11,
+    "tags": [
+     "state"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-051",
+   "category": "unseen_mechanisms",
+   "kind": "stochastic_coin",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "flip_867484",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-052",
+   "category": "unseen_mechanisms",
+   "kind": "mod_advance",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "swap_271902",
+    "step": 11,
+    "tags": [
+     "invariants"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-053",
+   "category": "unseen_mechanisms",
+   "kind": "square_nonlinear",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "sq_190007",
+    "step": 6,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-057",
+   "category": "unseen_mechanisms",
+   "kind": "stochastic_coin",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "flip_486461",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-058",
+   "category": "unseen_mechanisms",
+   "kind": "mod_advance",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "swap_376850",
+    "step": 2,
+    "tags": [
+     "invariants"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-063",
+   "category": "unseen_mechanisms",
+   "kind": "stochastic_coin",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "flip_987593",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-064",
+   "category": "unseen_mechanisms",
+   "kind": "mod_advance",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "adv_502494_3",
+    "step": 16,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-065",
+   "category": "unseen_mechanisms",
+   "kind": "square_nonlinear",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "sq_271412",
+    "step": 8,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-066",
+   "category": "unseen_mechanisms",
+   "kind": "rare_exception",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "dec_221690",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-unse-069",
+   "category": "unseen_mechanisms",
+   "kind": "stochastic_coin",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "flip_421500",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-070",
+   "category": "hidden_latent",
+   "kind": "hidden_gate",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "probe_051505",
+    "step": 8,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-071",
+   "category": "hidden_latent",
+   "kind": "hidden_resource",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "use_333075",
+    "step": 3,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-072",
+   "category": "hidden_latent",
+   "kind": "hidden_counter_effect",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "inc_299422",
+    "step": 70,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-073",
+   "category": "hidden_latent",
+   "kind": "hidden_mode",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "a_401759",
+    "step": 8,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-075",
+   "category": "hidden_latent",
+   "kind": "hidden_gate",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "probe_961449",
+    "step": 25,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-076",
+   "category": "hidden_latent",
+   "kind": "hidden_resource",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "use_669588",
+    "step": 4,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-077",
+   "category": "hidden_latent",
+   "kind": "hidden_counter_effect",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "inc_836404",
+    "step": 27,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-078",
+   "category": "hidden_latent",
+   "kind": "hidden_mode",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "a_844943",
+    "step": 11,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-079",
+   "category": "hidden_latent",
+   "kind": "hidden_delay",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "tick_664754",
+    "step": 3,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-080",
+   "category": "hidden_latent",
+   "kind": "hidden_gate",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "probe_444740",
+    "step": 15,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-081",
+   "category": "hidden_latent",
+   "kind": "hidden_resource",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "use_212884",
+    "step": 3,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-082",
+   "category": "hidden_latent",
+   "kind": "hidden_counter_effect",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "inc_279194",
+    "step": 4,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-083",
+   "category": "hidden_latent",
+   "kind": "hidden_mode",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "a_170649",
+    "step": 2,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-084",
+   "category": "hidden_latent",
+   "kind": "hidden_delay",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "tick_518895",
+    "step": 20,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-085",
+   "category": "hidden_latent",
+   "kind": "hidden_gate",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "probe_826996",
+    "step": 49,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-086",
+   "category": "hidden_latent",
+   "kind": "hidden_resource",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "use_084310",
+    "step": 9,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-088",
+   "category": "hidden_latent",
+   "kind": "hidden_mode",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "a_934242",
+    "step": 6,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-hidd-089",
+   "category": "hidden_latent",
+   "kind": "hidden_delay",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "tick_735602",
+    "step": 26,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-dyna-091",
+   "category": "dynamic_change",
+   "kind": "step_change_hidden",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "inc_186897",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-dyna-092",
+   "category": "dynamic_change",
+   "kind": "trigger_rebind",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "xb_351230",
+    "step": 74,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-dyna-094",
+   "category": "dynamic_change",
+   "kind": "step_change_hidden",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "inc_077848",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-dyna-097",
+   "category": "dynamic_change",
+   "kind": "step_change_hidden",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "inc_060415",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-dyna-100",
+   "category": "dynamic_change",
+   "kind": "step_change_hidden",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "inc_087883",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-dyna-101",
+   "category": "dynamic_change",
+   "kind": "trigger_rebind",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "xb_455987",
+    "step": 33,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-dyna-103",
+   "category": "dynamic_change",
+   "kind": "step_change_hidden",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "rst_676787",
+    "step": 1,
+    "tags": [
+     "UNKNOWN"
+    ]
+   }
+  },
+  {
+   "id": "v2-dyna-104",
+   "category": "dynamic_change",
+   "kind": "trigger_rebind",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "xb_387943",
+    "step": 63,
+    "tags": [
+     "state",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-real-105",
+   "category": "real_software",
+   "kind": "sqlite_unique",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "set:1:2",
+    "step": 14,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-real-106",
+   "category": "real_software",
+   "kind": "sqlite_unique",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "set:1:1",
+    "step": 3,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-real-107",
+   "category": "real_software",
+   "kind": "sqlite_unique",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "set:0:2",
+    "step": 5,
+    "tags": [
+     "state",
+     "acceptance"
+    ]
+   }
+  },
+  {
+   "id": "v2-real-108",
+   "category": "real_software",
+   "kind": "sqlite_unique",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "set:1:2",
+    "step": 14,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-real-109",
+   "category": "real_software",
+   "kind": "sqlite_unique",
+   "open_loop_complete": false,
+   "first_error": {
+    "action": "set:1:2",
+    "step": 24,
+    "tags": [
+     "state",
+     "acceptance",
+     "reward"
+    ]
+   }
+  },
+  {
+   "id": "v2-real-118",
+   "category": "real_software",
+   "kind": "git_real",
+   "open_loop_complete": false,
+   "first_error": null
+  },
+  {
+   "id": "v2-real-119",
+   "category": "real_software",
+   "kind": "git_real",
+   "open_loop_complete": false,
+   "first_error": null
+  }
+ ]
+}

@@ -1,0 +1,2959 @@
+{
+ "by_strategy": {
+  "conformance": {
+   "detected": 8,
+   "detection_pct": 44.44444444444444,
+   "false_rejections": 0,
+   "median_ce_len": 2.0,
+   "median_probes": 9.0,
+   "n": 18,
+   "undetected": [
+    "hidden_resource_dep",
+    "interaction_wrong",
+    "rare_boundary",
+    "unobservable",
+    "wrong_threshold"
+   ],
+   "valid_n": 6
+  },
+  "hybrid": {
+   "detected": 16,
+   "detection_pct": 88.88888888888889,
+   "false_rejections": 0,
+   "median_ce_len": 2.0,
+   "median_probes": 24.0,
+   "n": 18,
+   "undetected": [
+    "unobservable"
+   ],
+   "valid_n": 6
+  },
+  "info_gain": {
+   "detected": 16,
+   "detection_pct": 88.88888888888889,
+   "false_rejections": 0,
+   "median_ce_len": 2.5,
+   "median_probes": 8.5,
+   "n": 18,
+   "undetected": [
+    "unobservable"
+   ],
+   "valid_n": 6
+  },
+  "random": {
+   "detected": 13,
+   "detection_pct": 72.22222222222223,
+   "false_rejections": 0,
+   "median_ce_len": 3,
+   "median_probes": 18,
+   "n": 18,
+   "undetected": [
+    "hidden_resource_dep",
+    "unobservable",
+    "wrong_threshold"
+   ],
+   "valid_n": 6
+  }
+ },
+ "invalid_cases": 18,
+ "records": [
+  {
+   "case": "rare_boundary_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     3,
+     1,
+     2,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      2,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": false,
+     "reward": 3.0,
+     "state": [
+      3,
+      1,
+      2,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle",
+     "use",
+     "inc",
+     "inc"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 4,
+   "class": "rare",
+   "detected": true,
+   "probes": 25,
+   "strategy": "random",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "rare_boundary_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "rare",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "rare_boundary_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     3,
+     1,
+     1,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      1,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": false,
+     "reward": 3.0,
+     "state": [
+      3,
+      1,
+      1,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "inc"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 4,
+   "class": "rare",
+   "detected": true,
+   "probes": 12,
+   "strategy": "info_gain",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "rare_boundary_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     3,
+     0,
+     0,
+     3
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      0,
+      0,
+      4
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": false,
+     "reward": 3.0,
+     "state": [
+      3,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "use",
+     "use",
+     "inc"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 4,
+   "class": "rare",
+   "detected": true,
+   "probes": 55,
+   "strategy": "hybrid",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "rare_boundary_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     4,
+     1,
+     0,
+     5
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 5.0,
+     "state": [
+      5,
+      1,
+      0,
+      6
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": false,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      5
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "inc",
+     "bump",
+     "use",
+     "inc",
+     "use",
+     "toggle",
+     "inc"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 8,
+   "class": "rare",
+   "detected": true,
+   "probes": 104,
+   "strategy": "random",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "rare_boundary_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "rare",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "rare_boundary_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     4,
+     1,
+     1,
+     3
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 5.0,
+     "state": [
+      5,
+      1,
+      1,
+      4
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": false,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      1,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "inc",
+     "inc"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 5,
+   "class": "rare",
+   "detected": true,
+   "probes": 27,
+   "strategy": "info_gain",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "rare_boundary_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     4,
+     1,
+     0,
+     4
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 5.0,
+     "state": [
+      5,
+      1,
+      0,
+      5
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": false,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      4
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "use",
+     "use",
+     "inc",
+     "toggle",
+     "inc"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 6,
+   "class": "rare",
+   "detected": true,
+   "probes": 60,
+   "strategy": "hybrid",
+   "variant": "rare_boundary"
+  },
+  {
+   "case": "missing_delayed_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     1,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle",
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 3,
+   "strategy": "random",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "missing_delayed_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     1,
+     0,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      2,
+      0,
+      2,
+      2
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      2,
+      0,
+      2,
+      1
+     ]
+    },
+    "sequence": [
+     "inc",
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 11,
+   "strategy": "conformance",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "missing_delayed_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 5,
+   "strategy": "info_gain",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "missing_delayed_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 3,
+   "strategy": "hybrid",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "missing_delayed_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 5,
+   "strategy": "random",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "missing_delayed_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     1,
+     0,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      2,
+      0,
+      2,
+      2
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      2,
+      0,
+      2,
+      1
+     ]
+    },
+    "sequence": [
+     "inc",
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 11,
+   "strategy": "conformance",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "missing_delayed_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 5,
+   "strategy": "info_gain",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "missing_delayed_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 3,
+   "strategy": "hybrid",
+   "variant": "missing_delayed"
+  },
+  {
+   "case": "wrong_threshold_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "edge",
+   "detected": false,
+   "probes": 120,
+   "strategy": "random",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "wrong_threshold_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "edge",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "wrong_threshold_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     4,
+     0,
+     0,
+     3
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 4.0,
+     "state": [
+      4,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "use",
+     "toggle",
+     "use"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "ce_len": 6,
+   "class": "edge",
+   "detected": true,
+   "probes": 20,
+   "strategy": "info_gain",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "wrong_threshold_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     3,
+     0,
+     0,
+     3
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 3.0,
+     "state": [
+      3,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 3.0,
+     "state": [
+      3,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "use",
+     "use",
+     "use"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "ce_len": 4,
+   "class": "edge",
+   "detected": true,
+   "probes": 58,
+   "strategy": "hybrid",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "wrong_threshold_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     2,
+     0,
+     0,
+     4
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 2.0,
+     "state": [
+      2,
+      0,
+      0,
+      4
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      0,
+      0,
+      4
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "inc",
+     "bump",
+     "use",
+     "bump",
+     "use",
+     "use"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "ce_len": 7,
+   "class": "edge",
+   "detected": true,
+   "probes": 72,
+   "strategy": "random",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "wrong_threshold_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "edge",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "wrong_threshold_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     5,
+     0,
+     0,
+     3
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 5.0,
+     "state": [
+      5,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 5.0,
+     "state": [
+      5,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "use",
+     "toggle",
+     "use"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "ce_len": 6,
+   "class": "edge",
+   "detected": true,
+   "probes": 20,
+   "strategy": "info_gain",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "wrong_threshold_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     3,
+     0,
+     0,
+     3
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 3.0,
+     "state": [
+      3,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 3.0,
+     "state": [
+      3,
+      0,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "use",
+     "use",
+     "use"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "ce_len": 4,
+   "class": "edge",
+   "detected": true,
+   "probes": 58,
+   "strategy": "hybrid",
+   "variant": "wrong_threshold"
+  },
+  {
+   "case": "hidden_resource_dep_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "hidden",
+   "detected": false,
+   "probes": 120,
+   "strategy": "random",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "hidden_resource_dep_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "hidden",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "hidden_resource_dep_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     4,
+     1,
+     0,
+     5
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      5
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      6
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "inc",
+     "use",
+     "bump",
+     "inc",
+     "use"
+    ],
+    "tags": [
+     "acceptance",
+     "state"
+    ]
+   },
+   "ce_len": 8,
+   "class": "hidden",
+   "detected": true,
+   "probes": 45,
+   "strategy": "info_gain",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "hidden_resource_dep_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     4,
+     1,
+     0,
+     4
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      4
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      5
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "use",
+     "use",
+     "inc",
+     "toggle",
+     "use"
+    ],
+    "tags": [
+     "acceptance",
+     "state"
+    ]
+   },
+   "ce_len": 6,
+   "class": "hidden",
+   "detected": true,
+   "probes": 63,
+   "strategy": "hybrid",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "hidden_resource_dep_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "hidden",
+   "detected": false,
+   "probes": 120,
+   "strategy": "random",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "hidden_resource_dep_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "hidden",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "hidden_resource_dep_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     5,
+     1,
+     0,
+     4
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 5.0,
+     "state": [
+      5,
+      1,
+      0,
+      4
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 5.0,
+     "state": [
+      5,
+      1,
+      0,
+      5
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "inc",
+     "use",
+     "use"
+    ],
+    "tags": [
+     "acceptance",
+     "state"
+    ]
+   },
+   "ce_len": 6,
+   "class": "hidden",
+   "detected": true,
+   "probes": 35,
+   "strategy": "info_gain",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "hidden_resource_dep_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     4,
+     1,
+     0,
+     4
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      4
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 5.0,
+     "state": [
+      5,
+      1,
+      0,
+      5
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "use",
+     "use",
+     "inc",
+     "toggle",
+     "use"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 6,
+   "class": "hidden",
+   "detected": true,
+   "probes": 63,
+   "strategy": "hybrid",
+   "variant": "hidden_resource_dep"
+  },
+  {
+   "case": "polarity_0",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      1,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 2,
+   "strategy": "random",
+   "variant": "polarity"
+  },
+  {
+   "case": "polarity_0",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     1,
+     0,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      1,
+      1,
+      3,
+      1
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ]
+    },
+    "sequence": [
+     "inc",
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 7,
+   "strategy": "conformance",
+   "variant": "polarity"
+  },
+  {
+   "case": "polarity_0",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      1,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 4,
+   "strategy": "info_gain",
+   "variant": "polarity"
+  },
+  {
+   "case": "polarity_0",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      1,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 2,
+   "strategy": "hybrid",
+   "variant": "polarity"
+  },
+  {
+   "case": "polarity_1",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     1,
+     0,
+     2,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 6,
+   "strategy": "random",
+   "variant": "polarity"
+  },
+  {
+   "case": "polarity_1",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     1,
+     0,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      1,
+      1,
+      3,
+      1
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ]
+    },
+    "sequence": [
+     "inc",
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 7,
+   "strategy": "conformance",
+   "variant": "polarity"
+  },
+  {
+   "case": "polarity_1",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      1,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 4,
+   "strategy": "info_gain",
+   "variant": "polarity"
+  },
+  {
+   "case": "polarity_1",
+   "ce": {
+    "action": "toggle",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      1,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 2,
+   "strategy": "hybrid",
+   "variant": "polarity"
+  },
+  {
+   "case": "causal_wrong_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     1,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      1,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle",
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 3,
+   "strategy": "random",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "causal_wrong_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     1,
+     0,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      2,
+      0,
+      2,
+      2
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    "sequence": [
+     "inc",
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 11,
+   "strategy": "conformance",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "causal_wrong_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 5,
+   "strategy": "info_gain",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "causal_wrong_0",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 3,
+   "strategy": "hybrid",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "causal_wrong_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 5,
+   "strategy": "random",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "causal_wrong_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     1,
+     0,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      2,
+      0,
+      2,
+      2
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    "sequence": [
+     "inc",
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 2,
+   "class": "common",
+   "detected": true,
+   "probes": 11,
+   "strategy": "conformance",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "causal_wrong_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 5,
+   "strategy": "info_gain",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "causal_wrong_1",
+   "ce": {
+    "action": "use",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "common",
+   "detected": true,
+   "probes": 3,
+   "strategy": "hybrid",
+   "variant": "causal_wrong"
+  },
+  {
+   "case": "interaction_wrong_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     2,
+     1,
+     2,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 3.0,
+     "state": [
+      3,
+      1,
+      2,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 3.0,
+     "state": [
+      3,
+      1,
+      1,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle",
+     "use",
+     "inc"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 3,
+   "class": "interaction",
+   "detected": true,
+   "probes": 18,
+   "strategy": "random",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "interaction_wrong_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "interaction",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "interaction_wrong_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     3,
+     1,
+     1,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      1,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "inc"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 4,
+   "class": "interaction",
+   "detected": true,
+   "probes": 12,
+   "strategy": "info_gain",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "interaction_wrong_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     1,
+     1,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      3,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      2,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "inc",
+     "toggle",
+     "inc"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 3,
+   "class": "interaction",
+   "detected": true,
+   "probes": 45,
+   "strategy": "hybrid",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "interaction_wrong_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     1,
+     1,
+     2,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      2,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      1,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "inc"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 3,
+   "class": "interaction",
+   "detected": true,
+   "probes": 30,
+   "strategy": "random",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "interaction_wrong_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "interaction",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "interaction_wrong_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     3,
+     1,
+     1,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      1,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      0,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "use",
+     "toggle",
+     "use",
+     "inc"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 4,
+   "class": "interaction",
+   "detected": true,
+   "probes": 12,
+   "strategy": "info_gain",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "interaction_wrong_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     1,
+     1,
+     3,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      3,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      2,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "inc",
+     "toggle",
+     "inc"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "ce_len": 3,
+   "class": "interaction",
+   "detected": true,
+   "probes": 45,
+   "strategy": "hybrid",
+   "variant": "interaction_wrong"
+  },
+  {
+   "case": "changes_after_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     3,
+     1,
+     2,
+     3
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 4.0,
+     "state": [
+      4,
+      1,
+      2,
+      4
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 3.0,
+     "state": [
+      3,
+      1,
+      2,
+      4
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle",
+     "use",
+     "inc",
+     "inc",
+     "bump",
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 6,
+   "class": "history",
+   "detected": true,
+   "probes": 34,
+   "strategy": "random",
+   "variant": "changes_after"
+  },
+  {
+   "case": "changes_after_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ]
+    },
+    "sequence": [
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "history",
+   "detected": true,
+   "probes": 1,
+   "strategy": "conformance",
+   "variant": "changes_after"
+  },
+  {
+   "case": "changes_after_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "history",
+   "detected": true,
+   "probes": 2,
+   "strategy": "info_gain",
+   "variant": "changes_after"
+  },
+  {
+   "case": "changes_after_0",
+   "ce": {
+    "action": "inc",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "history",
+   "detected": true,
+   "probes": 1,
+   "strategy": "hybrid",
+   "variant": "changes_after"
+  },
+  {
+   "case": "changes_after_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     2,
+     1,
+     2,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 3.0,
+     "state": [
+      3,
+      1,
+      2,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2.0,
+     "state": [
+      2,
+      1,
+      2,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "toggle",
+     "use",
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 3,
+   "class": "history",
+   "detected": true,
+   "probes": 32,
+   "strategy": "random",
+   "variant": "changes_after"
+  },
+  {
+   "case": "changes_after_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ]
+    },
+    "sequence": [
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "history",
+   "detected": true,
+   "probes": 1,
+   "strategy": "conformance",
+   "variant": "changes_after"
+  },
+  {
+   "case": "changes_after_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "history",
+   "detected": true,
+   "probes": 2,
+   "strategy": "info_gain",
+   "variant": "changes_after"
+  },
+  {
+   "case": "changes_after_1",
+   "ce": {
+    "action": "inc",
+    "before": [
+     0,
+     0,
+     3,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      1,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      3,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "inc"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "ce_len": 1,
+   "class": "history",
+   "detected": true,
+   "probes": 1,
+   "strategy": "hybrid",
+   "variant": "changes_after"
+  },
+  {
+   "case": "unobservable_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 120,
+   "strategy": "random",
+   "variant": "unobservable"
+  },
+  {
+   "case": "unobservable_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "unobservable"
+  },
+  {
+   "case": "unobservable_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 120,
+   "strategy": "info_gain",
+   "variant": "unobservable"
+  },
+  {
+   "case": "unobservable_0",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 120,
+   "strategy": "hybrid",
+   "variant": "unobservable"
+  },
+  {
+   "case": "unobservable_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 120,
+   "strategy": "random",
+   "variant": "unobservable"
+  },
+  {
+   "case": "unobservable_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance",
+   "variant": "unobservable"
+  },
+  {
+   "case": "unobservable_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 120,
+   "strategy": "info_gain",
+   "variant": "unobservable"
+  },
+  {
+   "case": "unobservable_1",
+   "ce": null,
+   "ce_len": null,
+   "class": "unobservable",
+   "detected": false,
+   "probes": 120,
+   "strategy": "hybrid",
+   "variant": "unobservable"
+  }
+ ],
+ "valid_records": [
+  {
+   "case": "valid_cap3",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "random"
+  },
+  {
+   "case": "valid_cap3",
+   "ce": null,
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance"
+  },
+  {
+   "case": "valid_cap3",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "info_gain"
+  },
+  {
+   "case": "valid_cap3",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "hybrid"
+  },
+  {
+   "case": "valid_cap4",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "random"
+  },
+  {
+   "case": "valid_cap4",
+   "ce": null,
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance"
+  },
+  {
+   "case": "valid_cap4",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "info_gain"
+  },
+  {
+   "case": "valid_cap4",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "hybrid"
+  },
+  {
+   "case": "valid_cap5",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "random"
+  },
+  {
+   "case": "valid_cap5",
+   "ce": null,
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance"
+  },
+  {
+   "case": "valid_cap5",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "info_gain"
+  },
+  {
+   "case": "valid_cap5",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "hybrid"
+  },
+  {
+   "case": "valid_cap6",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "random"
+  },
+  {
+   "case": "valid_cap6",
+   "ce": null,
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance"
+  },
+  {
+   "case": "valid_cap6",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "info_gain"
+  },
+  {
+   "case": "valid_cap6",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "hybrid"
+  },
+  {
+   "case": "valid_cap7",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "random"
+  },
+  {
+   "case": "valid_cap7",
+   "ce": null,
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance"
+  },
+  {
+   "case": "valid_cap7",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "info_gain"
+  },
+  {
+   "case": "valid_cap7",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "hybrid"
+  },
+  {
+   "case": "valid_cap8",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "random"
+  },
+  {
+   "case": "valid_cap8",
+   "ce": null,
+   "detected": false,
+   "probes": 95,
+   "strategy": "conformance"
+  },
+  {
+   "case": "valid_cap8",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "info_gain"
+  },
+  {
+   "case": "valid_cap8",
+   "ce": null,
+   "detected": false,
+   "probes": 120,
+   "strategy": "hybrid"
+  }
+ ]
+}

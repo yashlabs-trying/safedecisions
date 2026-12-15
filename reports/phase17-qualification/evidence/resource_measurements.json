@@ -1,0 +1,492 @@
+{
+ "full_wall": 247.2744596249995,
+ "economics": {
+  "records": [
+   {
+    "breakeven_trajectories": null,
+    "category": "familiar_structure",
+    "cold_start_s": 0.4034975829999894,
+    "cost_per_correct_trajectory_80_cold_s": 0.40349564584093967,
+    "direct_environment": {
+     "1": {
+      "cpu_seconds": 7.100000000004325e-05,
+      "n_trajectories": 1,
+      "per_trajectory_ms": 0.07075000030454248,
+      "steps_per_sec": 1130742.0446026998,
+      "steps_per_trajectory": 80,
+      "total_steps": 80,
+      "wall_seconds": 7.075000030454248e-05
+     },
+     "10": {
+      "cpu_seconds": 0.0005839999999999734,
+      "n_trajectories": 10,
+      "per_trajectory_ms": 0.05840419999003643,
+      "steps_per_sec": 1369764.5034714583,
+      "steps_per_trajectory": 80,
+      "total_steps": 800,
+      "wall_seconds": 0.0005840419999003643
+     },
+     "100": {
+      "cpu_seconds": 0.005848999999999993,
+      "n_trajectories": 100,
+      "per_trajectory_ms": 0.05849083001521649,
+      "steps_per_sec": 1367735.762668915,
+      "steps_per_trajectory": 80,
+      "total_steps": 8000,
+      "wall_seconds": 0.005849083001521649
+     },
+     "1000": {
+      "extrapolated": true,
+      "n_trajectories": 1000,
+      "per_trajectory_ms": 0.05849083001521649,
+      "steps_per_trajectory": 80,
+      "total_steps": 80000,
+      "wall_seconds": 0.05849083001521649
+     },
+     "10000": {
+      "extrapolated": true,
+      "n_trajectories": 10000,
+      "per_trajectory_ms": 0.05849083001521649,
+      "steps_per_trajectory": 80,
+      "total_steps": 800000,
+      "wall_seconds": 0.5849083001521649
+     }
+    },
+    "discovery": {
+     "actions": 232,
+     "evidence_records": 232,
+     "interactions": 508,
+     "peak_rss_bytes": 30867456,
+     "rss_delta_bytes": 2949120,
+     "wall_seconds": 0.4032948750009382
+    },
+    "id": "v2-fami-002",
+    "kind": "resource_gate",
+    "maximum_end_to_end_speedup_amortized": null,
+    "model_success_80": true,
+    "native": {
+     "compile_ms": 0.16599999980826396,
+     "compile_ok": true,
+     "run_ok": false,
+     "steps": 0,
+     "transitions_per_sec": null,
+     "wall_seconds": 9.804199908103328e-05
+    },
+    "per_trajectory_direct_s": 5.849083001521649e-05,
+    "per_trajectory_sim_s": 0.00020077084000149625,
+    "simulation": {
+     "1": {
+      "cpu_seconds": 0.00020199999999997997,
+      "n_trajectories": 1,
+      "per_trajectory_ms": 0.2027079990511993,
+      "steps_per_trajectory": 80,
+      "total_predictions": 80,
+      "transitions_per_sec": 394656.3548278816,
+      "wall_seconds": 0.0002027079990511993
+     },
+     "10": {
+      "cpu_seconds": 0.0019629999999999925,
+      "n_trajectories": 10,
+      "per_trajectory_ms": 0.1962624999578111,
+      "steps_per_trajectory": 80,
+      "total_predictions": 800,
+      "transitions_per_sec": 407617.349301048,
+      "wall_seconds": 0.001962624999578111
+     },
+     "100": {
+      "cpu_seconds": 0.020071000000000006,
+      "n_trajectories": 100,
+      "per_trajectory_ms": 0.20077084000149625,
+      "steps_per_trajectory": 80,
+      "total_predictions": 8000,
+      "transitions_per_sec": 398464.23912657733,
+      "wall_seconds": 0.020077084000149625
+     },
+     "1000": {
+      "extrapolated": true,
+      "n_trajectories": 1000,
+      "per_trajectory_ms": 0.20077084000149625,
+      "steps_per_trajectory": 80,
+      "total_predictions": 80000,
+      "transitions_per_sec": 398464.23912657733,
+      "wall_seconds": 0.20077084000149625
+     },
+     "10000": {
+      "extrapolated": true,
+      "n_trajectories": 10000,
+      "per_trajectory_ms": 0.20077084000149625,
+      "steps_per_trajectory": 80,
+      "total_predictions": 800000,
+      "transitions_per_sec": 398464.23912657733,
+      "wall_seconds": 2.0077084000149625
+     }
+    },
+    "status": "SUPPORTED_WITHIN_SCOPE"
+   },
+   {
+    "breakeven_trajectories": 38.125895202583145,
+    "category": "real_software",
+    "cold_start_s": 0.16596245900109352,
+    "cost_per_correct_trajectory_80_cold_s": 0.16594905909158114,
+    "direct_environment": {
+     "1": {
+      "cpu_seconds": 0.0047719999999999985,
+      "n_trajectories": 1,
+      "per_trajectory_ms": 4.778916998475324,
+      "steps_per_sec": 16740.194488735287,
+      "steps_per_trajectory": 80,
+      "total_steps": 80,
+      "wall_seconds": 0.004778916998475324
+     },
+     "10": {
+      "cpu_seconds": 0.04625000000000001,
+      "n_trajectories": 10,
+      "per_trajectory_ms": 4.626375000043481,
+      "steps_per_sec": 17292.156385776794,
+      "steps_per_trajectory": 80,
+      "total_steps": 800,
+      "wall_seconds": 0.04626375000043481
+     },
+     "100": {
+      "cpu_seconds": 0.45704500000000003,
+      "n_trajectories": 100,
+      "per_trajectory_ms": 4.572383750000881,
+      "steps_per_sec": 17496.344220885785,
+      "steps_per_trajectory": 80,
+      "total_steps": 8000,
+      "wall_seconds": 0.4572383750000881
+     },
+     "1000": {
+      "extrapolated": true,
+      "n_trajectories": 1000,
+      "per_trajectory_ms": 4.572383750000881,
+      "steps_per_trajectory": 80,
+      "total_steps": 80000,
+      "wall_seconds": 4.572383750000881
+     },
+     "10000": {
+      "extrapolated": true,
+      "n_trajectories": 10000,
+      "per_trajectory_ms": 4.572383750000881,
+      "steps_per_trajectory": 80,
+      "total_steps": 800000,
+      "wall_seconds": 45.72383750000881
+     }
+    },
+    "discovery": {
+     "actions": 215,
+     "evidence_records": 215,
+     "interactions": 460,
+     "peak_rss_bytes": 32751616,
+     "rss_delta_bytes": 1818624,
+     "wall_seconds": 0.16572341700157267
+    },
+    "id": "v2-real-110",
+    "kind": "sqlite_trigger",
+    "maximum_end_to_end_speedup_amortized": 20.26387785110965,
+    "model_success_80": true,
+    "native": {
+     "compile_ms": 0.11262500083830673,
+     "compile_ok": true,
+     "run_ok": false,
+     "steps": 6,
+     "transitions_per_sec": null,
+     "wall_seconds": 0.00013654199938173406
+    },
+    "per_trajectory_direct_s": 0.004572383750000881,
+    "per_trajectory_sim_s": 0.0002256420900084777,
+    "simulation": {
+     "1": {
+      "cpu_seconds": 0.00023899999999998922,
+      "n_trajectories": 1,
+      "per_trajectory_ms": 0.23904199952085037,
+      "steps_per_trajectory": 80,
+      "total_predictions": 80,
+      "transitions_per_sec": 334669.2219792197,
+      "wall_seconds": 0.00023904199952085037
+     },
+     "10": {
+      "cpu_seconds": 0.0022860000000000102,
+      "n_trajectories": 10,
+      "per_trajectory_ms": 0.22860000008222414,
+      "steps_per_trajectory": 80,
+      "total_predictions": 800,
+      "transitions_per_sec": 349956.25534219225,
+      "wall_seconds": 0.0022860000008222414
+     },
+     "100": {
+      "cpu_seconds": 0.022557999999999967,
+      "n_trajectories": 100,
+      "per_trajectory_ms": 0.22564209000847768,
+      "steps_per_trajectory": 80,
+      "total_predictions": 8000,
+      "transitions_per_sec": 354543.7821329978,
+      "wall_seconds": 0.022564209000847768
+     },
+     "1000": {
+      "extrapolated": true,
+      "n_trajectories": 1000,
+      "per_trajectory_ms": 0.22564209000847768,
+      "steps_per_trajectory": 80,
+      "total_predictions": 80000,
+      "transitions_per_sec": 354543.7821329978,
+      "wall_seconds": 0.22564209000847768
+     },
+     "10000": {
+      "extrapolated": true,
+      "n_trajectories": 10000,
+      "per_trajectory_ms": 0.22564209000847768,
+      "steps_per_trajectory": 80,
+      "total_predictions": 800000,
+      "transitions_per_sec": 354543.7821329978,
+      "wall_seconds": 2.256420900084777
+     }
+    },
+    "status": "SUPPORTED_WITHIN_SCOPE"
+   },
+   {
+    "breakeven_trajectories": 274.4662575723778,
+    "category": "real_software",
+    "cold_start_s": 3.9161636260014347,
+    "cost_per_correct_trajectory_80_cold_s": 3.9161534203306654,
+    "direct_environment": {
+     "1": {
+      "cpu_seconds": 0.016962000000000366,
+      "n_trajectories": 1,
+      "per_trajectory_ms": 16.96829100001196,
+      "steps_per_sec": 4714.676333635698,
+      "steps_per_trajectory": 80,
+      "total_steps": 80,
+      "wall_seconds": 0.01696829100001196
+     },
+     "10": {
+      "cpu_seconds": 0.14886,
+      "n_trajectories": 10,
+      "per_trajectory_ms": 14.894837499923597,
+      "steps_per_sec": 5370.988438135721,
+      "steps_per_trajectory": 80,
+      "total_steps": 800,
+      "wall_seconds": 0.14894837499923597
+     },
+     "100": {
+      "cpu_seconds": 1.4443240000000008,
+      "n_trajectories": 100,
+      "per_trajectory_ms": 14.495921670004464,
+      "steps_per_sec": 5518.793618038043,
+      "steps_per_trajectory": 80,
+      "total_steps": 8000,
+      "wall_seconds": 1.4495921670004464
+     },
+     "1000": {
+      "extrapolated": true,
+      "n_trajectories": 1000,
+      "per_trajectory_ms": 14.495921670004464,
+      "steps_per_trajectory": 80,
+      "total_steps": 80000,
+      "wall_seconds": 14.495921670004464
+     },
+     "10000": {
+      "extrapolated": true,
+      "n_trajectories": 10000,
+      "per_trajectory_ms": 14.495921670004464,
+      "steps_per_trajectory": 80,
+      "total_steps": 800000,
+      "wall_seconds": 144.95921670004464
+     }
+    },
+    "discovery": {
+     "actions": 250,
+     "evidence_records": 250,
+     "interactions": 560,
+     "peak_rss_bytes": 34570240,
+     "rss_delta_bytes": 1622016,
+     "wall_seconds": 3.915924917000666
+    },
+    "id": "v2-real-115",
+    "kind": "filesystem_real",
+    "maximum_end_to_end_speedup_amortized": 63.4385576351794,
+    "model_success_80": true,
+    "native": {
+     "compile_ms": 0.11891599933733232,
+     "compile_ok": true,
+     "run_ok": false,
+     "steps": 0,
+     "transitions_per_sec": null,
+     "wall_seconds": 0.0001044590007950319
+    },
+    "per_trajectory_direct_s": 0.014495921670004464,
+    "per_trajectory_sim_s": 0.00022850332999951205,
+    "simulation": {
+     "1": {
+      "cpu_seconds": 0.00023899999999965615,
+      "n_trajectories": 1,
+      "per_trajectory_ms": 0.23870900076872203,
+      "steps_per_trajectory": 80,
+      "total_predictions": 80,
+      "transitions_per_sec": 335136.0851177522,
+      "wall_seconds": 0.00023870900076872203
+     },
+     "10": {
+      "cpu_seconds": 0.0022809999999999775,
+      "n_trajectories": 10,
+      "per_trajectory_ms": 0.22809580004832242,
+      "steps_per_trajectory": 80,
+      "total_predictions": 800,
+      "transitions_per_sec": 350729.82485013705,
+      "wall_seconds": 0.002280958000483224
+     },
+     "100": {
+      "cpu_seconds": 0.0228439999999992,
+      "n_trajectories": 100,
+      "per_trajectory_ms": 0.22850332999951206,
+      "steps_per_trajectory": 80,
+      "total_predictions": 8000,
+      "transitions_per_sec": 350104.3070145666,
+      "wall_seconds": 0.022850332999951206
+     },
+     "1000": {
+      "extrapolated": true,
+      "n_trajectories": 1000,
+      "per_trajectory_ms": 0.22850332999951206,
+      "steps_per_trajectory": 80,
+      "total_predictions": 80000,
+      "transitions_per_sec": 350104.3070145666,
+      "wall_seconds": 0.22850332999951206
+     },
+     "10000": {
+      "extrapolated": true,
+      "n_trajectories": 10000,
+      "per_trajectory_ms": 0.22850332999951206,
+      "steps_per_trajectory": 80,
+      "total_predictions": 800000,
+      "transitions_per_sec": 350104.3070145666,
+      "wall_seconds": 2.2850332999951206
+     }
+    },
+    "status": "SUPPORTED_WITHIN_SCOPE"
+   },
+   {
+    "breakeven_trajectories": 860.004852122698,
+    "category": "real_software",
+    "cold_start_s": 2.607794583998839,
+    "cost_per_correct_trajectory_80_cold_s": null,
+    "direct_environment": {
+     "1": {
+      "cpu_seconds": 0.0035159999999994085,
+      "n_trajectories": 1,
+      "per_trajectory_ms": 3.5162500007572817,
+      "steps_per_sec": 22751.510837616977,
+      "steps_per_trajectory": 80,
+      "total_steps": 80,
+      "wall_seconds": 0.0035162500007572817
+     },
+     "10": {
+      "cpu_seconds": 0.03351299999999924,
+      "n_trajectories": 10,
+      "per_trajectory_ms": 3.3527041001434554,
+      "steps_per_sec": 23861.336285709483,
+      "steps_per_trajectory": 80,
+      "total_steps": 800,
+      "wall_seconds": 0.033527041001434554
+     },
+     "100": {
+      "cpu_seconds": 0.32748699999999964,
+      "n_trajectories": 100,
+      "per_trajectory_ms": 3.276277500008291,
+      "steps_per_sec": 24417.956049143442,
+      "steps_per_trajectory": 80,
+      "total_steps": 8000,
+      "wall_seconds": 0.3276277500008291
+     },
+     "1000": {
+      "extrapolated": true,
+      "n_trajectories": 1000,
+      "per_trajectory_ms": 3.276277500008291,
+      "steps_per_trajectory": 80,
+      "total_steps": 80000,
+      "wall_seconds": 3.276277500008291
+     },
+     "10000": {
+      "extrapolated": true,
+      "n_trajectories": 10000,
+      "per_trajectory_ms": 3.276277500008291,
+      "steps_per_trajectory": 80,
+      "total_steps": 800000,
+      "wall_seconds": 32.76277500008291
+     }
+    },
+    "discovery": {
+     "actions": 250,
+     "evidence_records": 250,
+     "interactions": 544,
+     "peak_rss_bytes": 35045376,
+     "rss_delta_bytes": 458752,
+     "wall_seconds": 2.6075268339991453
+    },
+    "id": "v2-real-105",
+    "kind": "sqlite_unique",
+    "maximum_end_to_end_speedup_amortized": 13.411610359792668,
+    "model_success_80": false,
+    "native": {
+     "compile_ms": 0.15591599913022947,
+     "compile_ok": true,
+     "run_ok": false,
+     "steps": 0,
+     "transitions_per_sec": null,
+     "wall_seconds": 0.00015941700075927656
+    },
+    "per_trajectory_direct_s": 0.003276277500008291,
+    "per_trajectory_sim_s": 0.0002442866599994886,
+    "simulation": {
+     "1": {
+      "cpu_seconds": 0.0002670000000009054,
+      "n_trajectories": 1,
+      "per_trajectory_ms": 0.26774999969347846,
+      "steps_per_trajectory": 80,
+      "total_predictions": 80,
+      "transitions_per_sec": 298786.18148117425,
+      "wall_seconds": 0.00026774999969347846
+     },
+     "10": {
+      "cpu_seconds": 0.0025149999999989348,
+      "n_trajectories": 10,
+      "per_trajectory_ms": 0.25156249994324753,
+      "steps_per_trajectory": 80,
+      "total_predictions": 800,
+      "transitions_per_sec": 318012.422431992,
+      "wall_seconds": 0.0025156249994324753
+     },
+     "100": {
+      "cpu_seconds": 0.0244219999999995,
+      "n_trajectories": 100,
+      "per_trajectory_ms": 0.24428665999948862,
+      "steps_per_trajectory": 80,
+      "total_predictions": 8000,
+      "transitions_per_sec": 327484.1123136543,
+      "wall_seconds": 0.024428665999948862
+     },
+     "1000": {
+      "extrapolated": true,
+      "n_trajectories": 1000,
+      "per_trajectory_ms": 0.24428665999948862,
+      "steps_per_trajectory": 80,
+      "total_predictions": 80000,
+      "transitions_per_sec": 327484.1123136542,
+      "wall_seconds": 0.24428665999948862
+     },
+     "10000": {
+      "extrapolated": true,
+      "n_trajectories": 10000,
+      "per_trajectory_ms": 0.24428665999948862,
+      "steps_per_trajectory": 80,
+      "total_predictions": 800000,
+      "transitions_per_sec": 327484.1123136542,
+      "wall_seconds": 2.442866599994886
+     }
+    },
+    "status": "SUPPORTED_WITHIN_SCOPE"
+   }
+  ]
+ },
+ "long_wall": 65.05913887499992
+}
