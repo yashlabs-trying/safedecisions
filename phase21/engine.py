@@ -103,6 +103,133 @@ def _outcome_same(out: Any, accepted: bool, state_obs: Tuple[Any, ...], reward: 
     return True
 
 
+def _fast_bool_expr(var_names, var_types, examples):
+    """Small exact boolean expression finder for latent-candidate preconditions.
+
+    Covers constants, one/two-literal conjunctions and disjunctions, and a small
+    DNF over conjunctions. Returns None when no simple expression is exact.
+    """
+    if not examples:
+        return None
+    ys = [bool(y) for _, y in examples]
+    if all(ys):
+        return E.const(True)
+    if not any(ys):
+        return E.const(False)
+    n = len(ys)
+    full = (1 << n) - 1
+    pos = 0
+    for i, y in enumerate(ys):
+        if y:
+            pos |= 1 << i
+    neg = full ^ pos
+    # deduplicate examples by feature signature to keep masks small
+    uniq = []
+    seen = set()
+    for env, y in examples:
+        key = tuple(env.get(nm) for nm in var_names)
+        if key in seen:
+            # inconsistency would make exactness impossible; detected by caller synth
+            continue
+        seen.add(key)
+        uniq.append((env, y))
+    if len(uniq) != n:
+        # If duplicate features have differing targets, no visible expression works.
+        # Build a mapping to detect that case; otherwise use uniq examples.
+        d = {}
+        for env, y in examples:
+            key = tuple(env.get(nm) for nm in var_names)
+            if key in d and d[key] != bool(y):
+                return None
+            d[key] = bool(y)
+        examples = uniq
+        ys = [bool(y) for _, y in examples]
+        n = len(ys)
+        full = (1 << n) - 1
+        pos = 0
+        for i, y in enumerate(ys):
+            if y:
+                pos |= 1 << i
+        neg = full ^ pos
+    envs = [e for e, _ in examples]
+
+    def eval_lit(expr):
+        fn = E.compile_py(expr)
+        mask = 0
+        for i, e in enumerate(envs):
+            try:
+                if bool(fn(e)):
+                    mask |= 1 << i
+            except Exception:
+                return None
+        return mask
+
+    lits = []
+    seen_masks = {}
+    def add_lit(expr):
+        m = eval_lit(expr)
+        if m is None or m == 0 or m == full:
+            return
+        key = (E.render(expr))
+        if key in seen_masks:
+            return
+        seen_masks[key] = m
+        lits.append((expr, m))
+
+    for nm in var_names:
+        ty = var_types.get(nm)
+        if ty == "bool":
+            add_lit(E.Var(nm))
+            add_lit(E.Op("not", E.Var(nm)))
+        elif ty in ("int", "real"):
+            vals = set([0, 1, 2, 3, 4, 5])
+            for e in envs:
+                v = e.get(nm)
+                if isinstance(v, (int, float)) and not isinstance(v, bool):
+                    vals.add(v)
+            for c in sorted(vals)[:24]:
+                for op in ("eq", "ne", "lt", "le", "gt", "ge"):
+                    add_lit(E.Op(op, E.Var(nm), E.const(c)))
+    # single literal
+    for ex, m in lits:
+        if m == pos:
+            return ex
+    # pair conjunction/disjunction
+    for i in range(len(lits)):
+        e1, m1 = lits[i]
+        for j in range(i + 1, len(lits)):
+            e2, m2 = lits[j]
+            if (m1 & m2) == pos:
+                return E.Op("and", e1, e2)
+            if (m1 | m2) == pos:
+                return E.Op("or", e1, e2)
+    # DNF over conjunctions of up to two literals
+    terms = []
+    for i, (e1, m1) in enumerate(lits):
+        if not (m1 & neg):
+            terms.append((e1, m1))
+        for j in range(i + 1, len(lits)):
+            e2, m2 = lits[j]
+            m = m1 & m2
+            if m and not (m & neg):
+                terms.append((E.Op("and", e1, e2), m))
+    # dedup by mask keeping shortest
+    by_mask = {}
+    for ex, m in terms:
+        if m not in by_mask or E.size(ex) < E.size(by_mask[m]):
+            by_mask[m] = ex
+    terms = list(by_mask.items())
+    for i in range(len(terms)):
+        m1, e1 = terms[i]
+        if m1 == pos:
+            return e1
+        for j in range(i + 1, len(terms)):
+            m2, e2 = terms[j]
+            if (m1 | m2) == pos:
+                return E.Op("or", e1, e2)
+    return None
+
+
 def _assemble_model(env_id: str, var_names: List[str], var_types: Dict[str, str],
                     initial: Tuple[Any, ...], actions: Dict[str, ActionRule],
                     status: str = "SUPPORTED_WITHIN_SCOPE",
@@ -246,10 +373,11 @@ def fit_latent_candidate(hyp: LatentHypothesis, nodes: List[Node], transitions: 
                 if akey not in accepted_aug_seen:
                     accepted_aug_seen.add(akey)
                     accepted_recs.append((t, bfull))
-        fit = synthesize_expression(all_names, all_types, pre_ex, "bool",
-                                    max_depth=max_depth, max_candidates=1)
-        if not fit.fitted:
-            return None, f"precondition_fit_failed:{label}:{fit.reason}"
+        pre_expr = _fast_bool_expr(all_names, all_types, pre_ex)
+        if pre_expr is None:
+            # Candidate preconditions outside the simple literal/conjunction/DNF
+            # class are rejected without the expensive general tree synthesis.
+            return None, f"precondition_fit_failed:{label}:outside_simple_boolean_class"
         effects: Dict[str, Any] = {}
         # Explicit latent update expressions from the hypothesis.
         upd = hyp.updates.get(label, tuple(E.Var(n) for n in hyp.var_names))
@@ -274,7 +402,7 @@ def fit_latent_candidate(hyp: LatentHypothesis, nodes: List[Node], transitions: 
             if not ef.fitted:
                 return None, f"effect_fit_failed:{label}:{name}:{ef.reason}"
             effects[name] = ef.expr
-        rule = ActionRule(label=label, precondition=fit.expr, effects=effects,
+        rule = ActionRule(label=label, precondition=pre_expr, effects=effects,
                           status="SUPPORTED_WITHIN_SCOPE",
                           applicability={"observed_states": len({t.before_obs for t in recs})},
                           validation_scope={"evidence_records": len(recs),
