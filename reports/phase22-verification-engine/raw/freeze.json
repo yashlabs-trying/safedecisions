@@ -1,0 +1,19 @@
+{
+ "phase": 22,
+ "frozen_commit": "fa90bcf116ed5bc01f93ecde614c6ade45f2726d",
+ "frozen_at_unix": 1797358875.130186,
+ "files_sha256": {
+  "phase22/engine22.py": "e2bda3184e2cad476b84233e94e2b483b7a8c7465ec55a0eb74e5daa9c6747e7",
+  "phase22/fast_fit.py": "58e3416ce41c7b5afcad1688c643df890e011ddc7dbda4bc4ff4b7f949a87097",
+  "phase22/fresh_manifest.json": "06cae35eded9b8fd5a5b3b83b82d3322e99aff4c0646eb8174e5135bc7e992f4",
+  "phase22/fresh_worlds.py": "2aa0fb7448ea940316067f15b758aa40489d77fbb8f5983c639c0abb5bed701b",
+  "phase22/run_phase22.py": "7dc7a3b276fbf372230e3f22cd444b9c0a1a0d0bdf53ca55f5b65f337fe32f5b",
+  "phase22/sealed_manifest.json": "c9c98e22942591c3ab77a6f71311d9cdf02874de11c11b58e0098971e35fc6db",
+  "phase22/sealed_worlds.py": "2c32ca8d31751007032306e9f0c35d823beb803c7515ba5164895e62833b698d"
+ },
+ "historical_suite": "phase21/worlds.py (frozen Phase21 benchmark 36 envs)",
+ "sealed_regression": "phase22/sealed_worlds.py copied from Phase21-Q sealed suite (32 envs)",
+ "fresh_suite": "phase22/fresh_worlds.py (30 new envs, 15/15 split)",
+ "command": "python3 -m phase22.run_phase22 --suites historical,sealed,fresh --budgets 20,50,100,250,500 --configs A,B,C,D,E,F --timeout 3.0 --out reports/phase22-verification-engine/raw",
+ "per_run_timeout_seconds": 3.0
+}
