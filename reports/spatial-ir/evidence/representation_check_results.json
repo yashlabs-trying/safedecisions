@@ -1,0 +1,142 @@
+{
+  "checks": [
+    {
+      "detail": "1 deg = pi/180 rad",
+      "pass": true,
+      "scenario": "units_deg_to_rad"
+    },
+    {
+      "detail": "1 cm = 0.01 m",
+      "pass": true,
+      "scenario": "units_cm_to_m"
+    },
+    {
+      "detail": "N == kg*m/s^2",
+      "pass": true,
+      "scenario": "units_force_dimension"
+    },
+    {
+      "detail": "kg and N distinct",
+      "pass": true,
+      "scenario": "units_mass_vs_weight_distinct"
+    },
+    {
+      "detail": "dimension mismatch rejected",
+      "pass": true,
+      "scenario": "reject_velocity_plus_mass"
+    },
+    {
+      "detail": "sin requires angle",
+      "pass": true,
+      "scenario": "reject_sin_of_velocity"
+    },
+    {
+      "detail": "NaN rejected",
+      "pass": true,
+      "scenario": "reject_nonfinite_quantity"
+    },
+    {
+      "detail": "|q| != 1 rejected",
+      "pass": true,
+      "scenario": "reject_unnormalized_quaternion"
+    },
+    {
+      "detail": "triangle inequality enforced",
+      "pass": true,
+      "scenario": "reject_impossible_inertia"
+    },
+    {
+      "detail": "negative radius rejected",
+      "pass": true,
+      "scenario": "reject_invalid_geometry"
+    },
+    {
+      "detail": "tip at [2.0, 1.0, 0.0]",
+      "pass": true,
+      "scenario": "frame_hierarchy_rotation_translation"
+    },
+    {
+      "detail": "frame cycle rejected",
+      "pass": true,
+      "scenario": "reject_frame_cycle"
+    },
+    {
+      "detail": "a above b with clearance",
+      "pass": true,
+      "scenario": "relation_above"
+    },
+    {
+      "detail": "a below b",
+      "pass": true,
+      "scenario": "relation_below"
+    },
+    {
+      "detail": "sphere inside larger sphere",
+      "pass": true,
+      "scenario": "relation_inside"
+    },
+    {
+      "detail": "sphere outside region",
+      "pass": true,
+      "scenario": "relation_outside"
+    },
+    {
+      "detail": "distance below threshold",
+      "pass": true,
+      "scenario": "relation_near"
+    },
+    {
+      "detail": "distance above threshold",
+      "pass": true,
+      "scenario": "relation_far"
+    },
+    {
+      "detail": "box resting on box",
+      "pass": true,
+      "scenario": "relation_on_top_of"
+    },
+    {
+      "detail": "surfaces within contact tolerance",
+      "pass": true,
+      "scenario": "relation_attached_to"
+    },
+    {
+      "detail": "bounding spheres overlap",
+      "pass": true,
+      "scenario": "relation_intersecting"
+    },
+    {
+      "detail": "oriented entity faces target",
+      "pass": true,
+      "scenario": "relation_facing"
+    },
+    {
+      "detail": "collinear middle point",
+      "pass": true,
+      "scenario": "relation_between"
+    },
+    {
+      "detail": "unknown mass reported",
+      "pass": true,
+      "scenario": "unknown_mass_not_invented"
+    },
+    {
+      "detail": "core engine refuses unknown initial state/mass",
+      "pass": true,
+      "scenario": "unknown_state_refused"
+    },
+    {
+      "detail": "valid certificate accepted; changed mechanism version flagged stale",
+      "pass": true,
+      "scenario": "certificate_binding_and_staleness"
+    },
+    {
+      "detail": "velocity+mass derivative rejected",
+      "pass": true,
+      "scenario": "mechanism_dimensional_rejection"
+    }
+  ],
+  "passed": 27,
+  "suite": "spatial_representation_and_relations",
+  "total": 27
+}

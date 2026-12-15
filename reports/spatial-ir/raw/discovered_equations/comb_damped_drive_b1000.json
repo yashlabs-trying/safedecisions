@@ -1,0 +1,133 @@
+{
+  "ir_version": "0.1.0",
+  "name": "comb_damped_drive",
+  "description": "Spatial IR world compiled from discovered equations (library=poly_trig, expanded=False).",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "angle": "rad",
+    "up_axis": "Z",
+    "handedness": "right"
+  },
+  "backend": {
+    "kind": "internal",
+    "method": "rk4",
+    "dt": 0.01,
+    "substeps": 1
+  },
+  "parameters": [
+    {
+      "name": "p_x_0",
+      "value": 0.9999929898843786,
+      "unit": "1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `v` in d(x)/dt"
+    },
+    {
+      "name": "p_v_0",
+      "value": 2.4999821644112545,
+      "unit": "m^1*s^-2",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `1` in d(v)/dt"
+    },
+    {
+      "name": "p_v_1",
+      "value": -3.99997146297495,
+      "unit": "s^-2",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `x` in d(v)/dt"
+    },
+    {
+      "name": "p_v_2",
+      "value": -0.5999969811418069,
+      "unit": "s^-1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `v` in d(v)/dt"
+    }
+  ],
+  "state": {
+    "scalars": [
+      {
+        "name": "x",
+        "unit": "m",
+        "initial": null,
+        "provenance": "unknown"
+      },
+      {
+        "name": "v",
+        "unit": "m/s",
+        "initial": null,
+        "provenance": "unknown"
+      }
+    ]
+  },
+  "controls": [],
+  "mechanisms": [
+    {
+      "id": "discovered_comb_damped_drive",
+      "version": "1.0.0",
+      "family": "discovered_ode",
+      "kind": "ode",
+      "description": "Equations discovered offline from observations; see evidence and limitations.",
+      "inputs": [
+        {
+          "name": "x",
+          "value_type": "scalar",
+          "unit": "m"
+        },
+        {
+          "name": "v",
+          "value_type": "scalar",
+          "unit": "m/s"
+        }
+      ],
+      "parameters": [],
+      "derivatives": {
+        "x": "p_x_0*v",
+        "v": "p_v_0 + p_v_1*x + p_v_2*v"
+      },
+      "supported_methods": [
+        "rk4",
+        "semi_implicit"
+      ],
+      "applicability": {
+        "condition": "true",
+        "scope": "within discovered feature library and observed domain"
+      },
+      "evidence": [
+        {
+          "id": "synthetic:comb_damped_drive:budget1000",
+          "kind": "observations"
+        }
+      ],
+      "limitations": [
+        "Learned from finite synthetic observations; not externally validated against real-world measurements.",
+        "Feature library prior: poly plus sin(x_i) and cos(x_i) only for angle-dimensioned or dimensionless variables.",
+        "Only validated within the declared state/parameter/control domain."
+      ],
+      "validation_scope": {
+        "validated_against": [
+          "held-out synthetic trajectories"
+        ],
+        "horizon_s": 5.0,
+        "methods": [
+          "rk4"
+        ],
+        "assumptions": [
+          "state variables as listed; controls included as features where applicable"
+        ],
+        "limitations": [
+          "extrapolation outside supplied feature library and observed range is unsupported"
+        ]
+      },
+      "provenance": "learned",
+      "enabled": true
+    }
+  ],
+  "provenance": {
+    "kind": "learned",
+    "source": "offline sparse equation discovery",
+    "notes": "validation_nrmse={'x': 5.894377122785563e-07, 'v': 1.5411764015610068e-10}"
+  }
+}

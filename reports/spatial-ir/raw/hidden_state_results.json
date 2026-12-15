@@ -1,0 +1,267 @@
+{
+  "state_conflict": {
+    "hidden_latent_force_state": {
+      "n_observed": 804,
+      "n_conflicting_state_buckets": 4,
+      "max_conflict_abs": 1.6165451440268006,
+      "conflict_ratio": 1.036203423521919,
+      "data": {
+        "budget_samples": 1000,
+        "independent_trajectories": 4,
+        "samples_per_trajectory": 201,
+        "total_samples": 804
+      },
+      "hidden_state_dim": 1,
+      "hidden_description": "latent state z with z'=-0.3z coupled as +1.5z"
+    },
+    "hidden_actuator_mode": {
+      "n_observed": 804,
+      "n_conflicting_state_buckets": 0,
+      "max_conflict_abs": 0.0,
+      "conflict_ratio": 0.0,
+      "data": {
+        "budget_samples": 1000,
+        "independent_trajectories": 4,
+        "samples_per_trajectory": 201,
+        "total_samples": 804
+      },
+      "hidden_state_dim": 0,
+      "hidden_description": "hidden two-state actuator mode toggled at t=2s (history/time dependent, no integrated latent variable)"
+    },
+    "hidden_unobserved_velocity": {
+      "n_observed": 804,
+      "n_conflicting_state_buckets": 144,
+      "max_conflict_abs": 1.8891470419659826,
+      "conflict_ratio": 1.9994278886607022,
+      "data": {
+        "budget_samples": 1000,
+        "independent_trajectories": 4,
+        "samples_per_trajectory": 201,
+        "total_samples": 804
+      },
+      "hidden_state_dim": 1,
+      "hidden_description": "unobserved velocity; state augmentation can recover it from dx/dt"
+    },
+    "hidden_temp_friction": {
+      "n_observed": 804,
+      "n_conflicting_state_buckets": 115,
+      "max_conflict_abs": 0.00011388013306079525,
+      "conflict_ratio": 0.00037686917555389596,
+      "data": {
+        "budget_samples": 1000,
+        "independent_trajectories": 4,
+        "samples_per_trajectory": 201,
+        "total_samples": 804
+      },
+      "hidden_state_dim": 1,
+      "hidden_description": "latent temperature T affects friction"
+    },
+    "hidden_mass_parameter": {
+      "n_observed": 804,
+      "n_conflicting_state_buckets": 124,
+      "max_conflict_abs": 0.004766675090108308,
+      "conflict_ratio": 0.014725610133793289,
+      "data": {
+        "budget_samples": 1000,
+        "independent_trajectories": 4,
+        "samples_per_trajectory": 201,
+        "total_samples": 804
+      },
+      "hidden_state_dim": 0,
+      "hidden_description": "unknown constant mass parameter with known applied force; parameter estimation category, not latent-state discovery"
+    }
+  },
+  "linear_latent_fits": {
+    "hidden_latent_force_state": {
+      "env": "hidden_latent_force_state",
+      "status": "latent_mode_detected_parameters_uncertain",
+      "base_val_relative_rmse": 0.4852593300967247,
+      "data": {
+        "budget_samples": 1000,
+        "independent_trajectories": 4,
+        "samples_per_trajectory": 201,
+        "total_samples": 804
+      },
+      "base_val_rmse": 0.42786255954339086,
+      "latent_val_rmse": 0.18973633921751942,
+      "base_train_rmse": 0.25146376394954456,
+      "latent_train_rmse": 0.12132259991746458,
+      "val_improvement_fraction": 0.5565483939048009,
+      "n_latent_state_dim": 1,
+      "latent_parameters": {
+        "c_z": 0.18273137522763505,
+        "decay_a": 1.1520256790073955,
+        "z0_val_estimate": 3.631165331353629
+      },
+      "observed_terms": {
+        "1": -0.09398384307555209,
+        "x": -3.7978480506686907,
+        "v": -0.1897514172912423,
+        "x*x": 0.08110925122969967,
+        "x*v": 0.0788778947433034,
+        "v*v": 0.17937473999363213
+      },
+      "n_validation_windows": 17
+    },
+    "hidden_actuator_mode": {
+      "env": "hidden_actuator_mode",
+      "status": "not_identified",
+      "base_val_relative_rmse": 1.2883533611976812,
+      "data": {
+        "budget_samples": 1000,
+        "independent_trajectories": 4,
+        "samples_per_trajectory": 201,
+        "total_samples": 804
+      },
+      "base_val_rmse": 0.688828523794904,
+      "latent_val_rmse": 0.775293240604939,
+      "base_train_rmse": 0.25634495087170045,
+      "latent_train_rmse": 0.2201246663783262,
+      "val_improvement_fraction": -0.12552429788139774,
+      "n_latent_state_dim": 1,
+      "latent_parameters": {
+        "c_z": 0.8775904767942959,
+        "decay_a": -0.5615252350165374,
+        "z0_val_estimate": -2.1054335261920243
+      },
+      "observed_terms": {
+        "1": 2.31296099944067,
+        "x": -2.725730937190408,
+        "v": 0.027654932064876476,
+        "x*x": -0.7926185184510325,
+        "x*v": 0.4690585508449911,
+        "v*v": -0.33647754952533726
+      },
+      "n_validation_windows": 13
+    },
+    "hidden_temp_friction": {
+      "env": "hidden_temp_friction",
+      "status": "latent_mode_detected_parameters_uncertain",
+      "base_val_relative_rmse": 0.04337758427873847,
+      "data": {
+        "budget_samples": 1000,
+        "independent_trajectories": 4,
+        "samples_per_trajectory": 201,
+        "total_samples": 804
+      },
+      "base_val_rmse": 0.00024477939144923585,
+      "latent_val_rmse": 2.0147175344660238e-05,
+      "base_train_rmse": 3.017339542642829e-06,
+      "latent_train_rmse": 1.9026518092747303e-08,
+      "val_improvement_fraction": 0.9176925180450148,
+      "n_latent_state_dim": 1,
+      "latent_parameters": {
+        "c_z": 0.6385149151183807,
+        "decay_a": -1.5215005879913248,
+        "z0_val_estimate": 0.7049549671551743
+      },
+      "observed_terms": {
+        "1": -0.1512143011544668,
+        "theta": -0.0022245108425946675,
+        "omega": -0.11693411982892958,
+        "theta*theta": -2.560808478660602e-05,
+        "theta*omega": -0.0019088610621721164,
+        "omega*omega": -0.041931093086878486,
+        "sin(theta)": 7.1853727709632865e-06,
+        "cos(theta)": 6.621798406878076e-07
+      },
+      "n_validation_windows": 17
+    }
+  },
+  "hidden_velocity": {
+    "env": "hidden_unobserved_velocity",
+    "status": "recovered_by_state_augmentation",
+    "discovery_status": "SUPPORTED",
+    "equations": {
+      "x": "1.00000862256*v",
+      "v": "-4.99989122125*x - 0.14999910768*v"
+    },
+    "heldout_position_max_relative_error": 0.01369615343653074,
+    "data": {
+      "budget_samples": 1000,
+      "independent_trajectories": 4,
+      "samples_per_trajectory": 201,
+      "total_samples": 804
+    },
+    "note": "velocity is a hidden state variable; finite-difference state augmentation recovers it from dx/dt"
+  },
+  "mass_parameter": {
+    "env": "hidden_mass_parameter",
+    "status": "parameter_identified",
+    "equations": {
+      "x": "0.999996303003*v",
+      "v": "-0.62499761184*v + 0.312498805924*F"
+    },
+    "estimated_mass": 3.2000122273853004,
+    "true_mass": 3.2,
+    "mass_relative_error": 3.82105790633358e-06,
+    "note": "unknown mass with known applied force is a parameter estimation problem, not latent-state discovery",
+    "data": {
+      "budget_samples": 1000,
+      "independent_trajectories": 4,
+      "samples_per_trajectory": 201,
+      "total_samples": 804
+    }
+  },
+  "active_experiment": {
+    "candidates": [
+      {
+        "name": "mass_3.2_no_bias",
+        "alpha": 0.3125,
+        "beta": -0.625,
+        "gamma": 0.0
+      },
+      {
+        "name": "mass_1_plus_bias",
+        "alpha": 1.0,
+        "beta": -2.5,
+        "gamma": 0.15
+      }
+    ],
+    "best_experiment": {
+      "control_F": 8.0,
+      "initial_v": -2.0,
+      "predicted_a_A": 3.75,
+      "predicted_a_B": 13.15,
+      "divergence": 9.4
+    },
+    "top_experiments": [
+      {
+        "control_F": 8.0,
+        "initial_v": -2.0,
+        "predicted_a_A": 3.75,
+        "predicted_a_B": 13.15,
+        "divergence": 9.4
+      },
+      {
+        "control_F": 4.0,
+        "initial_v": -2.0,
+        "predicted_a_A": 2.5,
+        "predicted_a_B": 9.15,
+        "divergence": 6.65
+      },
+      {
+        "control_F": 8.0,
+        "initial_v": 0.0,
+        "predicted_a_A": 2.5,
+        "predicted_a_B": 8.15,
+        "divergence": 5.65
+      },
+      {
+        "control_F": 2.0,
+        "initial_v": -2.0,
+        "predicted_a_A": 1.875,
+        "predicted_a_B": 7.15,
+        "divergence": 5.275
+      },
+      {
+        "control_F": 1.0,
+        "initial_v": -2.0,
+        "predicted_a_A": 1.5625,
+        "predicted_a_B": 6.15,
+        "divergence": 4.5875
+      }
+    ],
+    "note": "a single constant-force experiment cannot separate unknown mass from additive bias; varying the control force does"
+  }
+}

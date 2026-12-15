@@ -1,0 +1,33 @@
+{
+  "ir_version": "0.1.0",
+  "name": "free_fall",
+  "description": "Point mass in uniform gravity. Analytic: y = y0 + v0 t - 0.5 g t^2.",
+  "units": {"length": "m", "mass": "kg", "time": "s", "angle": "rad", "up_axis": "Z", "handedness": "right"},
+  "backend": {"kind": "internal", "method": "rk4", "dt": 0.01, "substeps": 1, "precision": "f64"},
+  "parameters": [
+    {"name": "g", "value": 9.81, "unit": "m/s^2", "provenance": "modeled", "source": "standard gravity (assumed)", "description": "gravitational acceleration magnitude"},
+    {"name": "m", "value": 2.0, "unit": "kg", "provenance": "modeled", "source": "problem specification"}
+  ],
+  "state": {"scalars": [
+    {"name": "y", "unit": "m", "initial": 10.0, "provenance": "modeled"},
+    {"name": "v", "unit": "m/s", "initial": 0.0, "provenance": "modeled"}
+  ]},
+  "mechanisms": [{
+    "id": "uniform_gravity", "version": "1.0.0", "family": "gravity", "kind": "ode",
+    "description": "y' = v; v' = -g",
+    "inputs": [{"name": "y", "value_type": "scalar", "unit": "m"}, {"name": "v", "value_type": "scalar", "unit": "m/s"}],
+    "parameters": [],
+    "derivatives": {"y": "v", "v": "-g"},
+    "supported_methods": ["rk4", "semi_implicit", "verlet"],
+    "applicability": {"condition": "true", "scope": "near Earth surface, no drag", "assumptions": ["uniform gravitational field", "no air resistance"]},
+    "limitations": ["no drag", "constant g only"],
+    "validation_scope": {"validated_against": ["analytic free-fall solution"], "methods": ["rk4"], "horizon_s": 100.0, "limitations": ["does not model altitude-dependent gravity"]},
+    "provenance": "modeled", "enabled": true
+  }],
+  "invariants": [{
+    "id": "mechanical_energy", "kind": "energy", "expression": "0.5*m*v^2 + m*g*y", "isolated": true,
+    "tolerance": 1e-7, "relative_tolerance": 1e-9, "assumptions": ["conservative uniform gravity, no drag"],
+    "description": "E = KE + m g y (taking up-axis Z as positive height)"
+  }],
+  "validation_scope": {"validated_against": ["analytic free-fall"], "parameter_ranges": {"g": [0.1, 100.0]}, "horizon_s": 100.0, "methods": ["rk4"]}
+}

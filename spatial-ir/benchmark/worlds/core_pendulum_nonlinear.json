@@ -1,0 +1,121 @@
+{
+ "ir_version": "0.1.0",
+ "name": "core_pendulum_nonlinear",
+ "units": {
+  "length": "m",
+  "mass": "kg",
+  "time": "s",
+  "angle": "rad",
+  "up_axis": "Z",
+  "handedness": "right"
+ },
+ "backend": {
+  "kind": "internal",
+  "method": "rk4",
+  "dt": 0.005,
+  "substeps": 1,
+  "precision": "f64"
+ },
+ "parameters": [
+  {
+   "name": "g",
+   "value": 9.81,
+   "unit": "m/s^2",
+   "provenance": "modeled"
+  },
+  {
+   "name": "L",
+   "value": 1.0,
+   "unit": "m",
+   "provenance": "modeled"
+  },
+  {
+   "name": "m",
+   "value": 1.0,
+   "unit": "kg",
+   "provenance": "modeled"
+  },
+  {
+   "name": "c",
+   "value": 0.15,
+   "unit": "1/s",
+   "provenance": "modeled"
+  }
+ ],
+ "controls": [],
+ "state": {
+  "scalars": [
+   {
+    "name": "theta",
+    "unit": "rad",
+    "initial": 0.8,
+    "provenance": "modeled"
+   },
+   {
+    "name": "omega",
+    "unit": "rad/s",
+    "initial": 0.0,
+    "provenance": "modeled"
+   }
+  ]
+ },
+ "mechanisms": [
+  {
+   "id": "core_pendulum_nonlinear_ode",
+   "version": "1.0.0",
+   "family": "ode",
+   "kind": "ode",
+   "inputs": [
+    {
+     "name": "theta",
+     "value_type": "scalar",
+     "unit": "rad"
+    },
+    {
+     "name": "omega",
+     "value_type": "scalar",
+     "unit": "rad/s"
+    }
+   ],
+   "derivatives": {
+    "theta": "omega",
+    "omega": "-(g/L)*sin(theta) - c*omega"
+   },
+   "supported_methods": [
+    "rk4",
+    "semi_implicit",
+    "verlet"
+   ],
+   "applicability": {
+    "condition": "true",
+    "scope": "benchmark reference scenario"
+   },
+   "limitations": [
+    "synthetic benchmark world"
+   ],
+   "validation_scope": {
+    "validated_against": [
+     "analytic/numerical reference"
+    ]
+   },
+   "provenance": "modeled",
+   "enabled": true
+  }
+ ],
+ "actions": [],
+ "invariants": [
+  {
+   "id": "E",
+   "kind": "energy",
+   "expression": "0.5*m*L^2*omega^2 + m*g*L*(1 - cos(theta))",
+   "isolated": false,
+   "tolerance": 1e-05,
+   "relative_tolerance": 1e-05,
+   "assumptions": [
+    "benchmark declared assumptions"
+   ],
+   "dissipation": "c*m*L^2*omega^2"
+  }
+ ],
+ "events": []
+}

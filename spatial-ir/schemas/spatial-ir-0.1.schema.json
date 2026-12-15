@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://safedecisions.local/spatial-ir/0.1.0/schema.json",
+  "title": "Spatial IR 0.1.0 World",
+  "type": "object",
+  "required": ["ir_version", "name"],
+  "properties": {
+    "ir_version": {"type": "string", "pattern": "^0\\.1\\."},
+    "name": {"type": "string", "minLength": 1},
+    "description": {"type": ["string", "null"]},
+    "units": {"type": "object", "properties": {
+      "length": {"type": "string"}, "mass": {"type": "string"}, "time": {"type": "string"},
+      "angle": {"type": "string"}, "temperature": {"type": "string"},
+      "up_axis": {"enum": ["Z", "Y"]}, "handedness": {"enum": ["right", "left"]}
+    }},
+    "backend": {"type": "object", "properties": {
+      "kind": {"enum": ["internal", "rapier", "mujoco", "reference"]},
+      "gravity": {"type": "array", "items": {"type": "number"}, "minItems": 3, "maxItems": 3},
+      "owns_gravity": {"type": "boolean"},
+      "precision": {"type": "string"}, "method": {"enum": ["rk4", "semi_implicit", "verlet", "explicit_euler", "heun", "analytic", "backend"]},
+      "dt": {"type": "number", "exclusiveMinimum": 0}, "substeps": {"type": "integer", "minimum": 1},
+      "solver_iterations": {"type": "integer", "minimum": 1}, "max_steps": {"type": "integer"}, "seed": {"type": "integer"}
+    }},
+    "frames": {"type": "array", "items": {"type": "object", "required": ["id"], "properties": {
+      "id": {"type": "string"}, "parent": {"type": ["string", "null"]},
+      "transform": {"$ref": "#/$defs/transform"}, "description": {"type": ["string", "null"]}
+    }}},
+    "entities": {"type": "array", "items": {"type": "object", "required": ["id"], "properties": {
+      "id": {"type": "string"}, "entity_type": {"type": ["string", "null"]},
+      "kind": {"enum": ["rigid_body", "static", "kinematic", "region", "field", "frame", "abstract"]},
+      "parent": {"type": ["string", "null"]}, "transform": {"$ref": "#/$defs/transform"},
+      "geometry": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/shape"}]},
+      "mass": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/quantity"}]},
+      "center_of_mass": {"type": ["array", "null"], "items": {"type": "number"}, "minItems": 3, "maxItems": 3},
+      "inertia": {"type": ["object", "null"]},
+      "material": {"type": ["object", "null"]},
+      "collision": {"type": ["object", "null"], "properties": {
+        "enabled": {"type": "boolean"}, "friction": {"$ref": "#/$defs/quantity"}, "restitution": {"$ref": "#/$defs/quantity"}, "sensor": {"type": "boolean"}
+      }},
+      "linear_velocity": {"$ref": "#/$defs/vec_quantity"}, "angular_velocity": {"$ref": "#/$defs/vec_quantity"},
+      "external_force": {"$ref": "#/$defs/vec_quantity"}, "internal_state": {"type": "object"},
+      "evidence": {"type": "array"}, "uncertainty": {"type": "array"}, "provenance": {"type": ["object", "null"]}
+    }}},
+    "state": {"type": "object", "properties": {
+      "scalars": {"type": "array", "items": {"type": "object", "required": ["name"], "properties": {
+        "name": {"type": "string"}, "unit": {"type": "string"}, "initial": {"type": ["number", "null"]},
+        "provenance": {"type": "string"}, "uncertainty": {"type": ["object", "null"]}, "bounds": {"type": ["array", "null"], "minItems": 2, "maxItems": 2}
+      }}},
+      "discrete": {"type": "array", "items": {"type": "object", "required": ["name"], "properties": {
+        "name": {"type": "string"}, "dtype": {"enum": ["bool", "int", "text"]}, "initial": {"type": ["object", "null"]}, "provenance": {"type": "string"}
+      }}}
+    }},
+    "controls": {"type": "array", "items": {"type": "object", "required": ["name"], "properties": {
+      "name": {"type": "string"}, "value": {"type": ["number", "null"]}, "unit": {"type": "string"},
+      "min": {"type": ["number", "null"]}, "max": {"type": ["number", "null"]}, "provenance": {"type": "string"}
+    }}},
+    "parameters": {"type": "array", "items": {"type": "object", "required": ["name"], "properties": {
+      "name": {"type": "string"}, "value": {"type": ["number", "null"]}, "unit": {"type": "string"},
+      "provenance": {"type": "string"}, "min": {"type": ["number", "null"]}, "max": {"type": ["number", "null"]}, "uncertainty": {"type": ["object", "null"]}
+    }}},
+    "mechanisms": {"type": "array", "items": {"type": "object", "required": ["id"], "properties": {
+      "id": {"type": "string"}, "version": {"type": "string"}, "family": {"type": "string"},
+      "kind": {"enum": ["ode", "force", "algebraic", "discrete_update", "event", "gravity"]},
+      "target": {"type": ["string", "null"]}, "parameters": {"type": "array"},
+      "inputs": {"type": "array"}, "bindings": {"type": "object"},
+      "derivatives": {"type": "object", "additionalProperties": {"type": "string"}},
+      "force": {"type": ["string", "null"]}, "expression": {"type": ["string", "null"]},
+      "equations": {"type": "object"}, "guard": {"type": ["string", "null"]},
+      "effects": {"type": "array"}, "priority": {"type": "integer"},
+      "supported_methods": {"type": "array", "items": {"type": "string"}},
+      "applicability": {"type": "object"}, "evidence": {"type": "array"},
+      "limitations": {"type": "array", "items": {"type": "string"}},
+      "validation_scope": {"type": "object"}, "uncertainty": {"type": ["object", "null"]},
+      "enabled": {"type": "boolean"}, "backend_owned": {"type": "boolean"}, "provenance": {"type": "string"}
+    }}},
+    "actions": {"type": "array", "items": {"type": "object", "required": ["id", "kind"], "properties": {
+      "id": {"type": "string"}, "kind": {"enum": ["set_scalar", "set_control", "set_discrete", "apply_impulse", "set_velocity", "set_force", "noop"]},
+      "target": {"type": ["string", "null"]}, "component": {"type": ["string", "null"]}, "unit": {"type": "string"},
+      "min": {"type": ["number", "null"]}, "max": {"type": ["number", "null"]}, "at_local": {"type": ["array", "null"]}
+    }}},
+    "joints": {"type": "array", "items": {"type": "object", "required": ["id", "kind", "entity_a", "entity_b"], "properties": {
+      "id": {"type": "string"}, "kind": {"enum": ["fixed", "revolute", "spherical", "prismatic"]},
+      "entity_a": {"type": "string"}, "entity_b": {"type": "string"},
+      "anchor_a": {"type": "array", "minItems": 3, "maxItems": 3}, "anchor_b": {"type": "array", "minItems": 3, "maxItems": 3},
+      "axis": {"type": "array", "minItems": 3, "maxItems": 3}, "limits": {"type": ["array", "null"]},
+      "motor": {"type": ["object", "null"]}, "contacts_enabled": {"type": "boolean"}
+    }}},
+    "constraints": {"type": "array"}, "invariants": {"type": "array"},
+    "relationships": {"type": "array", "items": {"type": "object", "required": ["id", "relation", "entities"], "properties": {
+      "relation": {"enum": ["above", "below", "inside", "outside", "near", "far", "on_top_of", "attached_to", "intersecting", "facing", "between"]},
+      "entities": {"type": "array", "items": {"type": "string"}, "minItems": 2, "maxItems": 3},
+      "mode": {"enum": ["exact", "region", "sampled", "constraint"]}, "clearance": {"$ref": "#/$defs/quantity"}, "threshold": {"$ref": "#/$defs/quantity"}
+    }}},
+    "observations": {"type": "array"}, "uncertainty": {"type": "array"}, "validation_scope": {"type": "object"},
+    "provenance": {"type": "object"}, "reward": {"type": ["string", "null"]}, "termination": {"type": ["string", "null"]},
+    "memory_refs": {"type": "array", "items": {"type": "string"}}
+  },
+  "$defs": {
+    "quantity": {"type": "object", "properties": {
+      "value": {"type": ["number", "null"]}, "unit": {"type": "string"}, "provenance": {"type": "string"},
+      "uncertainty": {"type": ["object", "null"]}, "note": {"type": ["string", "null"]}, "source": {"type": ["string", "null"]}
+    }},
+    "vec_quantity": {"type": "object", "properties": {
+      "value": {"type": ["array", "null"], "items": {"type": "number"}, "minItems": 3, "maxItems": 3},
+      "unit": {"type": "string"}, "provenance": {"type": "string"}, "uncertainty": {"type": ["object", "null"]}
+    }},
+    "transform": {"type": "object", "properties": {
+      "translation": {"type": "array", "items": {"type": "number"}, "minItems": 3, "maxItems": 3},
+      "rotation": {"type": "array", "items": {"type": "number"}, "minItems": 4, "maxItems": 4, "description": "scalar-first quaternion (w,x,y,z)"},
+      "scale": {"type": "array", "items": {"type": "number"}, "minItems": 3, "maxItems": 3}
+    }},
+    "shape": {"type": "object", "required": ["shape"], "properties": {"shape": {"enum": ["point", "line", "plane", "sphere", "box", "capsule", "cylinder", "convex", "mesh", "compound"]}}, "additionalProperties": true}
+  }
+}

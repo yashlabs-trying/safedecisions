@@ -1,0 +1,15 @@
+{
+  "library_version": "0.1.0",
+  "note": "Parameterized equation-based mechanism templates inspired by OpenModelica-style declarative components. Bindings map template inputs to world state/controls/parameters. Families are reused by scenes and by the equation discovery compiler.",
+  "mechanisms": [
+    {"family": "gravity", "template": {"kind": "ode", "inputs": [{"name": "v", "value_type": "scalar", "unit": "m/s"}], "derivatives": {"v": "-g"}, "parameters": [{"name": "g", "unit": "m/s^2"}]}, "assumptions": ["uniform field", "no drag"]},
+    {"family": "constant_acceleration", "template": {"kind": "ode", "derivatives": {"v": "a"}, "parameters": [{"name": "a", "unit": "m/s^2"}]}, "assumptions": ["constant inertial acceleration"]},
+    {"family": "spring", "template": {"kind": "ode", "derivatives": {"v": "-(k*x + c*v)/m"}, "parameters": [{"name": "k", "unit": "N/m"}, {"name": "c", "unit": "N*s/m"}, {"name": "m", "unit": "kg"}]}, "assumptions": ["Hooke's law", "linear damping", "small displacements"]},
+    {"family": "damper", "template": {"kind": "force", "force": "-c*vel", "parameters": [{"name": "c", "unit": "N*s/m"}]}, "assumptions": ["linear viscous drag in world frame"]},
+    {"family": "drag", "template": {"kind": "force", "force": "-0.5*rho*Cd*A*norm(vel)*vel", "parameters": [{"name": "rho", "unit": "kg/m^3"}, {"name": "Cd", "unit": "1"}, {"name": "A", "unit": "m^2"}]}, "assumptions": ["quadratic drag", "constant fluid properties"]},
+    {"family": "friction", "template": {"kind": "algebraic", "equations": {"force_magnitude": "mu*N"}, "parameters": [{"name": "mu", "unit": "1"}, {"name": "N", "unit": "N"}]}, "assumptions": ["Coulomb friction", "normal load supplied"]},
+    {"family": "oscillation", "template": {"kind": "ode", "derivatives": {"x": "v", "v": "-omega0^2*x"}, "parameters": [{"name": "omega0", "unit": "1/s"}]}, "assumptions": ["undamped linear oscillator"]},
+    {"family": "thermal_newton_cooling", "template": {"kind": "ode", "derivatives": {"T": "-k*(T - Tamb)"}, "parameters": [{"name": "k", "unit": "1/s"}, {"name": "Tamb", "unit": "K"}]}, "assumptions": ["lumped thermal capacitance", "constant ambient temperature"]},
+    {"family": "energy_transfer", "template": {"kind": "ode", "derivatives": {"E1": "-r12*E1 + r21*E2", "E2": "r12*E1 - r21*E2 - loss*E2"}, "parameters": [{"name": "r12", "unit": "1/s"}, {"name": "r21", "unit": "1/s"}, {"name": "loss", "unit": "1/s"}]}, "assumptions": ["linear two-compartment transfer", "loss proportional to E2"]}
+  ]
+}

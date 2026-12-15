@@ -1,0 +1,147 @@
+{
+  "ir_version": "0.1.0",
+  "name": "coupled_thermal",
+  "description": "Spatial IR world compiled from discovered equations (library=poly_trig, expanded=False).",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "angle": "rad",
+    "up_axis": "Z",
+    "handedness": "right"
+  },
+  "backend": {
+    "kind": "internal",
+    "method": "rk4",
+    "dt": 0.01,
+    "substeps": 1
+  },
+  "parameters": [
+    {
+      "name": "p_T1_0",
+      "value": 14.966509264837912,
+      "unit": "s^-1*rad^1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `1` in d(T1)/dt"
+    },
+    {
+      "name": "p_T1_1",
+      "value": -0.5486538354830597,
+      "unit": "s^-1*rad^1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `T1` in d(T1)/dt"
+    },
+    {
+      "name": "p_T1_2",
+      "value": 0.4987654711886841,
+      "unit": "s^-1*rad^1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `T2` in d(T1)/dt"
+    },
+    {
+      "name": "p_T2_0",
+      "value": 29.92947330826556,
+      "unit": "s^-1*rad^1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `1` in d(T2)/dt"
+    },
+    {
+      "name": "p_T2_1",
+      "value": 0.49876547142860655,
+      "unit": "s^-1*rad^1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `T1` in d(T2)/dt"
+    },
+    {
+      "name": "p_T2_2",
+      "value": -0.5985303823738698,
+      "unit": "s^-1*rad^1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `T2` in d(T2)/dt"
+    }
+  ],
+  "state": {
+    "scalars": [
+      {
+        "name": "T1",
+        "unit": "K",
+        "initial": null,
+        "provenance": "unknown"
+      },
+      {
+        "name": "T2",
+        "unit": "K",
+        "initial": null,
+        "provenance": "unknown"
+      }
+    ]
+  },
+  "controls": [],
+  "mechanisms": [
+    {
+      "id": "discovered_coupled_thermal",
+      "version": "1.0.0",
+      "family": "discovered_ode",
+      "kind": "ode",
+      "description": "Equations discovered offline from observations; see evidence and limitations.",
+      "inputs": [
+        {
+          "name": "T1",
+          "value_type": "scalar",
+          "unit": "K"
+        },
+        {
+          "name": "T2",
+          "value_type": "scalar",
+          "unit": "K"
+        }
+      ],
+      "parameters": [],
+      "derivatives": {
+        "T1": "p_T1_0 + p_T1_1*T1 + p_T1_2*T2",
+        "T2": "p_T2_0 + p_T2_1*T1 + p_T2_2*T2"
+      },
+      "supported_methods": [
+        "rk4",
+        "semi_implicit"
+      ],
+      "applicability": {
+        "condition": "true",
+        "scope": "within discovered feature library and observed domain"
+      },
+      "evidence": [
+        {
+          "id": "synthetic:coupled_thermal:budget250",
+          "kind": "observations"
+        }
+      ],
+      "limitations": [
+        "Learned from finite synthetic observations; not externally validated against real-world measurements.",
+        "Feature library prior: poly plus sin(x_i) and cos(x_i) only for angle-dimensioned or dimensionless variables.",
+        "Only validated within the declared state/parameter/control domain."
+      ],
+      "validation_scope": {
+        "validated_against": [
+          "held-out synthetic trajectories"
+        ],
+        "horizon_s": 8.0,
+        "methods": [
+          "rk4"
+        ],
+        "assumptions": [
+          "state variables as listed; controls included as features where applicable"
+        ],
+        "limitations": [
+          "extrapolation outside supplied feature library and observed range is unsupported"
+        ]
+      },
+      "provenance": "learned",
+      "enabled": true
+    }
+  ],
+  "provenance": {
+    "kind": "learned",
+    "source": "offline sparse equation discovery",
+    "notes": "validation_nrmse={'T1': 1.917877913062997e-08, 'T2': 2.0823664595655767e-08}"
+  }
+}

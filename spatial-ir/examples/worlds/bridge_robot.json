@@ -1,0 +1,43 @@
+{
+  "ir_version": "0.1.0",
+  "name": "bridge_robot_payload",
+  "description": "Thrust-controlled payload on a frictionless rail. Physical execution in Spatial IR; workflow state in Graph IR.",
+  "units": {"length": "m", "mass": "kg", "time": "s", "angle": "rad", "up_axis": "Z", "handedness": "right"},
+  "backend": {"kind": "internal", "method": "rk4", "dt": 0.05, "substeps": 1},
+  "controls": [
+    {"name": "u", "value": 0.0, "unit": "N", "min": 0.0, "max": 20.0, "provenance": "modeled", "description": "robotic push force on payload"}
+  ],
+  "entities": [
+    {
+      "id": "payload", "entity_type": "payload", "kind": "rigid_body",
+      "transform": {"translation": [0.0, 0.0, 0.0], "rotation": [1.0, 0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0]},
+      "geometry": {"shape": "box", "half_extents": [0.2, 0.2, 0.2]},
+      "mass": {"value": 2.0, "unit": "kg", "provenance": "modeled"},
+      "center_of_mass": [0.0, 0.0, 0.0],
+      "inertia": {"tensor": [[0.0533333333, 0.0, 0.0], [0.0, 0.0533333333, 0.0], [0.0, 0.0, 0.0533333333]], "unit": "kg*m^2", "provenance": "derived", "note": "solid cube about center: (1/6) m a^2 with side 0.4 m, m=2"},
+      "collision": {"enabled": false},
+      "linear_velocity": {"value": [0.0, 0.0, 0.0], "unit": "m/s", "provenance": "modeled"},
+      "angular_velocity": {"value": [0.0, 0.0, 0.0], "unit": "rad/s", "provenance": "modeled"},
+      "provenance": {"kind": "modeled", "source": "bridge demonstration"}
+    }
+  ],
+  "mechanisms": [{
+    "id": "push_force", "version": "1.0.0", "family": "controlled_force", "kind": "force",
+    "description": "Translational force u along +x applied to the payload.",
+    "target": "payload",
+    "force": "u*vec(1, 0, 0)",
+    "supported_methods": ["rk4", "semi_implicit", "verlet"],
+    "applicability": {"condition": "true", "scope": "rigid payload, no friction, 1D motion"},
+    "limitations": ["no rotational dynamics in the core backend", "no contact/friction with the rail", "ideal force source"],
+    "validation_scope": {"validated_against": ["F=ma integration"], "horizon_s": 100.0, "methods": ["rk4"]},
+    "provenance": "modeled", "enabled": true
+  }],
+  "actions": [
+    {"id": "set_push", "name": "set_push", "kind": "set_control", "target": "u", "unit": "N", "min": 0.0, "max": 20.0, "description": "set robot push force"}
+  ],
+  "observations": [
+    {"id": "payload_x", "kind": "entity_position", "target": "payload", "property": "x", "unit": "m", "observable": true},
+    {"id": "payload_vx", "kind": "entity_velocity", "target": "payload", "property": "x", "unit": "m/s", "observable": true}
+  ],
+  "validation_scope": {"validated_against": ["analytic constant-force kinematics"], "horizon_s": 10.0, "methods": ["rk4"]}
+}

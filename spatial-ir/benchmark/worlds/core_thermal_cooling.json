@@ -1,0 +1,103 @@
+{
+ "ir_version": "0.1.0",
+ "name": "core_thermal_cooling",
+ "units": {
+  "length": "m",
+  "mass": "kg",
+  "time": "s",
+  "angle": "rad",
+  "up_axis": "Z",
+  "handedness": "right"
+ },
+ "backend": {
+  "kind": "internal",
+  "method": "rk4",
+  "dt": 0.005,
+  "substeps": 1,
+  "precision": "f64"
+ },
+ "parameters": [
+  {
+   "name": "k",
+   "value": 0.35,
+   "unit": "1/s",
+   "provenance": "modeled"
+  },
+  {
+   "name": "Tamb",
+   "value": 293.0,
+   "unit": "K",
+   "provenance": "modeled"
+  },
+  {
+   "name": "C",
+   "value": 100.0,
+   "unit": "J/K",
+   "provenance": "modeled"
+  }
+ ],
+ "controls": [],
+ "state": {
+  "scalars": [
+   {
+    "name": "T",
+    "unit": "K",
+    "initial": 330.0,
+    "provenance": "modeled"
+   }
+  ]
+ },
+ "mechanisms": [
+  {
+   "id": "core_thermal_cooling_ode",
+   "version": "1.0.0",
+   "family": "ode",
+   "kind": "ode",
+   "inputs": [
+    {
+     "name": "T",
+     "value_type": "scalar",
+     "unit": "K"
+    }
+   ],
+   "derivatives": {
+    "T": "-k*(T - Tamb)"
+   },
+   "supported_methods": [
+    "rk4",
+    "semi_implicit",
+    "verlet"
+   ],
+   "applicability": {
+    "condition": "true",
+    "scope": "benchmark reference scenario"
+   },
+   "limitations": [
+    "synthetic benchmark world"
+   ],
+   "validation_scope": {
+    "validated_against": [
+     "analytic/numerical reference"
+    ]
+   },
+   "provenance": "modeled",
+   "enabled": true
+  }
+ ],
+ "actions": [],
+ "invariants": [
+  {
+   "id": "thermal_energy",
+   "kind": "energy",
+   "expression": "C*T",
+   "isolated": false,
+   "tolerance": 1e-06,
+   "relative_tolerance": 1e-08,
+   "dissipation": "C*k*(T - Tamb)",
+   "assumptions": [
+    "ambient heat loss"
+   ]
+  }
+ ],
+ "events": []
+}

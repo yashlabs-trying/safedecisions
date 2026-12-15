@@ -1,0 +1,21 @@
+{
+  "rust_build": "cd spatial-ir && cargo build --release --bins",
+  "rust_tests": "cd spatial-ir && cargo test --workspace",
+  "core_cli_validate": "spatial-ir/target/release/spatial-ir-cli validate spatial-ir/examples/worlds/free_fall.json",
+  "representation_checks": "spatial-ir/target/debug/representation-check",
+  "physics_bench": ".venv/bin/python spatial-ir/python/physics_bench.py",
+  "scene_import_eval": ".venv/bin/python spatial-ir/python/scene_eval.py",
+  "usd_scene_authoring": ".venv/bin/python spatial-ir/python/make_usd_scene.py",
+  "discovery_sealed_run": ".venv/bin/python spatial-ir/python/run_discovery.py",
+  "hidden_state": ".venv/bin/python -c \"import sys;sys.path.insert(0,'spatial-ir/python');from spatial_ir_lab import hidden_state;import json;print(json.dumps(hidden_state.evaluate_hidden_environments(1000),indent=2))\"",
+  "long_horizon": ".venv/bin/python spatial-ir/python/long_horizon.py",
+  "hallucination_stress": ".venv/bin/python spatial-ir/python/hallucination_stress.py",
+  "performance": ".venv/bin/python spatial-ir/python/performance_bench.py",
+  "ablation_extras": ".venv/bin/python spatial-ir/python/ablation_extras.py",
+  "agent_experiment": "spatial-ir/target/release/agent-experiment",
+  "symbolic_bridge_demo": "cd spatial-ir && cargo run -p spatial-ir-bridge --release --quiet",
+  "snapshot_qualification": "spatial-ir/target/release/snapshot-qualification && spatial-ir/target/release/rapier-snapshot-qual",
+  "branch_benchmarks": "cd spatial-ir && ./target/release/branch-bench examples/worlds/free_fall.json 20 && ./target/release/rapier-branch-bench examples/worlds/rapier_bounce.json 5",
+  "bridge_lake_scenario": "spatial-ir/target/release/rapier-sim spatial-ir/examples/worlds/bridge_lake_person_scenario_A.json 500 0.002 --out reports/spatial-ir/raw/trace_bridge_lake_person_scenario_A.json",
+  "note": "Commands assume repository root /Users/harshvardhansinghshekhawat/spatial-ir-research and .venv at root; Python packages installed via uv (numpy, scipy, scikit-learn, pysindy, mujoco, usd-core)."
+}

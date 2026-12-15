@@ -1,0 +1,185 @@
+{
+  "ir_version": "0.1.0",
+  "name": "coupled_oscillators",
+  "description": "Spatial IR world compiled from discovered equations (library=poly_trig, expanded=False).",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "angle": "rad",
+    "up_axis": "Z",
+    "handedness": "right"
+  },
+  "backend": {
+    "kind": "internal",
+    "method": "rk4",
+    "dt": 0.01,
+    "substeps": 1
+  },
+  "parameters": [
+    {
+      "name": "p_x1_0",
+      "value": 0.9997428475084086,
+      "unit": "1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `v1` in d(x1)/dt"
+    },
+    {
+      "name": "p_x2_0",
+      "value": 0.9997803769227129,
+      "unit": "1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `v2` in d(x2)/dt"
+    },
+    {
+      "name": "p_v1_0",
+      "value": -4.998787260559435,
+      "unit": "s^-2",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `x1` in d(v1)/dt"
+    },
+    {
+      "name": "p_v1_1",
+      "value": 1.9997476606187643,
+      "unit": "s^-2",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `x2` in d(v1)/dt"
+    },
+    {
+      "name": "p_v1_2",
+      "value": -0.09998371044116634,
+      "unit": "s^-1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `v1` in d(v1)/dt"
+    },
+    {
+      "name": "p_v2_0",
+      "value": 1.9997481668790902,
+      "unit": "s^-2",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `x1` in d(v2)/dt"
+    },
+    {
+      "name": "p_v2_1",
+      "value": -6.998538473475736,
+      "unit": "s^-2",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `x2` in d(v2)/dt"
+    },
+    {
+      "name": "p_v2_2",
+      "value": -0.14998636117110142,
+      "unit": "s^-1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `v2` in d(v2)/dt"
+    }
+  ],
+  "state": {
+    "scalars": [
+      {
+        "name": "x1",
+        "unit": "m",
+        "initial": null,
+        "provenance": "unknown"
+      },
+      {
+        "name": "x2",
+        "unit": "m",
+        "initial": null,
+        "provenance": "unknown"
+      },
+      {
+        "name": "v1",
+        "unit": "m/s",
+        "initial": null,
+        "provenance": "unknown"
+      },
+      {
+        "name": "v2",
+        "unit": "m/s",
+        "initial": null,
+        "provenance": "unknown"
+      }
+    ]
+  },
+  "controls": [],
+  "mechanisms": [
+    {
+      "id": "discovered_coupled_oscillators",
+      "version": "1.0.0",
+      "family": "discovered_ode",
+      "kind": "ode",
+      "description": "Equations discovered offline from observations; see evidence and limitations.",
+      "inputs": [
+        {
+          "name": "x1",
+          "value_type": "scalar",
+          "unit": "m"
+        },
+        {
+          "name": "x2",
+          "value_type": "scalar",
+          "unit": "m"
+        },
+        {
+          "name": "v1",
+          "value_type": "scalar",
+          "unit": "m/s"
+        },
+        {
+          "name": "v2",
+          "value_type": "scalar",
+          "unit": "m/s"
+        }
+      ],
+      "parameters": [],
+      "derivatives": {
+        "x1": "p_x1_0*v1",
+        "x2": "p_x2_0*v2",
+        "v1": "p_v1_0*x1 + p_v1_1*x2 + p_v1_2*v1",
+        "v2": "p_v2_0*x1 + p_v2_1*x2 + p_v2_2*v2"
+      },
+      "supported_methods": [
+        "rk4",
+        "semi_implicit"
+      ],
+      "applicability": {
+        "condition": "true",
+        "scope": "within discovered feature library and observed domain"
+      },
+      "evidence": [
+        {
+          "id": "synthetic:coupled_oscillators:budget250",
+          "kind": "observations"
+        }
+      ],
+      "limitations": [
+        "Learned from finite synthetic observations; not externally validated against real-world measurements.",
+        "Feature library prior: poly plus sin(x_i) and cos(x_i) only for angle-dimensioned or dimensionless variables.",
+        "Only validated within the declared state/parameter/control domain."
+      ],
+      "validation_scope": {
+        "validated_against": [
+          "held-out synthetic trajectories"
+        ],
+        "horizon_s": 5.0,
+        "methods": [
+          "rk4"
+        ],
+        "assumptions": [
+          "state variables as listed; controls included as features where applicable"
+        ],
+        "limitations": [
+          "extrapolation outside supplied feature library and observed range is unsupported"
+        ]
+      },
+      "provenance": "learned",
+      "enabled": true
+    }
+  ],
+  "provenance": {
+    "kind": "learned",
+    "source": "offline sparse equation discovery",
+    "notes": "validation_nrmse={'x1': 4.73183334091427e-05, 'x2': 3.08492004896432e-05, 'v1': 4.3448224486701695e-06, 'v2': 2.573797677453821e-06}"
+  }
+}

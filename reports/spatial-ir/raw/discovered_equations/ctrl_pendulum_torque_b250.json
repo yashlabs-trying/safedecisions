@@ -1,0 +1,140 @@
+{
+  "ir_version": "0.1.0",
+  "name": "ctrl_pendulum_torque",
+  "description": "Spatial IR world compiled from discovered equations (library=poly_trig, expanded=False).",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "angle": "rad",
+    "up_axis": "Z",
+    "handedness": "right"
+  },
+  "backend": {
+    "kind": "internal",
+    "method": "rk4",
+    "dt": 0.01,
+    "substeps": 1
+  },
+  "parameters": [
+    {
+      "name": "p_theta_0",
+      "value": 0.9998299439597398,
+      "unit": "1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `omega` in d(theta)/dt"
+    },
+    {
+      "name": "p_omega_0",
+      "value": -0.09999985679469098,
+      "unit": "m^1*s^-1*rad^-1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `omega` in d(omega)/dt"
+    },
+    {
+      "name": "p_omega_1",
+      "value": 0.999829627117693,
+      "unit": "m^1*rad^-1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `tau` in d(omega)/dt"
+    },
+    {
+      "name": "p_omega_2",
+      "value": -9.808331436692269,
+      "unit": "m^1*s^-2",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `sin(theta)` in d(omega)/dt"
+    }
+  ],
+  "state": {
+    "scalars": [
+      {
+        "name": "theta",
+        "unit": "rad",
+        "initial": null,
+        "provenance": "unknown"
+      },
+      {
+        "name": "omega",
+        "unit": "rad/s",
+        "initial": null,
+        "provenance": "unknown"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "name": "tau",
+      "unit": "rad/s^2",
+      "value": null,
+      "provenance": "unknown"
+    }
+  ],
+  "mechanisms": [
+    {
+      "id": "discovered_ctrl_pendulum_torque",
+      "version": "1.0.0",
+      "family": "discovered_ode",
+      "kind": "ode",
+      "description": "Equations discovered offline from observations; see evidence and limitations.",
+      "inputs": [
+        {
+          "name": "theta",
+          "value_type": "scalar",
+          "unit": "rad"
+        },
+        {
+          "name": "omega",
+          "value_type": "scalar",
+          "unit": "rad/s"
+        }
+      ],
+      "parameters": [],
+      "derivatives": {
+        "theta": "p_theta_0*omega",
+        "omega": "p_omega_0*omega + p_omega_1*tau + p_omega_2*(sin(theta))"
+      },
+      "supported_methods": [
+        "rk4",
+        "semi_implicit"
+      ],
+      "applicability": {
+        "condition": "true",
+        "scope": "within discovered feature library and observed domain"
+      },
+      "evidence": [
+        {
+          "id": "synthetic:ctrl_pendulum_torque:budget250",
+          "kind": "observations"
+        }
+      ],
+      "limitations": [
+        "Learned from finite synthetic observations; not externally validated against real-world measurements.",
+        "Feature library prior: poly plus sin(x_i) and cos(x_i) only for angle-dimensioned or dimensionless variables.",
+        "Only validated within the declared state/parameter/control domain."
+      ],
+      "validation_scope": {
+        "validated_against": [
+          "held-out synthetic trajectories"
+        ],
+        "horizon_s": 5.0,
+        "methods": [
+          "rk4"
+        ],
+        "assumptions": [
+          "state variables as listed; controls included as features where applicable"
+        ],
+        "limitations": [
+          "extrapolation outside supplied feature library and observed range is unsupported"
+        ]
+      },
+      "provenance": "learned",
+      "enabled": true
+    }
+  ],
+  "provenance": {
+    "kind": "learned",
+    "source": "offline sparse equation discovery",
+    "notes": "validation_nrmse={'theta': 5.9966114882336765e-06, 'omega': 3.1049218229475574e-06}"
+  }
+}

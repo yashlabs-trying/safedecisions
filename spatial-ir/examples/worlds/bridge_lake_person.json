@@ -1,0 +1,340 @@
+{
+  "ir_version": "0.1.0",
+  "name": "bridge_lake_person",
+  "description": "Demonstration environment: simplified person on a rigid bridge over a lake region. Unknown physical parameters are preserved as unknown; no rendering; no claim of biomechanics, structural engineering or fluid dynamics.",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "angle": "rad",
+    "up_axis": "Z",
+    "handedness": "right"
+  },
+  "backend": {
+    "kind": "rapier",
+    "gravity": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "owns_gravity": true,
+    "precision": "f32",
+    "method": "backend",
+    "dt": 0.002,
+    "substeps": 4,
+    "solver_iterations": 4
+  },
+  "entities": [
+    {
+      "id": "person",
+      "entity_type": "simplified_person",
+      "kind": "rigid_body",
+      "transform": {
+        "translation": [
+          0.0,
+          0.0,
+          0.95
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "geometry": {
+        "shape": "capsule",
+        "radius": 0.25,
+        "half_height": 0.5
+      },
+      "mass": {
+        "value": null,
+        "unit": "kg",
+        "provenance": "unknown",
+        "note": "real person mass is not observed"
+      },
+      "center_of_mass": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "collision": {
+        "enabled": true,
+        "friction": {
+          "value": null,
+          "unit": "1",
+          "provenance": "unknown"
+        },
+        "restitution": {
+          "value": null,
+          "unit": "1",
+          "provenance": "unknown"
+        }
+      },
+      "linear_velocity": {
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unit": "m/s",
+        "provenance": "conditional",
+        "note": "standing-still scenario assumption"
+      },
+      "angular_velocity": {
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unit": "rad/s",
+        "provenance": "conditional",
+        "note": "standing-still scenario assumption"
+      },
+      "internal_state": {
+        "standing": {
+          "value": 1.0,
+          "unit": "1",
+          "provenance": "conditional",
+          "note": "discrete stance condition represented numerically for prototype"
+        }
+      },
+      "evidence": [],
+      "uncertainty": [],
+      "provenance": {
+        "kind": "modeled",
+        "source": "bridge-lake benchmark scene",
+        "assumptions": [
+          "single rigid capsule approximates a person",
+          "joints not modeled in this initial environment"
+        ]
+      }
+    },
+    {
+      "id": "bridge",
+      "entity_type": "bridge",
+      "kind": "static",
+      "transform": {
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "geometry": {
+        "shape": "box",
+        "half_extents": [
+          3.0,
+          1.0,
+          0.2
+        ]
+      },
+      "collision": {
+        "enabled": true,
+        "friction": {
+          "value": null,
+          "unit": "1",
+          "provenance": "unknown"
+        },
+        "restitution": {
+          "value": null,
+          "unit": "1",
+          "provenance": "unknown"
+        }
+      },
+      "material": {
+        "name": "unknown bridge deck",
+        "provenance": "unknown"
+      },
+      "provenance": {
+        "kind": "modeled",
+        "source": "bridge-lake benchmark scene",
+        "assumptions": [
+          "rigid bridge deck; no structural elasticity or failure",
+          "fixed supports"
+        ]
+      }
+    },
+    {
+      "id": "lake",
+      "entity_type": "lake_region",
+      "kind": "region",
+      "transform": {
+        "translation": [
+          0.0,
+          0.0,
+          -2.5
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "geometry": {
+        "shape": "box",
+        "half_extents": [
+          8.0,
+          6.0,
+          1.0
+        ]
+      },
+      "internal_state": {
+        "fluid_density": {
+          "value": null,
+          "unit": "kg/m^3",
+          "provenance": "unknown",
+          "note": "density not supplied; buoyancy unsupported without it"
+        },
+        "depth": {
+          "value": 2.0,
+          "unit": "m",
+          "provenance": "modeled",
+          "note": "geometric region depth only"
+        }
+      },
+      "provenance": {
+        "kind": "modeled",
+        "source": "bridge-lake benchmark scene",
+        "assumptions": [
+          "lake represented as a geometric region only; no fluid dynamics"
+        ]
+      }
+    }
+  ],
+  "mechanisms": [],
+  "actions": [],
+  "relationships": [
+    {
+      "id": "person_on_bridge",
+      "relation": "on_top_of",
+      "entities": [
+        "person",
+        "bridge"
+      ],
+      "mode": "constraint",
+      "tolerance": 0.01,
+      "provenance": "modeled"
+    },
+    {
+      "id": "person_above_lake",
+      "relation": "above",
+      "entities": [
+        "person",
+        "lake"
+      ],
+      "mode": "constraint",
+      "clearance": {
+        "value": 0.0,
+        "unit": "m",
+        "provenance": "modeled"
+      },
+      "tolerance": 0.01,
+      "provenance": "modeled"
+    }
+  ],
+  "observations": [
+    {
+      "id": "person_x",
+      "kind": "entity_position",
+      "target": "person",
+      "property": "x",
+      "unit": "m",
+      "observable": true
+    },
+    {
+      "id": "person_y",
+      "kind": "entity_position",
+      "target": "person",
+      "property": "y",
+      "unit": "m",
+      "observable": true
+    },
+    {
+      "id": "person_z",
+      "kind": "entity_position",
+      "target": "person",
+      "property": "z",
+      "unit": "m",
+      "observable": true
+    },
+    {
+      "id": "person_vz",
+      "kind": "entity_velocity",
+      "target": "person",
+      "property": "z",
+      "unit": "m/s",
+      "observable": true
+    }
+  ],
+  "uncertainty": [
+    {
+      "id": "u_mass",
+      "target": "person.mass",
+      "kind": "epistemic",
+      "statement": "person mass unknown"
+    },
+    {
+      "id": "u_friction",
+      "target": "person/bridge collision friction",
+      "kind": "epistemic",
+      "statement": "surface friction unknown"
+    },
+    {
+      "id": "u_restitution",
+      "target": "person/bridge restitution",
+      "kind": "epistemic",
+      "statement": "restitution unknown"
+    },
+    {
+      "id": "u_inertia",
+      "target": "person.inertia",
+      "kind": "epistemic",
+      "statement": "inertia tensor unknown"
+    },
+    {
+      "id": "u_fluid",
+      "target": "lake.fluid_density",
+      "kind": "epistemic",
+      "statement": "fluid density unknown; buoyancy not modeled"
+    }
+  ],
+  "validation_scope": {
+    "validated_against": [],
+    "limitations": [
+      "rigid bridge only",
+      "no human biomechanics",
+      "no fluid dynamics",
+      "no structural safety claims"
+    ]
+  },
+  "provenance": {
+    "kind": "modeled",
+    "source": "bridge-lake demonstration",
+    "assumptions": [
+      "simplified rigid-body representation"
+    ]
+  }
+}

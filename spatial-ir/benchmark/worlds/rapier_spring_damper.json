@@ -1,0 +1,156 @@
+{
+ "ir_version": "0.1.0",
+ "name": "rapier_spring_damper",
+ "units": {
+  "length": "m",
+  "mass": "kg",
+  "time": "s",
+  "angle": "rad",
+  "up_axis": "Z",
+  "handedness": "right"
+ },
+ "backend": {
+  "kind": "rapier",
+  "gravity": [
+   0,
+   0,
+   0
+  ],
+  "owns_gravity": true,
+  "precision": "f32",
+  "method": "backend",
+  "dt": 0.002,
+  "substeps": 1,
+  "solver_iterations": 4
+ },
+ "entities": [
+  {
+   "id": "ball",
+   "kind": "rigid_body",
+   "parent": null,
+   "transform": {
+    "translation": [
+     1.0,
+     0,
+     0
+    ],
+    "rotation": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "geometry": {
+    "shape": "sphere",
+    "radius": 0.1
+   },
+   "mass": {
+    "value": 1.0,
+    "unit": "kg",
+    "provenance": "modeled"
+   },
+   "center_of_mass": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inertia": {
+    "tensor": [
+     [
+      0.004000000000000001,
+      0,
+      0
+     ],
+     [
+      0,
+      0.004000000000000001,
+      0
+     ],
+     [
+      0,
+      0,
+      0.004000000000000001
+     ]
+    ],
+    "unit": "kg*m^2",
+    "provenance": "derived",
+    "note": "solid shape uniform-density tensor used for benchmark"
+   },
+   "linear_velocity": {
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": "m/s",
+    "provenance": "modeled"
+   },
+   "angular_velocity": {
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": "rad/s",
+    "provenance": "modeled"
+   },
+   "collision": {
+    "enabled": false
+   },
+   "provenance": {
+    "kind": "modeled",
+    "source": "benchmark generator"
+   }
+  }
+ ],
+ "mechanisms": [
+  {
+   "id": "spring_damper",
+   "version": "1.0.0",
+   "family": "force",
+   "kind": "force",
+   "target": "ball",
+   "force": "-k*pos - c*vel",
+   "parameters": [
+    {
+     "name": "k",
+     "value": 4.0,
+     "unit": "N/m",
+     "provenance": "modeled"
+    },
+    {
+     "name": "c",
+     "value": 0.3,
+     "unit": "N*s/m",
+     "provenance": "modeled"
+    }
+   ],
+   "applicability": {
+    "condition": "true",
+    "scope": "benchmark force mechanism"
+   },
+   "limitations": [
+    "ideal force, no internal dynamics"
+   ],
+   "validation_scope": {
+    "validated_against": [
+     "analytic reference"
+    ]
+   },
+   "provenance": "modeled",
+   "enabled": true
+  }
+ ],
+ "controls": [],
+ "actions": [],
+ "joints": [],
+ "constraints": [],
+ "observations": [],
+ "parameters": []
+}

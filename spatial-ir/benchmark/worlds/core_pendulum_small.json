@@ -1,0 +1,114 @@
+{
+ "ir_version": "0.1.0",
+ "name": "core_pendulum_small",
+ "units": {
+  "length": "m",
+  "mass": "kg",
+  "time": "s",
+  "angle": "rad",
+  "up_axis": "Z",
+  "handedness": "right"
+ },
+ "backend": {
+  "kind": "internal",
+  "method": "rk4",
+  "dt": 0.005,
+  "substeps": 1,
+  "precision": "f64"
+ },
+ "parameters": [
+  {
+   "name": "g",
+   "value": 9.81,
+   "unit": "m/s^2",
+   "provenance": "modeled"
+  },
+  {
+   "name": "L",
+   "value": 1.0,
+   "unit": "m",
+   "provenance": "modeled"
+  },
+  {
+   "name": "m",
+   "value": 1.0,
+   "unit": "kg",
+   "provenance": "modeled"
+  }
+ ],
+ "controls": [],
+ "state": {
+  "scalars": [
+   {
+    "name": "theta",
+    "unit": "rad",
+    "initial": 0.1,
+    "provenance": "modeled"
+   },
+   {
+    "name": "omega",
+    "unit": "rad/s",
+    "initial": 0.0,
+    "provenance": "modeled"
+   }
+  ]
+ },
+ "mechanisms": [
+  {
+   "id": "core_pendulum_small_ode",
+   "version": "1.0.0",
+   "family": "ode",
+   "kind": "ode",
+   "inputs": [
+    {
+     "name": "theta",
+     "value_type": "scalar",
+     "unit": "rad"
+    },
+    {
+     "name": "omega",
+     "value_type": "scalar",
+     "unit": "rad/s"
+    }
+   ],
+   "derivatives": {
+    "theta": "omega",
+    "omega": "-(g/L)*theta"
+   },
+   "supported_methods": [
+    "rk4",
+    "semi_implicit",
+    "verlet"
+   ],
+   "applicability": {
+    "condition": "true",
+    "scope": "benchmark reference scenario"
+   },
+   "limitations": [
+    "synthetic benchmark world"
+   ],
+   "validation_scope": {
+    "validated_against": [
+     "analytic/numerical reference"
+    ]
+   },
+   "provenance": "modeled",
+   "enabled": true
+  }
+ ],
+ "actions": [],
+ "invariants": [
+  {
+   "id": "E",
+   "kind": "energy",
+   "expression": "0.5*m*L^2*omega^2 + m*g*L*(1 - cos(theta))",
+   "isolated": true,
+   "tolerance": 1e-07,
+   "relative_tolerance": 1e-08,
+   "assumptions": [
+    "benchmark declared assumptions"
+   ]
+  }
+ ],
+ "events": []
+}

@@ -1,0 +1,981 @@
+{
+  "summary": {
+    "total_scenarios": 68,
+    "passed": 68,
+    "core": {
+      "n": 20,
+      "passed": 20
+    },
+    "rapier": {
+      "n": 19,
+      "passed": 19
+    },
+    "representation": {
+      "n": 27,
+      "passed": 27
+    },
+    "cross_engine": {
+      "n": 2,
+      "passed": 2
+    },
+    "tolerances": {
+      "analytic_ode_pos_rel": 0.005,
+      "analytic_ode_vel_rel": 0.01,
+      "analytic_ode_energy_rel": 1e-05,
+      "scipy_ode_pos_rel": 0.01,
+      "rapier_free_fall_rel": 0.02,
+      "rapier_collision_rel": 0.08,
+      "rapier_friction_rel": 0.15,
+      "rapier_incline_rel": 0.15,
+      "rapier_joint_period_rel": 0.15,
+      "rapier_articulated_rel": 0.08,
+      "rapier_force_mechanism_rel": 0.05,
+      "rapier_stacking_abs_m": 0.03,
+      "rapier_penetration_abs_m": 0.01,
+      "mujoco_pendulum_period_rel": 0.15,
+      "mujoco_bounce_apex_rel": 0.15,
+      "mujoco_friction_stop_rel": 0.25
+    },
+    "mujoco_comparisons": [
+      {
+        "comparison": "mujoco_pendulum_period",
+        "mujoco_period_s": 2.0151107433880213,
+        "analytic_nonlinear_period_s": 2.011081847412424
+      },
+      {
+        "comparison": "mujoco_friction_stop",
+        "mujoco_distance_at_stop_time_m": 0.9162078050025063,
+        "analytic_distance_m": 0.9174311926605504
+      }
+    ],
+    "elapsed_s": 0.5326290419998259
+  },
+  "scenarios": [
+    {
+      "scenario": "core_free_fall_rk4",
+      "backend": "core",
+      "level": "A",
+      "family": "free_fall",
+      "metrics": {
+        "pos_rel_error": 1.2567724638756772e-14,
+        "vel_rel_error": 1.810761304179676e-15
+      },
+      "tolerance": 0.005,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "analytic free-fall",
+      "reference": "analytic"
+    },
+    {
+      "scenario": "core_free_fall_symplectic",
+      "backend": "core",
+      "level": "A",
+      "family": "free_fall",
+      "metrics": {
+        "pos_rel_error": 0.0036787500000128315
+      },
+      "tolerance": 0.005,
+      "passed": true,
+      "monitor_violations": 300,
+      "notes": "semi-implicit symplectic Euler",
+      "reference": "analytic"
+    },
+    {
+      "scenario": "core_free_fall_verlet",
+      "backend": "core",
+      "level": "A",
+      "family": "free_fall",
+      "metrics": {
+        "pos_rel_error": 9.681144774731365e-15
+      },
+      "tolerance": 0.005,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "velocity Verlet",
+      "reference": "analytic"
+    },
+    {
+      "scenario": "core_projectile_2d",
+      "backend": "core",
+      "level": "A",
+      "family": "projectile",
+      "metrics": {
+        "x_rel_error": 6.0396132539608514e-15,
+        "z_rel_error": 1.4460654895742664e-14
+      },
+      "tolerance": 0.005,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "analytic projectile",
+      "reference": "analytic"
+    },
+    {
+      "scenario": "core_uniform_accel",
+      "backend": "core",
+      "level": "A",
+      "family": "uniform_acceleration",
+      "metrics": {
+        "x_rel_error": 1.4432899320127035e-15,
+        "v_rel_error": 1.5099033134902129e-15
+      },
+      "tolerance": 0.005,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "analytic kinematic",
+      "reference": "analytic"
+    },
+    {
+      "scenario": "core_constant_velocity",
+      "backend": "core",
+      "level": "A",
+      "family": "constant_velocity",
+      "metrics": {
+        "x_rel_error": 6.661338147750939e-15
+      },
+      "tolerance": 0.005,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "analytic constant velocity",
+      "reference": "analytic"
+    },
+    {
+      "scenario": "core_circular_motion",
+      "backend": "core",
+      "level": "A",
+      "family": "circular_motion",
+      "metrics": {
+        "x_rel_error": 1.522633130690565e-10,
+        "y_rel_error": 2.471758631106269e-10
+      },
+      "tolerance": 0.005,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "harmonically parameterised circular orbit",
+      "reference": "analytic"
+    },
+    {
+      "scenario": "core_spring_harmonic",
+      "backend": "core",
+      "level": "A",
+      "family": "springs",
+      "metrics": {
+        "x_rel_error": 2.5041235751643853e-10,
+        "v_rel_error": 2.74667566468878e-10
+      },
+      "tolerance": 0.005,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "analytic harmonic oscillator",
+      "reference": "analytic"
+    },
+    {
+      "scenario": "core_damped_underdamped",
+      "backend": "core",
+      "level": "A",
+      "family": "damped_oscillators",
+      "metrics": {
+        "x_rel_error": 2.118616948543206e-10,
+        "v_ref_error": 0.009993253398898894
+      },
+      "tolerance": 0.005,
+      "passed": true,
+      "monitor_violations": 12,
+      "notes": "analytic underdamped solution; energy balance includes c*v^2",
+      "reference": "analytic"
+    },
+    {
+      "scenario": "core_damped_overdamped",
+      "backend": "core",
+      "level": "A",
+      "family": "damped_oscillators",
+      "metrics": {
+        "x_rel_error": 1.0219713963977028e-11
+      },
+      "tolerance": 0.005,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "analytic overdamped solution",
+      "reference": "analytic"
+    },
+    {
+      "scenario": "core_pendulum_small",
+      "backend": "core",
+      "level": "A",
+      "family": "pendulums",
+      "metrics": {
+        "theta_rel_error": 2.4194533876364943e-09
+      },
+      "tolerance": 0.01,
+      "passed": true,
+      "monitor_violations": 297,
+      "notes": "small-angle pendulum analytic with full nonlinear energy invariant",
+      "reference": "analytic"
+    },
+    {
+      "scenario": "core_pendulum_nonlinear",
+      "backend": "core",
+      "level": "B",
+      "family": "pendulums",
+      "metrics": {
+        "theta_rel_error": 2.707773588683793e-09,
+        "omega_rel_error": 3.5973714007653257e-09
+      },
+      "tolerance": 0.01,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "independent scipy DOP853 reference",
+      "reference": "scipy"
+    },
+    {
+      "scenario": "core_coupled_oscillators",
+      "backend": "core",
+      "level": "B",
+      "family": "coupled_oscillators",
+      "metrics": {
+        "max_rel_error": 2.7017543757779094e-09
+      },
+      "tolerance": 0.01,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "independent scipy reference",
+      "reference": "scipy"
+    },
+    {
+      "scenario": "core_nonlinear_drag",
+      "backend": "core",
+      "level": "B",
+      "family": "nonlinear",
+      "metrics": {
+        "v_rel_error": 1.9059101241669653e-10
+      },
+      "tolerance": 0.01,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "independent scipy reference (quadratic drag)",
+      "reference": "scipy"
+    },
+    {
+      "scenario": "core_thermal_cooling",
+      "backend": "core",
+      "level": "A",
+      "family": "thermal",
+      "metrics": {
+        "T_rel_error": 2.765355512147417e-14
+      },
+      "tolerance": 0.005,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "Newton cooling analytic; energy balance with ambient loss",
+      "reference": "analytic"
+    },
+    {
+      "scenario": "core_two_body_heat",
+      "backend": "core",
+      "level": "B",
+      "family": "thermal",
+      "metrics": {
+        "max_rel_error": 8.435421250396757e-11
+      },
+      "tolerance": 0.01,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "independent scipy reference",
+      "reference": "scipy"
+    },
+    {
+      "scenario": "core_resource_transfer",
+      "backend": "core",
+      "level": "B",
+      "family": "energy_transfer",
+      "metrics": {
+        "max_rel_error": 6.543565689298702e-12
+      },
+      "tolerance": 0.01,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "independent scipy reference; total-energy balance includes loss 0.1*E2",
+      "reference": "scipy"
+    },
+    {
+      "scenario": "core_event_bounce",
+      "backend": "core",
+      "level": "A",
+      "family": "events",
+      "metrics": {
+        "event_time_rel_error": 4.3985013016418805e-16,
+        "post_bounce_vel_rel_error": 0.0004487319558539141,
+        "pre_bounce_pos_rel_error": 1.4099832412739487e-15,
+        "events_detected": 5
+      },
+      "tolerance": 0.03,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "guard z<0 && v<0, restitution event; bisection timing",
+      "reference": "analytic"
+    },
+    {
+      "scenario": "core_controlled_osc",
+      "backend": "core",
+      "level": "B",
+      "family": "controlled_motion",
+      "metrics": {
+        "x_rel_error": 8.260503392421015e-12
+      },
+      "tolerance": 0.01,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "typed SetControl action applied at t=0; scipy reference",
+      "reference": "scipy"
+    },
+    {
+      "scenario": "core_spring_gravity",
+      "backend": "core",
+      "level": "A",
+      "family": "springs",
+      "metrics": {
+        "x_rel_error": 1.1917283826434755e-09
+      },
+      "tolerance": 0.005,
+      "passed": true,
+      "monitor_violations": 0,
+      "notes": "analytic shifted equilibrium",
+      "reference": "analytic"
+    },
+    {
+      "scenario": "rapier_free_fall",
+      "backend": "rapier",
+      "level": "A",
+      "family": "free_fall",
+      "metrics": {
+        "pos_rel_error": 0.0005009385347351624
+      },
+      "tolerance": 0.02,
+      "passed": true,
+      "notes": "Rapier owns gravity once",
+      "reference": "analytic",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_projectile",
+      "backend": "rapier",
+      "level": "A",
+      "family": "projectile",
+      "metrics": {
+        "x_rel_error": 2.654953002991789e-05,
+        "z_rel_error": 0.0003916914463035326
+      },
+      "tolerance": 0.02,
+      "passed": true,
+      "notes": "Rapier free-flight projectile",
+      "reference": "analytic",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_bounce_apex",
+      "backend": "rapier",
+      "level": "B",
+      "family": "elastic_collisions",
+      "metrics": {
+        "first_rebound_apex_m": 1.348415732383728,
+        "analytic_apex_m": 1.3520000000000003,
+        "apex_rel_error": 0.0031113434169030246
+      },
+      "tolerance": 0.08,
+      "passed": true,
+      "notes": "Rapier contact restitution 0.8; comparison to analytic apex scaling",
+      "reference": "analytic",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_inelastic_collision",
+      "backend": "rapier",
+      "level": "B",
+      "family": "inelastic_collisions",
+      "metrics": {
+        "v1_final": 0.9999991059303284,
+        "v2_final": 0.9999991059303284,
+        "analytic_common_v": 1.0,
+        "rel_error": 8.940696716308594e-07
+      },
+      "tolerance": 0.08,
+      "passed": true,
+      "notes": "equal masses, e=0; momentum conserved, analytic common velocity",
+      "reference": "analytic",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_elastic_collision",
+      "backend": "rapier",
+      "level": "B",
+      "family": "elastic_collisions",
+      "metrics": {
+        "v1_final": 0.0,
+        "v2_final": 2.0,
+        "analytic_v1": 0.0,
+        "analytic_v2": 2.0,
+        "rel_error": 0.0
+      },
+      "tolerance": 0.08,
+      "passed": true,
+      "notes": "equal masses e=1 exchange velocities",
+      "reference": "analytic",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_partial_collision",
+      "backend": "rapier",
+      "level": "B",
+      "family": "inelastic_collisions",
+      "metrics": {
+        "v1_final": 0.5,
+        "v2_final": 1.5,
+        "relative_sep": 1.0,
+        "analytic_relative_sep": 1.0,
+        "rel_error": 0.0
+      },
+      "tolerance": 0.08,
+      "passed": true,
+      "notes": "e=0.5 relative separation velocity e*v_rel",
+      "reference": "analytic",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_friction_slide",
+      "backend": "rapier",
+      "level": "B",
+      "family": "friction",
+      "metrics": {
+        "distance_at_stop_time_m": 0.9170578122138977,
+        "analytic_distance_m": 0.9174311926605504,
+        "rel_error": 0.00040698468685143596,
+        "vx_at_stop_time": -0.0008067631861194968
+      },
+      "tolerance": 0.15,
+      "passed": true,
+      "notes": "Coulomb sliding friction mu=0.5; analytic a=mu*g",
+      "reference": "analytic",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_inclined_plane",
+      "backend": "rapier",
+      "level": "B",
+      "family": "inclined_planes",
+      "metrics": {
+        "s_measured_m": 2.30868533525575,
+        "s_analytic_m": 2.3082178735978682,
+        "analytic_accel_m_s2": 3.205858157774931,
+        "rel_error": 0.00020252059531670357
+      },
+      "tolerance": 0.15,
+      "passed": true,
+      "notes": "box on 30 deg plane, mu=0.2; analytic a=g(sin\u03b8-mu cos\u03b8)",
+      "reference": "analytic",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_stacking",
+      "backend": "rapier",
+      "level": "B",
+      "family": "rigid_body_stacking",
+      "metrics": {
+        "final_heights_m": [
+          0.2498055100440979,
+          0.7489150762557983,
+          1.24847412109375
+        ],
+        "expected_heights_m": [
+          0.25,
+          0.75,
+          1.25
+        ],
+        "max_height_error_m": 0.00152587890625,
+        "penetration_m": 0.0
+      },
+      "tolerance": 0.03,
+      "passed": true,
+      "notes": "3-box stack gravity settle; rest heights and penetration",
+      "reference": "engine reference",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_pendulum",
+      "backend": "rapier",
+      "level": "B",
+      "family": "pendulums",
+      "metrics": {
+        "period_s": 2.0151154709025274,
+        "analytic_nonlinear_period_s": 2.011081847412424,
+        "period_rel_error": 0.002005698323662547,
+        "crossings": 2
+      },
+      "tolerance": 0.15,
+      "passed": true,
+      "notes": "revolute joint pendulum length 1m amplitude 0.2 rad; period vs nonlinear analytic approximation",
+      "reference": "analytic",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_articulated",
+      "backend": "rapier",
+      "level": "B",
+      "family": "articulated_systems",
+      "metrics": {
+        "link1_center_rel_error": 0.018014078876333134
+      },
+      "tolerance": 0.08,
+      "passed": true,
+      "notes": "2-link revolute chain, motor angular velocity 1 rad/s",
+      "reference": "kinematic reference",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_prismatic",
+      "backend": "rapier",
+      "level": "B",
+      "family": "articulated_systems",
+      "metrics": {
+        "x_rel_error": 0.0005359416007997275
+      },
+      "tolerance": 0.08,
+      "passed": true,
+      "notes": "prismatic joint motor velocity 0.5 m/s",
+      "reference": "kinematic reference",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_viscous_drag",
+      "backend": "rapier",
+      "level": "B",
+      "family": "controlled_motion",
+      "metrics": {
+        "vel_rel_error": 0.0002930598496748149
+      },
+      "tolerance": 0.05,
+      "passed": true,
+      "notes": "force mechanism F=-c*v, no gravity",
+      "reference": "analytic",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_spring_damper",
+      "backend": "rapier",
+      "level": "B",
+      "family": "springs",
+      "metrics": {
+        "x_rel_error": 0.0031361295595824235
+      },
+      "tolerance": 0.05,
+      "passed": true,
+      "notes": "force mechanism F=-k*pos-c*vel (damped oscillator)",
+      "reference": "analytic",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_impulse_action",
+      "backend": "rapier",
+      "level": "B",
+      "family": "controlled_motion",
+      "metrics": {
+        "vx_final": 2.0,
+        "analytic": 2.0,
+        "rel_error": 0.0
+      },
+      "tolerance": 0.05,
+      "passed": true,
+      "notes": "ApplyImpulse 4 N*s on 2 kg -> 2 m/s",
+      "reference": "analytic",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_force_action",
+      "backend": "rapier",
+      "level": "B",
+      "family": "controlled_motion",
+      "metrics": {
+        "vx_final": 2.500033378601074,
+        "analytic": 2.5,
+        "rel_error": 1.33514404296875e-05
+      },
+      "tolerance": 0.05,
+      "passed": true,
+      "notes": "SetForce 10 N for 0.5 s on 2 kg",
+      "reference": "analytic",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_box_drop_rest",
+      "backend": "rapier",
+      "level": "B",
+      "family": "rigid_body_stacking",
+      "metrics": {
+        "final_z_m": 0.24993003904819489,
+        "expected_z_m": 0.25,
+        "height_error_m": 6.996095180511475e-05,
+        "penetration_m": 0.00036704540252685547
+      },
+      "tolerance": 0.03,
+      "passed": true,
+      "notes": "box drops and rests on ground",
+      "reference": "engine reference",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_fixed_joint_pair",
+      "backend": "rapier",
+      "level": "B",
+      "family": "joint_constraints",
+      "metrics": {
+        "max_distance_residual_m": 5.419691671004756e-07
+      },
+      "tolerance": 0.02,
+      "passed": true,
+      "notes": "fixed joint maintains 1 m separation under impulse; constraint check",
+      "reference": "analytic",
+      "extra": {}
+    },
+    {
+      "scenario": "rapier_observation_schema",
+      "backend": "rapier",
+      "level": "B",
+      "family": "agent_interface",
+      "metrics": {
+        "observed_keys": []
+      },
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "observation schema test covered in dedicated agent benchmark",
+      "reference": "schema",
+      "extra": {}
+    },
+    {
+      "scenario": "repr_units_deg_to_rad",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "1 deg = pi/180 rad",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_units_cm_to_m",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "1 cm = 0.01 m",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_units_force_dimension",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "N == kg*m/s^2",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_units_mass_vs_weight_distinct",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "kg and N distinct",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_reject_velocity_plus_mass",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "dimension mismatch rejected",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_reject_sin_of_velocity",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "sin requires angle",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_reject_nonfinite_quantity",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "NaN rejected",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_reject_unnormalized_quaternion",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "|q| != 1 rejected",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_reject_impossible_inertia",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "triangle inequality enforced",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_reject_invalid_geometry",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "negative radius rejected",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_frame_hierarchy_rotation_translation",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "tip at [2.0, 1.0, 0.0]",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_reject_frame_cycle",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "frame cycle rejected",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_relation_above",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "a above b with clearance",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_relation_below",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "a below b",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_relation_inside",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "sphere inside larger sphere",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_relation_outside",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "sphere outside region",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_relation_near",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "distance below threshold",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_relation_far",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "distance above threshold",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_relation_on_top_of",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "box resting on box",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_relation_attached_to",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "surfaces within contact tolerance",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_relation_intersecting",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "bounding spheres overlap",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_relation_facing",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "oriented entity faces target",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_relation_between",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "collinear middle point",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_unknown_mass_not_invented",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "unknown mass reported",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_unknown_state_refused",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "core engine refuses unknown initial state/mass",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_certificate_binding_and_staleness",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "valid certificate accepted; changed mechanism version flagged stale",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "repr_mechanism_dimensional_rejection",
+      "backend": "representation",
+      "level": "native",
+      "family": "representation_and_relations",
+      "metrics": {},
+      "tolerance": 0.0,
+      "passed": true,
+      "notes": "velocity+mass derivative rejected",
+      "reference": "mathematical invariant"
+    },
+    {
+      "scenario": "cross_engine_pendulum",
+      "backend": "rapier_vs_mujoco",
+      "level": "B",
+      "family": "pendulums",
+      "metrics": {
+        "rapier_period_s": 2.0151154709025274,
+        "mujoco_period_s": 2.0151107433880213,
+        "analytic_nonlinear_period_s": 2.011081847412424,
+        "rapier_mujoco_rel_diff": 2.3460321084577926e-06
+      },
+      "tolerance": 0.15,
+      "passed": true,
+      "notes": "cross-engine physical comparison (period, not pointwise trajectory)",
+      "reference": "MuJoCo 4.1.0 native headless"
+    },
+    {
+      "scenario": "cross_engine_friction_slide",
+      "backend": "rapier_vs_mujoco",
+      "level": "B",
+      "family": "friction",
+      "metrics": {
+        "rapier_distance_m": 0.9170578122138977,
+        "mujoco_distance_m": 0.9162078050025063,
+        "analytic_distance_m": 0.9174311926605504,
+        "rapier_mujoco_rel_diff": 0.0009265078604166156
+      },
+      "tolerance": 0.25,
+      "passed": true,
+      "notes": "cross-engine stopping distance comparison",
+      "reference": "MuJoCo 4.1.0 native headless"
+    }
+  ]
+}

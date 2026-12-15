@@ -1,0 +1,29 @@
+{
+  "env_id": "ctrl_damped_osc",
+  "category": "controlled_motion",
+  "split": "holdout",
+  "state_names": [
+    "x",
+    "v"
+  ],
+  "state_units": {
+    "x": "m",
+    "v": "m/s"
+  },
+  "control_names": [
+    "u"
+  ],
+  "control_units": {
+    "u": "N"
+  },
+  "synthetic": true,
+  "seed_note": "seed = 2026 + budget*7 for budget 1000",
+  "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+  },
+  "noise_std": 0.0,
+  "t_end": 4.0
+}

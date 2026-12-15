@@ -1,0 +1,147 @@
+{
+  "ir_version": "0.1.0",
+  "name": "noisy_damped",
+  "description": "Spatial IR world compiled from discovered equations (library=extended, expanded=True).",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "angle": "rad",
+    "up_axis": "Z",
+    "handedness": "right"
+  },
+  "backend": {
+    "kind": "internal",
+    "method": "rk4",
+    "dt": 0.01,
+    "substeps": 1
+  },
+  "parameters": [
+    {
+      "name": "p_x_0",
+      "value": -2.495465442179652,
+      "unit": "m^1*s^-1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `sin(x)*cos(v)` in d(x)/dt"
+    },
+    {
+      "name": "p_x_1",
+      "value": 2.7309587144401952,
+      "unit": "s^-1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `x*exp(-v^2)` in d(x)/dt"
+    },
+    {
+      "name": "p_x_2",
+      "value": 1.058024788273179,
+      "unit": "1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `v*exp(-x^2)` in d(x)/dt"
+    },
+    {
+      "name": "p_v_0",
+      "value": -8.588475367480843,
+      "unit": "s^-2",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `x` in d(v)/dt"
+    },
+    {
+      "name": "p_v_1",
+      "value": 3.2001486333098494,
+      "unit": "s^-2",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `x*exp(-v^2)` in d(v)/dt"
+    },
+    {
+      "name": "p_v_2",
+      "value": -0.64190036700888,
+      "unit": "s^-1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `v/(1+v^2)` in d(v)/dt"
+    }
+  ],
+  "state": {
+    "scalars": [
+      {
+        "name": "x",
+        "unit": "m",
+        "initial": null,
+        "provenance": "unknown"
+      },
+      {
+        "name": "v",
+        "unit": "m/s",
+        "initial": null,
+        "provenance": "unknown"
+      }
+    ]
+  },
+  "controls": [],
+  "mechanisms": [
+    {
+      "id": "discovered_noisy_damped",
+      "version": "1.0.0",
+      "family": "discovered_ode",
+      "kind": "ode",
+      "description": "Equations discovered offline from observations; see evidence and limitations.",
+      "inputs": [
+        {
+          "name": "x",
+          "value_type": "scalar",
+          "unit": "m"
+        },
+        {
+          "name": "v",
+          "value_type": "scalar",
+          "unit": "m/s"
+        }
+      ],
+      "parameters": [],
+      "derivatives": {
+        "x": "p_x_0*(sin(x)*cos(v)) + p_x_1*(x*exp(-v^2)) + p_x_2*(v*exp(-x^2))",
+        "v": "p_v_0*x + p_v_1*(x*exp(-v^2)) + p_v_2*(v/(1+v^2))"
+      },
+      "supported_methods": [
+        "rk4",
+        "semi_implicit"
+      ],
+      "applicability": {
+        "condition": "true",
+        "scope": "within discovered feature library and observed domain"
+      },
+      "evidence": [
+        {
+          "id": "synthetic:noisy_damped:budget50",
+          "kind": "observations"
+        }
+      ],
+      "limitations": [
+        "Learned from finite synthetic observations; not externally validated against real-world measurements.",
+        "Feature library prior: poly_trig plus x_i*|x_i| (quadratic drag), 1/(1+x_i^2) for angle/dimensionless variables, and generic radial rational terms x_i/r^k, 1/r^k (k=1,2,3) for the group of length-dimensioned variables (r = sqrt(sum x_j^2)).",
+        "Only validated within the declared state/parameter/control domain."
+      ],
+      "validation_scope": {
+        "validated_against": [
+          "held-out synthetic trajectories"
+        ],
+        "horizon_s": 5.0,
+        "methods": [
+          "rk4"
+        ],
+        "assumptions": [
+          "state variables as listed; controls included as features where applicable"
+        ],
+        "limitations": [
+          "extrapolation outside supplied feature library and observed range is unsupported"
+        ]
+      },
+      "provenance": "learned",
+      "enabled": true
+    }
+  ],
+  "provenance": {
+    "kind": "learned",
+    "source": "offline sparse equation discovery",
+    "notes": "validation_nrmse={'x': 0.049363969827821645, 'v': 0.0170036049935635}"
+  }
+}

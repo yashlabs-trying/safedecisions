@@ -1,0 +1,97 @@
+{
+  "delivered_via_graph_transition": true,
+  "demo": "physical_symbolic_bridge",
+  "final_payload_vx_m_s": 3.875,
+  "final_payload_x_m": 3.196875,
+  "goal_reached": true,
+  "graph_stats": {
+    "actions": 3,
+    "rules": 0,
+    "slots": 5,
+    "vars": 5
+  },
+  "note": "Spatial IR executed continuous physics; Graph IR enforced permission, budget, ownership and task progress. Each direction was exercised once.",
+  "physical_event_step": 31,
+  "physical_event_time_s": 1.6000000000000008,
+  "premature_symbolic_action_rejected": true,
+  "symbolic_state": {
+    "budget": 2,
+    "delivered": true,
+    "owned": true,
+    "permission": true,
+    "progress": 3
+  },
+  "trace": [
+    {
+      "graph": {
+        "budget": 3,
+        "delivered": false,
+        "owned": false,
+        "permission": false,
+        "progress": 0
+      },
+      "phase": "initial",
+      "spatial_obs": {
+        "payload_vx": 0.0,
+        "payload_x": 0.0
+      },
+      "spatial_time": 0.0
+    },
+    {
+      "graph": {
+        "budget": 2,
+        "delivered": false,
+        "owned": false,
+        "permission": true,
+        "progress": 0
+      },
+      "invariants_ok": true,
+      "phase": "authorize"
+    },
+    {
+      "graph": {
+        "budget": 2,
+        "delivered": false,
+        "owned": false,
+        "permission": true,
+        "progress": 1
+      },
+      "invariants_ok": true,
+      "phase": "start_task"
+    },
+    {
+      "event": "payload_x >= 3.0",
+      "graph": {
+        "budget": 2,
+        "delivered": true,
+        "owned": true,
+        "permission": true,
+        "progress": 3
+      },
+      "obs": {
+        "payload_vx": 3.875,
+        "payload_x": 3.003125
+      },
+      "phase": "physical_event_mark_delivered",
+      "reward": 1.0,
+      "spatial_time": 1.5500000000000007,
+      "terminated": true
+    },
+    {
+      "constraints_ok": true,
+      "graph": {
+        "budget": 2,
+        "delivered": true,
+        "owned": true,
+        "permission": true,
+        "progress": 3
+      },
+      "obs": {
+        "payload_vx": 3.875,
+        "payload_x": 3.196875
+      },
+      "phase": "symbolic_stop_physical",
+      "spatial_time": 1.6000000000000008
+    }
+  ]
+}

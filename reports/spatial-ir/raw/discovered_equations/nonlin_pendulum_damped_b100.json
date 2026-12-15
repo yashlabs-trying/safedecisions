@@ -1,0 +1,126 @@
+{
+  "ir_version": "0.1.0",
+  "name": "nonlin_pendulum_damped",
+  "description": "Spatial IR world compiled from discovered equations (library=extended, expanded=False).",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "angle": "rad",
+    "up_axis": "Z",
+    "handedness": "right"
+  },
+  "backend": {
+    "kind": "internal",
+    "method": "rk4",
+    "dt": 0.01,
+    "substeps": 1
+  },
+  "parameters": [
+    {
+      "name": "p_theta_0",
+      "value": 1.0004073412750711,
+      "unit": "1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `omega` in d(theta)/dt"
+    },
+    {
+      "name": "p_omega_0",
+      "value": -0.15079413919063023,
+      "unit": "m^1*s^-1*rad^-1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `omega` in d(omega)/dt"
+    },
+    {
+      "name": "p_omega_1",
+      "value": -9.814112001726775,
+      "unit": "m^1*s^-2",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `sin(theta)` in d(omega)/dt"
+    }
+  ],
+  "state": {
+    "scalars": [
+      {
+        "name": "theta",
+        "unit": "rad",
+        "initial": null,
+        "provenance": "unknown"
+      },
+      {
+        "name": "omega",
+        "unit": "rad/s",
+        "initial": null,
+        "provenance": "unknown"
+      }
+    ]
+  },
+  "controls": [],
+  "mechanisms": [
+    {
+      "id": "discovered_nonlin_pendulum_damped",
+      "version": "1.0.0",
+      "family": "discovered_ode",
+      "kind": "ode",
+      "description": "Equations discovered offline from observations; see evidence and limitations.",
+      "inputs": [
+        {
+          "name": "theta",
+          "value_type": "scalar",
+          "unit": "rad"
+        },
+        {
+          "name": "omega",
+          "value_type": "scalar",
+          "unit": "rad/s"
+        }
+      ],
+      "parameters": [],
+      "derivatives": {
+        "theta": "p_theta_0*omega",
+        "omega": "p_omega_0*omega + p_omega_1*(sin(theta))"
+      },
+      "supported_methods": [
+        "rk4",
+        "semi_implicit"
+      ],
+      "applicability": {
+        "condition": "true",
+        "scope": "within discovered feature library and observed domain"
+      },
+      "evidence": [
+        {
+          "id": "synthetic:nonlin_pendulum_damped:budget100",
+          "kind": "observations"
+        }
+      ],
+      "limitations": [
+        "Learned from finite synthetic observations; not externally validated against real-world measurements.",
+        "Feature library prior: poly_trig plus x_i*|x_i| (quadratic drag), 1/(1+x_i^2) for angle/dimensionless variables, and generic radial rational terms x_i/r^k, 1/r^k (k=1,2,3) for the group of length-dimensioned variables (r = sqrt(sum x_j^2)).",
+        "Only validated within the declared state/parameter/control domain."
+      ],
+      "validation_scope": {
+        "validated_against": [
+          "held-out synthetic trajectories"
+        ],
+        "horizon_s": 6.0,
+        "methods": [
+          "rk4"
+        ],
+        "assumptions": [
+          "state variables as listed; controls included as features where applicable"
+        ],
+        "limitations": [
+          "extrapolation outside supplied feature library and observed range is unsupported"
+        ]
+      },
+      "provenance": "learned",
+      "enabled": true
+    }
+  ],
+  "provenance": {
+    "kind": "learned",
+    "source": "offline sparse equation discovery",
+    "notes": "validation_nrmse={'theta': 0.0003349993569754769, 'omega': 0.00017670077639308956}"
+  }
+}

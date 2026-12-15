@@ -1,0 +1,230 @@
+{
+  "environment": {
+    "cpu": "Apple M5",
+    "memory_gb": 16,
+    "os": "macOS arm64",
+    "notes": "CPU-only, no GPU, no rendering, headless"
+  },
+  "core_internal": [
+    {
+      "world": "core_free_fall_rk4",
+      "steps": 100000,
+      "runs": 3,
+      "best_steps_per_sec": 585218.2633253599,
+      "median_steps_per_sec": 575612.0374867339,
+      "parse_us": 398.0,
+      "validate_us": 331.208,
+      "compile_us": 104.625,
+      "init_us": 33.334,
+      "monitor_overhead_ratio": 0.170232420277606,
+      "monitor_s": 0.033495917,
+      "sim_s": 0.196765792,
+      "peak_rss_bytes": 113213440
+    },
+    {
+      "world": "core_damped_underdamped",
+      "steps": 100000,
+      "runs": 3,
+      "best_steps_per_sec": 446597.37526773126,
+      "median_steps_per_sec": 443016.37230798224,
+      "parse_us": 31.0,
+      "validate_us": 32.125,
+      "compile_us": 25.916,
+      "init_us": 2.458,
+      "monitor_overhead_ratio": 0.23162251689123942,
+      "monitor_s": 0.051863833,
+      "sim_s": 0.223915333,
+      "peak_rss_bytes": 154058752
+    },
+    {
+      "world": "core_spring_harmonic",
+      "steps": 100000,
+      "runs": 3,
+      "best_steps_per_sec": 538212.2865555023,
+      "median_steps_per_sec": 535906.039594078,
+      "parse_us": 30.5,
+      "validate_us": 28.75,
+      "compile_us": 21.583,
+      "init_us": 2.375,
+      "monitor_overhead_ratio": 0.194077257554433,
+      "monitor_s": 0.036214792,
+      "sim_s": 0.186599875,
+      "peak_rss_bytes": 113197056
+    }
+  ],
+  "rapier": {
+    "native_headless_bounce": {
+      "steps": 50000,
+      "dt": 0.002,
+      "median_steps_per_sec": 3917177.7016696264,
+      "best_steps_per_sec": 4892786.809046762,
+      "build_s": 0.000330417,
+      "peak_rss_bytes": 2834432
+    },
+    "spatial_ir_rapier_bounce": {
+      "steps": 50000,
+      "dt": 0.002,
+      "median_steps_per_sec": 1678842.9790249388,
+      "best_steps_per_sec": 1805640.821927702,
+      "compile_s": 0.0004585,
+      "peak_rss_bytes": 6275072
+    },
+    "same_scene_comparison_note": "same bounce scene, both headless; Spatial IR adds JSON load, IR compile, mechanism/action machinery and validation checks"
+  },
+  "rapier_pendulum": {
+    "steps": 50000,
+    "dt": 0.001,
+    "median_steps_per_sec": 470238.0462549654,
+    "best_steps_per_sec": 471855.953475456,
+    "compile_s": 0.000109125,
+    "peak_rss_bytes": 3653632
+  },
+  "mujoco_native_pendulum": {
+    "steps": 50000,
+    "dt": 0.001,
+    "sim_s": 0.05127004199857765,
+    "steps_per_sec": 975228.3799843017,
+    "self_peak_rss_bytes": 50429952,
+    "note": "MuJoCo 4.1.0 Python binding, CPU, headless; includes Python loop overhead"
+  },
+  "scipy_reference": {
+    "physical_duration_s": 1000.0,
+    "solve_ivp_s": 0.013646875000631553,
+    "adaptive_steps": 570,
+    "function_evals": 7742,
+    "note": "adaptive high-order reference; not equivalent fixed-step work, included as independent numerical baseline"
+  },
+  "openmodelica": {
+    "omc_available": false,
+    "omc_path": null,
+    "note": "omc not available on this macOS arm64 machine; native OpenModelica execution not performed"
+  },
+  "scene_import": {
+    "usda_import_cli_process": {
+      "median_s": 0.0035256669998489087,
+      "min_s": 0.00287295899943274
+    },
+    "scenic_subset_import_cli_process": {
+      "median_s": 0.002458749999277643,
+      "min_s": 0.0022645829994871747
+    },
+    "example_world_reload_parse_compile_us": {
+      "parse_us": 398.0,
+      "validate_us": 331.208,
+      "compile_us": 104.625
+    }
+  },
+  "mechanism_discovery": {
+    "mean_discovery_s_b1000": 0.02609142013913394,
+    "total_samples_b1000": 29055,
+    "independent_trajectories_b1000": 145,
+    "supported_envs_b1000": 30
+  },
+  "branching": {
+    "core": {
+      "kind": "core",
+      "results": [
+        {
+          "branches": 10,
+          "deterministic_replay": true,
+          "fork_ns_per": 1033.3,
+          "observed_contamination": false,
+          "parent_uncontaminated": true,
+          "restore_ns_per": 479.1,
+          "snapshot_ns_per": 508.3,
+          "state_bytes_per_branch": 139,
+          "step_ns_per_branch": 14979.2
+        },
+        {
+          "branches": 100,
+          "deterministic_replay": true,
+          "fork_ns_per": 805.84,
+          "observed_contamination": false,
+          "parent_uncontaminated": true,
+          "restore_ns_per": 566.67,
+          "snapshot_ns_per": 209.17,
+          "state_bytes_per_branch": 139,
+          "step_ns_per_branch": 11929.16
+        },
+        {
+          "branches": 1000,
+          "deterministic_replay": true,
+          "fork_ns_per": 665.583,
+          "observed_contamination": false,
+          "parent_uncontaminated": true,
+          "restore_ns_per": 493.334,
+          "snapshot_ns_per": 158.584,
+          "state_bytes_per_branch": 139,
+          "step_ns_per_branch": 10549.0
+        },
+        {
+          "branches": 10000,
+          "deterministic_replay": true,
+          "fork_ns_per": 391.4375,
+          "observed_contamination": false,
+          "parent_uncontaminated": true,
+          "restore_ns_per": 284.2875,
+          "snapshot_ns_per": 106.3084,
+          "state_bytes_per_branch": 139,
+          "step_ns_per_branch": 5817.3792
+        }
+      ],
+      "shared_model_bytes": 2928
+    },
+    "rapier": {
+      "custom_model_bytes": 2173,
+      "kind": "rapier",
+      "results": [
+        {
+          "branches": 10,
+          "deterministic_replay_byte_exact": true,
+          "observed_contamination": false,
+          "parent_uncontaminated": true,
+          "restore_ns_per": 60525.0,
+          "snapshot_bytes_per_branch": 3284.0,
+          "snapshot_ns_per": 10637.5,
+          "step_ns_per_branch": 57533.4
+        },
+        {
+          "branches": 100,
+          "deterministic_replay_byte_exact": true,
+          "observed_contamination": false,
+          "parent_uncontaminated": true,
+          "restore_ns_per": 26002.5,
+          "snapshot_bytes_per_branch": 3284.0,
+          "snapshot_ns_per": 1930.42,
+          "step_ns_per_branch": 9370.0
+        },
+        {
+          "branches": 1000,
+          "deterministic_replay_byte_exact": true,
+          "observed_contamination": false,
+          "parent_uncontaminated": true,
+          "restore_ns_per": 21412.0,
+          "snapshot_bytes_per_branch": 3284.0,
+          "snapshot_ns_per": 2960.0,
+          "step_ns_per_branch": 5697.709
+        },
+        {
+          "branches": 10000,
+          "deterministic_replay_byte_exact": true,
+          "observed_contamination": false,
+          "parent_uncontaminated": true,
+          "restore_ns_per": 10799.1958,
+          "snapshot_bytes_per_branch": 3284.0,
+          "snapshot_ns_per": 1509.3084,
+          "step_ns_per_branch": 3601.8458
+        }
+      ]
+    }
+  },
+  "economics": {
+    "physics_bench_scenarios_passed": 68,
+    "physics_bench_total_elapsed_s": 0.5326290419998259,
+    "physics_bench_cost_per_correct_scenario_s": 0.007832780029409203,
+    "discovery_success_b1000": 27,
+    "discovery_total_time_b1000_s": 0.9392911250088218,
+    "discovery_cost_per_success_s_b1000": 0.03478856018551192,
+    "note": "cost per correct trajectory here is benchmark wall time per passed scenario, not a fair cross-engine cost per trajectory"
+  }
+}

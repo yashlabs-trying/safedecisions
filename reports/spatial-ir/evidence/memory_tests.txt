@@ -1,0 +1,20 @@
+warning: unused import: `spatial_ir::model::*`
+ --> crates/spatial-ir/tests/memory.rs:2:5
+  |
+2 | use spatial_ir::model::*;
+  |     ^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `spatial-ir` (test "memory") generated 1 warning (run `cargo fix --test "memory" -p spatial-ir` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.16s
+     Running tests/memory.rs (target/debug/build/spatial-ir/7b959d6cd95758b7/out/memory-7b959d6cd95758b7)
+
+running 4 tests
+test parameter_cache_and_counterexample_invalidation ... ok
+test promotion_requires_certificate_and_evidence ... ok
+test stale_certificate_and_version_deprecation ... ok
+test world_state_is_separate_from_mechanism_memory_and_persists ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

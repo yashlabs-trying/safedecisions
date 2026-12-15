@@ -1,0 +1,121 @@
+{
+ "ir_version": "0.1.0",
+ "name": "core_event_bounce",
+ "units": {
+  "length": "m",
+  "mass": "kg",
+  "time": "s",
+  "angle": "rad",
+  "up_axis": "Z",
+  "handedness": "right"
+ },
+ "backend": {
+  "kind": "internal",
+  "method": "rk4",
+  "dt": 0.002,
+  "substeps": 1,
+  "precision": "f64"
+ },
+ "parameters": [
+  {
+   "name": "g",
+   "value": 9.81,
+   "unit": "m/s^2",
+   "provenance": "modeled"
+  },
+  {
+   "name": "e",
+   "value": 0.8,
+   "unit": "1",
+   "provenance": "modeled"
+  }
+ ],
+ "controls": [],
+ "state": {
+  "scalars": [
+   {
+    "name": "z",
+    "unit": "m",
+    "initial": 5.0,
+    "provenance": "modeled"
+   },
+   {
+    "name": "v",
+    "unit": "m/s",
+    "initial": 0.0,
+    "provenance": "modeled"
+   }
+  ]
+ },
+ "mechanisms": [
+  {
+   "id": "core_event_bounce_ode",
+   "version": "1.0.0",
+   "family": "ode",
+   "kind": "ode",
+   "inputs": [
+    {
+     "name": "z",
+     "value_type": "scalar",
+     "unit": "m"
+    },
+    {
+     "name": "v",
+     "value_type": "scalar",
+     "unit": "m/s"
+    }
+   ],
+   "derivatives": {
+    "z": "v",
+    "v": "-g"
+   },
+   "supported_methods": [
+    "rk4",
+    "semi_implicit",
+    "verlet"
+   ],
+   "applicability": {
+    "condition": "true",
+    "scope": "benchmark reference scenario"
+   },
+   "limitations": [
+    "synthetic benchmark world"
+   ],
+   "validation_scope": {
+    "validated_against": [
+     "analytic/numerical reference"
+    ]
+   },
+   "provenance": "modeled",
+   "enabled": true
+  },
+  {
+   "id": "bounce",
+   "version": "1.0.0",
+   "family": "event",
+   "kind": "event",
+   "guard": "z < 0*const(1, \"m\") && v < 0*const(1, \"m/s\")",
+   "effects": [
+    {
+     "target": "v",
+     "expr": "-e*v",
+     "mode": "assign"
+    }
+   ],
+   "priority": 1,
+   "limitations": [
+    "instantaneous restitution event"
+   ],
+   "validation_scope": {
+    "validated_against": [
+     "analytic piecewise bounce"
+    ]
+   },
+   "provenance": "modeled",
+   "enabled": true
+  }
+ ],
+ "actions": [],
+ "invariants": [],
+ "events": []
+}

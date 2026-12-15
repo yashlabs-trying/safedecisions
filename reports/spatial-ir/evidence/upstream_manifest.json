@@ -1,0 +1,54 @@
+{
+  "scenic": {
+    "url": "https://github.com/Scenic-Foundation/Scenic",
+    "commit": "87e72ae9582098d64a8abd2de4d44bd5dc8907d1",
+    "version": "3.2.0b1",
+    "license": "BSD-3-Clause",
+    "source_files": "126 python files under src/scenic",
+    "native_execution": "source audited; not executed (heavy graphics/OS dependency chain: opencv, trimesh, manifold3d, pygame)",
+    "local_functionality": "restricted declarative Scenic-like subset importer in Rust (scene.rs) tested 8/8"
+  },
+  "openusd": {
+    "url": "https://github.com/PixarAnimationStudios/OpenUSD",
+    "commit": "ab07024aeea89536be6a150ec7464fa73aaf27a2",
+    "version": "26.11 (pip usd-core)",
+    "license": "Tomorrow Open Source Technology License 1.0 (TOST-1.0)",
+    "source_files": "pxr/usd/usdPhysics 77 files (41 cpp), usdGeom 139 files, sdf 271 files",
+    "native_execution": "native usd-core stage authoring and validation executed (sample.usda opens, 6 prims, Z up, metersPerUnit=1)",
+    "local_functionality": "dependency-free USDA subset importer (Xform/Cube/Sphere/Cylinder/Capsule/Mesh triangles, physics APIs, mass/inertia, material binding, scale/unit conversion, unsupported schema reporting); 18/18 checks"
+  },
+  "openmodelica": {
+    "url": "https://github.com/OpenModelica/OpenModelica",
+    "commit": "79be815d6b4897ef24790fdd80be09345dcb0a2e",
+    "license": "OSMC-PL (OSMC Public License)",
+    "native_execution": "NOT executed: omc unavailable on macOS arm64; installation not attempted beyond availability check; source architecture inspected via repository tree/API and README",
+    "local_functionality": "internal equation-based mechanism library (gravity, springs, damping, friction, drag, thermal, energy/resource transfer) inspired by declarative equation models; no Modelica translator; FMI not implemented"
+  },
+  "pysindy": {
+    "url": "https://github.com/dynamicslab/pysindy",
+    "commit": "c4421fcec275c8f4cc5c1e93bebb961b212067ae",
+    "version": "2.1.0",
+    "license": "MIT",
+    "source_files": "42 python files: _core, _weak, feature_library, optimizers, differentiation",
+    "native_execution": "native PySINDy 2.1.0 PolynomialLibrary+STLSQ executed on 8 polynomial environments; all 8 discovered correct polynomial equations",
+    "local_functionality": "local STLSQ + weak-form pipeline (weak test function phi=(1-s^2)^3), residual-driven bounded feature expansion, latent-state module, Spatial IR compilation"
+  },
+  "rapier": {
+    "url": "https://github.com/dimforge/rapier",
+    "commit": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+    "crate_version": "rapier3d 0.36.1",
+    "license": "Apache-2.0",
+    "source_files": "425 Rust source files in src+crates; src/dynamics, geometry, pipeline, control",
+    "native_execution": "native headless PhysicsWorld bounce baseline executed; Spatial IR Rapier backend executed 19/19 physics scenarios, 10,000-branch snapshots byte-exact",
+    "local_functionality": "Spatial IR to Rapier compiler: bodies, colliders, friction/restitution, mass/inertia, revolute/fixed/prismatic/spherical joints with motors, force mechanisms, actions, serde/bincode snapshots with model fingerprint"
+  },
+  "mujoco": {
+    "url": "https://github.com/google-deepmind/mujoco",
+    "commit": "dbaabde385367d41c3668c3520deff8b5c6ae80c",
+    "version": "4.1.0 pip wheel",
+    "license": "Apache-2.0",
+    "source_files": "101 C files in src/engine; mjModel/mjData C API, Python bindings",
+    "native_execution": "native headless MuJoCo 4.1.0 executed: pendulum period, sliding friction stopping distance, throughput benchmark",
+    "local_functionality": "used only as independent reference/comparison; not a mandatory backend; no full Spatial IR to MJCF translator implemented"
+  }
+}

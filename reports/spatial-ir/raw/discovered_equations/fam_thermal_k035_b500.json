@@ -1,0 +1,107 @@
+{
+  "ir_version": "0.1.0",
+  "name": "fam_thermal_k035",
+  "description": "Spatial IR world compiled from discovered equations (library=poly_trig, expanded=False).",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "angle": "rad",
+    "up_axis": "Z",
+    "handedness": "right"
+  },
+  "backend": {
+    "kind": "internal",
+    "method": "rk4",
+    "dt": 0.01,
+    "substeps": 1
+  },
+  "parameters": [
+    {
+      "name": "p_T_0",
+      "value": 102.53497199753467,
+      "unit": "s^-1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `1` in d(T)/dt"
+    },
+    {
+      "name": "p_T_1",
+      "value": -0.3499487099160669,
+      "unit": "s^-1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `T` in d(T)/dt"
+    }
+  ],
+  "state": {
+    "scalars": [
+      {
+        "name": "T",
+        "unit": "K",
+        "initial": null,
+        "provenance": "unknown"
+      }
+    ]
+  },
+  "controls": [],
+  "mechanisms": [
+    {
+      "id": "discovered_fam_thermal_k035",
+      "version": "1.0.0",
+      "family": "discovered_ode",
+      "kind": "ode",
+      "description": "Equations discovered offline from observations; see evidence and limitations.",
+      "inputs": [
+        {
+          "name": "T",
+          "value_type": "scalar",
+          "unit": "K"
+        }
+      ],
+      "parameters": [],
+      "derivatives": {
+        "T": "p_T_0 + p_T_1*T"
+      },
+      "supported_methods": [
+        "rk4",
+        "semi_implicit"
+      ],
+      "applicability": {
+        "condition": "true",
+        "scope": "within discovered feature library and observed domain"
+      },
+      "evidence": [
+        {
+          "id": "synthetic:fam_thermal_k035:budget500",
+          "kind": "observations"
+        }
+      ],
+      "limitations": [
+        "Learned from finite synthetic observations; not externally validated against real-world measurements.",
+        "Feature library prior: poly plus sin(x_i) and cos(x_i) only for angle-dimensioned or dimensionless variables.",
+        "Only validated within the declared state/parameter/control domain."
+      ],
+      "validation_scope": {
+        "validated_against": [
+          "held-out synthetic trajectories"
+        ],
+        "horizon_s": 8.0,
+        "methods": [
+          "rk4"
+        ],
+        "assumptions": [
+          "state variables as listed; controls included as features where applicable"
+        ],
+        "limitations": [
+          "extrapolation outside supplied feature library and observed range is unsupported"
+        ]
+      },
+      "provenance": "learned",
+      "enabled": true
+    }
+  ],
+  "provenance": {
+    "kind": "learned",
+    "source": "offline sparse equation discovery",
+    "notes": "validation_nrmse={'T': 2.530732071437562e-09}"
+  }
+}

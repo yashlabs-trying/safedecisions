@@ -1,0 +1,300 @@
+{
+ "ir_version": "0.1.0",
+ "name": "rapier_articulated",
+ "units": {
+  "length": "m",
+  "mass": "kg",
+  "time": "s",
+  "angle": "rad",
+  "up_axis": "Z",
+  "handedness": "right"
+ },
+ "backend": {
+  "kind": "rapier",
+  "gravity": [
+   0,
+   0,
+   0
+  ],
+  "owns_gravity": true,
+  "precision": "f32",
+  "method": "backend",
+  "dt": 0.001,
+  "substeps": 1,
+  "solver_iterations": 4
+ },
+ "entities": [
+  {
+   "id": "base",
+   "kind": "static",
+   "parent": null,
+   "transform": {
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "geometry": {
+    "shape": "sphere",
+    "radius": 0.05
+   },
+   "collision": {
+    "enabled": false
+   },
+   "provenance": {
+    "kind": "modeled",
+    "source": "benchmark generator"
+   }
+  },
+  {
+   "id": "link1",
+   "kind": "rigid_body",
+   "parent": null,
+   "transform": {
+    "translation": [
+     0,
+     0.5,
+     0
+    ],
+    "rotation": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "geometry": {
+    "shape": "box",
+    "half_extents": [
+     0.05,
+     0.5,
+     0.05
+    ]
+   },
+   "mass": {
+    "value": 1.0,
+    "unit": "kg",
+    "provenance": "modeled"
+   },
+   "center_of_mass": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inertia": {
+    "tensor": [
+     [
+      0.08416666666666667,
+      0,
+      0
+     ],
+     [
+      0,
+      0.001666666666666667,
+      0
+     ],
+     [
+      0,
+      0,
+      0.08416666666666667
+     ]
+    ],
+    "unit": "kg*m^2",
+    "provenance": "derived",
+    "note": "solid shape uniform-density tensor used for benchmark"
+   },
+   "linear_velocity": {
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": "m/s",
+    "provenance": "modeled"
+   },
+   "angular_velocity": {
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": "rad/s",
+    "provenance": "modeled"
+   },
+   "collision": {
+    "enabled": false
+   },
+   "provenance": {
+    "kind": "modeled",
+    "source": "benchmark generator"
+   }
+  },
+  {
+   "id": "link2",
+   "kind": "rigid_body",
+   "parent": null,
+   "transform": {
+    "translation": [
+     0,
+     1.5,
+     0
+    ],
+    "rotation": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "geometry": {
+    "shape": "box",
+    "half_extents": [
+     0.05,
+     0.5,
+     0.05
+    ]
+   },
+   "mass": {
+    "value": 1.0,
+    "unit": "kg",
+    "provenance": "modeled"
+   },
+   "center_of_mass": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inertia": {
+    "tensor": [
+     [
+      0.08416666666666667,
+      0,
+      0
+     ],
+     [
+      0,
+      0.001666666666666667,
+      0
+     ],
+     [
+      0,
+      0,
+      0.08416666666666667
+     ]
+    ],
+    "unit": "kg*m^2",
+    "provenance": "derived",
+    "note": "solid shape uniform-density tensor used for benchmark"
+   },
+   "linear_velocity": {
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": "m/s",
+    "provenance": "modeled"
+   },
+   "angular_velocity": {
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": "rad/s",
+    "provenance": "modeled"
+   },
+   "collision": {
+    "enabled": false
+   },
+   "provenance": {
+    "kind": "modeled",
+    "source": "benchmark generator"
+   }
+  }
+ ],
+ "mechanisms": [],
+ "controls": [],
+ "actions": [],
+ "joints": [
+  {
+   "id": "j1",
+   "kind": "revolute",
+   "entity_a": "base",
+   "entity_b": "link1",
+   "anchor_a": [
+    0,
+    0,
+    0
+   ],
+   "anchor_b": [
+    0,
+    -0.5,
+    0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "contacts_enabled": false,
+   "motor": {
+    "target_velocity": 1.0,
+    "factor": 1000.0
+   },
+   "provenance": "modeled"
+  },
+  {
+   "id": "j2",
+   "kind": "revolute",
+   "entity_a": "link1",
+   "entity_b": "link2",
+   "anchor_a": [
+    0,
+    0.5,
+    0
+   ],
+   "anchor_b": [
+    0,
+    -0.5,
+    0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "contacts_enabled": false,
+   "motor": {
+    "target_velocity": 0.5,
+    "factor": 1000.0
+   },
+   "provenance": "modeled"
+  }
+ ],
+ "constraints": [],
+ "observations": [],
+ "parameters": []
+}

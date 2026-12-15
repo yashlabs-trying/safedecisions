@@ -1,0 +1,225 @@
+{
+  "summary": {
+    "n_cases": 15,
+    "validation_detected": 4,
+    "consistency_detected": 3,
+    "internally_detected": 8,
+    "independent_obs_detected": 10,
+    "internally_undetected_but_wrong": [
+      "wrong_mass_consistent",
+      "wrong_initial_velocity",
+      "hidden_external_force_accounted",
+      "wrong_friction_coefficient",
+      "missing_object_no_relationship",
+      "wrong_collision_geometry",
+      "incorrect_learned_equation"
+    ],
+    "elapsed_s": 0.15717004100042686
+  },
+  "cases": [
+    {
+      "case": "wrong_mass_consistent",
+      "defect": "mass parameter changed consistently in dynamics and energy invariant",
+      "validation_detected": false,
+      "validation_categories": [],
+      "consistency_detected": false,
+      "consistency_categories": [],
+      "independent_observation_detected": true,
+      "simulation_refused": false,
+      "internally_detected": false,
+      "validation_issues": []
+    },
+    {
+      "case": "wrong_stiffness_energy_mismatch",
+      "defect": "dynamics k=9 but energy invariant still uses k=4 -> energy residual",
+      "validation_detected": false,
+      "validation_categories": [],
+      "consistency_detected": true,
+      "consistency_categories": [
+        "energy_balance"
+      ],
+      "independent_observation_detected": true,
+      "simulation_refused": false,
+      "internally_detected": true,
+      "validation_issues": []
+    },
+    {
+      "case": "wrong_initial_velocity",
+      "defect": "initial velocity changed; internal energy still conserved for the wrong IC",
+      "validation_detected": false,
+      "validation_categories": [],
+      "consistency_detected": false,
+      "consistency_categories": [],
+      "independent_observation_detected": true,
+      "simulation_refused": false,
+      "internally_detected": false,
+      "validation_issues": []
+    },
+    {
+      "case": "missing_external_force_energy_mismatch",
+      "defect": "constant force added to dynamics but energy balance omits external power",
+      "validation_detected": false,
+      "validation_categories": [],
+      "consistency_detected": true,
+      "consistency_categories": [
+        "energy_balance"
+      ],
+      "independent_observation_detected": true,
+      "simulation_refused": false,
+      "internally_detected": true,
+      "validation_issues": []
+    },
+    {
+      "case": "hidden_external_force_accounted",
+      "defect": "unknown external force absorbed into model and energy work term; no internal contradiction",
+      "validation_detected": false,
+      "validation_categories": [],
+      "consistency_detected": false,
+      "consistency_categories": [],
+      "independent_observation_detected": true,
+      "simulation_refused": false,
+      "internally_detected": false,
+      "validation_issues": []
+    },
+    {
+      "case": "wrong_friction_coefficient",
+      "defect": "friction changed from 0.5 to 0.2 on both colliders",
+      "validation_detected": false,
+      "validation_categories": [],
+      "consistency_detected": false,
+      "consistency_categories": [],
+      "independent_observation_detected": true,
+      "simulation_refused": false,
+      "internally_detected": false,
+      "validation_issues": []
+    },
+    {
+      "case": "missing_object_no_relationship",
+      "defect": "dynamic ball removed from scene",
+      "validation_detected": false,
+      "validation_categories": [],
+      "consistency_detected": false,
+      "consistency_categories": [],
+      "independent_observation_detected": true,
+      "simulation_refused": false,
+      "internally_detected": false,
+      "validation_issues": [],
+      "note_observation": "expected entity 'ball' missing from observation schema/reference; detected by independent expectation check"
+    },
+    {
+      "case": "missing_object_with_relationship",
+      "defect": "ball removed but spatial relationship still references it",
+      "validation_detected": true,
+      "validation_categories": [
+        "unknown_entity"
+      ],
+      "consistency_detected": false,
+      "consistency_categories": [],
+      "independent_observation_detected": null,
+      "simulation_refused": false,
+      "internally_detected": true,
+      "validation_issues": [
+        "[Error] unknown_entity relationship:ball_above_ground: entity `ball` does not exist"
+      ]
+    },
+    {
+      "case": "wrong_collision_geometry",
+      "defect": "ball radius changed from 0.2 m to 0.5 m",
+      "validation_detected": false,
+      "validation_categories": [],
+      "consistency_detected": false,
+      "consistency_categories": [],
+      "independent_observation_detected": true,
+      "simulation_refused": false,
+      "internally_detected": false,
+      "validation_issues": []
+    },
+    {
+      "case": "invalid_units_velocity_plus_mass",
+      "defect": "derivative adds velocity (m/s) and mass (kg)",
+      "validation_detected": true,
+      "validation_categories": [
+        "expression_error"
+      ],
+      "consistency_detected": false,
+      "consistency_categories": [],
+      "independent_observation_detected": null,
+      "simulation_refused": true,
+      "internally_detected": true,
+      "validation_issues": [
+        "[Error] expression_error mechanism:core_damped_underdamped_ode.d(x)/dt: dimension mismatch in add/sub: expected scalar[L*T^-1], found scalar[M] in `v + m`"
+      ]
+    },
+    {
+      "case": "impossible_negative_mass",
+      "defect": "dynamic mass set to -1 kg",
+      "validation_detected": true,
+      "validation_categories": [
+        "non_positive_mass"
+      ],
+      "consistency_detected": false,
+      "consistency_categories": [],
+      "independent_observation_detected": null,
+      "simulation_refused": false,
+      "internally_detected": true,
+      "validation_issues": [
+        "[Error] non_positive_mass entity:ball: mass must be > 0, got -1"
+      ]
+    },
+    {
+      "case": "unknown_initial_state",
+      "defect": "initial scalar removed (unknown) without explicit scenario",
+      "validation_detected": false,
+      "validation_categories": [],
+      "consistency_detected": false,
+      "consistency_categories": [],
+      "independent_observation_detected": null,
+      "simulation_refused": true,
+      "internally_detected": true,
+      "validation_issues": []
+    },
+    {
+      "case": "incorrect_learned_equation",
+      "defect": "damping coefficient sign flipped in learned world (valid dimensions, no invariant)",
+      "validation_detected": false,
+      "validation_categories": [],
+      "consistency_detected": false,
+      "consistency_categories": [],
+      "independent_observation_detected": true,
+      "simulation_refused": false,
+      "internally_detected": false,
+      "validation_issues": [],
+      "note": "coefficient_flipped=True; compared to unmodified learned-world trajectory"
+    },
+    {
+      "case": "corrupted_parameter_outside_scope",
+      "defect": "learned parameter multiplied by 1000 and declared validation range [0.9,1.1]",
+      "validation_detected": false,
+      "validation_categories": [],
+      "consistency_detected": true,
+      "consistency_categories": [
+        "extrapolation"
+      ],
+      "independent_observation_detected": true,
+      "simulation_refused": false,
+      "internally_detected": true,
+      "validation_issues": []
+    },
+    {
+      "case": "stale_validation_certificate",
+      "defect": "certificate fingerprint does not match mechanism content",
+      "validation_detected": true,
+      "validation_categories": [
+        "stale_certificate"
+      ],
+      "consistency_detected": false,
+      "consistency_categories": [],
+      "independent_observation_detected": null,
+      "simulation_refused": true,
+      "internally_detected": true,
+      "validation_issues": [
+        "[Error] stale_certificate mechanism:discovered_fam_damped_k7_c04: certificate cert-learned-1 does not match mechanism id/version/fingerprint (fnv1a64:472c694aa213cc4c)"
+      ]
+    }
+  ]
+}

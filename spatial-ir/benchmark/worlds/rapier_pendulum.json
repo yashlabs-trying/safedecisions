@@ -1,0 +1,185 @@
+{
+ "ir_version": "0.1.0",
+ "name": "rapier_pendulum",
+ "units": {
+  "length": "m",
+  "mass": "kg",
+  "time": "s",
+  "angle": "rad",
+  "up_axis": "Z",
+  "handedness": "right"
+ },
+ "backend": {
+  "kind": "rapier",
+  "gravity": [
+   0,
+   0,
+   -9.81
+  ],
+  "owns_gravity": true,
+  "precision": "f32",
+  "method": "backend",
+  "dt": 0.001,
+  "substeps": 1,
+  "solver_iterations": 4
+ },
+ "entities": [
+  {
+   "id": "anchor",
+   "kind": "static",
+   "parent": null,
+   "transform": {
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "geometry": {
+    "shape": "sphere",
+    "radius": 0.05
+   },
+   "collision": {
+    "enabled": false
+   },
+   "provenance": {
+    "kind": "modeled",
+    "source": "benchmark generator"
+   }
+  },
+  {
+   "id": "bob",
+   "kind": "rigid_body",
+   "parent": null,
+   "transform": {
+    "translation": [
+     0.19866933079506122,
+     0,
+     -0.9800665778412416
+    ],
+    "rotation": [
+     0.9950041652780258,
+     0.0,
+     -0.09983341664682815,
+     0.0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "geometry": {
+    "shape": "sphere",
+    "radius": 0.1
+   },
+   "mass": {
+    "value": 1.0,
+    "unit": "kg",
+    "provenance": "modeled"
+   },
+   "center_of_mass": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inertia": {
+    "tensor": [
+     [
+      0.004000000000000001,
+      0,
+      0
+     ],
+     [
+      0,
+      0.004000000000000001,
+      0
+     ],
+     [
+      0,
+      0,
+      0.004000000000000001
+     ]
+    ],
+    "unit": "kg*m^2",
+    "provenance": "derived",
+    "note": "solid shape uniform-density tensor used for benchmark"
+   },
+   "linear_velocity": {
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": "m/s",
+    "provenance": "modeled"
+   },
+   "angular_velocity": {
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": "rad/s",
+    "provenance": "modeled"
+   },
+   "collision": {
+    "enabled": false
+   },
+   "provenance": {
+    "kind": "modeled",
+    "source": "benchmark generator"
+   }
+  }
+ ],
+ "mechanisms": [],
+ "controls": [],
+ "actions": [],
+ "joints": [
+  {
+   "id": "hinge",
+   "kind": "revolute",
+   "entity_a": "anchor",
+   "entity_b": "bob",
+   "anchor_a": [
+    0,
+    0,
+    0
+   ],
+   "anchor_b": [
+    0,
+    0,
+    1.0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "contacts_enabled": false,
+   "provenance": "modeled"
+  }
+ ],
+ "constraints": [],
+ "observations": [
+  {
+   "id": "bob_z",
+   "kind": "entity_position",
+   "target": "bob",
+   "property": "z",
+   "unit": "m"
+  }
+ ],
+ "parameters": []
+}

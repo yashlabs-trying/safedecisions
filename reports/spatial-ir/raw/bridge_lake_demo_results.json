@@ -1,0 +1,84 @@
+{
+  "base_world": {
+    "valid": true,
+    "missing_information": [
+      "person: mass unknown",
+      "person: inertia tensor unknown (may be computed only if geometry+mass+density declared)",
+      "person: collision friction unknown",
+      "person: restitution unknown",
+      "bridge: mass unknown (property absent)",
+      "bridge: inertia tensor unknown (may be computed only if geometry+mass+density declared)",
+      "bridge: collision friction unknown",
+      "bridge: restitution unknown"
+    ],
+    "rapier_refusal_stderr": "thread 'main' (217729) panicked at crates/spatial-ir-rapier/src/bin/rapier-sim.rs:35:56:\ninit: UnknownState(\"entity person: mass unknown\")\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+    "rapier_refused": true
+  },
+  "scenario_A": {
+    "description": "explicit conditional assumptions (mass 70 kg, friction 0.6/0.8, restitution 0, crude inertia) - not observed facts",
+    "steps": 500,
+    "dt": 0.002,
+    "final_person_pose": {
+      "angvel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "orientation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pos": [
+        0.0,
+        0.0,
+        0.9499848484992981
+      ],
+      "vel": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "constraints": {
+      "checks": [
+        {
+          "holds": true,
+          "id": "person_on_bridge",
+          "kind": "relationship:on_top_of",
+          "message": "surface gap -0.000015 m, horizontal overlap margin 3.250000 m",
+          "residual": 0.009984848499298085,
+          "tolerance": 0.01
+        },
+        {
+          "holds": true,
+          "id": "person_above_lake",
+          "kind": "relationship:above",
+          "message": "surface vertical gap 1.699985 m, required clearance 0.000000 m",
+          "residual": 1.699984848499298,
+          "tolerance": 0.01
+        }
+      ],
+      "ok": true
+    },
+    "observations": {
+      "noisy": false,
+      "schema": [
+        "person_x",
+        "person_y",
+        "person_z",
+        "person_vz"
+      ],
+      "time": 1.0000000000000007,
+      "values": {
+        "person_vz": 0.0,
+        "person_x": 0.0,
+        "person_y": 0.0,
+        "person_z": 0.9499848484992981
+      }
+    },
+    "constraints_hold_all_frames": true,
+    "note": "no rendering, no LLM, buoyancy unsupported (fluid density unknown)"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "ir_version": "0.1.0",
+  "name": "rapier_bounce",
+  "description": "Sphere dropped onto a static box; contact/friction/restitution handled by Rapier.",
+  "units": {"length": "m", "mass": "kg", "time": "s", "angle": "rad", "up_axis": "Z", "handedness": "right"},
+  "backend": {"kind": "rapier", "gravity": [0.0, 0.0, -9.81], "owns_gravity": true, "precision": "f32", "method": "backend", "dt": 0.004166666666666667, "substeps": 1, "solver_iterations": 4},
+  "entities": [
+    {
+      "id": "ground", "entity_type": "ground", "kind": "static",
+      "transform": {"translation": [0.0, 0.0, -0.5], "rotation": [1.0, 0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0]},
+      "geometry": {"shape": "box", "half_extents": [10.0, 10.0, 0.5]},
+      "collision": {"enabled": true, "friction": {"value": 0.5, "unit": "1", "provenance": "assumed_default"}, "restitution": {"value": 0.5, "unit": "1", "provenance": "assumed_default"}},
+      "provenance": {"kind": "modeled", "source": "test ground"}
+    },
+    {
+      "id": "ball", "entity_type": "ball", "kind": "rigid_body",
+      "transform": {"translation": [0.0, 0.0, 2.0], "rotation": [1.0, 0.0, 0.0, 0.0], "scale": [1.0, 1.0, 1.0]},
+      "geometry": {"shape": "sphere", "radius": 0.5},
+      "mass": {"value": 1.0, "unit": "kg", "provenance": "modeled"},
+      "center_of_mass": [0.0, 0.0, 0.0],
+      "inertia": {"tensor": [[0.1, 0.0, 0.0], [0.0, 0.1, 0.0], [0.0, 0.0, 0.1]], "unit": "kg*m^2", "provenance": "derived", "note": "solid sphere 2/5 m r^2"},
+      "collision": {"enabled": true, "friction": {"value": 0.5, "unit": "1", "provenance": "assumed_default"}, "restitution": {"value": 0.5, "unit": "1", "provenance": "assumed_default"}},
+      "linear_velocity": {"value": [0.0, 0.0, 0.0], "unit": "m/s", "provenance": "modeled"},
+      "angular_velocity": {"value": [0.0, 0.0, 0.0], "unit": "rad/s", "provenance": "modeled"},
+      "provenance": {"kind": "modeled", "source": "test ball"}
+    }
+  ],
+  "observations": [
+    {"id": "ball_z", "kind": "entity_position", "target": "ball", "property": "z", "unit": "m"},
+    {"id": "ball_vz", "kind": "entity_velocity", "target": "ball", "property": "z", "unit": "m/s"}
+  ]
+}

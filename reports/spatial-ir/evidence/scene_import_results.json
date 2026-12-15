@@ -1,0 +1,177 @@
+{
+  "structured_json": {
+    "validate": {
+      "errors": 0,
+      "issues": [],
+      "valid": true
+    },
+    "info": {
+      "entities": 0,
+      "ir_version": "0.1.0",
+      "issues": [],
+      "mechanisms": 1,
+      "missing_information": [
+        "mechanism.uniform_gravity: limitation: no drag",
+        "mechanism.uniform_gravity: limitation: constant g only"
+      ],
+      "name": "free_fall",
+      "types": {
+        "g": "scalar[L*T^-2]",
+        "m": "scalar[M]",
+        "t": "scalar[T]",
+        "time": "scalar[T]",
+        "v": "scalar[L*T^-1]",
+        "y": "scalar[L]"
+      }
+    }
+  },
+  "openusd": {
+    "checks": {
+      "entity_count": true,
+      "up_axis_preserved_Z": true,
+      "ball_rigid_body": true,
+      "ball_mass_1_5": true,
+      "ball_inertia_diag": true,
+      "ball_translation_2": true,
+      "ball_material_binding_friction": true,
+      "ball_material_binding_restitution": true,
+      "ground_static_collision": true,
+      "ground_size_half_extents": true,
+      "platform_hierarchy": true,
+      "platform_transform_preserved": true,
+      "provenance_imported": true,
+      "no_unsupported_schemas": true,
+      "missing_info_reported": true
+    },
+    "passed": 15,
+    "total": 15,
+    "report": {
+      "source": "openusd-usda-subset",
+      "ir_version": "0.1.0",
+      "entities_imported": 3,
+      "supported_schemas": [
+        "Xform",
+        "Cube",
+        "Sphere",
+        "Cylinder",
+        "Capsule",
+        "Mesh(triangles)",
+        "UsdPhysicsRigidBodyAPI",
+        "UsdPhysicsCollisionAPI",
+        "UsdPhysicsMassAPI",
+        "physics:material(stage attrs)"
+      ],
+      "unsupported_schemas": [],
+      "exact_quantities": [
+        "World_Ground.position=[0.0, 0.0, -0.25]",
+        "World_Ball.position=[0.0, 0.0, 2.0]",
+        "World_Platform_Pad.position=[0.0, 0.0, 0.0]"
+      ],
+      "allowed_regions": [],
+      "sampled_quantities": [],
+      "unknown_quantities": [
+        "World_Ground.mass",
+        "World_Ground.friction",
+        "World_Ground.restitution",
+        "World_Platform_Pad.mass",
+        "World_Platform_Pad.friction",
+        "World_Platform_Pad.restitution"
+      ],
+      "notes": [
+        "scale: length *= metersPerUnit; mass *= kilogramsPerUnit; upAxis preserved, not silently converted"
+      ],
+      "missing_information": [
+        "World_Ground: mass unknown (property absent)",
+        "World_Ground: inertia tensor unknown (may be computed only if geometry+mass+density declared)",
+        "World_Ground: collision friction unknown",
+        "World_Ground: restitution unknown",
+        "World_Ball: initial linear velocity unknown",
+        "World_Ball: initial angular velocity unknown",
+        "World_Platform_Pad: mass unknown (property absent)",
+        "World_Platform_Pad: inertia tensor unknown (may be computed only if geometry+mass+density declared)",
+        "World_Platform_Pad: collision friction unknown",
+        "World_Platform_Pad: restitution unknown"
+      ]
+    },
+    "source": "native usd-core authored sample.usda imported by dependency-free USDA subset importer"
+  },
+  "openusd_unsupported_report": {
+    "unsupported_schemas": [
+      "prim type PhysicsRevoluteJoint"
+    ],
+    "reported": true
+  },
+  "openusd_scaled": {
+    "checks": {
+      "length_scaled_to_m": true,
+      "mass_scaled_to_kg": true,
+      "up_axis_Y_preserved": true
+    },
+    "passed": 3,
+    "total": 3
+  },
+  "scenic_subset": {
+    "checks": {
+      "exact_quantities_reported": true,
+      "allowed_region_reported": true,
+      "sampled_distinguished": true,
+      "sampled_seed_reproducible": true,
+      "sampled_seed_changes": true,
+      "unknown_mass_preserved": true,
+      "relations_translated": true,
+      "scenic_world_valid": true
+    },
+    "passed": 8,
+    "total": 8,
+    "report": {
+      "source": "scenic-subset",
+      "ir_version": "0.1.0",
+      "entities_imported": 3,
+      "supported_schemas": [
+        "exact position",
+        "allowed region",
+        "sampled position",
+        "spatial relationships"
+      ],
+      "unsupported_schemas": [],
+      "exact_quantities": [
+        "person.position=[0.0, 0.0, 0.5] m",
+        "bridge.position=[0.0, 0.0, 0.0] m"
+      ],
+      "allowed_regions": [
+        "lake.position in BoxRegion(center=(0, 0, -2), size=(24, 12, 4))",
+        "lake.position in BoxRegion(center=(0, 0, -2), size=(24, 12, 4))"
+      ],
+      "sampled_quantities": [
+        "lake.position sampled=[3.9715541320577126, 3.477447424153172, -1.961067722967524]"
+      ],
+      "unknown_quantities": [
+        "lake.mass"
+      ],
+      "notes": [],
+      "missing_information": [
+        "person: inertia tensor unknown (may be computed only if geometry+mass+density declared)",
+        "person: initial angular velocity unknown",
+        "bridge: mass unknown (property absent)",
+        "bridge: inertia tensor unknown (may be computed only if geometry+mass+density declared)",
+        "bridge: initial linear velocity unknown",
+        "bridge: initial angular velocity unknown",
+        "lake: mass unknown",
+        "lake: inertia tensor unknown (may be computed only if geometry+mass+density declared)",
+        "lake: collision friction unknown",
+        "lake: restitution unknown",
+        "lake: initial linear velocity unknown",
+        "lake: initial angular velocity unknown"
+      ]
+    },
+    "scenic_world_valid_issues": {
+      "errors": 0,
+      "issues": [
+        "[Warning] unknown_mass entity:bridge: rigid body mass is unknown"
+      ],
+      "valid": true
+    },
+    "native_scenic_execution": "not executed: full Scenic 3.2.0b1 requires heavy graphics/OS dependencies (opencv, trimesh, manifold3d, pygame); source was audited and restricted declarative subset importer tested locally"
+  },
+  "elapsed_s": 0.5683324999990873
+}

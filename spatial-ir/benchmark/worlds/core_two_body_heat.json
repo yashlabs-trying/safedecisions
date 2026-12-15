@@ -1,0 +1,108 @@
+{
+ "ir_version": "0.1.0",
+ "name": "core_two_body_heat",
+ "units": {
+  "length": "m",
+  "mass": "kg",
+  "time": "s",
+  "angle": "rad",
+  "up_axis": "Z",
+  "handedness": "right"
+ },
+ "backend": {
+  "kind": "internal",
+  "method": "rk4",
+  "dt": 0.005,
+  "substeps": 1,
+  "precision": "f64"
+ },
+ "parameters": [
+  {
+   "name": "k12",
+   "value": 0.5,
+   "unit": "1/s",
+   "provenance": "modeled"
+  },
+  {
+   "name": "kamb",
+   "value": 0.05,
+   "unit": "1/s",
+   "provenance": "modeled"
+  },
+  {
+   "name": "k2",
+   "value": 0.1,
+   "unit": "1/s",
+   "provenance": "modeled"
+  },
+  {
+   "name": "Tamb",
+   "value": 300.0,
+   "unit": "K",
+   "provenance": "modeled"
+  }
+ ],
+ "controls": [],
+ "state": {
+  "scalars": [
+   {
+    "name": "T1",
+    "unit": "K",
+    "initial": 330.0,
+    "provenance": "modeled"
+   },
+   {
+    "name": "T2",
+    "unit": "K",
+    "initial": 290.0,
+    "provenance": "modeled"
+   }
+  ]
+ },
+ "mechanisms": [
+  {
+   "id": "core_two_body_heat_ode",
+   "version": "1.0.0",
+   "family": "ode",
+   "kind": "ode",
+   "inputs": [
+    {
+     "name": "T1",
+     "value_type": "scalar",
+     "unit": "K"
+    },
+    {
+     "name": "T2",
+     "value_type": "scalar",
+     "unit": "K"
+    }
+   ],
+   "derivatives": {
+    "T1": "-k12*(T1-T2) - kamb*(T1-Tamb)",
+    "T2": "k12*(T1-T2) - k2*(T2-Tamb)"
+   },
+   "supported_methods": [
+    "rk4",
+    "semi_implicit",
+    "verlet"
+   ],
+   "applicability": {
+    "condition": "true",
+    "scope": "benchmark reference scenario"
+   },
+   "limitations": [
+    "synthetic benchmark world"
+   ],
+   "validation_scope": {
+    "validated_against": [
+     "analytic/numerical reference"
+    ]
+   },
+   "provenance": "modeled",
+   "enabled": true
+  }
+ ],
+ "actions": [],
+ "invariants": [],
+ "events": []
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "rapier_snapshot_qualification",
+  "note": "Rapier snapshots serialize complete PhysicsWorld (bodies, colliders, broad/narrow phase, islands, joints) with bincode plus backend controls/discrete/forced state; pipeline workspaces are skipped by Rapier serde design",
+  "scenarios": [
+    {
+      "deterministic_replay_byte_exact": true,
+      "parent_uncontaminated": true,
+      "repeated_restore_byte_exact": true,
+      "scenario": "rapier_bounce_apex",
+      "snapshot_bytes": 4033,
+      "stale_snapshot_after_mechanism_revision_rejected": true,
+      "steps_advanced": 700
+    },
+    {
+      "deterministic_replay_byte_exact": true,
+      "parent_uncontaminated": true,
+      "repeated_restore_byte_exact": true,
+      "scenario": "rapier_pendulum",
+      "snapshot_bytes": 3485,
+      "stale_snapshot_after_mechanism_revision_rejected": true,
+      "steps_advanced": 800
+    },
+    {
+      "deterministic_replay_byte_exact": true,
+      "parent_uncontaminated": true,
+      "repeated_restore_byte_exact": true,
+      "scenario": "rapier_impulse_action",
+      "snapshot_bytes": 2527,
+      "stale_snapshot_after_mechanism_revision_rejected": true,
+      "steps_advanced": 20
+    }
+  ]
+}

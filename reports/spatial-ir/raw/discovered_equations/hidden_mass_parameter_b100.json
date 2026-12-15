@@ -1,0 +1,133 @@
+{
+  "ir_version": "0.1.0",
+  "name": "hidden_mass_parameter",
+  "description": "Spatial IR world compiled from discovered equations (library=poly_trig, expanded=False).",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "angle": "rad",
+    "up_axis": "Z",
+    "handedness": "right"
+  },
+  "backend": {
+    "kind": "internal",
+    "method": "rk4",
+    "dt": 0.01,
+    "substeps": 1
+  },
+  "parameters": [
+    {
+      "name": "p_x_0",
+      "value": 0.9944013703888488,
+      "unit": "1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `v` in d(x)/dt"
+    },
+    {
+      "name": "p_v_0",
+      "value": -0.6214199335295923,
+      "unit": "s^-1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `v` in d(v)/dt"
+    },
+    {
+      "name": "p_v_1",
+      "value": 0.31070996675828305,
+      "unit": "kg^-1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `F` in d(v)/dt"
+    }
+  ],
+  "state": {
+    "scalars": [
+      {
+        "name": "x",
+        "unit": "m",
+        "initial": null,
+        "provenance": "unknown"
+      },
+      {
+        "name": "v",
+        "unit": "m/s",
+        "initial": null,
+        "provenance": "unknown"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "name": "F",
+      "unit": "N",
+      "value": null,
+      "provenance": "unknown"
+    }
+  ],
+  "mechanisms": [
+    {
+      "id": "discovered_hidden_mass_parameter",
+      "version": "1.0.0",
+      "family": "discovered_ode",
+      "kind": "ode",
+      "description": "Equations discovered offline from observations; see evidence and limitations.",
+      "inputs": [
+        {
+          "name": "x",
+          "value_type": "scalar",
+          "unit": "m"
+        },
+        {
+          "name": "v",
+          "value_type": "scalar",
+          "unit": "m/s"
+        }
+      ],
+      "parameters": [],
+      "derivatives": {
+        "x": "p_x_0*v",
+        "v": "p_v_0*v + p_v_1*F"
+      },
+      "supported_methods": [
+        "rk4",
+        "semi_implicit"
+      ],
+      "applicability": {
+        "condition": "true",
+        "scope": "within discovered feature library and observed domain"
+      },
+      "evidence": [
+        {
+          "id": "synthetic:hidden_mass_parameter:budget100",
+          "kind": "observations"
+        }
+      ],
+      "limitations": [
+        "Learned from finite synthetic observations; not externally validated against real-world measurements.",
+        "Feature library prior: poly plus sin(x_i) and cos(x_i) only for angle-dimensioned or dimensionless variables.",
+        "Only validated within the declared state/parameter/control domain."
+      ],
+      "validation_scope": {
+        "validated_against": [
+          "held-out synthetic trajectories"
+        ],
+        "horizon_s": 4.0,
+        "methods": [
+          "rk4"
+        ],
+        "assumptions": [
+          "state variables as listed; controls included as features where applicable"
+        ],
+        "limitations": [
+          "extrapolation outside supplied feature library and observed range is unsupported"
+        ]
+      },
+      "provenance": "learned",
+      "enabled": true
+    }
+  ],
+  "provenance": {
+    "kind": "learned",
+    "source": "offline sparse equation discovery",
+    "notes": "validation_nrmse={'x': 3.4224109540135802e-06, 'v': 3.241810492015708e-09}"
+  }
+}

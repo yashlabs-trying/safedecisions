@@ -1,0 +1,114 @@
+{
+  "ir_version": "0.1.0",
+  "name": "ctrl_first_order",
+  "description": "Spatial IR world compiled from discovered equations (library=poly_trig, expanded=False).",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "time": "s",
+    "angle": "rad",
+    "up_axis": "Z",
+    "handedness": "right"
+  },
+  "backend": {
+    "kind": "internal",
+    "method": "rk4",
+    "dt": 0.01,
+    "substeps": 1
+  },
+  "parameters": [
+    {
+      "name": "p_x_0",
+      "value": -1.499398840880534,
+      "unit": "s^-1*rad^1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `x` in d(x)/dt"
+    },
+    {
+      "name": "p_x_1",
+      "value": 0.7996793817591564,
+      "unit": "s^-1*rad^1",
+      "provenance": "learned",
+      "description": "learned coefficient for feature `u` in d(x)/dt"
+    }
+  ],
+  "state": {
+    "scalars": [
+      {
+        "name": "x",
+        "unit": "1",
+        "initial": null,
+        "provenance": "unknown"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "name": "u",
+      "unit": "1",
+      "value": null,
+      "provenance": "unknown"
+    }
+  ],
+  "mechanisms": [
+    {
+      "id": "discovered_ctrl_first_order",
+      "version": "1.0.0",
+      "family": "discovered_ode",
+      "kind": "ode",
+      "description": "Equations discovered offline from observations; see evidence and limitations.",
+      "inputs": [
+        {
+          "name": "x",
+          "value_type": "scalar",
+          "unit": "1"
+        }
+      ],
+      "parameters": [],
+      "derivatives": {
+        "x": "p_x_0*x + p_x_1*u"
+      },
+      "supported_methods": [
+        "rk4",
+        "semi_implicit"
+      ],
+      "applicability": {
+        "condition": "true",
+        "scope": "within discovered feature library and observed domain"
+      },
+      "evidence": [
+        {
+          "id": "synthetic:ctrl_first_order:budget250",
+          "kind": "observations"
+        }
+      ],
+      "limitations": [
+        "Learned from finite synthetic observations; not externally validated against real-world measurements.",
+        "Feature library prior: poly plus sin(x_i) and cos(x_i) only for angle-dimensioned or dimensionless variables.",
+        "Only validated within the declared state/parameter/control domain."
+      ],
+      "validation_scope": {
+        "validated_against": [
+          "held-out synthetic trajectories"
+        ],
+        "horizon_s": 5.0,
+        "methods": [
+          "rk4"
+        ],
+        "assumptions": [
+          "state variables as listed; controls included as features where applicable"
+        ],
+        "limitations": [
+          "extrapolation outside supplied feature library and observed range is unsupported"
+        ]
+      },
+      "provenance": "learned",
+      "enabled": true
+    }
+  ],
+  "provenance": {
+    "kind": "learned",
+    "source": "offline sparse equation discovery",
+    "notes": "validation_nrmse={'x': 3.430012884472498e-10}"
+  }
+}

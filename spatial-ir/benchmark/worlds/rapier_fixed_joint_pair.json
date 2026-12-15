@@ -1,0 +1,253 @@
+{
+ "ir_version": "0.1.0",
+ "name": "rapier_fixed_joint_pair",
+ "units": {
+  "length": "m",
+  "mass": "kg",
+  "time": "s",
+  "angle": "rad",
+  "up_axis": "Z",
+  "handedness": "right"
+ },
+ "backend": {
+  "kind": "rapier",
+  "gravity": [
+   0,
+   0,
+   0
+  ],
+  "owns_gravity": true,
+  "precision": "f32",
+  "method": "backend",
+  "dt": 0.001,
+  "substeps": 1,
+  "solver_iterations": 4
+ },
+ "entities": [
+  {
+   "id": "a",
+   "kind": "rigid_body",
+   "parent": null,
+   "transform": {
+    "translation": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "geometry": {
+    "shape": "sphere",
+    "radius": 0.1
+   },
+   "mass": {
+    "value": 1.0,
+    "unit": "kg",
+    "provenance": "modeled"
+   },
+   "center_of_mass": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inertia": {
+    "tensor": [
+     [
+      0.004000000000000001,
+      0,
+      0
+     ],
+     [
+      0,
+      0.004000000000000001,
+      0
+     ],
+     [
+      0,
+      0,
+      0.004000000000000001
+     ]
+    ],
+    "unit": "kg*m^2",
+    "provenance": "derived",
+    "note": "solid shape uniform-density tensor used for benchmark"
+   },
+   "linear_velocity": {
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": "m/s",
+    "provenance": "modeled"
+   },
+   "angular_velocity": {
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": "rad/s",
+    "provenance": "modeled"
+   },
+   "collision": {
+    "enabled": false
+   },
+   "provenance": {
+    "kind": "modeled",
+    "source": "benchmark generator"
+   }
+  },
+  {
+   "id": "b",
+   "kind": "rigid_body",
+   "parent": null,
+   "transform": {
+    "translation": [
+     1.0,
+     0,
+     0
+    ],
+    "rotation": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "geometry": {
+    "shape": "sphere",
+    "radius": 0.1
+   },
+   "mass": {
+    "value": 1.0,
+    "unit": "kg",
+    "provenance": "modeled"
+   },
+   "center_of_mass": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "inertia": {
+    "tensor": [
+     [
+      0.004000000000000001,
+      0,
+      0
+     ],
+     [
+      0,
+      0.004000000000000001,
+      0
+     ],
+     [
+      0,
+      0,
+      0.004000000000000001
+     ]
+    ],
+    "unit": "kg*m^2",
+    "provenance": "derived",
+    "note": "solid shape uniform-density tensor used for benchmark"
+   },
+   "linear_velocity": {
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": "m/s",
+    "provenance": "modeled"
+   },
+   "angular_velocity": {
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": "rad/s",
+    "provenance": "modeled"
+   },
+   "collision": {
+    "enabled": false
+   },
+   "provenance": {
+    "kind": "modeled",
+    "source": "benchmark generator"
+   }
+  }
+ ],
+ "mechanisms": [],
+ "controls": [],
+ "actions": [
+  {
+   "id": "kick",
+   "name": "kick",
+   "kind": "apply_impulse",
+   "target": "b",
+   "component": "y",
+   "unit": "N*s",
+   "min": 0.0,
+   "max": 20.0
+  }
+ ],
+ "joints": [
+  {
+   "id": "rigid_link",
+   "kind": "fixed",
+   "entity_a": "a",
+   "entity_b": "b",
+   "anchor_a": [
+    0.5,
+    0,
+    0
+   ],
+   "anchor_b": [
+    -0.5,
+    0,
+    0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "contacts_enabled": false,
+   "provenance": "modeled"
+  }
+ ],
+ "constraints": [
+  {
+   "id": "link_distance",
+   "kind": "joint_distance",
+   "entity_a": "a",
+   "entity_b": "b",
+   "distance": {
+    "value": 1.0,
+    "unit": "m",
+    "provenance": "modeled"
+   },
+   "tolerance": 0.01,
+   "hard": true,
+   "active": true
+  }
+ ],
+ "observations": [],
+ "parameters": []
+}
