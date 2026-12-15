@@ -1,0 +1,388 @@
+{
+ "name": "learned_v2-unfa-022",
+ "environment": "v2-unfa-022",
+ "version": "v1",
+ "status": "SUPPORTED_WITHIN_SCOPE",
+ "variables": [
+  {
+   "name": "v0",
+   "type": "int",
+   "initial": 0,
+   "derived": false
+  },
+  {
+   "name": "v1",
+   "type": "int",
+   "initial": 0,
+   "derived": false
+  },
+  {
+   "name": "v2",
+   "type": "int",
+   "initial": 0,
+   "derived": false
+  },
+  {
+   "name": "v3",
+   "type": "int",
+   "initial": 1,
+   "derived": false
+  },
+  {
+   "name": "v4",
+   "type": "int",
+   "initial": 0,
+   "derived": true
+  }
+ ],
+ "derived_rules": {
+  "v4": "((v0 + v1) + v2)"
+ },
+ "actions": {
+  "cg_125898_0": {
+   "id": "rule:095034637bc06608",
+   "precondition": "((v0 == 0) && (v3 != 0))",
+   "effects": {
+    "v0": "1",
+    "v3": "(v3 + -1)"
+   },
+   "alternatives": {
+    "v0": [
+     "(v0 + 1)",
+     "(v0 - -1)"
+    ],
+    "v3": [
+     "(v3 - 1)"
+    ]
+   },
+   "evidence_count": 28,
+   "evidence": [
+    "ev:8d3389aea9a524b81b5d0304",
+    "ev:5a491e53f99068837e109dfc",
+    "ev:989840633b4348d116b995d6",
+    "ev:17eb410d3303a63c5d3afdce",
+    "ev:bc8a72caa2d2d5b425adddc8",
+    "ev:f00447cc90d6954948dfa506",
+    "ev:cbbf23d556f3f28026a25be5",
+    "ev:ed7711ac699cd3c26266a668",
+    "ev:5809d10afa7bace36d65e4c0",
+    "ev:ff8155747940f2b19ed2362a",
+    "ev:e2fee33ed30ef9514da690e1",
+    "ev:653c9317f037cc15edc7ce16",
+    "ev:ff987ab331136d4f7070e651",
+    "ev:2693c7e723dfbc5c73d0dc95",
+    "ev:1c117065daf383491ce8f511",
+    "ev:d456efe9e8326fd0ebe7531c",
+    "ev:c0bef92c1a0ebeb311f13397",
+    "ev:db716b321e4218440c1775dd",
+    "ev:8585a5c447ed5bdc71081eff",
+    "ev:8a5417fccc2a82b256b06be7"
+   ],
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "assumptions": [
+    "deterministic transitions",
+    "stationary environment within validated scope"
+   ],
+   "validation_scope": {
+    "evidence_records": 28,
+    "accepted": 6
+   },
+   "version": "v1"
+  },
+  "cg_621573_2": {
+   "id": "rule:56dbc2ce7a0be739",
+   "precondition": "(v1 != v2)",
+   "effects": {
+    "v2": "1"
+   },
+   "alternatives": {
+    "v2": [
+     "v0",
+     "v1"
+    ],
+    "__precondition__": [
+     "(v1 > v2)",
+     "(v4 == 2)",
+     "((v0 + v4) == 3)"
+    ]
+   },
+   "evidence_count": 26,
+   "evidence": [
+    "ev:b63d91f20a79b1e1f2d226f3",
+    "ev:41a475b6b5992d1e7854afda",
+    "ev:dd9221d95aed62eb11c624ae",
+    "ev:2d1af1f18e4279e8087309f6",
+    "ev:c3a98f63b41a60c1da14a1a3",
+    "ev:2acae904d596a3d80259d5d6",
+    "ev:f7e2e737f6d108ab45d5b5fd",
+    "ev:30784d72c36fc7ce9eea60be",
+    "ev:c508189eecd054bd676068ff",
+    "ev:59399ef01feea4d50a977189",
+    "ev:1b641d0aa719914f28fae026",
+    "ev:358d0f8a50923c2b37bce725",
+    "ev:869f5f03f8aca9d7620f26d9",
+    "ev:5e08329566f5d57becdc348a",
+    "ev:a382bb5c722d184c619abb10",
+    "ev:1ccf63e8edfdb562a37c30d5",
+    "ev:3de08a3099ad194516187eac",
+    "ev:772ee4d09b8bf3f6ccb01578",
+    "ev:8673990a1212e3c56358a5f9",
+    "ev:6476818bb4c9152c3efb8b05"
+   ],
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "assumptions": [
+    "deterministic transitions",
+    "stationary environment within validated scope"
+   ],
+   "validation_scope": {
+    "evidence_records": 26,
+    "accepted": 6
+   },
+   "version": "v1"
+  },
+  "cg_726656_1": {
+   "id": "rule:5a93e694311a7b94",
+   "precondition": "(v0 != v1)",
+   "effects": {
+    "v1": "1"
+   },
+   "alternatives": {
+    "v1": [
+     "v0",
+     "v4"
+    ],
+    "__precondition__": [
+     "(v0 > v1)",
+     "(v4 == 1)",
+     "((v0 + v1) == 1)"
+    ]
+   },
+   "evidence_count": 27,
+   "evidence": [
+    "ev:2b911dd67b8b468c22636f33",
+    "ev:5948765c6ba52011c71747f5",
+    "ev:15ab1137d1edcb99bd2d6c55",
+    "ev:6c26eee9f5e3316e8f13b09f",
+    "ev:0509163ea3ef6aedd8a4059e",
+    "ev:9e3a4ca3a111383f4cc01de8",
+    "ev:0de12a3e3465aba7ffcf9be9",
+    "ev:3cc13d65688f3752c9332bdf",
+    "ev:40d9b9f3ee144087ae702b1f",
+    "ev:c819033aa628714a02a10ef6",
+    "ev:671c72d5842a5458569e85b3",
+    "ev:cbb91ee152039f9447dcd15f",
+    "ev:7bafd69245d7cb5527dfdec4",
+    "ev:e2cc3c9016fffcfc860d4cbb",
+    "ev:bfdb1c1ec98529d9cf478eff",
+    "ev:9c8cd257a221eb227ea295e0",
+    "ev:d90b24cd473dc82223646b45",
+    "ev:c0fc2b5bbc3d1e35750677b5",
+    "ev:f25356950b45e8fb13fcfce8",
+    "ev:daf61033703323c09428912a"
+   ],
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "assumptions": [
+    "deterministic transitions",
+    "stationary environment within validated scope"
+   ],
+   "validation_scope": {
+    "evidence_records": 27,
+    "accepted": 6
+   },
+   "version": "v1"
+  },
+  "refill_880102": {
+   "id": "rule:079480a52990ca8d",
+   "precondition": "true",
+   "effects": {
+    "v3": "(if (v3 > 2) then (if (v3 != 3) then 6 else 5) else (v3 + 2))"
+   },
+   "alternatives": {},
+   "evidence_count": 25,
+   "evidence": [
+    "ev:ecb4d5a3b398dd6a19e9c4f9",
+    "ev:70e8c36340fe36c271e0b62b",
+    "ev:18ebc8d1221baae2d5e67751",
+    "ev:22176f0ff1ee4e72f6f04330",
+    "ev:2f7ffdd44098a53a66022c8a",
+    "ev:300d861adcf9f9c2536b97b8",
+    "ev:464a491bb012396f95eb98b7",
+    "ev:bbad125abbcbf73195cb8ac2",
+    "ev:fa513b1ff98e3af3dd25a5ff",
+    "ev:93e7d36f0f1a98dfa7f86349",
+    "ev:bdb1c3184770e1c81b574637",
+    "ev:57cdb2eb52cf79a2f03f304f",
+    "ev:204d55a6448e451a13cde4cf",
+    "ev:38970cc610edc1218bd79f62",
+    "ev:edcb2c0c24480d84bf32cf76",
+    "ev:602a899a9b691a9aba42e721",
+    "ev:6a2e4a2ea4069449ab477ed1",
+    "ev:0831a6d5e124d07c10da6b6f",
+    "ev:8e8f1fe28899cd9aa1e3cc63",
+    "ev:e6aea3cc2072e96f32e11254"
+   ],
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "assumptions": [
+    "deterministic transitions",
+    "stationary environment within validated scope"
+   ],
+   "validation_scope": {
+    "evidence_records": 25,
+    "accepted": 25
+   },
+   "version": "v1"
+  },
+  "reset_078336": {
+   "id": "rule:c069be303e6ee0ef",
+   "precondition": "(v0 != 0)",
+   "effects": {
+    "v0": "0",
+    "v1": "0",
+    "v2": "0"
+   },
+   "alternatives": {
+    "v0": [
+     "(v0 + -1)",
+     "(v0 - 1)"
+    ],
+    "v1": [
+     "(v0 + -1)",
+     "(v0 - 1)"
+    ],
+    "v2": [
+     "(v0 + -1)",
+     "(v0 - 1)"
+    ],
+    "__precondition__": [
+     "(v0 == 1)",
+     "(v0 > 0)",
+     "(v0 >= 1)"
+    ]
+   },
+   "evidence_count": 25,
+   "evidence": [
+    "ev:69ffed73a5236bec7ae209ce",
+    "ev:fae535f96e82700d8cb58676",
+    "ev:15b1032cbe3151b6061dd095",
+    "ev:d6667f96b045103e866b2512",
+    "ev:290a740e14ac7a8609b31be7",
+    "ev:5cc6c596b9d4f998416c4ce1",
+    "ev:51774800855331092b4216d3",
+    "ev:7770d91008be6dc720591eb5",
+    "ev:d43f5ab81294ac5d5398d869",
+    "ev:823fe6cb109ea7ab451e483d",
+    "ev:8d70cdfe517d97f40a9392d1",
+    "ev:35bba565749a74abee9a28bd",
+    "ev:d87e22793852f04eff9720b7",
+    "ev:e5761f4ab1bd778a2056e5d4",
+    "ev:c0017848bc62c55ec17c8547",
+    "ev:39afc8708a9be719763f8628",
+    "ev:ae1ecd454cf943762d28bd90",
+    "ev:80ff8b98b7c2658df3f4a207",
+    "ev:ea3dd38f0090d652fe3cb930",
+    "ev:5888c0def14bd973490c149b"
+   ],
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "assumptions": [
+    "deterministic transitions",
+    "stationary environment within validated scope"
+   ],
+   "validation_scope": {
+    "evidence_records": 25,
+    "accepted": 18
+   },
+   "version": "v1"
+  }
+ },
+ "reward": "v4",
+ "termination": "false",
+ "invariants": [
+  "(v0 >= 0)"
+ ],
+ "unresolved": [],
+ "evidence_count": 131,
+ "metadata": {
+  "labels": [
+   "cg_125898_0",
+   "cg_726656_1",
+   "cg_621573_2",
+   "refill_880102",
+   "reset_078336"
+  ],
+  "derived_detected": [
+   "v4"
+  ],
+  "state_variables": [
+   "v0",
+   "v1",
+   "v2",
+   "v3"
+  ],
+  "rule_families": [
+   "assignment",
+   "boolean/guard",
+   "conditional",
+   "sum/dependency",
+   "threshold/comparison"
+  ],
+  "validated": true,
+  "discovery": {
+   "strategy": "hybrid",
+   "seed": 7000,
+   "rounds": [
+    {
+     "round": 0,
+     "evidence": 125,
+     "unresolved": [],
+     "derived": [
+      "v4"
+     ],
+     "disagreement_probes": 6
+    },
+    {
+     "round": 1,
+     "evidence": 131,
+     "unresolved": [],
+     "derived": [
+      "v4"
+     ],
+     "validation_actions": 90,
+     "validation_mismatches": 0,
+     "validated_ok": true,
+     "first_mismatch": null
+    }
+   ],
+   "initial_state": [
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "labels": [
+    "cg_125898_0",
+    "cg_726656_1",
+    "cg_621573_2",
+    "refill_880102",
+    "reset_078336"
+   ],
+   "derived_detected": [
+    "v4"
+   ],
+   "state_variables": [
+    "v0",
+    "v1",
+    "v2",
+    "v3"
+   ],
+   "rule_families": [
+    "assignment",
+    "boolean/guard",
+    "conditional",
+    "sum/dependency",
+    "threshold/comparison"
+   ],
+   "validated": true
+  }
+ }
+}

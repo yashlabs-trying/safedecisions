@@ -1,0 +1,151 @@
+{
+ "name": "learned_v2-fami-000",
+ "environment": "v2-fami-000",
+ "version": "v1",
+ "status": "SUPPORTED_WITHIN_SCOPE",
+ "variables": [
+  {
+   "name": "v0",
+   "type": "int",
+   "initial": 1,
+   "derived": false
+  },
+  {
+   "name": "v1",
+   "type": "int",
+   "initial": 0,
+   "derived": true
+  },
+  {
+   "name": "v2",
+   "type": "int",
+   "initial": 1,
+   "derived": false
+  }
+ ],
+ "derived_rules": {
+  "v1": "(v2 + -1)"
+ },
+ "actions": {
+  "e_094134_1": {
+   "id": "rule:fa8f82358a85d555",
+   "precondition": "(v0 != v1)",
+   "effects": {
+    "v2": "2"
+   },
+   "alternatives": {
+    "v2": [
+     "(v0 + 1)",
+     "(v0 + v2)"
+    ],
+    "__precondition__": [
+     "(v0 == v2)",
+     "(v0 > v1)",
+     "(v0 >= v2)"
+    ]
+   },
+   "evidence_count": 2,
+   "evidence": [
+    "ev:c3a4f508d72f159c87a5f7de",
+    "ev:d30869f8c746c1dbf0789cd5"
+   ],
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "assumptions": [
+    "deterministic transitions",
+    "stationary environment within validated scope"
+   ],
+   "validation_scope": {
+    "evidence_records": 2,
+    "accepted": 1
+   },
+   "version": "v1"
+  },
+  "e_637108_0": {
+   "id": "rule:ed1b037e9560da7a",
+   "precondition": "false",
+   "effects": {},
+   "alternatives": {},
+   "evidence_count": 2,
+   "evidence": [
+    "ev:f636b568b2a44a7e1a5ffbef",
+    "ev:b50ccf8f0293a85fb55660c5"
+   ],
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "assumptions": [
+    "deterministic transitions",
+    "stationary environment within validated scope"
+   ],
+   "validation_scope": {
+    "evidence_records": 2,
+    "accepted": 0
+   },
+   "version": "v1"
+  }
+ },
+ "reward": "v2",
+ "termination": "false",
+ "invariants": [
+  "(v1 >= 0)"
+ ],
+ "unresolved": [],
+ "evidence_count": 4,
+ "metadata": {
+  "labels": [
+   "e_637108_0",
+   "e_094134_1"
+  ],
+  "derived_detected": [
+   "v1"
+  ],
+  "state_variables": [
+   "v0",
+   "v2"
+  ],
+  "rule_families": [
+   "assignment",
+   "boolean/guard",
+   "sum/dependency"
+  ],
+  "validated": true,
+  "discovery": {
+   "strategy": "hybrid",
+   "seed": 7000,
+   "rounds": [
+    {
+     "round": 0,
+     "evidence": 4,
+     "unresolved": [],
+     "derived": [
+      "v1"
+     ],
+     "validation_actions": 90,
+     "validation_mismatches": 0,
+     "validated_ok": true,
+     "first_mismatch": null
+    }
+   ],
+   "initial_state": [
+    1,
+    0,
+    1
+   ],
+   "labels": [
+    "e_637108_0",
+    "e_094134_1"
+   ],
+   "derived_detected": [
+    "v1"
+   ],
+   "state_variables": [
+    "v0",
+    "v2"
+   ],
+   "rule_families": [
+    "assignment",
+    "boolean/guard",
+    "sum/dependency"
+   ],
+   "validated": true
+  }
+ }
+}

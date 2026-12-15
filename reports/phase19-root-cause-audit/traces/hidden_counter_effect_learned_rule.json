@@ -1,0 +1,183 @@
+{
+ "name": "learned_v2-hidd-072",
+ "environment": "v2-hidd-072",
+ "version": "v1",
+ "status": "SUPPORTED_WITHIN_SCOPE",
+ "variables": [
+  {
+   "name": "v0",
+   "type": "int",
+   "initial": 0,
+   "derived": false
+  }
+ ],
+ "derived_rules": {},
+ "actions": {
+  "dec_839657": {
+   "id": "rule:2f6eb9fd27ef029a",
+   "precondition": "(v0 != 0)",
+   "effects": {
+    "v0": "(v0 + -1)"
+   },
+   "alternatives": {
+    "v0": [
+     "(v0 - 1)"
+    ],
+    "__precondition__": [
+     "(v0 > 0)",
+     "(v0 >= 1)"
+    ]
+   },
+   "evidence_count": 11,
+   "evidence": [
+    "ev:0fb8f8ff7367e8029ff6fb3e",
+    "ev:18540c780425320c98289a66",
+    "ev:27181c1c359a43eeb549d667",
+    "ev:00e5c1acb87afaf60d8d4271",
+    "ev:0914246ef309dfabf03945a8",
+    "ev:960614c41c0be27507a0d9e1",
+    "ev:bb3c72ad2d3c31a584df021b",
+    "ev:4495d25b67fa1af00caaac52",
+    "ev:cb7cdc326228974a5b3593e1",
+    "ev:5485b26d05e39abc788f61f6",
+    "ev:f046764d5b4ed4d1a0f64e77"
+   ],
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "assumptions": [
+    "deterministic transitions",
+    "stationary environment within validated scope"
+   ],
+   "validation_scope": {
+    "evidence_records": 11,
+    "accepted": 10
+   },
+   "version": "v1"
+  },
+  "inc_299422": {
+   "id": "rule:3000d56ef2528670",
+   "precondition": "true",
+   "effects": {
+    "v0": "(if (v0 > 5) then (if (v0 > 7) then 10 else (v0 - -1)) else (if (v0 > 2) then (if (v0 != 5) then 5 else 6) else (v0 - -1)))"
+   },
+   "alternatives": {},
+   "evidence_count": 11,
+   "evidence": [
+    "ev:1c997350b0b08c065d89e33d",
+    "ev:0a335132377ea887e9d45ab2",
+    "ev:12a0b66108dcf4fb162000b7",
+    "ev:b2ff9f9b111d89ef7052327e",
+    "ev:67e59d9e303dab05627c0d76",
+    "ev:bdb60090101bc9871e5ac41d",
+    "ev:3b840e06e5682064465a83e2",
+    "ev:b6717fe608870e66cfe61f48",
+    "ev:72f74b91e782726bc552365a",
+    "ev:ee953361ea8cf15d2a5aebf3",
+    "ev:803a70bd35ae9b78569ca4d2"
+   ],
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "assumptions": [
+    "deterministic transitions",
+    "stationary environment within validated scope"
+   ],
+   "validation_scope": {
+    "evidence_records": 11,
+    "accepted": 11
+   },
+   "version": "v1"
+  },
+  "reset_799917": {
+   "id": "rule:00f9ab112f9d9a30",
+   "precondition": "true",
+   "effects": {
+    "v0": "0"
+   },
+   "alternatives": {},
+   "evidence_count": 11,
+   "evidence": [
+    "ev:d5970dcc40170e8df908bbb4",
+    "ev:293cebe02b72e8134657837a",
+    "ev:e24d9a6dac8d6d454ac3c726",
+    "ev:e2a69484c73ce46c1c8da932",
+    "ev:3f84b72deb3aec2e4b1edd14",
+    "ev:9439372a10d5b66474045f57",
+    "ev:59187d9b870e0f4bb6cac531",
+    "ev:c03a4c9ff6cc7cb98346d331",
+    "ev:0791fb8eb77ea89527900225",
+    "ev:e75ff3d3197a7882e858c82b",
+    "ev:8747bf09048635da526b90be"
+   ],
+   "status": "SUPPORTED_WITHIN_SCOPE",
+   "assumptions": [
+    "deterministic transitions",
+    "stationary environment within validated scope"
+   ],
+   "validation_scope": {
+    "evidence_records": 11,
+    "accepted": 11
+   },
+   "version": "v1"
+  }
+ },
+ "reward": "v0",
+ "termination": "false",
+ "invariants": [
+  "(v0 >= 0)"
+ ],
+ "unresolved": [],
+ "evidence_count": 33,
+ "metadata": {
+  "labels": [
+   "inc_299422",
+   "dec_839657",
+   "reset_799917"
+  ],
+  "derived_detected": [],
+  "state_variables": [
+   "v0"
+  ],
+  "rule_families": [
+   "assignment",
+   "boolean/guard",
+   "conditional",
+   "sum/dependency",
+   "threshold/comparison"
+  ],
+  "validated": true,
+  "discovery": {
+   "strategy": "hybrid",
+   "seed": 7000,
+   "rounds": [
+    {
+     "round": 0,
+     "evidence": 33,
+     "unresolved": [],
+     "derived": [],
+     "validation_actions": 90,
+     "validation_mismatches": 0,
+     "validated_ok": true,
+     "first_mismatch": null
+    }
+   ],
+   "initial_state": [
+    0
+   ],
+   "labels": [
+    "inc_299422",
+    "dec_839657",
+    "reset_799917"
+   ],
+   "derived_detected": [],
+   "state_variables": [
+    "v0"
+   ],
+   "rule_families": [
+    "assignment",
+    "boolean/guard",
+    "conditional",
+    "sum/dependency",
+    "threshold/comparison"
+   ],
+   "validated": true
+  }
+ }
+}
