@@ -1,0 +1,82 @@
+{
+ "repository": "https://github.com/LearnLib/ralib",
+ "commit": "599e3d5d3b6365fa9311db2d77056e2d3975e4fa",
+ "license": "Apache-2.0",
+ "build": "mvn -q -DskipTests package assembly:single",
+ "jar_bytes": 55212469,
+ "tools": [
+  "iosimulator",
+  "class-analyzer"
+ ],
+ "native_tests": [
+  {
+   "test": "de.learnlib.ralib.learning.slstar.LearnRepeaterTest",
+   "wall_s": 2.72,
+   "peak_rss_bytes": 313901056
+  },
+  {
+   "test": "de.learnlib.ralib.learning.sllambda.LearnPadlock",
+   "wall_s": 2.46,
+   "peak_rss_bytes": 243924992
+  },
+  {
+   "test": "de.learnlib.ralib.learning.slstar.LearnLoginTest",
+   "wall_s": 2.12,
+   "peak_rss_bytes": 224247808
+  }
+ ],
+ "custom_hidden_harness": "research/ralib/experiments/java/RalibHiddenQualification.java",
+ "custom_hidden_results": [
+  {
+   "name": "padlock_3",
+   "wall_ms": 1645.798458,
+   "states": 4,
+   "transitions": 6,
+   "jvm_used_mb": 6.550697326660156
+  },
+  {
+   "name": "padlock_4",
+   "wall_ms": 45.389042,
+   "states": 5,
+   "transitions": 8,
+   "jvm_used_mb": 8.075576782226562
+  },
+  {
+   "name": "padlock_6",
+   "wall_ms": 163.205542,
+   "states": 7,
+   "transitions": 12,
+   "jvm_used_mb": 8.724685668945312
+  },
+  {
+   "name": "padlock_8",
+   "wall_ms": 1005.890709,
+   "states": 9,
+   "transitions": 16,
+   "jvm_used_mb": 293.64493560791016
+  },
+  {
+   "name": "owned_resource",
+   "wall_ms": 2.203417,
+   "states": 3,
+   "transitions": 4,
+   "jvm_used_mb": 294.64493560791016
+  }
+ ],
+ "finite_counter_attempt": {
+  "cap": 4,
+  "result": "terminated after >600s without output; explicit-state search explosion",
+  "raw_output_bytes": 1448
+ },
+ "dependencies": {
+  "java": "openjdk 27.0.1.1 (Homebrew)",
+  "maven": "3.10.3",
+  "solver": "com.microsoft.z3 4.11.2 turnkey (upstream dep)",
+  "learnlib": "Maven dependency tree in upstream pom"
+ },
+ "notes": [
+  "V2 hidden 20 not bridge-executed: no data abstraction/output alphabet adapter; RALib theories equality/inequality do not represent arithmetic counters.",
+  "Hidden-register padlock and owned-resource behaviors learned natively with one accepted counterexample.",
+  "No direct SafeDecisions Graph IR mapping yet; Java/Java dependency overhead."
+ ]
+}
