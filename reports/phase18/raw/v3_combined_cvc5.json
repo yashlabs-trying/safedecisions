@@ -1,0 +1,1467 @@
+{
+ "recs": [
+  {
+   "id": "v3-000",
+   "kind": "poly_counter",
+   "stats": {
+    "attempted": 12,
+    "solved": 11,
+    "unsat": 4,
+    "timeouts": 0,
+    "wall_ms": 1618.3182499917166,
+    "cegis": 19
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 70,
+    "accuracy_pct": 87.5,
+    "first_error": {
+     "step": 3,
+     "action": "mix",
+     "pred": [
+      1,
+      1,
+      0
+     ],
+     "true": [
+      1,
+      1,
+      2
+     ],
+     "pred_acc": true,
+     "true_acc": true
+    }
+   },
+   "resolved": false,
+   "rules": {
+    "inc": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (+ 1 v0))",
+      "v1": "identity",
+      "v2": "identity"
+     }
+    },
+    "twice": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (ite (<= v0 2) (* 2 v0) 6))",
+      "v1": "identity",
+      "v2": "identity"
+     }
+    },
+    "mix": {
+     "pre": true,
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (ite (= 0 (div_total v0 v2)) (+ v0 v1) 6))",
+      "v2": null
+     }
+    },
+    "swap": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) v1)",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int)) v0)",
+      "v2": "identity"
+     }
+    },
+    "reset": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (let ((_let_1 (distinct 0 v1))) (ite _let_1 _let_1 (distinct 0 v0))))",
+     "effects": {
+      "v0": "const:0",
+      "v1": "const:0",
+      "v2": "const:0"
+     }
+    }
+   },
+   "wall_s": 1.6667711734771729
+  },
+  {
+   "id": "v3-001",
+   "kind": "poly_counter",
+   "stats": {
+    "attempted": 10,
+    "solved": 9,
+    "unsat": 4,
+    "timeouts": 0,
+    "wall_ms": 1250.343794010405,
+    "cegis": 9
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 75,
+    "accuracy_pct": 93.75,
+    "first_error": {
+     "step": 2,
+     "action": "mix",
+     "pred": [
+      3,
+      1,
+      0
+     ],
+     "true": [
+      3,
+      4,
+      7
+     ],
+     "pred_acc": true,
+     "true_acc": true
+    }
+   },
+   "resolved": false,
+   "rules": {
+    "inc": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (ite (<= v0 5) (+ 1 v0) 7))",
+      "v1": "identity",
+      "v2": "identity"
+     }
+    },
+    "twice": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (ite (<= v0 3) (* 2 v0) 7))",
+      "v1": "identity",
+      "v2": "identity"
+     }
+    },
+    "mix": {
+     "pre": true,
+     "effects": {
+      "v0": "identity",
+      "v1": null,
+      "v2": null
+     }
+    },
+    "swap": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) v1)",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int)) v0)",
+      "v2": "identity"
+     }
+    },
+    "reset": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (let ((_let_1 (distinct 0 v1))) (ite _let_1 _let_1 (distinct 0 v0))))",
+     "effects": {
+      "v0": "const:0",
+      "v1": "const:0",
+      "v2": "const:0"
+     }
+    }
+   },
+   "wall_s": 1.290618896484375
+  },
+  {
+   "id": "v3-002",
+   "kind": "poly_counter",
+   "stats": {
+    "attempted": 10,
+    "solved": 11,
+    "unsat": 2,
+    "timeouts": 0,
+    "wall_ms": 692.228249998152,
+    "cegis": 13
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 74,
+    "accuracy_pct": 92.5,
+    "first_error": {
+     "step": 37,
+     "action": "mix",
+     "pred": [
+      1,
+      1,
+      0
+     ],
+     "true": [
+      1,
+      1,
+      2
+     ],
+     "pred_acc": true,
+     "true_acc": true
+    }
+   },
+   "resolved": false,
+   "rules": {
+    "inc": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (+ 1 v0))",
+      "v1": "identity",
+      "v2": "identity"
+     }
+    },
+    "twice": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (ite (<= v0 4) (* 2 v0) 8))",
+      "v1": "identity",
+      "v2": "identity"
+     }
+    },
+    "mix": {
+     "pre": true,
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (ite (distinct 8 v0) (+ v0 v1) v0))",
+      "v2": null
+     }
+    },
+    "swap": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) v1)",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int)) v0)",
+      "v2": "identity"
+     }
+    },
+    "reset": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (let ((_let_1 (distinct 0 v1))) (ite _let_1 _let_1 (distinct 0 v0))))",
+     "effects": {
+      "v0": "const:0",
+      "v1": "const:0",
+      "v2": "const:0"
+     }
+    }
+   },
+   "wall_s": 0.7182040214538574
+  },
+  {
+   "id": "v3-003",
+   "kind": "poly_counter",
+   "stats": {
+    "attempted": 10,
+    "solved": 11,
+    "unsat": 2,
+    "timeouts": 0,
+    "wall_ms": 1056.347415997152,
+    "cegis": 9
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 64,
+    "accuracy_pct": 80.0,
+    "first_error": {
+     "step": 6,
+     "action": "mix",
+     "pred": [
+      1,
+      1,
+      0
+     ],
+     "true": [
+      1,
+      1,
+      2
+     ],
+     "pred_acc": true,
+     "true_acc": true
+    }
+   },
+   "resolved": false,
+   "rules": {
+    "inc": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (+ 1 v0))",
+      "v1": "identity",
+      "v2": "identity"
+     }
+    },
+    "twice": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (* 2 v0))",
+      "v1": "identity",
+      "v2": "identity"
+     }
+    },
+    "mix": {
+     "pre": true,
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (+ (mod_total v1 3) v0))",
+      "v2": null
+     }
+    },
+    "swap": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) v1)",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int)) v0)",
+      "v2": "identity"
+     }
+    },
+    "reset": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (ite (= 0 v1) (distinct 0 v0) (distinct 0 v1)))",
+     "effects": {
+      "v0": "const:0",
+      "v1": "const:0",
+      "v2": "const:0"
+     }
+    }
+   },
+   "wall_s": 1.0923488140106201
+  },
+  {
+   "id": "v3-004",
+   "kind": "poly_counter",
+   "stats": {
+    "attempted": 10,
+    "solved": 11,
+    "unsat": 2,
+    "timeouts": 0,
+    "wall_ms": 777.0005820020742,
+    "cegis": 14
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 69,
+    "accuracy_pct": 86.25,
+    "first_error": {
+     "step": 6,
+     "action": "mix",
+     "pred": [
+      0,
+      1,
+      0
+     ],
+     "true": [
+      0,
+      1,
+      1
+     ],
+     "pred_acc": true,
+     "true_acc": true
+    }
+   },
+   "resolved": false,
+   "rules": {
+    "inc": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (ite (distinct 6 v0) (+ 1 v0) 6))",
+      "v1": "identity",
+      "v2": "identity"
+     }
+    },
+    "twice": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (ite (<= v0 2) (* 2 v0) 6))",
+      "v1": "identity",
+      "v2": "identity"
+     }
+    },
+    "mix": {
+     "pre": true,
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (ite (distinct 6 v0) (+ v0 v1) v0))",
+      "v2": null
+     }
+    },
+    "swap": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) v1)",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int)) v0)",
+      "v2": "identity"
+     }
+    },
+    "reset": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (ite (= 0 v1) (distinct 0 v0) (distinct 0 v1)))",
+     "effects": {
+      "v0": "const:0",
+      "v1": "const:0",
+      "v2": "const:0"
+     }
+    }
+   },
+   "wall_s": 0.804516077041626
+  },
+  {
+   "id": "v3-005",
+   "kind": "poly_counter",
+   "stats": {
+    "attempted": 10,
+    "solved": 11,
+    "unsat": 2,
+    "timeouts": 0,
+    "wall_ms": 800.3996670013294,
+    "cegis": 9
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 73,
+    "accuracy_pct": 91.25,
+    "first_error": {
+     "step": 15,
+     "action": "mix",
+     "pred": [
+      2,
+      2,
+      0
+     ],
+     "true": [
+      2,
+      2,
+      4
+     ],
+     "pred_acc": true,
+     "true_acc": true
+    }
+   },
+   "resolved": false,
+   "rules": {
+    "inc": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (ite (distinct 7 v0) (+ 1 v0) 7))",
+      "v1": "identity",
+      "v2": "identity"
+     }
+    },
+    "twice": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (ite (<= v0 3) (* 2 v0) 7))",
+      "v1": "identity",
+      "v2": "identity"
+     }
+    },
+    "mix": {
+     "pre": true,
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (ite (distinct 7 v1) (+ v0 v1) v1))",
+      "v2": null
+     }
+    },
+    "swap": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int)) v1)",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int)) v0)",
+      "v2": "identity"
+     }
+    },
+    "reset": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int)) (let ((_let_1 (distinct 0 v1))) (ite _let_1 _let_1 (distinct 0 v0))))",
+     "effects": {
+      "v0": "const:0",
+      "v1": "const:0",
+      "v2": "const:0"
+     }
+    }
+   },
+   "wall_s": 0.8300750255584717
+  },
+  {
+   "id": "v3-006",
+   "kind": "role_permissions",
+   "stats": {
+    "attempted": 10,
+    "solved": 19,
+    "unsat": 0,
+    "timeouts": 0,
+    "wall_ms": 47.88520800502738,
+    "cegis": 0
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 80,
+    "accuracy_pct": 100.0,
+    "first_error": null
+   },
+   "resolved": true,
+   "rules": {
+    "grant": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (= 1 v1))) (ite _let_1 _let_1 (= 0 v1))))",
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 0 v1) 1 2))",
+      "v2": "identity",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "write": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v0))) (ite _let_1 (distinct 0 v1) _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "identity",
+      "v2": "const:1",
+      "v3": "identity",
+      "v4": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (distinct 2 v4) (+ 1 v4) 3))"
+     }
+    },
+    "read": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v0))) (ite _let_1 _let_1 _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "identity",
+      "v2": "identity",
+      "v3": "const:1",
+      "v4": "identity"
+     }
+    },
+    "revoke": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v1))) (ite _let_1 _let_1 _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (+ (- 1) v1))",
+      "v2": "identity",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "create": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (= 0 v0))",
+     "effects": {
+      "v0": "const:1",
+      "v1": "const:0",
+      "v2": "identity",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "delete": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v0))) (ite _let_1 _let_1 _let_1)))",
+     "effects": {
+      "v0": "const:0",
+      "v1": "const:0",
+      "v2": "const:0",
+      "v3": "const:0",
+      "v4": "const:0"
+     }
+    }
+   },
+   "wall_s": 0.05528903007507324
+  },
+  {
+   "id": "v3-007",
+   "kind": "role_permissions",
+   "stats": {
+    "attempted": 13,
+    "solved": 24,
+    "unsat": 0,
+    "timeouts": 0,
+    "wall_ms": 67.35458100229152,
+    "cegis": 6
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 77,
+    "accuracy_pct": 96.25,
+    "first_error": {
+     "step": 25,
+     "action": "grant",
+     "pred": [
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "true": [
+      0,
+      2,
+      0,
+      0,
+      0
+     ],
+     "pred_acc": true,
+     "true_acc": false
+    }
+   },
+   "resolved": false,
+   "rules": {
+    "grant": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (= 0 v2))) (ite (= 0 v1) _let_1 _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 0 v1) (+ 1 v1) 2))",
+      "v2": "identity",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "write": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v0))) (ite _let_1 (distinct 0 v1) _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "identity",
+      "v2": "const:1",
+      "v3": "identity",
+      "v4": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (distinct 0 v4) (+ 1 v4) 1))"
+     }
+    },
+    "read": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (< 0 v0))) (ite _let_1 _let_1 _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "identity",
+      "v2": "identity",
+      "v3": "const:1",
+      "v4": "identity"
+     }
+    },
+    "revoke": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (< 0 v1))) (ite (< 0 v0) _let_1 _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (< 1 v1) (+ (- 1) v1) 0))",
+      "v2": "const:0",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "create": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (= 0 v0))",
+     "effects": {
+      "v0": "const:1",
+      "v1": "const:0",
+      "v2": "identity",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "delete": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v0))) (ite (= 0 v0) _let_1 _let_1)))",
+     "effects": {
+      "v0": "const:0",
+      "v1": "const:0",
+      "v2": "const:0",
+      "v3": "const:0",
+      "v4": "const:0"
+     }
+    }
+   },
+   "wall_s": 0.07705092430114746
+  },
+  {
+   "id": "v3-008",
+   "kind": "role_permissions",
+   "stats": {
+    "attempted": 11,
+    "solved": 20,
+    "unsat": 0,
+    "timeouts": 0,
+    "wall_ms": 52.28170698683243,
+    "cegis": 0
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 79,
+    "accuracy_pct": 98.75,
+    "first_error": {
+     "step": 42,
+     "action": "revoke",
+     "pred": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "true": [
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "pred_acc": true,
+     "true_acc": true
+    }
+   },
+   "resolved": false,
+   "rules": {
+    "grant": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 1 v1) (= 0 v2) (= 0 v1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 0 v1) 1 2))",
+      "v2": "identity",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "write": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v0))) (ite _let_1 (distinct 0 v1) _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "identity",
+      "v2": "const:1",
+      "v3": "identity",
+      "v4": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (distinct 1 v4) (+ 1 v4) v1))"
+     }
+    },
+    "read": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (< 0 v0))) (ite _let_1 _let_1 _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "identity",
+      "v2": "identity",
+      "v3": "const:1",
+      "v4": "identity"
+     }
+    },
+    "revoke": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v1))) (ite (= 0 v0) _let_1 _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 1 v1) (+ (- 1) v1) 1))",
+      "v2": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 0 v3) v2 0))",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "create": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (= 0 v0))",
+     "effects": {
+      "v0": "const:1",
+      "v1": "const:0",
+      "v2": "identity",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "delete": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v0))) (ite (= 0 v0) _let_1 _let_1)))",
+     "effects": {
+      "v0": "const:0",
+      "v1": "const:0",
+      "v2": "const:0",
+      "v3": "const:0",
+      "v4": "const:0"
+     }
+    }
+   },
+   "wall_s": 0.06039094924926758
+  },
+  {
+   "id": "v3-009",
+   "kind": "role_permissions",
+   "stats": {
+    "attempted": 13,
+    "solved": 23,
+    "unsat": 0,
+    "timeouts": 0,
+    "wall_ms": 63.05954199342523,
+    "cegis": 1
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 80,
+    "accuracy_pct": 100.0,
+    "first_error": null
+   },
+   "resolved": true,
+   "rules": {
+    "grant": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 0 v1) (= 0 v2) (= 1 v1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 0 v1) 1 2))",
+      "v2": "identity",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "write": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 0 v0) (distinct 0 v0) (distinct 0 v1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "identity",
+      "v2": "const:1",
+      "v3": "identity",
+      "v4": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (distinct 0 v4) (+ 1 v4) 1))"
+     }
+    },
+    "read": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v0))) (ite (= 0 v0) _let_1 _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "identity",
+      "v2": "identity",
+      "v3": "const:1",
+      "v4": "identity"
+     }
+    },
+    "revoke": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v1))) (ite (= 0 v0) _let_1 _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 1 v1) (+ (- 1) v1) 1))",
+      "v2": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (distinct 1 v1) v2 0))",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "create": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (= 0 v0))",
+     "effects": {
+      "v0": "const:1",
+      "v1": "const:0",
+      "v2": "identity",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "delete": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v0))) (ite (= 0 v0) _let_1 _let_1)))",
+     "effects": {
+      "v0": "const:0",
+      "v1": "const:0",
+      "v2": "const:0",
+      "v3": "const:0",
+      "v4": "const:0"
+     }
+    }
+   },
+   "wall_s": 0.07299995422363281
+  },
+  {
+   "id": "v3-010",
+   "kind": "role_permissions",
+   "stats": {
+    "attempted": 14,
+    "solved": 23,
+    "unsat": 0,
+    "timeouts": 0,
+    "wall_ms": 70.79829100257484,
+    "cegis": 3
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 80,
+    "accuracy_pct": 100.0,
+    "first_error": null
+   },
+   "resolved": true,
+   "rules": {
+    "grant": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 2 v1))) (ite (distinct 0 v3) _let_1 _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 0 v1) 1 2))",
+      "v2": "identity",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "write": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 0 v1) (distinct 0 v1) (distinct 0 v0)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "identity",
+      "v2": "const:1",
+      "v3": "identity",
+      "v4": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (distinct 0 v4) (+ 1 v4) 1))"
+     }
+    },
+    "read": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (< 0 v0))) (ite _let_1 _let_1 _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "identity",
+      "v2": "identity",
+      "v3": "const:1",
+      "v4": "identity"
+     }
+    },
+    "revoke": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v1))) (ite (distinct 0 v0) _let_1 _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 1 v1) (+ (- 1) v1) 1))",
+      "v2": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 1 v1) (+ (- 1) v1) v2))",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "create": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (= 0 v0))",
+     "effects": {
+      "v0": "const:1",
+      "v1": "const:0",
+      "v2": "identity",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "delete": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (< 0 v0))) (ite (= 0 v0) _let_1 _let_1)))",
+     "effects": {
+      "v0": "const:0",
+      "v1": "const:0",
+      "v2": "const:0",
+      "v3": "const:0",
+      "v4": "const:0"
+     }
+    }
+   },
+   "wall_s": 0.08140802383422852
+  },
+  {
+   "id": "v3-011",
+   "kind": "role_permissions",
+   "stats": {
+    "attempted": 12,
+    "solved": 22,
+    "unsat": 0,
+    "timeouts": 0,
+    "wall_ms": 53.3166679997521,
+    "cegis": 1
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 80,
+    "accuracy_pct": 100.0,
+    "first_error": null
+   },
+   "resolved": true,
+   "rules": {
+    "grant": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (distinct 1 v1) (= 0 v1) (= 1 v1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 0 v1) 1 2))",
+      "v2": "identity",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "write": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 0 v0) (distinct 0 v0) (distinct 0 v1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "identity",
+      "v2": "const:1",
+      "v3": "identity",
+      "v4": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (distinct 0 v4) (+ 1 v4) 1))"
+     }
+    },
+    "read": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v0))) (ite _let_1 _let_1 _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "identity",
+      "v2": "identity",
+      "v3": "const:1",
+      "v4": "identity"
+     }
+    },
+    "revoke": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v1))) (ite _let_1 _let_1 _let_1)))",
+     "effects": {
+      "v0": "identity",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (ite (= 0 v0) (+ (- 1) v1) 0))",
+      "v2": "identity",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "create": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (= 0 v0))",
+     "effects": {
+      "v0": "const:1",
+      "v1": "const:0",
+      "v2": "identity",
+      "v3": "identity",
+      "v4": "identity"
+     }
+    },
+    "delete": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int) (v4 Int)) (let ((_let_1 (distinct 0 v0))) (ite _let_1 _let_1 _let_1)))",
+     "effects": {
+      "v0": "const:0",
+      "v1": "const:0",
+      "v2": "const:0",
+      "v3": "const:0",
+      "v4": "const:0"
+     }
+    }
+   },
+   "wall_s": 0.06176900863647461
+  },
+  {
+   "id": "v3-012",
+   "kind": "token_bucket",
+   "stats": {
+    "attempted": 11,
+    "solved": 12,
+    "unsat": 2,
+    "timeouts": 0,
+    "wall_ms": 671.9394600004307,
+    "cegis": 6
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 77,
+    "accuracy_pct": 96.25,
+    "first_error": {
+     "step": 20,
+     "action": "tick",
+     "pred": [
+      2,
+      4,
+      1,
+      0
+     ],
+     "true": [
+      3,
+      4,
+      1,
+      0
+     ],
+     "pred_acc": true,
+     "true_acc": true
+    }
+   },
+   "resolved": false,
+   "rules": {
+    "refill": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (= 0 v0) 2 3))",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 0 v1) (+ 1 v1) 1))",
+      "v2": "identity",
+      "v3": "identity"
+     }
+    },
+    "request": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (let ((_let_1 (distinct 0 v0))) (ite (= 0 v0) _let_1 _let_1)))",
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 1 v0) (+ (- 1) v0) v3))",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (+ 1 v1))",
+      "v2": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (+ 1 v2))",
+      "v3": "identity"
+     }
+    },
+    "tick": {
+     "pre": true,
+     "effects": {
+      "v0": null,
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (+ 1 v1))",
+      "v2": "identity",
+      "v3": "identity"
+     }
+    },
+    "reset": {
+     "pre": true,
+     "effects": {
+      "v0": "const:3",
+      "v1": "const:0",
+      "v2": "const:0",
+      "v3": "identity"
+     }
+    }
+   },
+   "wall_s": 0.7032530307769775
+  },
+  {
+   "id": "v3-013",
+   "kind": "token_bucket",
+   "stats": {
+    "attempted": 11,
+    "solved": 12,
+    "unsat": 2,
+    "timeouts": 0,
+    "wall_ms": 677.4790420022327,
+    "cegis": 3
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 75,
+    "accuracy_pct": 93.75,
+    "first_error": {
+     "step": 14,
+     "action": "tick",
+     "pred": [
+      3,
+      3,
+      1,
+      0
+     ],
+     "true": [
+      4,
+      3,
+      1,
+      0
+     ],
+     "pred_acc": true,
+     "true_acc": true
+    }
+   },
+   "resolved": false,
+   "rules": {
+    "refill": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (<= v0 1) (+ 2 v0) 4))",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (+ 1 v1))",
+      "v2": "identity",
+      "v3": "identity"
+     }
+    },
+    "request": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (let ((_let_1 (distinct 0 v0))) (ite (= 0 v0) _let_1 _let_1)))",
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 0 v1) (+ (- 1) v0) 3))",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (+ 1 v1))",
+      "v2": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 0 v1) (+ 1 v2) 1))",
+      "v3": "identity"
+     }
+    },
+    "tick": {
+     "pre": true,
+     "effects": {
+      "v0": null,
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 0 v1) (+ 1 v1) 1))",
+      "v2": "identity",
+      "v3": "identity"
+     }
+    },
+    "reset": {
+     "pre": true,
+     "effects": {
+      "v0": "const:4",
+      "v1": "const:0",
+      "v2": "const:0",
+      "v3": "identity"
+     }
+    }
+   },
+   "wall_s": 0.7054290771484375
+  },
+  {
+   "id": "v3-014",
+   "kind": "token_bucket",
+   "stats": {
+    "attempted": 15,
+    "solved": 16,
+    "unsat": 2,
+    "timeouts": 0,
+    "wall_ms": 734.1941670019878,
+    "cegis": 3
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 75,
+    "accuracy_pct": 93.75,
+    "first_error": {
+     "step": 16,
+     "action": "tick",
+     "pred": [
+      2,
+      4,
+      3,
+      0
+     ],
+     "true": [
+      3,
+      4,
+      3,
+      0
+     ],
+     "pred_acc": true,
+     "true_acc": true
+    }
+   },
+   "resolved": false,
+   "rules": {
+    "refill": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (<= v0 2) (+ 2 v0) 5))",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (+ 1 v1))",
+      "v2": "identity",
+      "v3": "identity"
+     }
+    },
+    "request": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (let ((_let_1 (= 0 v1))) (ite _let_1 _let_1 (distinct 0 v1))))",
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 0 v1) (+ (- 1) v0) 4))",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 1 v1) (+ 1 v1) 2))",
+      "v2": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (+ 1 v2))",
+      "v3": "identity"
+     }
+    },
+    "tick": {
+     "pre": true,
+     "effects": {
+      "v0": null,
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 0 v1) (+ 1 v1) 1))",
+      "v2": "identity",
+      "v3": "identity"
+     }
+    },
+    "reset": {
+     "pre": true,
+     "effects": {
+      "v0": "const:5",
+      "v1": "const:0",
+      "v2": "const:0",
+      "v3": "identity"
+     }
+    }
+   },
+   "wall_s": 0.7637548446655273
+  },
+  {
+   "id": "v3-015",
+   "kind": "token_bucket",
+   "stats": {
+    "attempted": 11,
+    "solved": 12,
+    "unsat": 2,
+    "timeouts": 0,
+    "wall_ms": 691.0951669960923,
+    "cegis": 4
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 78,
+    "accuracy_pct": 97.5,
+    "first_error": {
+     "step": 17,
+     "action": "tick",
+     "pred": [
+      5,
+      3,
+      1,
+      0
+     ],
+     "true": [
+      6,
+      3,
+      1,
+      0
+     ],
+     "pred_acc": true,
+     "true_acc": true
+    }
+   },
+   "resolved": false,
+   "rules": {
+    "refill": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (= v0 v2) (+ 2 v0) 6))",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 0 v1) (+ 1 v1) 1))",
+      "v2": "identity",
+      "v3": "identity"
+     }
+    },
+    "request": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (let ((_let_1 (distinct 0 v0))) (ite (= 0 v0) _let_1 _let_1)))",
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 0 v1) (+ (- 1) v0) 5))",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 0 v1) (+ 1 v1) 1))",
+      "v2": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (+ 1 v2))",
+      "v3": "identity"
+     }
+    },
+    "tick": {
+     "pre": true,
+     "effects": {
+      "v0": null,
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 2 v1) (+ 1 v1) 3))",
+      "v2": "identity",
+      "v3": "identity"
+     }
+    },
+    "reset": {
+     "pre": true,
+     "effects": {
+      "v0": "const:6",
+      "v1": "const:0",
+      "v2": "const:0",
+      "v3": "identity"
+     }
+    }
+   },
+   "wall_s": 0.7203960418701172
+  },
+  {
+   "id": "v3-016",
+   "kind": "token_bucket",
+   "stats": {
+    "attempted": 13,
+    "solved": 16,
+    "unsat": 0,
+    "timeouts": 0,
+    "wall_ms": 139.1345009978977,
+    "cegis": 11
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 76,
+    "accuracy_pct": 95.0,
+    "first_error": {
+     "step": 50,
+     "action": "refill",
+     "pred": [
+      3,
+      1,
+      2,
+      0
+     ],
+     "true": [
+      3,
+      3,
+      2,
+      0
+     ],
+     "pred_acc": true,
+     "true_acc": true
+    }
+   },
+   "resolved": false,
+   "rules": {
+    "refill": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (= 0 v0) 2 3))",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 2 v1) (+ 1 v1) v0))",
+      "v2": "identity",
+      "v3": "identity"
+     }
+    },
+    "request": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (let ((_let_1 (distinct 0 v0))) (ite (= 0 v0) _let_1 _let_1)))",
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (+ (- 1) v0))",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 1 v1) (+ 1 v1) 2))",
+      "v2": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 0 v1) (+ 1 v2) 1))",
+      "v3": "identity"
+     }
+    },
+    "tick": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (= 0 (mod_total (- 2) v2)) (- 4 v2) v0))",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 1 v1) (+ 1 v1) 2))",
+      "v2": "identity",
+      "v3": "identity"
+     }
+    },
+    "reset": {
+     "pre": true,
+     "effects": {
+      "v0": "const:3",
+      "v1": "const:0",
+      "v2": "const:0",
+      "v3": "identity"
+     }
+    }
+   },
+   "wall_s": 0.15363311767578125
+  },
+  {
+   "id": "v3-017",
+   "kind": "token_bucket",
+   "stats": {
+    "attempted": 11,
+    "solved": 14,
+    "unsat": 0,
+    "timeouts": 0,
+    "wall_ms": 82.20541599439457,
+    "cegis": 2
+   },
+   "heldout": {
+    "requested": 80,
+    "matched": 78,
+    "accuracy_pct": 97.5,
+    "first_error": {
+     "step": 50,
+     "action": "tick",
+     "pred": [
+      3,
+      6,
+      1,
+      0
+     ],
+     "true": [
+      4,
+      6,
+      1,
+      0
+     ],
+     "pred_acc": true,
+     "true_acc": true
+    }
+   },
+   "resolved": false,
+   "rules": {
+    "refill": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (= 0 v0) 2 4))",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 1 v1) (+ 1 v1) 2))",
+      "v2": "identity",
+      "v3": "identity"
+     }
+    },
+    "request": {
+     "pre": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (let ((_let_1 (distinct 0 v0))) (ite (= 0 v0) _let_1 _let_1)))",
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 2 v0) (+ (- 1) v0) 1))",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 0 v1) (+ 1 v1) 1))",
+      "v2": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (distinct 0 v2) (+ 1 v2) 1))",
+      "v3": "identity"
+     }
+    },
+    "tick": {
+     "pre": true,
+     "effects": {
+      "v0": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (ite (= 2 v1) (+ 2 v1) v0))",
+      "v1": "(lambda ((v0 Int) (v1 Int) (v2 Int) (v3 Int)) (+ 1 v1))",
+      "v2": "identity",
+      "v3": "identity"
+     }
+    },
+    "reset": {
+     "pre": true,
+     "effects": {
+      "v0": "const:4",
+      "v1": "const:0",
+      "v2": "const:0",
+      "v3": "identity"
+     }
+    }
+   },
+   "wall_s": 0.09467196464538574
+  }
+ ],
+ "by_kind": {
+  "poly_counter": {
+   "n": 6,
+   "resolved": 0,
+   "mean_accuracy": 88.54166666666667,
+   "mean_time": 1.0670890013376872
+  },
+  "role_permissions": {
+   "n": 6,
+   "resolved": 4,
+   "mean_accuracy": 99.16666666666667,
+   "mean_time": 0.06815131505330403
+  },
+  "token_bucket": {
+   "n": 6,
+   "resolved": 0,
+   "mean_accuracy": 95.625,
+   "mean_time": 0.5235230127970377
+  }
+ },
+ "wall_s": 9.952933624997968
+}
