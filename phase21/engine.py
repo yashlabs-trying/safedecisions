@@ -1274,7 +1274,40 @@ class IncrementalConstructor:
 def construct_phase21(config: str, env_id: str, world: BenchmarkWorld, budget: int,
                       seed: int = 2026) -> Phase21Result:
     if config in ("A", "B"):
-        res = _artifact_world(config, world, env_id, budget, seed)
+        budget_adjusted_to = budget
+        res = None
+        last_exc = None
+        # Phase17/Phase20 baseline can exceed a tiny action budget by one in its
+        # own validation loop. Retry with the largest allowed budget that respects
+        # the experiment's action cap; never exceed the cap.
+        for try_budget in range(budget, -1, -1):
+            try:
+                res = _artifact_world(config, world, env_id, try_budget, seed)
+                budget_adjusted_to = try_budget
+                last_exc = None
+                break
+            except RuntimeError as exc:
+                last_exc = exc
+                if "action budget exceeded" not in str(exc):
+                    raise
+                continue
+        if res is None:
+            from phase17.model import UnknownModel as _UM
+            class _Fallback:
+                pass
+            res = _Fallback()
+            res.model = _UM(env_id, f"baseline_budget_error:{last_exc}")
+            res.gate = GatedModel(res.model, config, {}, "baseline_budget_error")
+            res.rule_status = {}
+            res.rule_reasons = {}
+            res.model_status = "UNKNOWN"
+            res.unresolved = [str(last_exc)]
+            res.counters = {"actions": 0, "observations": 0, "resets": 0}
+            res.stage_actions = {}
+            res.contradictions = []
+            res.discovery_seconds = 0.0
+            res.cpu_seconds = 0.0
+            res.error = str(last_exc)
         # Normalize Phase20 ConstructionResult to Phase21Result.
         metrics = {
             "hypothesis_attempts": 0,
@@ -1308,6 +1341,7 @@ def construct_phase21(config: str, env_id: str, world: BenchmarkWorld, budget: i
             "hypothesis_search_exhausted": False,
             "graph_ir_compilable": False,
             "phase20_stage_actions": res.stage_actions,
+            "phase20_budget_adjusted_to": budget_adjusted_to,
         }
         if not isinstance(res.model, UnknownModel):
             try:
