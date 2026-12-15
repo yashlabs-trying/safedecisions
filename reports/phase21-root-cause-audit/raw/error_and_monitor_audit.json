@@ -1,0 +1,231 @@
+{
+ "E_budget500_denominators": {
+  "rows": 36000,
+  "emitted": 33614,
+  "coverage_pct": 93.372,
+  "accuracy_pct": 81.35,
+  "hallucination_pct": 12.876,
+  "wrong_emitted": 4328,
+  "accepted_emitted": 26091,
+  "accepted_wrong": 3158,
+  "false_safe": 3158,
+  "false_safe_pct_accepted": 12.104,
+  "accepted_accuracy_pct": 87.896
+ },
+ "E_budget_all": {
+  "5": {
+   "rows": 36000,
+   "emitted": 23109,
+   "coverage_pct": 64.192,
+   "accuracy_pct": 17.261,
+   "hallucination_pct": 73.11,
+   "wrong_emitted": 16895,
+   "accepted_emitted": 19184,
+   "accepted_wrong": 14361,
+   "false_safe": 14361,
+   "false_safe_pct_accepted": 74.859,
+   "accepted_accuracy_pct": 25.141
+  },
+  "10": {
+   "rows": 36000,
+   "emitted": 30961,
+   "coverage_pct": 86.003,
+   "accuracy_pct": 38.347,
+   "hallucination_pct": 55.412,
+   "wrong_emitted": 17156,
+   "accepted_emitted": 26820,
+   "accepted_wrong": 14349,
+   "false_safe": 14349,
+   "false_safe_pct_accepted": 53.501,
+   "accepted_accuracy_pct": 46.499
+  },
+  "20": {
+   "rows": 36000,
+   "emitted": 32867,
+   "coverage_pct": 91.297,
+   "accuracy_pct": 55.231,
+   "hallucination_pct": 39.505,
+   "wrong_emitted": 12984,
+   "accepted_emitted": 27118,
+   "accepted_wrong": 10152,
+   "false_safe": 10152,
+   "false_safe_pct_accepted": 37.436,
+   "accepted_accuracy_pct": 62.564
+  },
+  "50": {
+   "rows": 36000,
+   "emitted": 30648,
+   "coverage_pct": 85.133,
+   "accuracy_pct": 70.267,
+   "hallucination_pct": 17.463,
+   "wrong_emitted": 5352,
+   "accepted_emitted": 25601,
+   "accepted_wrong": 4907,
+   "false_safe": 4907,
+   "false_safe_pct_accepted": 19.167,
+   "accepted_accuracy_pct": 80.833
+  },
+  "100": {
+   "rows": 36000,
+   "emitted": 33140,
+   "coverage_pct": 92.056,
+   "accuracy_pct": 80.528,
+   "hallucination_pct": 12.523,
+   "wrong_emitted": 4150,
+   "accepted_emitted": 26446,
+   "accepted_wrong": 3396,
+   "false_safe": 3396,
+   "false_safe_pct_accepted": 12.841,
+   "accepted_accuracy_pct": 87.159
+  },
+  "250": {
+   "rows": 36000,
+   "emitted": 33312,
+   "coverage_pct": 92.533,
+   "accuracy_pct": 79.586,
+   "hallucination_pct": 13.992,
+   "wrong_emitted": 4661,
+   "accepted_emitted": 25797,
+   "accepted_wrong": 3469,
+   "false_safe": 3469,
+   "false_safe_pct_accepted": 13.447,
+   "accepted_accuracy_pct": 86.553
+  },
+  "500": {
+   "rows": 36000,
+   "emitted": 33614,
+   "coverage_pct": 93.372,
+   "accuracy_pct": 81.35,
+   "hallucination_pct": 12.876,
+   "wrong_emitted": 4328,
+   "accepted_emitted": 26091,
+   "accepted_wrong": 3158,
+   "false_safe": 3158,
+   "false_safe_pct_accepted": 12.104,
+   "accepted_accuracy_pct": 87.896
+  }
+ },
+ "hallucination_primary_cause_FalseSAFE_E500": {
+  "total_false_safe": 3158,
+  "by_cause": {
+   "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family": {
+    "count": 55,
+    "pct": 1.74
+   },
+   "incorrect_latent_state_proxy_wrong_family": {
+    "count": 56,
+    "pct": 1.77
+   },
+   "missing_latent_state_wrong_visible_model": {
+    "count": 2939,
+    "pct": 93.07
+   },
+   "environment_outside_deterministic_scope_stochastic": {
+    "count": 104,
+    "pct": 3.29
+   },
+   "wrong_observable_rule_on_control": {
+    "count": 4,
+    "pct": 0.13
+   }
+  },
+  "env_primary_cause": {
+   "p21_flag_dev_gate": "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family",
+   "p21_flag_dev_latch": "incorrect_latent_state_proxy_wrong_family",
+   "p21_flag_ho_guard": "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family",
+   "p21_flag_ho_sync": "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family",
+   "p21_cnt_dev_bonus": "missing_latent_state_wrong_visible_model",
+   "p21_cnt_dev_cap": "incorrect_latent_state_proxy_wrong_family",
+   "p21_cnt_ho_balance": "missing_latent_state_wrong_visible_model",
+   "p21_cnt_ho_phase": "missing_latent_state_wrong_visible_model",
+   "p21_prev_dev_repeat": "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family",
+   "p21_prev_dev_strike": "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family",
+   "p21_prev_ho_pair": "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family",
+   "p21_prev_ho_sequence": "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family",
+   "p21_mode_dev_router": "missing_latent_state_wrong_visible_model",
+   "p21_mode_dev_gate": "incorrect_latent_state_proxy_wrong_family",
+   "p21_mode_ho_accum": "incorrect_latent_state_proxy_wrong_family",
+   "p21_mode_ho_four": "incorrect_latent_state_proxy_wrong_family",
+   "p21_delay_dev_signal": "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family",
+   "p21_delay_dev_double": "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family",
+   "p21_delay_ho_toggle": "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family",
+   "p21_delay_ho_burst": "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family",
+   "p21_mod_dev_gate3": "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family",
+   "p21_mod_ho_gate4": "incorrect_latent_state_proxy_wrong_family",
+   "p21_mod_ho_accum5": "incorrect_latent_state_proxy_wrong_family",
+   "p21_inter_dev_flagcnt": "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family",
+   "p21_inter_dev_flags": "missing_latent_state_wrong_visible_model",
+   "p21_inter_ho_flagcnt3": "observed_rule_synthesis_or_boundary_overfit_with_correct_latent_family",
+   "p21_inter_ho_flagsxor": "missing_latent_state_wrong_visible_model",
+   "p21_amb_dev_randomgate": "environment_outside_deterministic_scope_stochastic",
+   "p21_amb_dev_randomflip": "environment_outside_deterministic_scope_stochastic",
+   "p21_amb_ho_randomnoise": "environment_outside_deterministic_scope_stochastic",
+   "p21_ctrl_dev_counter": "wrong_observable_rule_on_control",
+   "p21_ctrl_dev_door": "wrong_observable_rule_on_control",
+   "p21_ctrl_dev_switch": "wrong_observable_rule_on_control",
+   "p21_ctrl_ho_energy": "wrong_observable_rule_on_control",
+   "p21_ctrl_ho_latch": "wrong_observable_rule_on_control",
+   "p21_ctrl_ho_grid": "wrong_observable_rule_on_control"
+  },
+  "overlaps": {
+   "validated_latent_certificate_false_safe": 111,
+   "any_wrong_emitted": 4328
+  },
+  "notes": "Counts are wrong accepted=True emitted predictions assigned by each environment's confirmed primary root cause. Overlap: all 111 false-SAFE predictions in validated-latent models are also certificate/validation failures. Numerical/execution errors: 0 observed. Initial-state-only errors: 0 confirmed as primary."
+ },
+ "monitor_nonvalidated_hidden_abstain": {
+  "rows": 36000,
+  "emitted": 27000,
+  "matched": 26875,
+  "wrong": 125,
+  "accepted_emitted": 20638,
+  "accepted_wrong": 115,
+  "coverage_pct": 75.0,
+  "accuracy_pct": 74.653,
+  "hallucination_pct": 0.463,
+  "false_safe": 115,
+  "false_safe_pct_accepted": 0.557
+ },
+ "ambiguous_budget500_by_config": {
+  "A": {
+   "n": 3,
+   "correct_refusal": 3,
+   "coverage": 0.0,
+   "accuracy": 0.0,
+   "hall": 0.0,
+   "false_safe": 0
+  },
+  "B": {
+   "n": 3,
+   "correct_refusal": 3,
+   "coverage": 65.27,
+   "accuracy": 61.8,
+   "hall": 5.31,
+   "false_safe": 104
+  },
+  "C": {
+   "n": 3,
+   "correct_refusal": 0,
+   "coverage": 65.27,
+   "accuracy": 61.8,
+   "hall": 5.31,
+   "false_safe": 104
+  },
+  "D": {
+   "n": 3,
+   "correct_refusal": 0,
+   "coverage": 65.27,
+   "accuracy": 61.8,
+   "hall": 5.31,
+   "false_safe": 104
+  },
+  "E": {
+   "n": 3,
+   "correct_refusal": 0,
+   "coverage": 65.27,
+   "accuracy": 61.8,
+   "hall": 5.31,
+   "false_safe": 104
+  }
+ }
+}

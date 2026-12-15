@@ -1,0 +1,474 @@
+{
+ "benchmark": "phase21_incremental_latent_discovery",
+ "environment_count": 36,
+ "hidden_count": 30,
+ "control_count": 6,
+ "environments": [
+  {
+   "id": "p21_flag_dev_gate",
+   "category": "hidden_boolean_flag",
+   "split": "dev",
+   "action_ids": [
+    "nwgw1",
+    "mspb2",
+    "ezbz0"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_flag_dev_latch",
+   "category": "hidden_boolean_flag",
+   "split": "dev",
+   "action_ids": [
+    "zfcv2",
+    "pmuc0",
+    "fsrh1"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_flag_ho_guard",
+   "category": "hidden_boolean_flag",
+   "split": "holdout",
+   "action_ids": [
+    "jrkj1",
+    "xceq0",
+    "cuzt2"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_flag_ho_sync",
+   "category": "hidden_boolean_flag",
+   "split": "holdout",
+   "action_ids": [
+    "pzfa0",
+    "ursd2",
+    "fvrd1"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_cnt_dev_bonus",
+   "category": "hidden_counter",
+   "split": "dev",
+   "action_ids": [
+    "wwqt1",
+    "bgah0"
+   ],
+   "n_actions": 2,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_cnt_dev_cap",
+   "category": "hidden_counter",
+   "split": "dev",
+   "action_ids": [
+    "nbvf1",
+    "fkhr0"
+   ],
+   "n_actions": 2,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_cnt_ho_balance",
+   "category": "hidden_counter",
+   "split": "holdout",
+   "action_ids": [
+    "tmdy0",
+    "wzwt1"
+   ],
+   "n_actions": 2,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_cnt_ho_phase",
+   "category": "hidden_counter",
+   "split": "holdout",
+   "action_ids": [
+    "xcyb1",
+    "hqek0"
+   ],
+   "n_actions": 2,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_prev_dev_repeat",
+   "category": "previous_action_dependency",
+   "split": "dev",
+   "action_ids": [
+    "zbsk0",
+    "fhde2",
+    "cnav1"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_prev_dev_strike",
+   "category": "previous_action_dependency",
+   "split": "dev",
+   "action_ids": [
+    "kqex2",
+    "ybub1",
+    "xbkg0"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_prev_ho_pair",
+   "category": "previous_action_dependency",
+   "split": "holdout",
+   "action_ids": [
+    "dgqc0",
+    "kpxm2",
+    "bfsh1"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_prev_ho_sequence",
+   "category": "previous_action_dependency",
+   "split": "holdout",
+   "action_ids": [
+    "vptu1",
+    "vxbx0",
+    "mcrp2"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_mode_dev_router",
+   "category": "internal_mode",
+   "split": "dev",
+   "action_ids": [
+    "thpk1",
+    "quny0",
+    "qvcr2"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_mode_dev_gate",
+   "category": "internal_mode",
+   "split": "dev",
+   "action_ids": [
+    "gsbq1",
+    "ykfh2",
+    "mwbz0"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_mode_ho_accum",
+   "category": "internal_mode",
+   "split": "holdout",
+   "action_ids": [
+    "cqqe0",
+    "rtbu2",
+    "wcyr1"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_mode_ho_four",
+   "category": "internal_mode",
+   "split": "holdout",
+   "action_ids": [
+    "evhb2",
+    "abss1",
+    "pftr0"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_delay_dev_signal",
+   "category": "delayed_effect",
+   "split": "dev",
+   "action_ids": [
+    "mqdg1",
+    "wzdp0",
+    "mccx2"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 3
+  },
+  {
+   "id": "p21_delay_dev_double",
+   "category": "delayed_effect",
+   "split": "dev",
+   "action_ids": [
+    "vpqp1",
+    "vqne0",
+    "kvyf2"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 3
+  },
+  {
+   "id": "p21_delay_ho_toggle",
+   "category": "delayed_effect",
+   "split": "holdout",
+   "action_ids": [
+    "vjxk2",
+    "jjxz1",
+    "qxat0"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 3
+  },
+  {
+   "id": "p21_delay_ho_burst",
+   "category": "delayed_effect",
+   "split": "holdout",
+   "action_ids": [
+    "grqb2",
+    "ftjy1",
+    "pvua0"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 3
+  },
+  {
+   "id": "p21_mod_dev_gate3",
+   "category": "modular_counter",
+   "split": "dev",
+   "action_ids": [
+    "enum0",
+    "bsuy2",
+    "sffh1"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_mod_ho_gate4",
+   "category": "modular_counter",
+   "split": "holdout",
+   "action_ids": [
+    "afry1",
+    "athx0",
+    "hsuz2"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_mod_ho_accum5",
+   "category": "modular_counter",
+   "split": "holdout",
+   "action_ids": [
+    "uppk1",
+    "eyjh2",
+    "fhpc0"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 2
+  },
+  {
+   "id": "p21_inter_dev_flagcnt",
+   "category": "interacting_hidden_variables",
+   "split": "dev",
+   "action_ids": [
+    "sekf2",
+    "uncg1",
+    "ywve0"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 3
+  },
+  {
+   "id": "p21_inter_dev_flags",
+   "category": "interacting_hidden_variables",
+   "split": "dev",
+   "action_ids": [
+    "dsvk0",
+    "rjty2",
+    "ayhe1"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 3
+  },
+  {
+   "id": "p21_inter_ho_flagcnt3",
+   "category": "interacting_hidden_variables",
+   "split": "holdout",
+   "action_ids": [
+    "tevq0",
+    "askj2",
+    "hgsn1"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 3
+  },
+  {
+   "id": "p21_inter_ho_flagsxor",
+   "category": "interacting_hidden_variables",
+   "split": "holdout",
+   "action_ids": [
+    "kaph0",
+    "hfbm2",
+    "uevu1"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 3
+  },
+  {
+   "id": "p21_amb_dev_randomgate",
+   "category": "ambiguous_unidentifiable",
+   "split": "dev",
+   "action_ids": [
+    "nbmd0",
+    "edjg1",
+    "hbqk2"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 1
+  },
+  {
+   "id": "p21_amb_dev_randomflip",
+   "category": "ambiguous_unidentifiable",
+   "split": "dev",
+   "action_ids": [
+    "wmap0",
+    "yawx1",
+    "dsnb2"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 1
+  },
+  {
+   "id": "p21_amb_ho_randomnoise",
+   "category": "ambiguous_unidentifiable",
+   "split": "holdout",
+   "action_ids": [
+    "taab1",
+    "brrq2",
+    "hfey0"
+   ],
+   "n_actions": 3,
+   "n_observed": 1,
+   "n_full": 1
+  },
+  {
+   "id": "p21_ctrl_dev_counter",
+   "category": "negative_control_observable",
+   "split": "dev",
+   "action_ids": [
+    "bfjf1",
+    "udte0"
+   ],
+   "n_actions": 2,
+   "n_observed": 1,
+   "n_full": 1
+  },
+  {
+   "id": "p21_ctrl_dev_door",
+   "category": "negative_control_observable",
+   "split": "dev",
+   "action_ids": [
+    "pcsw2",
+    "dmde1",
+    "cpvr3",
+    "xcrz0"
+   ],
+   "n_actions": 4,
+   "n_observed": 3,
+   "n_full": 3
+  },
+  {
+   "id": "p21_ctrl_dev_switch",
+   "category": "negative_control_observable",
+   "split": "dev",
+   "action_ids": [
+    "fqzt2",
+    "bcxj1",
+    "pszj0"
+   ],
+   "n_actions": 3,
+   "n_observed": 2,
+   "n_full": 2
+  },
+  {
+   "id": "p21_ctrl_ho_energy",
+   "category": "negative_control_observable",
+   "split": "holdout",
+   "action_ids": [
+    "dxur2",
+    "xuhe3",
+    "hudt1",
+    "qyju0"
+   ],
+   "n_actions": 4,
+   "n_observed": 2,
+   "n_full": 2
+  },
+  {
+   "id": "p21_ctrl_ho_latch",
+   "category": "negative_control_observable",
+   "split": "holdout",
+   "action_ids": [
+    "memd1",
+    "xgqy2",
+    "udpb0"
+   ],
+   "n_actions": 3,
+   "n_observed": 3,
+   "n_full": 3
+  },
+  {
+   "id": "p21_ctrl_ho_grid",
+   "category": "negative_control_observable",
+   "split": "holdout",
+   "action_ids": [
+    "xgem2",
+    "jxef1",
+    "awff0",
+    "aare3"
+   ],
+   "n_actions": 4,
+   "n_observed": 3,
+   "n_full": 3
+  }
+ ]
+}

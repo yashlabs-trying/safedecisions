@@ -1,0 +1,20 @@
+{
+ "phase": "21-Q",
+ "frozen_commit": "1ca6ef1fb04ca4404d8fbb669c1f6f5d161ff5dd",
+ "frozen_at_unix": 1797353439.287619,
+ "files_sha256": {
+  "phase21_audit/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "phase21_audit/audit_core.py": "a90e2b9bc81121ab382e37fabcdbcd79c9205cb405d4efd88102dcd434a7511f",
+  "phase21_audit/fixes.py": "5a5bd908f4dc378ccd7b541b91e18564a49f35ad94610f5fd524f532a3ffb775",
+  "phase21_audit/interventions.py": "bee46df4fefe5fa02d0208e7f68e20f7c266dd32530c1081c62afebabaa81e78",
+  "phase21_audit/proxy_audit.py": "1099b500977d333e9bea5a81849308d31bcf44620dfaa27ac583631e44ba01b2",
+  "phase21_audit/run_sealed.py": "56603daab124b82cffda4c2517bf0b01b7433e39a8253ad85d02fa8ffb9f3fab",
+  "phase21_audit/sealed_manifest.json": "c9c98e22942591c3ab77a6f71311d9cdf02874de11c11b58e0098971e35fc6db",
+  "phase21_audit/sealed_worlds.py": "2c32ca8d31751007032306e9f0c35d823beb803c7515ba5164895e62833b698d"
+ },
+ "sealed_manifest_sha256": "c9c98e22942591c3ab77a6f71311d9cdf02874de11c11b58e0098971e35fc6db",
+ "sealed_environment_count": 32,
+ "sealed_dev": 16,
+ "sealed_holdout": 16,
+ "command": "python3 -m phase21_audit.run_sealed --budgets 100,250,500 --configs A,B,C,D,E --timeout 2.5 --out reports/phase21-root-cause-audit/raw/sealed_results.json"
+}

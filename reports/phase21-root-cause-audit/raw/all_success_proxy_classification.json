@@ -1,0 +1,347 @@
+{
+ "successes": [
+  {
+   "id": "p21_flag_dev_gate",
+   "split": "dev",
+   "category": "hidden_boolean_flag",
+   "kind": "flag_gate_toggle_reset",
+   "true_hidden_init": [
+    false
+   ],
+   "selected": "bool_toggle_reset[reset=ezbz0,toggle=mspb2;init=[False]]",
+   "h1000_complete": false,
+   "shortest_distinguishing_len": 7,
+   "shortest_distinguishing_roles": [
+    "pulse",
+    "press",
+    "press",
+    "press",
+    "press",
+    "press",
+    "press"
+   ],
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_flag_dev_latch",
+   "split": "dev",
+   "category": "hidden_boolean_flag",
+   "kind": "flag_latch_set_reset",
+   "true_hidden_init": [
+    false
+   ],
+   "selected": "prev_action_flag[trigger=fsrh1;init=[True]]",
+   "h1000_complete": true,
+   "shortest_distinguishing_len": null,
+   "shortest_distinguishing_roles": null,
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_flag_ho_guard",
+   "split": "holdout",
+   "category": "hidden_boolean_flag",
+   "kind": "flag_guard_toggle",
+   "true_hidden_init": [
+    true
+   ],
+   "selected": "bool_toggle[toggle=xceq0;init=[False]]",
+   "h1000_complete": true,
+   "shortest_distinguishing_len": null,
+   "shortest_distinguishing_roles": null,
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_flag_ho_sync",
+   "split": "holdout",
+   "category": "hidden_boolean_flag",
+   "kind": "flag_mirror_toggle",
+   "true_hidden_init": [
+    false
+   ],
+   "selected": "bool_toggle[toggle=pzfa0;init=[False]]",
+   "h1000_complete": true,
+   "shortest_distinguishing_len": null,
+   "shortest_distinguishing_roles": null,
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_cnt_dev_cap",
+   "split": "dev",
+   "category": "hidden_counter",
+   "kind": "counter_cap_bonus",
+   "true_hidden_init": [
+    0
+   ],
+   "selected": "counter_inc_reset[inc=nbvf1,reset=fkhr0;init=[0]]",
+   "h1000_complete": true,
+   "shortest_distinguishing_len": null,
+   "shortest_distinguishing_roles": null,
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_prev_dev_repeat",
+   "split": "dev",
+   "category": "previous_action_dependency",
+   "kind": "prev_repeat_boost",
+   "true_hidden_init": [
+    false
+   ],
+   "selected": "prev_action_flag[trigger=zbsk0;init=[False]]",
+   "h1000_complete": true,
+   "shortest_distinguishing_len": null,
+   "shortest_distinguishing_roles": null,
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_prev_dev_strike",
+   "split": "dev",
+   "category": "previous_action_dependency",
+   "kind": "prev_strike_gate",
+   "true_hidden_init": [
+    false
+   ],
+   "selected": "prev_action_flag[trigger=kqex2;init=[False]]",
+   "h1000_complete": true,
+   "shortest_distinguishing_len": null,
+   "shortest_distinguishing_roles": null,
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_prev_ho_pair",
+   "split": "holdout",
+   "category": "previous_action_dependency",
+   "kind": "prev_pair_effect",
+   "true_hidden_init": [
+    false
+   ],
+   "selected": "prev_action_flag[trigger=dgqc0;init=[False]]",
+   "h1000_complete": false,
+   "shortest_distinguishing_len": 6,
+   "shortest_distinguishing_roles": [
+    "prime",
+    "use",
+    "prime",
+    "use",
+    "use",
+    "use"
+   ],
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_prev_ho_sequence",
+   "split": "holdout",
+   "category": "previous_action_dependency",
+   "kind": "prev_sequence_gate",
+   "true_hidden_init": [
+    false
+   ],
+   "selected": "prev_action_flag[trigger=vptu1;init=[False]]",
+   "h1000_complete": true,
+   "shortest_distinguishing_len": null,
+   "shortest_distinguishing_roles": null,
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_mode_dev_gate",
+   "split": "dev",
+   "category": "internal_mode",
+   "kind": "mode_gate",
+   "true_hidden_init": [
+    0
+   ],
+   "selected": "counter_inc_reset[inc=gsbq1,reset=mwbz0;init=[0]]",
+   "h1000_complete": false,
+   "shortest_distinguishing_len": 8,
+   "shortest_distinguishing_roles": [
+    "turn",
+    "turn",
+    "turn",
+    "turn",
+    "turn",
+    "turn",
+    "turn",
+    "act"
+   ],
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_mode_ho_four",
+   "split": "holdout",
+   "category": "internal_mode",
+   "kind": "mode_four",
+   "true_hidden_init": [
+    0
+   ],
+   "selected": "counter_inc_reset[inc=evhb2,reset=pftr0;init=[0]]",
+   "h1000_complete": false,
+   "shortest_distinguishing_len": 7,
+   "shortest_distinguishing_roles": [
+    "cycle",
+    "cycle",
+    "cycle",
+    "cycle",
+    "cycle",
+    "cycle",
+    "pulse"
+   ],
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_delay_dev_signal",
+   "split": "dev",
+   "category": "delayed_effect",
+   "kind": "delay_signal",
+   "true_hidden_init": [
+    false,
+    0
+   ],
+   "selected": "delay_timer[clear=mccx2,delay=2,start=mqdg1,tick=wzdp0;init=[False, 0]]",
+   "h1000_complete": true,
+   "shortest_distinguishing_len": null,
+   "shortest_distinguishing_roles": null,
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_delay_dev_double",
+   "split": "dev",
+   "category": "delayed_effect",
+   "kind": "delay_value",
+   "true_hidden_init": [
+    false,
+    0
+   ],
+   "selected": "delay_timer[clear=kvyf2,delay=3,start=vpqp1,tick=vqne0;init=[False, 0]]",
+   "h1000_complete": false,
+   "shortest_distinguishing_len": 8,
+   "shortest_distinguishing_roles": [
+    "arm",
+    "wait",
+    "wait",
+    "wait",
+    "arm",
+    "wait",
+    "wait",
+    "wait"
+   ],
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_delay_ho_toggle",
+   "split": "holdout",
+   "category": "delayed_effect",
+   "kind": "delay_toggle",
+   "true_hidden_init": [
+    false,
+    0
+   ],
+   "selected": "delay_timer[clear=qxat0,delay=2,start=vjxk2,tick=jjxz1;init=[False, 0]]",
+   "h1000_complete": true,
+   "shortest_distinguishing_len": null,
+   "shortest_distinguishing_roles": null,
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_delay_ho_burst",
+   "split": "holdout",
+   "category": "delayed_effect",
+   "kind": "delay_value",
+   "true_hidden_init": [
+    false,
+    0
+   ],
+   "selected": "delay_timer[clear=pvua0,delay=3,start=grqb2,tick=ftjy1;init=[False, 0]]",
+   "h1000_complete": false,
+   "shortest_distinguishing_len": 8,
+   "shortest_distinguishing_roles": [
+    "charge",
+    "tick",
+    "tick",
+    "tick",
+    "charge",
+    "tick",
+    "tick",
+    "tick"
+   ],
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_mod_dev_gate3",
+   "split": "dev",
+   "category": "modular_counter",
+   "kind": "mod_gate",
+   "true_hidden_init": [
+    0
+   ],
+   "selected": "mode_cycle[cycle=enum0,mod=3,reset=sffh1;init=[0]]",
+   "h1000_complete": true,
+   "shortest_distinguishing_len": null,
+   "shortest_distinguishing_roles": null,
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_mod_ho_gate4",
+   "split": "holdout",
+   "category": "modular_counter",
+   "kind": "mod_gate",
+   "true_hidden_init": [
+    0
+   ],
+   "selected": "counter_inc_reset[inc=afry1,reset=hsuz2;init=[0]]",
+   "h1000_complete": true,
+   "shortest_distinguishing_len": null,
+   "shortest_distinguishing_roles": null,
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_mod_ho_accum5",
+   "split": "holdout",
+   "category": "modular_counter",
+   "kind": "mod_accum",
+   "true_hidden_init": [
+    0
+   ],
+   "selected": "counter_inc_reset[inc=uppk1,reset=fhpc0;init=[0]]",
+   "h1000_complete": false,
+   "shortest_distinguishing_len": 6,
+   "shortest_distinguishing_roles": [
+    "dump",
+    "tick",
+    "tick",
+    "tick",
+    "tick",
+    "tick"
+   ],
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_inter_dev_flagcnt",
+   "split": "dev",
+   "category": "interacting_hidden_variables",
+   "kind": "combo_flag_counter",
+   "true_hidden_init": [
+    false,
+    0
+   ],
+   "selected": "flag_counter[inc=uncg1,reset_counter=ywve0,toggle=sekf2;init=[False, 0]]",
+   "h1000_complete": true,
+   "shortest_distinguishing_len": null,
+   "shortest_distinguishing_roles": null,
+   "in_generic_probe_len4": false
+  },
+  {
+   "id": "p21_inter_ho_flagcnt3",
+   "split": "holdout",
+   "category": "interacting_hidden_variables",
+   "kind": "combo_flag_counter",
+   "true_hidden_init": [
+    false,
+    0
+   ],
+   "selected": "flag_counter[inc=askj2,reset_counter=hgsn1,toggle=tevq0;init=[False, 0]]",
+   "h1000_complete": true,
+   "shortest_distinguishing_len": null,
+   "shortest_distinguishing_roles": null,
+   "in_generic_probe_len4": false
+  }
+ ]
+}

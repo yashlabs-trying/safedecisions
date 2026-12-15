@@ -1,0 +1,42 @@
+{
+ "phase": 21,
+ "purpose": "Freeze implementation and benchmark before any held-out run",
+ "frozen_commit": "75b0fa41fc951b7321b1455c4ebd1f4a5c8f52f2",
+ "frozen_at_unix": 1797350755.9440918,
+ "baseline_phase20_results_commit": "d0c3713",
+ "phase20_frozen_commit": "9733750",
+ "phase19_audit_commit": "5704101",
+ "phase17_commit": "c80d505",
+ "files_sha256": {
+  "phase21/benchmark_manifest.json": "20beced09ec371cd5a29d2cf5227d17c2fba34dd2baa6e15ff22f1b969ea4709",
+  "phase21/engine.py": "73598edd75b4b746e6e16e635d0cc38586fe51d384cb81d7524df66c522cb7b1",
+  "phase21/evaluate.py": "373a0a5476a4778b405184f5641e3319a6ab86696256c5fe820e70901e9ccb47",
+  "phase21/hypotheses.py": "7ad79a9fb47698588636804a5e099649a4be377943daa129a9576df7a864b3b0",
+  "phase21/run_experiment.py": "39c96a9aa05ec77bc82076f8907e49fc092674a2c9c6169900f8ca491e04ff87",
+  "phase21/worlds.py": "3807804bf6137f17a1eec8a713974d5e58367c61e2d582568eadf7593630c689"
+ },
+ "manifest_sha256": "20beced09ec371cd5a29d2cf5227d17c2fba34dd2baa6e15ff22f1b969ea4709",
+ "environment_count": 36,
+ "hidden_count": 30,
+ "control_count": 6,
+ "dev_count": 18,
+ "holdout_count": 18,
+ "configurations": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "budgets": [
+  5,
+  10,
+  20,
+  50,
+  100,
+  250,
+  500
+ ],
+ "per_run_wall_timeout_seconds": 2.5,
+ "command": "python3 -m phase21.run_experiment --budgets 5,10,20,50,100,250,500 --configs A,B,C,D,E --splits dev,holdout --seed 2026 --timeout 2.5 --out reports/phase21-latent-discovery/raw/phase21_results.json"
+}

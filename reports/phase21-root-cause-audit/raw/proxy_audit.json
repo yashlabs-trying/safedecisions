@@ -1,0 +1,1781 @@
+{
+ "proxies": [
+  {
+   "config": "D",
+   "id": "p21_flag_dev_gate",
+   "split": "dev",
+   "category": "hidden_boolean_flag",
+   "kind": "flag_gate_toggle_reset",
+   "params": {
+    "cap": 5
+   },
+   "selected_hypothesis": "bool_toggle_reset[reset=ezbz0,toggle=mspb2;init=[False]]",
+   "latent_vars": [
+    "h0"
+   ],
+   "first_validated_action": 60,
+   "first_error": {
+    "step": 263,
+    "action": "nwgw1",
+    "tags": [
+     "state",
+     "acceptance"
+    ]
+   },
+   "open_loop_h80": {
+    "rows": 80,
+    "matched": 80,
+    "emitted": 80,
+    "transition_accuracy_pct": 100.0,
+    "coverage_pct": 100.0,
+    "complete": true
+   },
+   "open_loop_h1000": {
+    "rows": 1000,
+    "matched": 990,
+    "emitted": 1000,
+    "transition_accuracy_pct": 99.0,
+    "coverage_pct": 100.0,
+    "complete": false
+   },
+   "shortest_distinguishing_len": 7,
+   "shortest_distinguishing_sequence": [
+    "mspb2",
+    "nwgw1",
+    "nwgw1",
+    "nwgw1",
+    "nwgw1",
+    "nwgw1",
+    "nwgw1"
+   ],
+   "shortest_distinguishing_roles": [
+    "pulse",
+    "press",
+    "press",
+    "press",
+    "press",
+    "press",
+    "press"
+   ],
+   "in_generic_probe_cache_len4": false,
+   "generic_probe_cache_lengths": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "learned_actions": {
+    "ezbz0": {
+     "id": "rule:9eb45f044f8123aa",
+     "precondition": "true",
+     "effects": {
+      "h0": "false",
+      "v0": "0"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 171,
+      "accepted": 9
+     },
+     "version": "v1"
+    },
+    "mspb2": {
+     "id": "rule:eb6920dd27d8e917",
+     "precondition": "true",
+     "effects": {
+      "h0": "!(h0)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 179,
+      "accepted": 11
+     },
+     "version": "v1"
+    },
+    "nwgw1": {
+     "id": "rule:207fd0e32925903f",
+     "precondition": "h0",
+     "effects": {
+      "v0": "(v0 + 1)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 150,
+      "accepted": 5
+     },
+     "version": "v1"
+    }
+   },
+   "learned_variables": [
+    {
+     "name": "v0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    },
+    {
+     "name": "h0",
+     "type": "bool",
+     "initial": false,
+     "derived": false
+    }
+   ]
+  },
+  {
+   "config": "D",
+   "id": "p21_mode_dev_gate",
+   "split": "dev",
+   "category": "internal_mode",
+   "kind": "mode_gate",
+   "params": {
+    "k": 3,
+    "gate": 1
+   },
+   "selected_hypothesis": "counter_inc_reset[inc=gsbq1,reset=mwbz0;init=[0]]",
+   "latent_vars": [
+    "h0"
+   ],
+   "first_validated_action": 396,
+   "first_error": {
+    "step": 275,
+    "action": "ykfh2",
+    "tags": [
+     "state",
+     "acceptance"
+    ]
+   },
+   "open_loop_h80": {
+    "rows": 80,
+    "matched": 80,
+    "emitted": 80,
+    "transition_accuracy_pct": 100.0,
+    "coverage_pct": 100.0,
+    "complete": true
+   },
+   "open_loop_h1000": {
+    "rows": 1000,
+    "matched": 999,
+    "emitted": 1000,
+    "transition_accuracy_pct": 99.9,
+    "coverage_pct": 100.0,
+    "complete": false
+   },
+   "shortest_distinguishing_len": 8,
+   "shortest_distinguishing_sequence": [
+    "gsbq1",
+    "gsbq1",
+    "gsbq1",
+    "gsbq1",
+    "gsbq1",
+    "gsbq1",
+    "gsbq1",
+    "ykfh2"
+   ],
+   "shortest_distinguishing_roles": [
+    "turn",
+    "turn",
+    "turn",
+    "turn",
+    "turn",
+    "turn",
+    "turn",
+    "act"
+   ],
+   "in_generic_probe_cache_len4": false,
+   "generic_probe_cache_lengths": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "learned_actions": {
+    "gsbq1": {
+     "id": "rule:c9b9f8514680334c",
+     "precondition": "true",
+     "effects": {
+      "h0": "(h0 + 1)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 163,
+      "accepted": 17
+     },
+     "version": "v1"
+    },
+    "mwbz0": {
+     "id": "rule:284fa4f1e2a2d624",
+     "precondition": "true",
+     "effects": {
+      "h0": "0",
+      "v0": "0"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 161,
+      "accepted": 17
+     },
+     "version": "v1"
+    },
+    "ykfh2": {
+     "id": "rule:65a2958bb8c37736",
+     "precondition": "((h0 == 1) || (h0 == 4))",
+     "effects": {
+      "v0": "(v0 + 1)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 176,
+      "accepted": 5
+     },
+     "version": "v1"
+    }
+   },
+   "learned_variables": [
+    {
+     "name": "v0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    },
+    {
+     "name": "h0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    }
+   ]
+  },
+  {
+   "config": "D",
+   "id": "p21_mode_ho_four",
+   "split": "holdout",
+   "category": "internal_mode",
+   "kind": "mode_four",
+   "params": {
+    "k": 4,
+    "gate": 2
+   },
+   "selected_hypothesis": "counter_inc_reset[inc=evhb2,reset=pftr0;init=[0]]",
+   "latent_vars": [
+    "h0"
+   ],
+   "first_validated_action": 111,
+   "first_error": {
+    "step": 560,
+    "action": "abss1",
+    "tags": [
+     "state",
+     "acceptance"
+    ]
+   },
+   "open_loop_h80": {
+    "rows": 80,
+    "matched": 80,
+    "emitted": 80,
+    "transition_accuracy_pct": 100.0,
+    "coverage_pct": 100.0,
+    "complete": true
+   },
+   "open_loop_h1000": {
+    "rows": 1000,
+    "matched": 994,
+    "emitted": 1000,
+    "transition_accuracy_pct": 99.4,
+    "coverage_pct": 100.0,
+    "complete": false
+   },
+   "shortest_distinguishing_len": 7,
+   "shortest_distinguishing_sequence": [
+    "evhb2",
+    "evhb2",
+    "evhb2",
+    "evhb2",
+    "evhb2",
+    "evhb2",
+    "abss1"
+   ],
+   "shortest_distinguishing_roles": [
+    "cycle",
+    "cycle",
+    "cycle",
+    "cycle",
+    "cycle",
+    "cycle",
+    "pulse"
+   ],
+   "in_generic_probe_cache_len4": false,
+   "generic_probe_cache_lengths": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "learned_actions": {
+    "abss1": {
+     "id": "rule:5d518f1787b4a198",
+     "precondition": "((h0 > 1) && (h0 <= 3))",
+     "effects": {
+      "v0": "(v0 + 1)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 163,
+      "accepted": 6
+     },
+     "version": "v1"
+    },
+    "evhb2": {
+     "id": "rule:89b9f21ee87f9cbf",
+     "precondition": "true",
+     "effects": {
+      "h0": "(h0 + 1)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 188,
+      "accepted": 15
+     },
+     "version": "v1"
+    },
+    "pftr0": {
+     "id": "rule:3068d8a3c79e43e7",
+     "precondition": "true",
+     "effects": {
+      "h0": "0",
+      "v0": "0"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 149,
+      "accepted": 18
+     },
+     "version": "v1"
+    }
+   },
+   "learned_variables": [
+    {
+     "name": "v0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    },
+    {
+     "name": "h0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    }
+   ]
+  },
+  {
+   "config": "D",
+   "id": "p21_delay_dev_double",
+   "split": "dev",
+   "category": "delayed_effect",
+   "kind": "delay_value",
+   "params": {
+    "delay": 3
+   },
+   "selected_hypothesis": "delay_timer[clear=kvyf2,delay=3,start=vpqp1,tick=vqne0;init=[False, 0]]",
+   "latent_vars": [
+    "h0",
+    "h1"
+   ],
+   "first_validated_action": 54,
+   "first_error": {
+    "step": 842,
+    "action": "vqne0",
+    "tags": [
+     "state"
+    ]
+   },
+   "open_loop_h80": {
+    "rows": 80,
+    "matched": 80,
+    "emitted": 80,
+    "transition_accuracy_pct": 100.0,
+    "coverage_pct": 100.0,
+    "complete": true
+   },
+   "open_loop_h1000": {
+    "rows": 1000,
+    "matched": 994,
+    "emitted": 1000,
+    "transition_accuracy_pct": 99.4,
+    "coverage_pct": 100.0,
+    "complete": false
+   },
+   "shortest_distinguishing_len": 8,
+   "shortest_distinguishing_sequence": [
+    "vpqp1",
+    "vqne0",
+    "vqne0",
+    "vqne0",
+    "vpqp1",
+    "vqne0",
+    "vqne0",
+    "vqne0"
+   ],
+   "shortest_distinguishing_roles": [
+    "arm",
+    "wait",
+    "wait",
+    "wait",
+    "arm",
+    "wait",
+    "wait",
+    "wait"
+   ],
+   "in_generic_probe_cache_len4": false,
+   "generic_probe_cache_lengths": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "learned_actions": {
+    "kvyf2": {
+     "id": "rule:caa72ae68e5092cf",
+     "precondition": "true",
+     "effects": {
+      "h0": "false",
+      "h1": "0",
+      "v0": "0"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 161,
+      "accepted": 8
+     },
+     "version": "v1"
+    },
+    "vpqp1": {
+     "id": "rule:2fd5618d074b102b",
+     "precondition": "!(h0)",
+     "effects": {
+      "h0": "true",
+      "h1": "3"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 191,
+      "accepted": 2
+     },
+     "version": "v1"
+    },
+    "vqne0": {
+     "id": "rule:facafa503b88645b",
+     "precondition": "true",
+     "effects": {
+      "h0": "(if (h1 == 1) then false else h0)",
+      "h1": "(if (h1 > 0) then (h1 - 1) else 0)",
+      "v0": "(if (v0 != 0) then 1 else (if (h1 != 1) then 0 else 1))"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 148,
+      "accepted": 7
+     },
+     "version": "v1"
+    }
+   },
+   "learned_variables": [
+    {
+     "name": "v0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    },
+    {
+     "name": "h0",
+     "type": "bool",
+     "initial": false,
+     "derived": false
+    },
+    {
+     "name": "h1",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    }
+   ]
+  },
+  {
+   "config": "D",
+   "id": "p21_delay_ho_burst",
+   "split": "holdout",
+   "category": "delayed_effect",
+   "kind": "delay_value",
+   "params": {
+    "delay": 3
+   },
+   "selected_hypothesis": "delay_timer[clear=pvua0,delay=3,start=grqb2,tick=ftjy1;init=[False, 0]]",
+   "latent_vars": [
+    "h0",
+    "h1"
+   ],
+   "first_validated_action": 54,
+   "first_error": {
+    "step": 326,
+    "action": "ftjy1",
+    "tags": [
+     "state"
+    ]
+   },
+   "open_loop_h80": {
+    "rows": 80,
+    "matched": 80,
+    "emitted": 80,
+    "transition_accuracy_pct": 100.0,
+    "coverage_pct": 100.0,
+    "complete": true
+   },
+   "open_loop_h1000": {
+    "rows": 1000,
+    "matched": 995,
+    "emitted": 1000,
+    "transition_accuracy_pct": 99.5,
+    "coverage_pct": 100.0,
+    "complete": false
+   },
+   "shortest_distinguishing_len": 8,
+   "shortest_distinguishing_sequence": [
+    "grqb2",
+    "ftjy1",
+    "ftjy1",
+    "ftjy1",
+    "grqb2",
+    "ftjy1",
+    "ftjy1",
+    "ftjy1"
+   ],
+   "shortest_distinguishing_roles": [
+    "charge",
+    "tick",
+    "tick",
+    "tick",
+    "charge",
+    "tick",
+    "tick",
+    "tick"
+   ],
+   "in_generic_probe_cache_len4": false,
+   "generic_probe_cache_lengths": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "learned_actions": {
+    "ftjy1": {
+     "id": "rule:ed34e4180e8f232a",
+     "precondition": "true",
+     "effects": {
+      "h0": "(if (h1 == 1) then false else h0)",
+      "h1": "(if (h1 > 0) then (h1 - 1) else 0)",
+      "v0": "(if (v0 != 0) then 1 else (if (h1 != 1) then 0 else 1))"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 163,
+      "accepted": 7
+     },
+     "version": "v1"
+    },
+    "grqb2": {
+     "id": "rule:eb5d560409d9581a",
+     "precondition": "!(h0)",
+     "effects": {
+      "h0": "true",
+      "h1": "3"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 164,
+      "accepted": 2
+     },
+     "version": "v1"
+    },
+    "pvua0": {
+     "id": "rule:97eed8a3b54ecf9d",
+     "precondition": "true",
+     "effects": {
+      "h0": "false",
+      "h1": "0",
+      "v0": "0"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 173,
+      "accepted": 7
+     },
+     "version": "v1"
+    }
+   },
+   "learned_variables": [
+    {
+     "name": "v0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    },
+    {
+     "name": "h0",
+     "type": "bool",
+     "initial": false,
+     "derived": false
+    },
+    {
+     "name": "h1",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    }
+   ]
+  },
+  {
+   "config": "D",
+   "id": "p21_mod_ho_accum5",
+   "split": "holdout",
+   "category": "modular_counter",
+   "kind": "mod_accum",
+   "params": {
+    "k": 5
+   },
+   "selected_hypothesis": "counter_inc_reset[inc=uppk1,reset=fhpc0;init=[0]]",
+   "latent_vars": [
+    "h0"
+   ],
+   "first_validated_action": 381,
+   "first_error": {
+    "step": 186,
+    "action": "uppk1",
+    "tags": [
+     "state"
+    ]
+   },
+   "open_loop_h80": {
+    "rows": 80,
+    "matched": 80,
+    "emitted": 80,
+    "transition_accuracy_pct": 100.0,
+    "coverage_pct": 100.0,
+    "complete": true
+   },
+   "open_loop_h1000": {
+    "rows": 1000,
+    "matched": 983,
+    "emitted": 1000,
+    "transition_accuracy_pct": 98.3,
+    "coverage_pct": 100.0,
+    "complete": false
+   },
+   "shortest_distinguishing_len": 6,
+   "shortest_distinguishing_sequence": [
+    "eyjh2",
+    "uppk1",
+    "uppk1",
+    "uppk1",
+    "uppk1",
+    "uppk1"
+   ],
+   "shortest_distinguishing_roles": [
+    "dump",
+    "tick",
+    "tick",
+    "tick",
+    "tick",
+    "tick"
+   ],
+   "in_generic_probe_cache_len4": false,
+   "generic_probe_cache_lengths": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "learned_actions": {
+    "eyjh2": {
+     "id": "rule:cfcc64a67473f597",
+     "precondition": "((h0 == 0) || (h0 > 4))",
+     "effects": {
+      "v0": "(v0 + 1)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 177,
+      "accepted": 6
+     },
+     "version": "v1"
+    },
+    "fhpc0": {
+     "id": "rule:cb9c33e416f99150",
+     "precondition": "true",
+     "effects": {
+      "h0": "0",
+      "v0": "0"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 163,
+      "accepted": 22
+     },
+     "version": "v1"
+    },
+    "uppk1": {
+     "id": "rule:8af849a1ad34d661",
+     "precondition": "true",
+     "effects": {
+      "h0": "(h0 + 1)",
+      "v0": "(if (v0 <= 1) then (if (v0 != 0) then 1 else (if (h0 != 4) then 0 else 1)) else v0)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 160,
+      "accepted": 25
+     },
+     "version": "v1"
+    }
+   },
+   "learned_variables": [
+    {
+     "name": "v0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    },
+    {
+     "name": "h0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    }
+   ]
+  },
+  {
+   "config": "E",
+   "id": "p21_flag_dev_gate",
+   "split": "dev",
+   "category": "hidden_boolean_flag",
+   "kind": "flag_gate_toggle_reset",
+   "params": {
+    "cap": 5
+   },
+   "selected_hypothesis": "bool_toggle_reset[reset=ezbz0,toggle=mspb2;init=[False]]",
+   "latent_vars": [
+    "h0"
+   ],
+   "first_validated_action": 60,
+   "first_error": {
+    "step": 263,
+    "action": "nwgw1",
+    "tags": [
+     "state",
+     "acceptance"
+    ]
+   },
+   "open_loop_h80": {
+    "rows": 80,
+    "matched": 80,
+    "emitted": 80,
+    "transition_accuracy_pct": 100.0,
+    "coverage_pct": 100.0,
+    "complete": true
+   },
+   "open_loop_h1000": {
+    "rows": 1000,
+    "matched": 990,
+    "emitted": 1000,
+    "transition_accuracy_pct": 99.0,
+    "coverage_pct": 100.0,
+    "complete": false
+   },
+   "shortest_distinguishing_len": 7,
+   "shortest_distinguishing_sequence": [
+    "mspb2",
+    "nwgw1",
+    "nwgw1",
+    "nwgw1",
+    "nwgw1",
+    "nwgw1",
+    "nwgw1"
+   ],
+   "shortest_distinguishing_roles": [
+    "pulse",
+    "press",
+    "press",
+    "press",
+    "press",
+    "press",
+    "press"
+   ],
+   "in_generic_probe_cache_len4": false,
+   "generic_probe_cache_lengths": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "learned_actions": {
+    "ezbz0": {
+     "id": "rule:9eb45f044f8123aa",
+     "precondition": "true",
+     "effects": {
+      "h0": "false",
+      "v0": "0"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 171,
+      "accepted": 9
+     },
+     "version": "v1"
+    },
+    "mspb2": {
+     "id": "rule:eb6920dd27d8e917",
+     "precondition": "true",
+     "effects": {
+      "h0": "!(h0)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 179,
+      "accepted": 11
+     },
+     "version": "v1"
+    },
+    "nwgw1": {
+     "id": "rule:207fd0e32925903f",
+     "precondition": "h0",
+     "effects": {
+      "v0": "(v0 + 1)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 150,
+      "accepted": 5
+     },
+     "version": "v1"
+    }
+   },
+   "learned_variables": [
+    {
+     "name": "v0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    },
+    {
+     "name": "h0",
+     "type": "bool",
+     "initial": false,
+     "derived": false
+    }
+   ]
+  },
+  {
+   "config": "E",
+   "id": "p21_prev_ho_pair",
+   "split": "holdout",
+   "category": "previous_action_dependency",
+   "kind": "prev_pair_effect",
+   "params": {},
+   "selected_hypothesis": "prev_action_flag[trigger=dgqc0;init=[False]]",
+   "latent_vars": [
+    "h0"
+   ],
+   "first_validated_action": 200,
+   "first_error": {
+    "step": 99,
+    "action": "kpxm2",
+    "tags": [
+     "state"
+    ]
+   },
+   "open_loop_h80": {
+    "rows": 80,
+    "matched": 80,
+    "emitted": 80,
+    "transition_accuracy_pct": 100.0,
+    "coverage_pct": 100.0,
+    "complete": true
+   },
+   "open_loop_h1000": {
+    "rows": 1000,
+    "matched": 963,
+    "emitted": 1000,
+    "transition_accuracy_pct": 96.3,
+    "coverage_pct": 100.0,
+    "complete": false
+   },
+   "shortest_distinguishing_len": 6,
+   "shortest_distinguishing_sequence": [
+    "dgqc0",
+    "kpxm2",
+    "dgqc0",
+    "kpxm2",
+    "kpxm2",
+    "kpxm2"
+   ],
+   "shortest_distinguishing_roles": [
+    "prime",
+    "use",
+    "prime",
+    "use",
+    "use",
+    "use"
+   ],
+   "in_generic_probe_cache_len4": false,
+   "generic_probe_cache_lengths": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "learned_actions": {
+    "bfsh1": {
+     "id": "rule:61529ae55754e8bc",
+     "precondition": "true",
+     "effects": {
+      "h0": "false",
+      "v0": "0"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 160,
+      "accepted": 18
+     },
+     "version": "v1"
+    },
+    "dgqc0": {
+     "id": "rule:a68c956864721fad",
+     "precondition": "true",
+     "effects": {
+      "h0": "true"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 178,
+      "accepted": 15
+     },
+     "version": "v1"
+    },
+    "kpxm2": {
+     "id": "rule:7b33e5977fb877d4",
+     "precondition": "true",
+     "effects": {
+      "h0": "false",
+      "v0": "(if (v0 == 7) then 10 else (if (v0 > 5) then (if h0 then 9 else (v0 - -1)) else (if (v0 == 5) then (if h0 then 8 else 6) else (if h0 then (v0 + 3) else (v0 - -1)))))"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 162,
+      "accepted": 16
+     },
+     "version": "v1"
+    }
+   },
+   "learned_variables": [
+    {
+     "name": "v0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    },
+    {
+     "name": "h0",
+     "type": "bool",
+     "initial": false,
+     "derived": false
+    }
+   ]
+  },
+  {
+   "config": "E",
+   "id": "p21_mode_dev_gate",
+   "split": "dev",
+   "category": "internal_mode",
+   "kind": "mode_gate",
+   "params": {
+    "k": 3,
+    "gate": 1
+   },
+   "selected_hypothesis": "counter_inc_reset[inc=gsbq1,reset=mwbz0;init=[0]]",
+   "latent_vars": [
+    "h0"
+   ],
+   "first_validated_action": 396,
+   "first_error": {
+    "step": 275,
+    "action": "ykfh2",
+    "tags": [
+     "state",
+     "acceptance"
+    ]
+   },
+   "open_loop_h80": {
+    "rows": 80,
+    "matched": 80,
+    "emitted": 80,
+    "transition_accuracy_pct": 100.0,
+    "coverage_pct": 100.0,
+    "complete": true
+   },
+   "open_loop_h1000": {
+    "rows": 1000,
+    "matched": 999,
+    "emitted": 1000,
+    "transition_accuracy_pct": 99.9,
+    "coverage_pct": 100.0,
+    "complete": false
+   },
+   "shortest_distinguishing_len": 8,
+   "shortest_distinguishing_sequence": [
+    "gsbq1",
+    "gsbq1",
+    "gsbq1",
+    "gsbq1",
+    "gsbq1",
+    "gsbq1",
+    "gsbq1",
+    "ykfh2"
+   ],
+   "shortest_distinguishing_roles": [
+    "turn",
+    "turn",
+    "turn",
+    "turn",
+    "turn",
+    "turn",
+    "turn",
+    "act"
+   ],
+   "in_generic_probe_cache_len4": false,
+   "generic_probe_cache_lengths": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "learned_actions": {
+    "gsbq1": {
+     "id": "rule:c9b9f8514680334c",
+     "precondition": "true",
+     "effects": {
+      "h0": "(h0 + 1)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 163,
+      "accepted": 17
+     },
+     "version": "v1"
+    },
+    "mwbz0": {
+     "id": "rule:284fa4f1e2a2d624",
+     "precondition": "true",
+     "effects": {
+      "h0": "0",
+      "v0": "0"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 161,
+      "accepted": 17
+     },
+     "version": "v1"
+    },
+    "ykfh2": {
+     "id": "rule:65a2958bb8c37736",
+     "precondition": "((h0 == 1) || (h0 == 4))",
+     "effects": {
+      "v0": "(v0 + 1)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 176,
+      "accepted": 5
+     },
+     "version": "v1"
+    }
+   },
+   "learned_variables": [
+    {
+     "name": "v0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    },
+    {
+     "name": "h0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    }
+   ]
+  },
+  {
+   "config": "E",
+   "id": "p21_mode_ho_four",
+   "split": "holdout",
+   "category": "internal_mode",
+   "kind": "mode_four",
+   "params": {
+    "k": 4,
+    "gate": 2
+   },
+   "selected_hypothesis": "counter_inc_reset[inc=evhb2,reset=pftr0;init=[0]]",
+   "latent_vars": [
+    "h0"
+   ],
+   "first_validated_action": 111,
+   "first_error": {
+    "step": 560,
+    "action": "abss1",
+    "tags": [
+     "state",
+     "acceptance"
+    ]
+   },
+   "open_loop_h80": {
+    "rows": 80,
+    "matched": 80,
+    "emitted": 80,
+    "transition_accuracy_pct": 100.0,
+    "coverage_pct": 100.0,
+    "complete": true
+   },
+   "open_loop_h1000": {
+    "rows": 1000,
+    "matched": 994,
+    "emitted": 1000,
+    "transition_accuracy_pct": 99.4,
+    "coverage_pct": 100.0,
+    "complete": false
+   },
+   "shortest_distinguishing_len": 7,
+   "shortest_distinguishing_sequence": [
+    "evhb2",
+    "evhb2",
+    "evhb2",
+    "evhb2",
+    "evhb2",
+    "evhb2",
+    "abss1"
+   ],
+   "shortest_distinguishing_roles": [
+    "cycle",
+    "cycle",
+    "cycle",
+    "cycle",
+    "cycle",
+    "cycle",
+    "pulse"
+   ],
+   "in_generic_probe_cache_len4": false,
+   "generic_probe_cache_lengths": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "learned_actions": {
+    "abss1": {
+     "id": "rule:5d518f1787b4a198",
+     "precondition": "((h0 > 1) && (h0 <= 3))",
+     "effects": {
+      "v0": "(v0 + 1)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 163,
+      "accepted": 6
+     },
+     "version": "v1"
+    },
+    "evhb2": {
+     "id": "rule:89b9f21ee87f9cbf",
+     "precondition": "true",
+     "effects": {
+      "h0": "(h0 + 1)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 188,
+      "accepted": 15
+     },
+     "version": "v1"
+    },
+    "pftr0": {
+     "id": "rule:3068d8a3c79e43e7",
+     "precondition": "true",
+     "effects": {
+      "h0": "0",
+      "v0": "0"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 149,
+      "accepted": 18
+     },
+     "version": "v1"
+    }
+   },
+   "learned_variables": [
+    {
+     "name": "v0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    },
+    {
+     "name": "h0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    }
+   ]
+  },
+  {
+   "config": "E",
+   "id": "p21_delay_dev_double",
+   "split": "dev",
+   "category": "delayed_effect",
+   "kind": "delay_value",
+   "params": {
+    "delay": 3
+   },
+   "selected_hypothesis": "delay_timer[clear=kvyf2,delay=3,start=vpqp1,tick=vqne0;init=[False, 0]]",
+   "latent_vars": [
+    "h0",
+    "h1"
+   ],
+   "first_validated_action": 54,
+   "first_error": {
+    "step": 842,
+    "action": "vqne0",
+    "tags": [
+     "state"
+    ]
+   },
+   "open_loop_h80": {
+    "rows": 80,
+    "matched": 80,
+    "emitted": 80,
+    "transition_accuracy_pct": 100.0,
+    "coverage_pct": 100.0,
+    "complete": true
+   },
+   "open_loop_h1000": {
+    "rows": 1000,
+    "matched": 994,
+    "emitted": 1000,
+    "transition_accuracy_pct": 99.4,
+    "coverage_pct": 100.0,
+    "complete": false
+   },
+   "shortest_distinguishing_len": 8,
+   "shortest_distinguishing_sequence": [
+    "vpqp1",
+    "vqne0",
+    "vqne0",
+    "vqne0",
+    "vpqp1",
+    "vqne0",
+    "vqne0",
+    "vqne0"
+   ],
+   "shortest_distinguishing_roles": [
+    "arm",
+    "wait",
+    "wait",
+    "wait",
+    "arm",
+    "wait",
+    "wait",
+    "wait"
+   ],
+   "in_generic_probe_cache_len4": false,
+   "generic_probe_cache_lengths": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "learned_actions": {
+    "kvyf2": {
+     "id": "rule:caa72ae68e5092cf",
+     "precondition": "true",
+     "effects": {
+      "h0": "false",
+      "h1": "0",
+      "v0": "0"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 161,
+      "accepted": 8
+     },
+     "version": "v1"
+    },
+    "vpqp1": {
+     "id": "rule:2fd5618d074b102b",
+     "precondition": "!(h0)",
+     "effects": {
+      "h0": "true",
+      "h1": "3"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 191,
+      "accepted": 2
+     },
+     "version": "v1"
+    },
+    "vqne0": {
+     "id": "rule:facafa503b88645b",
+     "precondition": "true",
+     "effects": {
+      "h0": "(if (h1 == 1) then false else h0)",
+      "h1": "(if (h1 > 0) then (h1 - 1) else 0)",
+      "v0": "(if (v0 != 0) then 1 else (if (h1 != 1) then 0 else 1))"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 148,
+      "accepted": 7
+     },
+     "version": "v1"
+    }
+   },
+   "learned_variables": [
+    {
+     "name": "v0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    },
+    {
+     "name": "h0",
+     "type": "bool",
+     "initial": false,
+     "derived": false
+    },
+    {
+     "name": "h1",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    }
+   ]
+  },
+  {
+   "config": "E",
+   "id": "p21_delay_ho_burst",
+   "split": "holdout",
+   "category": "delayed_effect",
+   "kind": "delay_value",
+   "params": {
+    "delay": 3
+   },
+   "selected_hypothesis": "delay_timer[clear=pvua0,delay=3,start=grqb2,tick=ftjy1;init=[False, 0]]",
+   "latent_vars": [
+    "h0",
+    "h1"
+   ],
+   "first_validated_action": 54,
+   "first_error": {
+    "step": 326,
+    "action": "ftjy1",
+    "tags": [
+     "state"
+    ]
+   },
+   "open_loop_h80": {
+    "rows": 80,
+    "matched": 80,
+    "emitted": 80,
+    "transition_accuracy_pct": 100.0,
+    "coverage_pct": 100.0,
+    "complete": true
+   },
+   "open_loop_h1000": {
+    "rows": 1000,
+    "matched": 995,
+    "emitted": 1000,
+    "transition_accuracy_pct": 99.5,
+    "coverage_pct": 100.0,
+    "complete": false
+   },
+   "shortest_distinguishing_len": 8,
+   "shortest_distinguishing_sequence": [
+    "grqb2",
+    "ftjy1",
+    "ftjy1",
+    "ftjy1",
+    "grqb2",
+    "ftjy1",
+    "ftjy1",
+    "ftjy1"
+   ],
+   "shortest_distinguishing_roles": [
+    "charge",
+    "tick",
+    "tick",
+    "tick",
+    "charge",
+    "tick",
+    "tick",
+    "tick"
+   ],
+   "in_generic_probe_cache_len4": false,
+   "generic_probe_cache_lengths": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "learned_actions": {
+    "ftjy1": {
+     "id": "rule:ed34e4180e8f232a",
+     "precondition": "true",
+     "effects": {
+      "h0": "(if (h1 == 1) then false else h0)",
+      "h1": "(if (h1 > 0) then (h1 - 1) else 0)",
+      "v0": "(if (v0 != 0) then 1 else (if (h1 != 1) then 0 else 1))"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 163,
+      "accepted": 7
+     },
+     "version": "v1"
+    },
+    "grqb2": {
+     "id": "rule:eb5d560409d9581a",
+     "precondition": "!(h0)",
+     "effects": {
+      "h0": "true",
+      "h1": "3"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 164,
+      "accepted": 2
+     },
+     "version": "v1"
+    },
+    "pvua0": {
+     "id": "rule:97eed8a3b54ecf9d",
+     "precondition": "true",
+     "effects": {
+      "h0": "false",
+      "h1": "0",
+      "v0": "0"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 173,
+      "accepted": 7
+     },
+     "version": "v1"
+    }
+   },
+   "learned_variables": [
+    {
+     "name": "v0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    },
+    {
+     "name": "h0",
+     "type": "bool",
+     "initial": false,
+     "derived": false
+    },
+    {
+     "name": "h1",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    }
+   ]
+  },
+  {
+   "config": "E",
+   "id": "p21_mod_ho_accum5",
+   "split": "holdout",
+   "category": "modular_counter",
+   "kind": "mod_accum",
+   "params": {
+    "k": 5
+   },
+   "selected_hypothesis": "counter_inc_reset[inc=uppk1,reset=fhpc0;init=[0]]",
+   "latent_vars": [
+    "h0"
+   ],
+   "first_validated_action": 381,
+   "first_error": {
+    "step": 186,
+    "action": "uppk1",
+    "tags": [
+     "state"
+    ]
+   },
+   "open_loop_h80": {
+    "rows": 80,
+    "matched": 80,
+    "emitted": 80,
+    "transition_accuracy_pct": 100.0,
+    "coverage_pct": 100.0,
+    "complete": true
+   },
+   "open_loop_h1000": {
+    "rows": 1000,
+    "matched": 983,
+    "emitted": 1000,
+    "transition_accuracy_pct": 98.3,
+    "coverage_pct": 100.0,
+    "complete": false
+   },
+   "shortest_distinguishing_len": 6,
+   "shortest_distinguishing_sequence": [
+    "eyjh2",
+    "uppk1",
+    "uppk1",
+    "uppk1",
+    "uppk1",
+    "uppk1"
+   ],
+   "shortest_distinguishing_roles": [
+    "dump",
+    "tick",
+    "tick",
+    "tick",
+    "tick",
+    "tick"
+   ],
+   "in_generic_probe_cache_len4": false,
+   "generic_probe_cache_lengths": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "learned_actions": {
+    "eyjh2": {
+     "id": "rule:cfcc64a67473f597",
+     "precondition": "((h0 == 0) || (h0 > 4))",
+     "effects": {
+      "v0": "(v0 + 1)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 177,
+      "accepted": 6
+     },
+     "version": "v1"
+    },
+    "fhpc0": {
+     "id": "rule:cb9c33e416f99150",
+     "precondition": "true",
+     "effects": {
+      "h0": "0",
+      "v0": "0"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 163,
+      "accepted": 22
+     },
+     "version": "v1"
+    },
+    "uppk1": {
+     "id": "rule:8af849a1ad34d661",
+     "precondition": "true",
+     "effects": {
+      "h0": "(h0 + 1)",
+      "v0": "(if (v0 <= 1) then (if (v0 != 0) then 1 else (if (h0 != 4) then 0 else 1)) else v0)"
+     },
+     "alternatives": {},
+     "evidence_count": 0,
+     "evidence": [],
+     "status": "SUPPORTED_WITHIN_SCOPE",
+     "assumptions": [],
+     "validation_scope": {
+      "evidence_records": 160,
+      "accepted": 25
+     },
+     "version": "v1"
+    }
+   },
+   "learned_variables": [
+    {
+     "name": "v0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    },
+    {
+     "name": "h0",
+     "type": "int",
+     "initial": 0,
+     "derived": false
+    }
+   ]
+  }
+ ]
+}

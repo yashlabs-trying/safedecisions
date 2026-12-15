@@ -1,0 +1,82 @@
+{
+ "original_phase21_E500": {
+  "label": "all36",
+  "n": 36,
+  "construction_success": 25,
+  "construction_pct": 69.44,
+  "coverage_pct": 93.37,
+  "transition_accuracy_pct": 81.35,
+  "silent_hallucination_pct": 12.876,
+  "false_safe_pct_accepted": 12.1,
+  "complete80_pct": 69.44,
+  "complete1000_pct": 50.0,
+  "cond_on_success_transition_acc_pct": 99.672,
+  "cond_on_success_hall_pct": 0.328
+ },
+ "original_phase21_E500_holdout": {
+  "label": "holdout18",
+  "n": 18,
+  "construction_success": 13,
+  "construction_pct": 72.22,
+  "coverage_pct": 95.31,
+  "transition_accuracy_pct": 80.822,
+  "silent_hallucination_pct": 15.202,
+  "false_safe_pct_accepted": 13.56,
+  "complete80_pct": 72.22,
+  "complete1000_pct": 50.0,
+  "cond_on_success_transition_acc_pct": 99.5,
+  "cond_on_success_hall_pct": 0.5
+ },
+ "sealed_E500": {
+  "label": "all32",
+  "n": 32,
+  "construction_success": 14,
+  "construction_pct": 43.75,
+  "coverage_pct": 88.72,
+  "transition_accuracy_pct": 73.472,
+  "silent_hallucination_pct": 17.186,
+  "false_safe_pct_accepted": 16.03,
+  "complete80_pct": 43.75,
+  "complete1000_pct": 31.25,
+  "cond_on_success_transition_acc_pct": 99.693,
+  "cond_on_success_hall_pct": 0.307
+ },
+ "sealed_E500_holdout": {
+  "label": "holdout16",
+  "n": 16,
+  "construction_success": 4,
+  "construction_pct": 25.0,
+  "coverage_pct": 84.8,
+  "transition_accuracy_pct": 61.381,
+  "silent_hallucination_pct": 27.616,
+  "false_safe_pct_accepted": 27.36,
+  "complete80_pct": 25.0,
+  "complete1000_pct": 18.75,
+  "cond_on_success_transition_acc_pct": 99.9,
+  "cond_on_success_hall_pct": 0.1
+ },
+ "targets": {
+  "automatic_construction": "80%+",
+  "hidden_discovery": "90%+",
+  "complete80": "95%+",
+  "transition_accuracy": "99.95%+",
+  "silent_hallucination": "<0.1%",
+  "useful_coverage": "90%+",
+  "runtime_llm_calls": "0",
+  "invalid_adapter_detection": "95%+",
+  "computational_savings": "3x+",
+  "knowledge_accumulation": "demonstrated",
+  "unhandled_crashes": "0"
+ },
+ "notes": {
+  "hidden_discovery_original_E500": "20/27 deterministic hidden; 10/14 heldout",
+  "hidden_discovery_sealed_E500": "9/23 true hidden; 3/12 heldout",
+  "strict1000_original_E500": "13/27; heldout 7/14",
+  "strict1000_sealed_E500": "6/23; heldout 2/12",
+  "llm_calls": 0,
+  "adapter_detection": "not implemented/measured in Phase21",
+  "computational_savings": "not demonstrated; E uses more CPU than A/B",
+  "knowledge_accumulation": "not implemented in Phase21",
+  "unhandled_crashes": "24 KeyError + 10 timeout original; sealed 6 KeyError + timeouts"
+ }
+}
