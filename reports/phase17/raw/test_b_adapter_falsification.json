@@ -1,0 +1,6892 @@
+{
+ "by_strategy": {
+  "conformance": {
+   "counterexample_length_median": 1.0,
+   "counterexample_length_min": 1,
+   "detected": 28,
+   "detection_pct": 93.33333333333333,
+   "false_rejection_pct": 0.0,
+   "false_rejections": 0,
+   "invalid_cases": 30,
+   "median_probes_detected": 1.0,
+   "probes_total": 559,
+   "real_interactions_total": 1216,
+   "undetected_defects": [
+    "remove_precondition:write(f0,1)",
+    "wrong_numeric_effect:add(i0,1):v3"
+   ],
+   "valid_cases": 6,
+   "wilson": [
+    0.7867618227892791,
+    0.9815233646723066
+   ]
+  },
+  "hybrid": {
+   "counterexample_length_median": 1.0,
+   "counterexample_length_min": 1,
+   "detected": 30,
+   "detection_pct": 100.0,
+   "false_rejection_pct": 0.0,
+   "false_rejections": 0,
+   "invalid_cases": 30,
+   "median_probes_detected": 1.0,
+   "probes_total": 225,
+   "real_interactions_total": 646,
+   "undetected_defects": [],
+   "valid_cases": 6,
+   "wilson": [
+    0.8864829086095221,
+    1.0
+   ]
+  },
+  "info_gain": {
+   "counterexample_length_median": 1,
+   "counterexample_length_min": 1,
+   "detected": 29,
+   "detection_pct": 96.66666666666667,
+   "false_rejection_pct": 0.0,
+   "false_rejections": 0,
+   "invalid_cases": 30,
+   "median_probes_detected": 4,
+   "probes_total": 418,
+   "real_interactions_total": 1185,
+   "undetected_defects": [
+    "flip_bool_effect:start_worker:v3"
+   ],
+   "valid_cases": 6,
+   "wilson": [
+    0.8332924860304112,
+    0.9940915620051425
+   ]
+  },
+  "random": {
+   "counterexample_length_median": 2.0,
+   "counterexample_length_min": 1,
+   "detected": 28,
+   "detection_pct": 93.33333333333333,
+   "false_rejection_pct": 0.0,
+   "false_rejections": 0,
+   "invalid_cases": 30,
+   "median_probes_detected": 7.0,
+   "probes_total": 692,
+   "real_interactions_total": 1713,
+   "undetected_defects": [
+    "remove_precondition:write(f0,1)",
+    "wrong_numeric_effect:add(i0,1):v3"
+   ],
+   "valid_cases": 6,
+   "wilson": [
+    0.7867618227892791,
+    0.9815233646723066
+   ]
+  }
+ },
+ "hidden_polarity_after_change": {
+  "cases": 20,
+  "detected": 20,
+  "detected_pct": 100.0,
+  "false_alarms_before_change": 0,
+  "median_latency_actions_after_change": 1.0,
+  "records": [
+   {
+    "case": 0,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 1,
+    "label": "set_on",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 1,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 2,
+    "label": "set_off",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 2,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 3,
+    "label": "set_on",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 3,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 4,
+    "label": "set_off",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 4,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 5,
+    "label": "set_on",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 5,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 1,
+    "label": "set_off",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 6,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 2,
+    "label": "set_on",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 7,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 3,
+    "label": "set_off",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 8,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 4,
+    "label": "set_on",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 9,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 5,
+    "label": "set_off",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 10,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 1,
+    "label": "set_on",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 11,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 2,
+    "label": "set_off",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 12,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 3,
+    "label": "set_on",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 13,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 4,
+    "label": "set_off",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 14,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 5,
+    "label": "set_on",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 15,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 1,
+    "label": "set_off",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 16,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 2,
+    "label": "set_on",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 17,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 3,
+    "label": "set_off",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 18,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 4,
+    "label": "set_on",
+    "wrong_prediction_at_detection": 1
+   },
+   {
+    "case": 19,
+    "detected": true,
+    "detection_latency_actions_after_change": 1,
+    "event_kind": "behavioral_drift",
+    "false_alarms_before_change": 0,
+    "flip_after": 5,
+    "label": "set_off",
+    "wrong_prediction_at_detection": 1
+   }
+  ]
+ },
+ "invalid_cases": 30,
+ "rare_delayed_probe": {
+  "budget_100_detected": true,
+  "budget_100_probes": 17,
+  "budget_10_detected": false,
+  "budget_10_probes": 10
+ },
+ "records": [
+  {
+   "counterexample": {
+    "action": "process",
+    "before": [
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      0,
+      1,
+      0,
+      true,
+      0,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "process"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "remove_precondition:process",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 20,
+   "probes": 7,
+   "real_actions": 7,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "process",
+    "before": [
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": false,
+     "state": [
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      0,
+      1,
+      0,
+      true,
+      0,
+      1
+     ]
+    },
+    "sequence": [
+     "process"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "remove_precondition:process",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 42,
+   "probes": 18,
+   "real_actions": 18,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "process",
+    "before": [
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      0,
+      1,
+      0,
+      true,
+      0,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "process"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "remove_precondition:process",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 9,
+   "probes": 2,
+   "real_actions": 2,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "process",
+    "before": [
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      0,
+      1,
+      0,
+      true,
+      0,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "process"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "remove_precondition:process",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 9,
+   "probes": 2,
+   "real_actions": 2,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "start_worker",
+    "before": [
+     0,
+     0,
+     0,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      0,
+      0,
+      0,
+      false,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "stop_worker",
+     "start_worker"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "flip_bool_effect:start_worker:v3",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 23,
+   "probes": 9,
+   "real_actions": 9,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "start_worker",
+    "before": [
+     0,
+     0,
+     0,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      0,
+      0,
+      0,
+      false,
+      0,
+      0
+     ]
+    },
+    "sequence": [
+     "stop_worker",
+     "start_worker"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "flip_bool_effect:start_worker:v3",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 107,
+   "probes": 54,
+   "real_actions": 54,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "start_worker",
+    "before": [
+     0,
+     0,
+     0,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      0,
+      0,
+      0,
+      false,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "stop_worker",
+     "start_worker"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "flip_bool_effect:start_worker:v3",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 39,
+   "probes": 15,
+   "real_actions": 15,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": null,
+   "counterexample_length": null,
+   "defect": "flip_bool_effect:start_worker:v3",
+   "detected": false,
+   "family": "distributed_workflow",
+   "interactions": 306,
+   "probes": 110,
+   "real_actions": 110,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "enqueue",
+    "before": [
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      1,
+      0,
+      2,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "enqueue"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:enqueue",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "enqueue",
+    "before": [
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      2,
+      true,
+      1,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ]
+    },
+    "sequence": [
+     "enqueue"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:enqueue",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "enqueue",
+    "before": [
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      1,
+      0,
+      2,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "enqueue"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:enqueue",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "enqueue",
+    "before": [
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      1,
+      0,
+      2,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "enqueue"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:enqueue",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "enqueue",
+    "before": [
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      1,
+      0,
+      2,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      1,
+      0,
+      3,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "enqueue"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "wrong_numeric_effect:enqueue:v2",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "enqueue",
+    "before": [
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      2,
+      true,
+      1,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      3,
+      true,
+      1,
+      0
+     ]
+    },
+    "sequence": [
+     "enqueue"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "wrong_numeric_effect:enqueue:v2",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "enqueue",
+    "before": [
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      1,
+      0,
+      2,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      1,
+      0,
+      3,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "enqueue"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "wrong_numeric_effect:enqueue:v2",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "enqueue",
+    "before": [
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      1,
+      0,
+      2,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      1,
+      0,
+      3,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "enqueue"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "wrong_numeric_effect:enqueue:v2",
+   "detected": true,
+   "family": "distributed_workflow",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": null,
+   "counterexample_length": null,
+   "defect": "remove_precondition:write(f0,1)",
+   "detected": false,
+   "family": "filesystem",
+   "interactions": 263,
+   "probes": 110,
+   "real_actions": 110,
+   "strategy": "random"
+  },
+  {
+   "counterexample": null,
+   "counterexample_length": null,
+   "defect": "remove_precondition:write(f0,1)",
+   "detected": false,
+   "family": "filesystem",
+   "interactions": 216,
+   "probes": 111,
+   "real_actions": 111,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "write(f0,1)",
+    "before": [
+     true,
+     false,
+     1,
+     0,
+     false,
+     false,
+     1,
+     1
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      false,
+      false,
+      1,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2,
+     "state": [
+      true,
+      false,
+      2,
+      0,
+      true,
+      false,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "write(f0,1)",
+     "chmod_ro(f0)",
+     "write(f0,1)"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 3,
+   "defect": "remove_precondition:write(f0,1)",
+   "detected": true,
+   "family": "filesystem",
+   "interactions": 164,
+   "probes": 70,
+   "real_actions": 70,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "write(f0,1)",
+    "before": [
+     true,
+     true,
+     6,
+     5,
+     false,
+     false,
+     11,
+     2
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 11,
+     "state": [
+      true,
+      true,
+      6,
+      5,
+      false,
+      false,
+      11,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 12,
+     "state": [
+      true,
+      true,
+      7,
+      5,
+      true,
+      false,
+      12,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "write(f0,1)",
+     "write(f1,1)",
+     "write(f1,2)",
+     "write(f0,1)",
+     "write(f0,2)",
+     "write(f1,1)",
+     "write(f0,1)",
+     "write(f1,1)",
+     "write(f0,1)",
+     "chmod_ro(f0)",
+     "chmod_ro(f1)",
+     "write(f0,1)"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 12,
+   "defect": "remove_precondition:write(f0,1)",
+   "detected": true,
+   "family": "filesystem",
+   "interactions": 176,
+   "probes": 67,
+   "real_actions": 67,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "write(f0,1)",
+    "before": [
+     false,
+     false,
+     0,
+     0,
+     false,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      true,
+      false,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      false,
+      false,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "write(f0,1)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:write(f0,1):v4",
+   "detected": true,
+   "family": "filesystem",
+   "interactions": 10,
+   "probes": 3,
+   "real_actions": 3,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "write(f0,1)",
+    "before": [
+     false,
+     false,
+     0,
+     0,
+     false,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      true,
+      false,
+      1,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      false,
+      false,
+      1,
+      0
+     ]
+    },
+    "sequence": [
+     "write(f0,1)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:write(f0,1):v4",
+   "detected": true,
+   "family": "filesystem",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "write(f0,1)",
+    "before": [
+     false,
+     false,
+     0,
+     0,
+     false,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      true,
+      false,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      false,
+      false,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "write(f0,1)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:write(f0,1):v4",
+   "detected": true,
+   "family": "filesystem",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "write(f0,1)",
+    "before": [
+     false,
+     false,
+     0,
+     0,
+     false,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      true,
+      false,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      false,
+      false,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "write(f0,1)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:write(f0,1):v4",
+   "detected": true,
+   "family": "filesystem",
+   "interactions": 18,
+   "probes": 7,
+   "real_actions": 7,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "write(f0,1)",
+    "before": [
+     false,
+     false,
+     0,
+     0,
+     false,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      true,
+      false,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      false,
+      false,
+      0,
+      0,
+      false,
+      false,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "write(f0,1)"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:write(f0,1)",
+   "detected": true,
+   "family": "filesystem",
+   "interactions": 10,
+   "probes": 3,
+   "real_actions": 3,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "write(f0,1)",
+    "before": [
+     false,
+     false,
+     0,
+     0,
+     false,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      true,
+      false,
+      1,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      false,
+      false,
+      0,
+      0,
+      false,
+      false,
+      0,
+      0
+     ]
+    },
+    "sequence": [
+     "write(f0,1)"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:write(f0,1)",
+   "detected": true,
+   "family": "filesystem",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "write(f0,1)",
+    "before": [
+     false,
+     false,
+     0,
+     0,
+     false,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      true,
+      false,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      false,
+      false,
+      0,
+      0,
+      false,
+      false,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "write(f0,1)"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:write(f0,1)",
+   "detected": true,
+   "family": "filesystem",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "write(f0,1)",
+    "before": [
+     false,
+     false,
+     0,
+     0,
+     false,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      true,
+      false,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      false,
+      false,
+      0,
+      0,
+      false,
+      false,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "write(f0,1)"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:write(f0,1)",
+   "detected": true,
+   "family": "filesystem",
+   "interactions": 18,
+   "probes": 7,
+   "real_actions": 7,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "write(f0,1)",
+    "before": [
+     false,
+     false,
+     0,
+     0,
+     false,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      true,
+      false,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2,
+     "state": [
+      true,
+      false,
+      2,
+      0,
+      true,
+      false,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "write(f0,1)"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "wrong_numeric_effect:write(f0,1):v6",
+   "detected": true,
+   "family": "filesystem",
+   "interactions": 16,
+   "probes": 6,
+   "real_actions": 6,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "write(f0,1)",
+    "before": [
+     false,
+     false,
+     0,
+     0,
+     false,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      true,
+      false,
+      1,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      2,
+      0,
+      true,
+      false,
+      2,
+      0
+     ]
+    },
+    "sequence": [
+     "write(f0,1)"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "wrong_numeric_effect:write(f0,1):v6",
+   "detected": true,
+   "family": "filesystem",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "write(f0,1)",
+    "before": [
+     false,
+     false,
+     0,
+     0,
+     false,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      true,
+      false,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2,
+     "state": [
+      true,
+      false,
+      2,
+      0,
+      true,
+      false,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "write(f0,1)"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "wrong_numeric_effect:write(f0,1):v6",
+   "detected": true,
+   "family": "filesystem",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "write(f0,1)",
+    "before": [
+     false,
+     false,
+     0,
+     0,
+     false,
+     false,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      true,
+      false,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2,
+     "state": [
+      true,
+      false,
+      2,
+      0,
+      true,
+      false,
+      2,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "write(f0,1)"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "wrong_numeric_effect:write(f0,1):v6",
+   "detected": true,
+   "family": "filesystem",
+   "interactions": 18,
+   "probes": 7,
+   "real_actions": 7,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "create_topic",
+    "before": [
+     true,
+     false,
+     true,
+     1,
+     0,
+     false,
+     1,
+     false
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      true,
+      1,
+      0,
+      false,
+      1,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      true,
+      1,
+      0,
+      false,
+      1,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "create_topic",
+     "edit",
+     "commit",
+     "create_topic"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 4,
+   "defect": "remove_precondition:create_topic",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 30,
+   "probes": 11,
+   "real_actions": 11,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "create_topic",
+    "before": [
+     true,
+     false,
+     true,
+     0,
+     0,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": false,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      false,
+      0,
+      false
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      false,
+      0,
+      false
+     ]
+    },
+    "sequence": [
+     "create_topic",
+     "create_topic"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "remove_precondition:create_topic",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 12,
+   "probes": 3,
+   "real_actions": 3,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "create_topic",
+    "before": [
+     true,
+     false,
+     true,
+     0,
+     0,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "create_topic",
+     "create_topic"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "remove_precondition:create_topic",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 24,
+   "probes": 9,
+   "real_actions": 9,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "create_topic",
+    "before": [
+     false,
+     true,
+     true,
+     0,
+     0,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0,
+     "state": [
+      false,
+      true,
+      true,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      false,
+      true,
+      true,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "create_topic",
+     "checkout_topic",
+     "create_topic"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 3,
+   "defect": "remove_precondition:create_topic",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 29,
+   "probes": 11,
+   "real_actions": 11,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "create_topic",
+    "before": [
+     true,
+     false,
+     false,
+     0,
+     0,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "create_topic"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:create_topic:v2",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 14,
+   "probes": 5,
+   "real_actions": 5,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "create_topic",
+    "before": [
+     true,
+     false,
+     false,
+     0,
+     0,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      false,
+      0,
+      false
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      false,
+      0,
+      false
+     ]
+    },
+    "sequence": [
+     "create_topic"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:create_topic:v2",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "create_topic",
+    "before": [
+     true,
+     false,
+     false,
+     0,
+     0,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "create_topic"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:create_topic:v2",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "create_topic",
+    "before": [
+     true,
+     false,
+     false,
+     0,
+     0,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "create_topic"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:create_topic:v2",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 12,
+   "probes": 4,
+   "real_actions": 4,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "create_topic",
+    "before": [
+     true,
+     false,
+     false,
+     0,
+     0,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "create_topic"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:create_topic",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 12,
+   "probes": 4,
+   "real_actions": 4,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "create_topic",
+    "before": [
+     true,
+     false,
+     false,
+     0,
+     0,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      false,
+      0,
+      false
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      false,
+      0,
+      false
+     ]
+    },
+    "sequence": [
+     "create_topic"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:create_topic",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "create_topic",
+    "before": [
+     true,
+     false,
+     false,
+     0,
+     0,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "create_topic"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:create_topic",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "create_topic",
+    "before": [
+     true,
+     false,
+     false,
+     0,
+     0,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "create_topic"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:create_topic",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 12,
+   "probes": 4,
+   "real_actions": 4,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "commit",
+    "before": [
+     false,
+     true,
+     true,
+     0,
+     0,
+     true,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      false,
+      true,
+      true,
+      0,
+      1,
+      false,
+      1,
+      true
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      false,
+      true,
+      true,
+      -1,
+      2,
+      false,
+      1,
+      true
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "create_topic",
+     "checkout_topic",
+     "edit",
+     "commit"
+    ],
+    "tags": [
+     "state",
+     "invariants"
+    ]
+   },
+   "counterexample_length": 4,
+   "defect": "wrong_numeric_effect:commit:v4",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 42,
+   "probes": 17,
+   "real_actions": 17,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "commit",
+    "before": [
+     true,
+     false,
+     false,
+     0,
+     0,
+     true,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      false,
+      1,
+      0,
+      false,
+      1,
+      false
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      1,
+      false,
+      1,
+      false
+     ]
+    },
+    "sequence": [
+     "edit",
+     "commit"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "wrong_numeric_effect:commit:v4",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 177,
+   "probes": 95,
+   "real_actions": 95,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "commit",
+    "before": [
+     true,
+     false,
+     false,
+     0,
+     0,
+     true,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      false,
+      1,
+      0,
+      false,
+      1,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      1,
+      false,
+      1,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "edit",
+     "commit"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "wrong_numeric_effect:commit:v4",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 54,
+   "probes": 23,
+   "real_actions": 23,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "commit",
+    "before": [
+     true,
+     false,
+     false,
+     0,
+     0,
+     true,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      false,
+      1,
+      0,
+      false,
+      1,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      1,
+      false,
+      1,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "edit",
+     "commit"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "wrong_numeric_effect:commit:v4",
+   "detected": true,
+   "family": "git_repository",
+   "interactions": 42,
+   "probes": 17,
+   "real_actions": 17,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "start_db",
+    "before": [
+     true,
+     false,
+     3,
+     4,
+     false,
+     6
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      3,
+      4,
+      false,
+      6
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      3,
+      4,
+      false,
+      6
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "set_load(4)",
+     "scale(3)",
+     "start_db"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 3,
+   "defect": "remove_precondition:start_db",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 22,
+   "probes": 7,
+   "real_actions": 7,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "start_db",
+    "before": [
+     true,
+     false,
+     1,
+     1,
+     false,
+     2
+    ],
+    "observed": {
+     "accepted": false,
+     "state": [
+      true,
+      false,
+      1,
+      1,
+      false,
+      2
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      1,
+      1,
+      false,
+      2
+     ]
+    },
+    "sequence": [
+     "start_db"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "remove_precondition:start_db",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "start_db",
+    "before": [
+     true,
+     false,
+     1,
+     1,
+     false,
+     2
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      1,
+      1,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      1,
+      1,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "start_db"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "remove_precondition:start_db",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "start_db",
+    "before": [
+     true,
+     false,
+     1,
+     1,
+     false,
+     2
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      1,
+      1,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      1,
+      1,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "start_db"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "remove_precondition:start_db",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 34,
+   "probes": 11,
+   "real_actions": 11,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "start_db",
+    "before": [
+     false,
+     false,
+     1,
+     2,
+     false,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      1,
+      2,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      false,
+      1,
+      2,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "stop_db",
+     "set_load(2)",
+     "start_db"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 3,
+   "defect": "flip_bool_effect:start_db:v0",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 225,
+   "probes": 93,
+   "real_actions": 93,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "start_db",
+    "before": [
+     false,
+     false,
+     1,
+     1,
+     false,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      1,
+      1,
+      false,
+      2
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      false,
+      false,
+      1,
+      1,
+      false,
+      2
+     ]
+    },
+    "sequence": [
+     "stop_db",
+     "start_db"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "flip_bool_effect:start_db:v0",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 110,
+   "probes": 54,
+   "real_actions": 54,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "start_db",
+    "before": [
+     false,
+     false,
+     1,
+     1,
+     false,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      1,
+      1,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      false,
+      1,
+      1,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "stop_db",
+     "start_db"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "flip_bool_effect:start_db:v0",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 45,
+   "probes": 16,
+   "real_actions": 16,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "start_db",
+    "before": [
+     false,
+     true,
+     3,
+     3,
+     false,
+     6
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      true,
+      true,
+      3,
+      3,
+      true,
+      6
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      true,
+      3,
+      3,
+      false,
+      6
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "scale(0)",
+     "set_load(0)",
+     "start_api",
+     "scale(2)",
+     "set_load(2)",
+     "stop_db",
+     "scale(3)",
+     "set_load(3)",
+     "start_db"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 9,
+   "defect": "flip_bool_effect:start_db:v0",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 135,
+   "probes": 50,
+   "real_actions": 50,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "start_db",
+    "before": [
+     false,
+     false,
+     1,
+     0,
+     false,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      false,
+      1,
+      0,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "stop_db",
+     "set_load(0)",
+     "start_db"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 3,
+   "defect": "unsigned_effect:start_db",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 42,
+   "probes": 15,
+   "real_actions": 15,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "start_db",
+    "before": [
+     false,
+     false,
+     1,
+     1,
+     false,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      1,
+      1,
+      false,
+      2
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      false,
+      false,
+      1,
+      1,
+      false,
+      2
+     ]
+    },
+    "sequence": [
+     "stop_db",
+     "start_db"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "unsigned_effect:start_db",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 110,
+   "probes": 54,
+   "real_actions": 54,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "start_db",
+    "before": [
+     false,
+     false,
+     1,
+     1,
+     false,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      1,
+      1,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      false,
+      1,
+      1,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "stop_db",
+     "start_db"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "unsigned_effect:start_db",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 45,
+   "probes": 16,
+   "real_actions": 16,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "start_db",
+    "before": [
+     false,
+     true,
+     3,
+     3,
+     false,
+     6
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1.0,
+     "state": [
+      true,
+      true,
+      3,
+      3,
+      true,
+      6
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      true,
+      3,
+      3,
+      false,
+      6
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "scale(0)",
+     "set_load(0)",
+     "start_api",
+     "scale(2)",
+     "set_load(2)",
+     "stop_db",
+     "scale(3)",
+     "set_load(3)",
+     "start_db"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 9,
+   "defect": "unsigned_effect:start_db",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 135,
+   "probes": 50,
+   "real_actions": 50,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "scale(0)",
+    "before": [
+     true,
+     false,
+     1,
+     0,
+     false,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      0,
+      0,
+      false,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "set_load(4)",
+     "set_load(0)",
+     "scale(0)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 3,
+   "defect": "wrong_numeric_effect:scale(0):v2",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 21,
+   "probes": 7,
+   "real_actions": 7,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "scale(0)",
+    "before": [
+     true,
+     false,
+     1,
+     1,
+     false,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      0,
+      1,
+      false,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      1,
+      1,
+      false,
+      2
+     ]
+    },
+    "sequence": [
+     "start_db",
+     "scale(0)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "wrong_numeric_effect:scale(0):v2",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 39,
+   "probes": 18,
+   "real_actions": 18,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "scale(0)",
+    "before": [
+     true,
+     false,
+     1,
+     1,
+     false,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      0,
+      1,
+      false,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      1,
+      1,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "scale(0)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "wrong_numeric_effect:scale(0):v2",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 16,
+   "probes": 5,
+   "real_actions": 5,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "scale(0)",
+    "before": [
+     true,
+     false,
+     1,
+     1,
+     false,
+     2
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      0,
+      1,
+      false,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      1,
+      1,
+      false,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "scale(0)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "wrong_numeric_effect:scale(0):v2",
+   "detected": true,
+   "family": "infrastructure",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "patch",
+    "before": [
+     true,
+     false,
+     true,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      true,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      true,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "patch",
+     "install_dep",
+     "patch"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 3,
+   "defect": "remove_precondition:patch",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 45,
+   "probes": 17,
+   "real_actions": 17,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "patch",
+    "before": [
+     true,
+     false,
+     false,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": false,
+     "state": [
+      true,
+      false,
+      false,
+      false,
+      0,
+      false
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      false,
+      false,
+      0,
+      false
+     ]
+    },
+    "sequence": [
+     "patch",
+     "patch"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "remove_precondition:patch",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 12,
+   "probes": 3,
+   "real_actions": 3,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "patch",
+    "before": [
+     true,
+     false,
+     false,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      false,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      false,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "patch",
+     "patch"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "remove_precondition:patch",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 20,
+   "probes": 6,
+   "real_actions": 6,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "patch",
+    "before": [
+     true,
+     true,
+     true,
+     true,
+     1,
+     true
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 1.0,
+     "state": [
+      true,
+      true,
+      true,
+      true,
+      1,
+      true
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      true,
+      true,
+      true,
+      1,
+      true
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "configure",
+     "install_dep",
+     "patch",
+     "run_tests",
+     "patch"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 5,
+   "defect": "remove_precondition:patch",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 33,
+   "probes": 11,
+   "real_actions": 11,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "patch",
+    "before": [
+     false,
+     false,
+     false,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      false,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      false,
+      false,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "patch"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:patch:v0",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 16,
+   "probes": 5,
+   "real_actions": 5,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "patch",
+    "before": [
+     false,
+     false,
+     false,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      false,
+      false,
+      0,
+      false
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      false,
+      false,
+      false,
+      false,
+      0,
+      false
+     ]
+    },
+    "sequence": [
+     "patch"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:patch:v0",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "patch",
+    "before": [
+     false,
+     false,
+     false,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      false,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      false,
+      false,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "patch"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:patch:v0",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "patch",
+    "before": [
+     false,
+     false,
+     false,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      false,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      false,
+      false,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "patch"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:patch:v0",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 12,
+   "probes": 3,
+   "real_actions": 3,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "patch",
+    "before": [
+     false,
+     false,
+     false,
+     false,
+     1,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      false,
+      false,
+      1,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      false,
+      false,
+      false,
+      1,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "run_tests",
+     "patch"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "unsigned_effect:patch",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 11,
+   "probes": 3,
+   "real_actions": 3,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "patch",
+    "before": [
+     false,
+     false,
+     false,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      false,
+      false,
+      0,
+      false
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      false,
+      false,
+      false,
+      false,
+      0,
+      false
+     ]
+    },
+    "sequence": [
+     "patch"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:patch",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "patch",
+    "before": [
+     false,
+     false,
+     false,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      false,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      false,
+      false,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "patch"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:patch",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "patch",
+    "before": [
+     false,
+     false,
+     false,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      true,
+      false,
+      false,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      false,
+      false,
+      false,
+      0,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "patch"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:patch",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 12,
+   "probes": 3,
+   "real_actions": 3,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "run_tests",
+    "before": [
+     false,
+     true,
+     true,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      true,
+      true,
+      false,
+      1,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      true,
+      true,
+      false,
+      2,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "configure",
+     "install_dep",
+     "run_tests"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 3,
+   "defect": "wrong_numeric_effect:run_tests:v4",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 12,
+   "probes": 3,
+   "real_actions": 3,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "run_tests",
+    "before": [
+     true,
+     false,
+     false,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      false,
+      false,
+      1,
+      false
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      false,
+      false,
+      2,
+      false
+     ]
+    },
+    "sequence": [
+     "patch",
+     "run_tests"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "wrong_numeric_effect:run_tests:v4",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 35,
+   "probes": 15,
+   "real_actions": 15,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "run_tests",
+    "before": [
+     false,
+     false,
+     false,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      false,
+      false,
+      false,
+      1,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      false,
+      false,
+      false,
+      2,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "run_tests"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "wrong_numeric_effect:run_tests:v4",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 15,
+   "probes": 4,
+   "real_actions": 4,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "run_tests",
+    "before": [
+     false,
+     false,
+     false,
+     false,
+     0,
+     false
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      false,
+      false,
+      false,
+      1,
+      false
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      false,
+      false,
+      false,
+      false,
+      2,
+      false
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "run_tests"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "wrong_numeric_effect:run_tests:v4",
+   "detected": true,
+   "family": "software_python",
+   "interactions": 15,
+   "probes": 4,
+   "real_actions": 4,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "add(i0,0)",
+    "before": [
+     true,
+     false,
+     true,
+     0,
+     0,
+     3,
+     true,
+     2,
+     3
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 3,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      3,
+      true,
+      2,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 3,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      3,
+      true,
+      2,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "add(i2,1)",
+     "set_qty(i2,3)",
+     "add(i0,0)",
+     "add(i0,0)"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 4,
+   "defect": "remove_precondition:add(i0,0)",
+   "detected": true,
+   "family": "sqlite_database",
+   "interactions": 99,
+   "probes": 40,
+   "real_actions": 40,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "add(i0,0)",
+    "before": [
+     true,
+     false,
+     false,
+     0,
+     0,
+     0,
+     true,
+     1,
+     0
+    ],
+    "observed": {
+     "accepted": false,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      1,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      1,
+      0
+     ]
+    },
+    "sequence": [
+     "add(i0,0)",
+     "add(i0,0)"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "remove_precondition:add(i0,0)",
+   "detected": true,
+   "family": "sqlite_database",
+   "interactions": 12,
+   "probes": 3,
+   "real_actions": 3,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "add(i0,0)",
+    "before": [
+     true,
+     false,
+     false,
+     0,
+     0,
+     0,
+     true,
+     1,
+     0
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "add(i0,0)",
+     "add(i0,0)"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "remove_precondition:add(i0,0)",
+   "detected": true,
+   "family": "sqlite_database",
+   "interactions": 79,
+   "probes": 31,
+   "real_actions": 31,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "add(i0,0)",
+    "before": [
+     true,
+     false,
+     false,
+     1,
+     0,
+     0,
+     true,
+     1,
+     1
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      false,
+      1,
+      0,
+      0,
+      true,
+      1,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      false,
+      1,
+      0,
+      0,
+      true,
+      1,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "add(i0,1)",
+     "add(i0,0)"
+    ],
+    "tags": [
+     "acceptance"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "remove_precondition:add(i0,0)",
+   "detected": true,
+   "family": "sqlite_database",
+   "interactions": 77,
+   "probes": 30,
+   "real_actions": 30,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "add(i0,0)",
+    "before": [
+     false,
+     true,
+     false,
+     0,
+     1,
+     0,
+     true,
+     1,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      true,
+      false,
+      0,
+      1,
+      0,
+      true,
+      2,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      false,
+      true,
+      false,
+      0,
+      1,
+      0,
+      true,
+      1,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "add(i1,1)",
+     "add(i0,0)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "flip_bool_effect:add(i0,0):v0",
+   "detected": true,
+   "family": "sqlite_database",
+   "interactions": 188,
+   "probes": 81,
+   "real_actions": 81,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "add(i0,0)",
+    "before": [
+     false,
+     false,
+     false,
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      1,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      false,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ]
+    },
+    "sequence": [
+     "add(i0,0)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:add(i0,0):v0",
+   "detected": true,
+   "family": "sqlite_database",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "add(i0,0)",
+    "before": [
+     false,
+     false,
+     false,
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      false,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "add(i0,0)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:add(i0,0):v0",
+   "detected": true,
+   "family": "sqlite_database",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "add(i0,0)",
+    "before": [
+     false,
+     false,
+     false,
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      false,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "add(i0,0)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "flip_bool_effect:add(i0,0):v0",
+   "detected": true,
+   "family": "sqlite_database",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "add(i0,0)",
+    "before": [
+     false,
+     false,
+     true,
+     0,
+     0,
+     3,
+     true,
+     1,
+     3
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 3,
+     "state": [
+      true,
+      false,
+      true,
+      0,
+      0,
+      3,
+      true,
+      2,
+      3
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 3,
+     "state": [
+      false,
+      false,
+      true,
+      0,
+      0,
+      3,
+      true,
+      1,
+      3
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "add(i2,3)",
+     "add(i0,0)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "unsigned_effect:add(i0,0)",
+   "detected": true,
+   "family": "sqlite_database",
+   "interactions": 47,
+   "probes": 18,
+   "real_actions": 18,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "add(i0,0)",
+    "before": [
+     false,
+     false,
+     false,
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      1,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      false,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ]
+    },
+    "sequence": [
+     "add(i0,0)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:add(i0,0)",
+   "detected": true,
+   "family": "sqlite_database",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "add(i0,0)",
+    "before": [
+     false,
+     false,
+     false,
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      false,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "add(i0,0)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:add(i0,0)",
+   "detected": true,
+   "family": "sqlite_database",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "add(i0,0)",
+    "before": [
+     false,
+     false,
+     false,
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      true,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 0,
+     "state": [
+      false,
+      false,
+      false,
+      0,
+      0,
+      0,
+      true,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "add(i0,0)"
+    ],
+    "tags": [
+     "state"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "unsigned_effect:add(i0,0)",
+   "detected": true,
+   "family": "sqlite_database",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": null,
+   "counterexample_length": null,
+   "defect": "wrong_numeric_effect:add(i0,1):v3",
+   "detected": false,
+   "family": "sqlite_database",
+   "interactions": 254,
+   "probes": 110,
+   "real_actions": 110,
+   "strategy": "random"
+  },
+  {
+   "counterexample": null,
+   "counterexample_length": null,
+   "defect": "wrong_numeric_effect:add(i0,1):v3",
+   "detected": false,
+   "family": "sqlite_database",
+   "interactions": 213,
+   "probes": 111,
+   "real_actions": 111,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "add(i0,1)",
+    "before": [
+     false,
+     false,
+     false,
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      false,
+      1,
+      0,
+      0,
+      true,
+      1,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2,
+     "state": [
+      true,
+      false,
+      false,
+      2,
+      0,
+      0,
+      true,
+      1,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "add(i0,1)"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "wrong_numeric_effect:add(i0,1):v3",
+   "detected": true,
+   "family": "sqlite_database",
+   "interactions": 9,
+   "probes": 2,
+   "real_actions": 2,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "add(i0,1)",
+    "before": [
+     false,
+     false,
+     false,
+     0,
+     0,
+     0,
+     true,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      false,
+      1,
+      0,
+      0,
+      true,
+      1,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2,
+     "state": [
+      true,
+      false,
+      false,
+      2,
+      0,
+      0,
+      true,
+      1,
+      2
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "add(i0,1)"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "wrong_numeric_effect:add(i0,1):v3",
+   "detected": true,
+   "family": "sqlite_database",
+   "interactions": 9,
+   "probes": 2,
+   "real_actions": 2,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     1,
+     3,
+     0,
+     1,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      3,
+      0,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      3,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "enable_dependency",
+     "add_resource",
+     "add_resource",
+     "disable_dependency",
+     "add_resource",
+     "activate",
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 7,
+   "defect": "mechanism_mismatch:toggle",
+   "detected": true,
+   "family": "activation:toggle",
+   "interactions": 124,
+   "probes": 55,
+   "real_actions": 55,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    "sequence": [
+     "activate",
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "mechanism_mismatch:toggle",
+   "detected": true,
+   "family": "activation:toggle",
+   "interactions": 12,
+   "probes": 3,
+   "real_actions": 3,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate",
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "mechanism_mismatch:toggle",
+   "detected": true,
+   "family": "activation:toggle",
+   "interactions": 25,
+   "probes": 9,
+   "real_actions": 9,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     1,
+     0,
+     0,
+     1,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate",
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "mechanism_mismatch:toggle",
+   "detected": true,
+   "family": "activation:toggle",
+   "interactions": 23,
+   "probes": 8,
+   "real_actions": 8,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:needs_resource",
+   "detected": true,
+   "family": "activation:needs_resource",
+   "interactions": 14,
+   "probes": 5,
+   "real_actions": 5,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:needs_resource",
+   "detected": true,
+   "family": "activation:needs_resource",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:needs_resource",
+   "detected": true,
+   "family": "activation:needs_resource",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:needs_resource",
+   "detected": true,
+   "family": "activation:needs_resource",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:needs_dependency",
+   "detected": true,
+   "family": "activation:needs_dependency",
+   "interactions": 45,
+   "probes": 18,
+   "real_actions": 18,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": false,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:needs_dependency",
+   "detected": true,
+   "family": "activation:needs_dependency",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:needs_dependency",
+   "detected": true,
+   "family": "activation:needs_dependency",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": false,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:needs_dependency",
+   "detected": true,
+   "family": "activation:needs_dependency",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      2,
+      0,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "enable_dependency",
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "mechanism_mismatch:delayed",
+   "detected": true,
+   "family": "activation:delayed",
+   "interactions": 68,
+   "probes": 29,
+   "real_actions": 29,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      0,
+      0,
+      2,
+      0,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:delayed",
+   "detected": true,
+   "family": "activation:delayed",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:delayed",
+   "detected": true,
+   "family": "activation:delayed",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:delayed",
+   "detected": true,
+   "family": "activation:delayed",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      1
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "enable_dependency",
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 2,
+   "defect": "mechanism_mismatch:threshold",
+   "detected": true,
+   "family": "activation:threshold",
+   "interactions": 18,
+   "probes": 6,
+   "real_actions": 6,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:threshold",
+   "detected": true,
+   "family": "activation:threshold",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:threshold",
+   "detected": true,
+   "family": "activation:threshold",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:threshold",
+   "detected": true,
+   "family": "activation:threshold",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:conditional",
+   "detected": true,
+   "family": "activation:conditional",
+   "interactions": 10,
+   "probes": 3,
+   "real_actions": 3,
+   "strategy": "random"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:conditional",
+   "detected": true,
+   "family": "activation:conditional",
+   "interactions": 7,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:conditional",
+   "detected": true,
+   "family": "activation:conditional",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": {
+    "action": "activate",
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "observed": {
+     "accepted": true,
+     "reward": 0.0,
+     "state": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "terminated": false
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 1,
+     "state": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "terminated": false
+    },
+    "sequence": [
+     "activate"
+    ],
+    "tags": [
+     "state",
+     "reward"
+    ]
+   },
+   "counterexample_length": 1,
+   "defect": "mechanism_mismatch:conditional",
+   "detected": true,
+   "family": "activation:conditional",
+   "interactions": 6,
+   "probes": 1,
+   "real_actions": 1,
+   "strategy": "info_gain"
+  }
+ ],
+ "valid_cases": 24,
+ "valid_records": [
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "distributed_workflow",
+   "probes": 110,
+   "strategy": "random"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "distributed_workflow",
+   "probes": 60,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "distributed_workflow",
+   "probes": 110,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "distributed_workflow",
+   "probes": 110,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "filesystem",
+   "probes": 110,
+   "strategy": "random"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "filesystem",
+   "probes": 111,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "filesystem",
+   "probes": 110,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "filesystem",
+   "probes": 110,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "git_repository",
+   "probes": 110,
+   "strategy": "random"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "git_repository",
+   "probes": 111,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "git_repository",
+   "probes": 110,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "git_repository",
+   "probes": 110,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "infrastructure",
+   "probes": 110,
+   "strategy": "random"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "infrastructure",
+   "probes": 110,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "infrastructure",
+   "probes": 110,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "infrastructure",
+   "probes": 110,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "software_python",
+   "probes": 110,
+   "strategy": "random"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "software_python",
+   "probes": 68,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "software_python",
+   "probes": 110,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "software_python",
+   "probes": 110,
+   "strategy": "info_gain"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "sqlite_database",
+   "probes": 110,
+   "strategy": "random"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "sqlite_database",
+   "probes": 111,
+   "strategy": "conformance"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "sqlite_database",
+   "probes": 110,
+   "strategy": "hybrid"
+  },
+  {
+   "counterexample": null,
+   "detected": false,
+   "family": "sqlite_database",
+   "probes": 110,
+   "strategy": "info_gain"
+  }
+ ],
+ "wall_seconds": 0.15151837499979592
+}

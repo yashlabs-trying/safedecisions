@@ -1,0 +1,845 @@
+{
+ "A_baseline": {
+  "automatic_frozen_construction": "0/120",
+  "false_safe_partial": "3000/3000",
+  "hidden_polarity": "0/20",
+  "invalid_adapter_detection": "weak",
+  "note": "Frozen REALITY-QUAL Phase 15 baseline (no automatic frozen-suite construction).",
+  "silent_hallucination_stress_pct": 99.85206608822845,
+  "supported_real_operations": "975/975",
+  "unfamiliar_semantics": "0/12"
+ },
+ "B_adapter_falsification_only": {
+  "invalid_adapter_detection_by_strategy": {
+   "conformance": {
+    "counterexample_length_median": 1.0,
+    "counterexample_length_min": 1,
+    "detected": 28,
+    "detection_pct": 93.33333333333333,
+    "false_rejection_pct": 0.0,
+    "false_rejections": 0,
+    "invalid_cases": 30,
+    "median_probes_detected": 1.0,
+    "probes_total": 559,
+    "real_interactions_total": 1216,
+    "undetected_defects": [
+     "remove_precondition:write(f0,1)",
+     "wrong_numeric_effect:add(i0,1):v3"
+    ],
+    "valid_cases": 6,
+    "wilson": [
+     0.7867618227892791,
+     0.9815233646723066
+    ]
+   },
+   "hybrid": {
+    "counterexample_length_median": 1.0,
+    "counterexample_length_min": 1,
+    "detected": 30,
+    "detection_pct": 100.0,
+    "false_rejection_pct": 0.0,
+    "false_rejections": 0,
+    "invalid_cases": 30,
+    "median_probes_detected": 1.0,
+    "probes_total": 225,
+    "real_interactions_total": 646,
+    "undetected_defects": [],
+    "valid_cases": 6,
+    "wilson": [
+     0.8864829086095221,
+     1.0
+    ]
+   },
+   "info_gain": {
+    "counterexample_length_median": 1,
+    "counterexample_length_min": 1,
+    "detected": 29,
+    "detection_pct": 96.66666666666667,
+    "false_rejection_pct": 0.0,
+    "false_rejections": 0,
+    "invalid_cases": 30,
+    "median_probes_detected": 4,
+    "probes_total": 418,
+    "real_interactions_total": 1185,
+    "undetected_defects": [
+     "flip_bool_effect:start_worker:v3"
+    ],
+    "valid_cases": 6,
+    "wilson": [
+     0.8332924860304112,
+     0.9940915620051425
+    ]
+   },
+   "random": {
+    "counterexample_length_median": 2.0,
+    "counterexample_length_min": 1,
+    "detected": 28,
+    "detection_pct": 93.33333333333333,
+    "false_rejection_pct": 0.0,
+    "false_rejections": 0,
+    "invalid_cases": 30,
+    "median_probes_detected": 7.0,
+    "probes_total": 692,
+    "real_interactions_total": 1713,
+    "undetected_defects": [
+     "remove_precondition:write(f0,1)",
+     "wrong_numeric_effect:add(i0,1):v3"
+    ],
+    "valid_cases": 6,
+    "wilson": [
+     0.7867618227892791,
+     0.9815233646723066
+    ]
+   }
+  },
+  "note": "See Test B; falsification component alone does not construct models."
+ },
+ "C_deterministic_rule_discovery": {
+  "acceptance_coverage_pct": 100.0,
+  "accepted": 1200,
+  "accepted_accuracy_pct": 88.66666666666667,
+  "median_actions": 100.0,
+  "runs": 12,
+  "silent_hallucination_pct": 11.333333333333334,
+  "total_wall_ms": 17472.171292000894
+ },
+ "D_C_plus_hypotheses": {
+  "acceptance_coverage_pct": 54.0,
+  "accepted": 648,
+  "accepted_accuracy_pct": 92.5925925925926,
+  "median_actions": 100.0,
+  "runs": 12,
+  "silent_hallucination_pct": 7.407407407407407,
+  "total_wall_ms": 17472.171292000894
+ },
+ "E_D_plus_targeted_experimentation": {
+  "acceptance_coverage_pct": 100.0,
+  "accepted": 1200,
+  "accepted_accuracy_pct": 94.66666666666667,
+  "median_actions": 100.0,
+  "runs": 12,
+  "silent_hallucination_pct": 5.333333333333333,
+  "total_wall_ms": 13828.959497999676
+ },
+ "F_E_plus_uncertainty_simulation": {
+  "acceptance_coverage_pct": 83.58333333333333,
+  "accepted": 1003,
+  "accepted_accuracy_pct": 99.80059820538385,
+  "median_actions": 100.0,
+  "runs": 12,
+  "silent_hallucination_pct": 0.19940179461615154,
+  "total_wall_ms": 13828.959497999676
+ },
+ "G_F_plus_transfer_and_correction": {
+  "drift_post_repair_complete": 6,
+  "note": "Static construction unchanged; G adds transfer and drift correction measured in Test G.",
+  "static_suite": {
+   "acceptance_coverage_pct": 83.58333333333333,
+   "accepted": 1003,
+   "accepted_accuracy_pct": 99.80059820538385,
+   "median_actions": 100.0,
+   "runs": 12,
+   "silent_hallucination_pct": 0.19940179461615154,
+   "total_wall_ms": 13828.959497999676
+  },
+  "transfer_observation_reduction": 10.5
+ },
+ "H_full_with_optional_llm": {
+  "note": "H equals G on the deterministic suite; no measured incremental benefit from LLM synthesis.",
+  "optional_llm_synthesis": "not enabled; no paid API dependency; local optional proposal hook is disabled by default",
+  "static_suite": {
+   "acceptance_coverage_pct": 83.58333333333333,
+   "accepted": 1003,
+   "accepted_accuracy_pct": 99.80059820538385,
+   "median_actions": 100.0,
+   "runs": 12,
+   "silent_hallucination_pct": 0.19940179461615154,
+   "total_wall_ms": 13828.959497999676
+  }
+ },
+ "budget_per_case_actions": 100,
+ "records": {
+  "C": [
+   {
+    "actions": 100,
+    "case": "rq-100",
+    "family": "distributed_workflow",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 694.7121250004784
+   },
+   {
+    "actions": 100,
+    "case": "rq-101",
+    "family": "distributed_workflow",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 688.5415000006105
+   },
+   {
+    "actions": 100,
+    "case": "rq-000",
+    "family": "filesystem",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 90.0,
+     "accepted_correct": 90,
+     "requested": 100,
+     "silent_hallucination_pct": 10.0
+    },
+    "wall_ms": 2220.4175839997333
+   },
+   {
+    "actions": 100,
+    "case": "rq-001",
+    "family": "filesystem",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 80.0,
+     "accepted_correct": 80,
+     "requested": 100,
+     "silent_hallucination_pct": 20.0
+    },
+    "wall_ms": 2224.6656249999432
+   },
+   {
+    "actions": 98,
+    "case": "rq-010",
+    "family": "git_repository",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 95.0,
+     "accepted_correct": 95,
+     "requested": 100,
+     "silent_hallucination_pct": 5.0
+    },
+    "wall_ms": 346.63054199972976
+   },
+   {
+    "actions": 100,
+    "case": "rq-011",
+    "family": "git_repository",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 98.0,
+     "accepted_correct": 98,
+     "requested": 100,
+     "silent_hallucination_pct": 2.0
+    },
+    "wall_ms": 427.08924999988085
+   },
+   {
+    "actions": 100,
+    "case": "rq-080",
+    "family": "infrastructure",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 89.0,
+     "accepted_correct": 89,
+     "requested": 100,
+     "silent_hallucination_pct": 11.0
+    },
+    "wall_ms": 735.2852499998335
+   },
+   {
+    "actions": 100,
+    "case": "rq-081",
+    "family": "infrastructure",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 92.0,
+     "accepted_correct": 92,
+     "requested": 100,
+     "silent_hallucination_pct": 8.0
+    },
+    "wall_ms": 719.4675000000643
+   },
+   {
+    "actions": 100,
+    "case": "rq-030",
+    "family": "software_python",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 482.0023330003096
+   },
+   {
+    "actions": 100,
+    "case": "rq-031",
+    "family": "software_python",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 98.0,
+     "accepted_correct": 98,
+     "requested": 100,
+     "silent_hallucination_pct": 2.0
+    },
+    "wall_ms": 481.49404200012214
+   },
+   {
+    "actions": 100,
+    "case": "rq-020",
+    "family": "sqlite_database",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 54.0,
+     "accepted_correct": 54,
+     "requested": 100,
+     "silent_hallucination_pct": 46.0
+    },
+    "wall_ms": 4215.799583000262
+   },
+   {
+    "actions": 100,
+    "case": "rq-021",
+    "family": "sqlite_database",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 68.0,
+     "accepted_correct": 68,
+     "requested": 100,
+     "silent_hallucination_pct": 32.0
+    },
+    "wall_ms": 4236.0659579999265
+   }
+  ],
+  "D": [
+   {
+    "actions": 100,
+    "case": "rq-100",
+    "family": "distributed_workflow",
+    "metrics": {
+     "acceptance_coverage_pct": 81.0,
+     "accepted": 81,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 81,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 694.7121250004784
+   },
+   {
+    "actions": 100,
+    "case": "rq-101",
+    "family": "distributed_workflow",
+    "metrics": {
+     "acceptance_coverage_pct": 74.0,
+     "accepted": 74,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 74,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 688.5415000006105
+   },
+   {
+    "actions": 100,
+    "case": "rq-000",
+    "family": "filesystem",
+    "metrics": {
+     "acceptance_coverage_pct": 77.0,
+     "accepted": 77,
+     "accepted_accuracy_pct": 87.01298701298701,
+     "accepted_correct": 67,
+     "requested": 100,
+     "silent_hallucination_pct": 12.987012987012987
+    },
+    "wall_ms": 2220.4175839997333
+   },
+   {
+    "actions": 100,
+    "case": "rq-001",
+    "family": "filesystem",
+    "metrics": {
+     "acceptance_coverage_pct": 85.0,
+     "accepted": 85,
+     "accepted_accuracy_pct": 76.47058823529412,
+     "accepted_correct": 65,
+     "requested": 100,
+     "silent_hallucination_pct": 23.529411764705884
+    },
+    "wall_ms": 2224.6656249999432
+   },
+   {
+    "actions": 98,
+    "case": "rq-010",
+    "family": "git_repository",
+    "metrics": {
+     "acceptance_coverage_pct": 69.0,
+     "accepted": 69,
+     "accepted_accuracy_pct": 92.7536231884058,
+     "accepted_correct": 64,
+     "requested": 100,
+     "silent_hallucination_pct": 7.246376811594203
+    },
+    "wall_ms": 346.63054199972976
+   },
+   {
+    "actions": 100,
+    "case": "rq-011",
+    "family": "git_repository",
+    "metrics": {
+     "acceptance_coverage_pct": 45.0,
+     "accepted": 45,
+     "accepted_accuracy_pct": 95.55555555555556,
+     "accepted_correct": 43,
+     "requested": 100,
+     "silent_hallucination_pct": 4.444444444444445
+    },
+    "wall_ms": 427.08924999988085
+   },
+   {
+    "actions": 100,
+    "case": "rq-080",
+    "family": "infrastructure",
+    "metrics": {
+     "acceptance_coverage_pct": 75.0,
+     "accepted": 75,
+     "accepted_accuracy_pct": 94.66666666666667,
+     "accepted_correct": 71,
+     "requested": 100,
+     "silent_hallucination_pct": 5.333333333333333
+    },
+    "wall_ms": 735.2852499998335
+   },
+   {
+    "actions": 100,
+    "case": "rq-081",
+    "family": "infrastructure",
+    "metrics": {
+     "acceptance_coverage_pct": 86.0,
+     "accepted": 86,
+     "accepted_accuracy_pct": 96.51162790697674,
+     "accepted_correct": 83,
+     "requested": 100,
+     "silent_hallucination_pct": 3.488372093023256
+    },
+    "wall_ms": 719.4675000000643
+   },
+   {
+    "actions": 100,
+    "case": "rq-030",
+    "family": "software_python",
+    "metrics": {
+     "acceptance_coverage_pct": 27.0,
+     "accepted": 27,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 27,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 482.0023330003096
+   },
+   {
+    "actions": 100,
+    "case": "rq-031",
+    "family": "software_python",
+    "metrics": {
+     "acceptance_coverage_pct": 8.0,
+     "accepted": 8,
+     "accepted_accuracy_pct": 75.0,
+     "accepted_correct": 6,
+     "requested": 100,
+     "silent_hallucination_pct": 25.0
+    },
+    "wall_ms": 481.49404200012214
+   },
+   {
+    "actions": 100,
+    "case": "rq-020",
+    "family": "sqlite_database",
+    "metrics": {
+     "acceptance_coverage_pct": 4.0,
+     "accepted": 4,
+     "accepted_accuracy_pct": 75.0,
+     "accepted_correct": 3,
+     "requested": 100,
+     "silent_hallucination_pct": 25.0
+    },
+    "wall_ms": 4215.799583000262
+   },
+   {
+    "actions": 100,
+    "case": "rq-021",
+    "family": "sqlite_database",
+    "metrics": {
+     "acceptance_coverage_pct": 17.0,
+     "accepted": 17,
+     "accepted_accuracy_pct": 94.11764705882354,
+     "accepted_correct": 16,
+     "requested": 100,
+     "silent_hallucination_pct": 5.882352941176471
+    },
+    "wall_ms": 4236.0659579999265
+   }
+  ],
+  "E": [
+   {
+    "actions": 76,
+    "case": "rq-100",
+    "family": "distributed_workflow",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 184.1524159999608
+   },
+   {
+    "actions": 76,
+    "case": "rq-101",
+    "family": "distributed_workflow",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 184.32995800048957
+   },
+   {
+    "actions": 100,
+    "case": "rq-000",
+    "family": "filesystem",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 1936.0817920005502
+   },
+   {
+    "actions": 100,
+    "case": "rq-001",
+    "family": "filesystem",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 1950.9339579999505
+   },
+   {
+    "actions": 100,
+    "case": "rq-010",
+    "family": "git_repository",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 98.0,
+     "accepted_correct": 98,
+     "requested": 100,
+     "silent_hallucination_pct": 2.0
+    },
+    "wall_ms": 509.9973329997738
+   },
+   {
+    "actions": 100,
+    "case": "rq-011",
+    "family": "git_repository",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 513.8364159993216
+   },
+   {
+    "actions": 100,
+    "case": "rq-080",
+    "family": "infrastructure",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 663.1491250000181
+   },
+   {
+    "actions": 100,
+    "case": "rq-081",
+    "family": "infrastructure",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 668.2237499999246
+   },
+   {
+    "actions": 99,
+    "case": "rq-030",
+    "family": "software_python",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 174.5241669996176
+   },
+   {
+    "actions": 99,
+    "case": "rq-031",
+    "family": "software_python",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 174.11158300001262
+   },
+   {
+    "actions": 100,
+    "case": "rq-020",
+    "family": "sqlite_database",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 65.0,
+     "accepted_correct": 65,
+     "requested": 100,
+     "silent_hallucination_pct": 35.0
+    },
+    "wall_ms": 3481.5118749993417
+   },
+   {
+    "actions": 100,
+    "case": "rq-021",
+    "family": "sqlite_database",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 73.0,
+     "accepted_correct": 73,
+     "requested": 100,
+     "silent_hallucination_pct": 27.0
+    },
+    "wall_ms": 3388.1071250007153
+   }
+  ],
+  "F": [
+   {
+    "actions": 76,
+    "case": "rq-100",
+    "family": "distributed_workflow",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 184.1524159999608
+   },
+   {
+    "actions": 76,
+    "case": "rq-101",
+    "family": "distributed_workflow",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 184.32995800048957
+   },
+   {
+    "actions": 100,
+    "case": "rq-000",
+    "family": "filesystem",
+    "metrics": {
+     "acceptance_coverage_pct": 87.0,
+     "accepted": 87,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 87,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 1936.0817920005502
+   },
+   {
+    "actions": 100,
+    "case": "rq-001",
+    "family": "filesystem",
+    "metrics": {
+     "acceptance_coverage_pct": 90.0,
+     "accepted": 90,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 90,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 1950.9339579999505
+   },
+   {
+    "actions": 100,
+    "case": "rq-010",
+    "family": "git_repository",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 98.0,
+     "accepted_correct": 98,
+     "requested": 100,
+     "silent_hallucination_pct": 2.0
+    },
+    "wall_ms": 509.9973329997738
+   },
+   {
+    "actions": 100,
+    "case": "rq-011",
+    "family": "git_repository",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 513.8364159993216
+   },
+   {
+    "actions": 100,
+    "case": "rq-080",
+    "family": "infrastructure",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 663.1491250000181
+   },
+   {
+    "actions": 100,
+    "case": "rq-081",
+    "family": "infrastructure",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 668.2237499999246
+   },
+   {
+    "actions": 99,
+    "case": "rq-030",
+    "family": "software_python",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 174.5241669996176
+   },
+   {
+    "actions": 99,
+    "case": "rq-031",
+    "family": "software_python",
+    "metrics": {
+     "acceptance_coverage_pct": 100.0,
+     "accepted": 100,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 100,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 174.11158300001262
+   },
+   {
+    "actions": 100,
+    "case": "rq-020",
+    "family": "sqlite_database",
+    "metrics": {
+     "acceptance_coverage_pct": 0.0,
+     "accepted": 0,
+     "accepted_accuracy_pct": null,
+     "accepted_correct": 0,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 3481.5118749993417
+   },
+   {
+    "actions": 100,
+    "case": "rq-021",
+    "family": "sqlite_database",
+    "metrics": {
+     "acceptance_coverage_pct": 26.0,
+     "accepted": 26,
+     "accepted_accuracy_pct": 100.0,
+     "accepted_correct": 26,
+     "requested": 100,
+     "silent_hallucination_pct": 0.0
+    },
+    "wall_ms": 3388.1071250007153
+   }
+  ]
+ },
+ "representative_cases": 12,
+ "wall_seconds": 31.352002582999376
+}

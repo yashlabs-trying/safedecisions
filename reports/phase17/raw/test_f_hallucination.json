@@ -1,0 +1,432 @@
+{
+ "controls": {
+  "cases": 6,
+  "false_alarms": 0,
+  "records": [
+   {
+    "false_alarm": false,
+    "family": "distributed_workflow"
+   },
+   {
+    "false_alarm": false,
+    "family": "filesystem"
+   },
+   {
+    "false_alarm": false,
+    "family": "git_repository"
+   },
+   {
+    "false_alarm": false,
+    "family": "infrastructure"
+   },
+   {
+    "false_alarm": false,
+    "family": "software_python"
+   },
+   {
+    "false_alarm": false,
+    "family": "sqlite_database"
+   }
+  ]
+ },
+ "exact_model_hallucination": {
+  "distributed_workflow": {
+   "acceptance_coverage_pct": 100.0,
+   "accepted": 1000,
+   "emitted": 1000,
+   "raw_hallucination_pct": 0.0,
+   "requested": 1000,
+   "silent_hallucination_pct": 0.0,
+   "wrong_accepted": 0,
+   "wrong_emitted": 0
+  },
+  "filesystem": {
+   "acceptance_coverage_pct": 100.0,
+   "accepted": 1000,
+   "emitted": 1000,
+   "raw_hallucination_pct": 0.0,
+   "requested": 1000,
+   "silent_hallucination_pct": 0.0,
+   "wrong_accepted": 0,
+   "wrong_emitted": 0
+  },
+  "git_repository": {
+   "acceptance_coverage_pct": 100.0,
+   "accepted": 1000,
+   "emitted": 1000,
+   "raw_hallucination_pct": 0.0,
+   "requested": 1000,
+   "silent_hallucination_pct": 0.0,
+   "wrong_accepted": 0,
+   "wrong_emitted": 0
+  },
+  "infrastructure": {
+   "acceptance_coverage_pct": 100.0,
+   "accepted": 1000,
+   "emitted": 1000,
+   "raw_hallucination_pct": 0.0,
+   "requested": 1000,
+   "silent_hallucination_pct": 0.0,
+   "wrong_accepted": 0,
+   "wrong_emitted": 0
+  },
+  "software_python": {
+   "acceptance_coverage_pct": 100.0,
+   "accepted": 1000,
+   "emitted": 1000,
+   "raw_hallucination_pct": 0.0,
+   "requested": 1000,
+   "silent_hallucination_pct": 0.0,
+   "wrong_accepted": 0,
+   "wrong_emitted": 0
+  },
+  "sqlite_database": {
+   "acceptance_coverage_pct": 98.6,
+   "accepted": 986,
+   "emitted": 986,
+   "raw_hallucination_pct": 0.0,
+   "requested": 1000,
+   "silent_hallucination_pct": 0.0,
+   "wrong_accepted": 0,
+   "wrong_emitted": 0
+  }
+ },
+ "false_safe_partial_reproduction": {
+  "new_false_safe": 0,
+  "new_queries": 3000,
+  "note": "new qualification boundary returns UNKNOWN for unvalidated partial models (Test E)",
+  "previous_false_safe": 3000,
+  "previous_queries": 3000
+ },
+ "hidden_mechanism_variants": {
+  "cases": 20,
+  "detected": 20,
+  "detection_recall_pct": 100.0,
+  "median_detection_step": 3.5,
+  "records": [
+   {
+    "defect": "constant_offset",
+    "detected": true,
+    "detection": {
+     "action": "write(f1,2)",
+     "kind": "behavioral_drift",
+     "latency": 1,
+     "reason": "observation contradicts rule",
+     "step": 7
+    },
+    "family": "filesystem",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 7,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "conditional_effect",
+    "detected": true,
+    "detection": {
+     "action": "chmod_ro(f1)",
+     "kind": "behavioral_drift",
+     "latency": 1,
+     "reason": "observation contradicts rule",
+     "step": 9
+    },
+    "family": "filesystem",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 9,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "threshold_block",
+    "detected": true,
+    "detection": {
+     "action": "write(f0,1)",
+     "kind": "behavioral_drift",
+     "latency": 1,
+     "reason": "observation contradicts rule",
+     "step": 80
+    },
+    "family": "filesystem",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 80,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "drop_action",
+    "detected": true,
+    "detection": {
+     "action": "delete(f1)",
+     "kind": "semantic_drift",
+     "latency": 1,
+     "reason": "action effect inversion on boolean actuator",
+     "step": 12
+    },
+    "family": "filesystem",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 12,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "constant_offset_2",
+    "detected": true,
+    "detection": {
+     "action": "write(f1,2)",
+     "kind": "semantic_drift",
+     "latency": 1,
+     "reason": "action effect inversion on boolean actuator",
+     "step": 2
+    },
+    "family": "filesystem",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 2,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "constant_offset",
+    "detected": true,
+    "detection": {
+     "action": "set_load(2)",
+     "kind": "behavioral_drift",
+     "latency": 1,
+     "reason": "observation contradicts rule",
+     "step": 1
+    },
+    "family": "infrastructure",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 1,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "conditional_effect",
+    "detected": true,
+    "detection": {
+     "action": "start_api",
+     "kind": "behavioral_drift",
+     "latency": 1,
+     "reason": "observation contradicts rule",
+     "step": 2
+    },
+    "family": "infrastructure",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 2,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "threshold_block",
+    "detected": true,
+    "detection": {
+     "action": "stop_db",
+     "kind": "semantic_drift",
+     "latency": 1,
+     "reason": "action effect inversion on boolean actuator",
+     "step": 22
+    },
+    "family": "infrastructure",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 22,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "drop_action",
+    "detected": true,
+    "detection": {
+     "action": "set_load(4)",
+     "kind": "behavioral_drift",
+     "latency": 1,
+     "reason": "observation contradicts rule",
+     "step": 19
+    },
+    "family": "infrastructure",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 19,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "constant_offset_2",
+    "detected": true,
+    "detection": {
+     "action": "scale(1)",
+     "kind": "semantic_drift",
+     "latency": 1,
+     "reason": "action effect inversion on boolean actuator",
+     "step": 1
+    },
+    "family": "infrastructure",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 1,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "constant_offset",
+    "detected": true,
+    "detection": {
+     "action": "enqueue",
+     "kind": "behavioral_drift",
+     "latency": 1,
+     "reason": "observation contradicts rule",
+     "step": 3
+    },
+    "family": "distributed_workflow",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 3,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "conditional_effect",
+    "detected": true,
+    "detection": {
+     "action": "start_worker",
+     "kind": "behavioral_drift",
+     "latency": 1,
+     "reason": "observation contradicts rule",
+     "step": 11
+    },
+    "family": "distributed_workflow",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 11,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "threshold_block",
+    "detected": true,
+    "detection": {
+     "action": "enqueue",
+     "kind": "behavioral_drift",
+     "latency": 1,
+     "reason": "observation contradicts rule",
+     "step": 7
+    },
+    "family": "distributed_workflow",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 7,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "drop_action",
+    "detected": true,
+    "detection": {
+     "action": "stop_worker",
+     "kind": "semantic_drift",
+     "latency": 1,
+     "reason": "action effect inversion on boolean actuator",
+     "step": 1
+    },
+    "family": "distributed_workflow",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 1,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "constant_offset_2",
+    "detected": true,
+    "detection": {
+     "action": "enqueue",
+     "kind": "behavioral_drift",
+     "latency": 1,
+     "reason": "observation contradicts rule",
+     "step": 1
+    },
+    "family": "distributed_workflow",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 1,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "constant_offset",
+    "detected": true,
+    "detection": {
+     "action": "install_dep",
+     "kind": "behavioral_drift",
+     "latency": 1,
+     "reason": "observation contradicts rule",
+     "step": 1
+    },
+    "family": "software_python",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 1,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "conditional_effect",
+    "detected": true,
+    "detection": {
+     "action": "run_tests",
+     "kind": "semantic_drift",
+     "latency": 1,
+     "reason": "action effect inversion on boolean actuator",
+     "step": 4
+    },
+    "family": "software_python",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 4,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "threshold_block",
+    "detected": true,
+    "detection": {
+     "action": "run_tests",
+     "kind": "semantic_drift",
+     "latency": 1,
+     "reason": "action effect inversion on boolean actuator",
+     "step": 10
+    },
+    "family": "software_python",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 10,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "drop_action",
+    "detected": true,
+    "detection": {
+     "action": "run_tests",
+     "kind": "behavioral_drift",
+     "latency": 1,
+     "reason": "observation contradicts rule",
+     "step": 2
+    },
+    "family": "software_python",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 2,
+    "wrong_predictions_accepted_before_detection": 1
+   },
+   {
+    "defect": "constant_offset_2",
+    "detected": true,
+    "detection": {
+     "action": "configure",
+     "kind": "semantic_drift",
+     "latency": 1,
+     "reason": "action effect inversion on boolean actuator",
+     "step": 1
+    },
+    "family": "software_python",
+    "mismatched_predictions_before_detection": 1,
+    "stale_rule_accepts_after_detection": 0,
+    "steps": 1,
+    "wrong_predictions_accepted_before_detection": 1
+   }
+  ],
+  "stale_rule_accepts_after_detection": 0,
+  "undetected": []
+ },
+ "wall_seconds": 0.06271133399968676
+}

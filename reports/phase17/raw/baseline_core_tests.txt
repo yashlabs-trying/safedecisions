@@ -1,0 +1,147 @@
+    Finished `release` profile [optimized] target(s) in 0.06s
+     Running unittests src/lib.rs (target/release/build/safedecisions/bf11f71075d08384/out/safedecisions-bf11f71075d08384)
+
+running 6 tests
+test assign::tests::matching_finds_complete_assignment ... ok
+test assign::tests::matching_reports_deficiency ... ok
+test assign::tests::order_respects_dependencies ... ok
+test state::collision::equal_hash_does_not_establish_state_identity ... ok
+test assign::tests::exhaustive_three_by_three ... ok
+test assign::tests::long_alternating_path_and_dependencies ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/safedecisions/11fb5cb7c3d97740/out/safedecisions-11fb5cb7c3d97740)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/adversarial.rs (target/release/build/safedecisions/fd9ae4c587fe6253/out/adversarial-fd9ae4c587fe6253)
+
+running 8 tests
+test malformed_json_is_rejected ... ok
+test invalid_object_reference_is_rejected ... ok
+test out_of_bounds_state_value_is_rejected ... ok
+test integer_overflow_is_an_explicit_error ... ok
+test derived_target_cannot_be_written_by_an_action ... ok
+test deep_nesting_fails_gracefully ... ok
+test division_by_zero_is_an_explicit_error ... ok
+test grounding_explosion_is_rejected ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/assignment_contract.rs (target/release/build/safedecisions/2c477c1f5779e16b/out/assignment_contract-2c477c1f5779e16b)
+
+running 1 test
+test matching_requires_exact_semantics ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cow.rs (target/release/build/safedecisions/f1377ff8f74e352b/out/cow-f1377ff8f74e352b)
+
+running 5 tests
+test same_detects_value_differences ... ok
+test hash_tracks_mutations_and_roundtrips ... ok
+test fork_isolates_writes ... ok
+test nested_branches_are_independent ... ok
+test cow_memory_sharing_is_real ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/differential.rs (target/release/build/safedecisions/5483afe4348330ae/out/differential-5483afe4348330ae)
+
+running 7 tests
+test differential_budget_is_at_least_100k ... ok
+test differential_inference_small ... ok
+test differential_multiple_seeds ... ok
+test differential_aggregates ... ok
+test differential_synthetic_sparse ... ok
+test differential_aggregates_wide ... ok
+test differential_synthetic_wide ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.74s
+
+     Running tests/expr_semantics.rs (target/release/build/safedecisions/1ae88343017b89e7/out/expr_semantics-1ae88343017b89e7)
+
+running 3 tests
+test double_negation_and_real_literals ... ok
+test negative_literal_precondition_is_folded_correctly ... ok
+test boolean_not_is_folded_correctly ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/hardening.rs (target/release/build/safedecisions/8988bee631291258/out/hardening-8988bee631291258)
+
+running 8 tests
+test unicode_and_long_input_are_rejected_without_panics ... ok
+test numeric_boundaries_are_explicit ... ok
+test exact_mixed_equality_and_ground_limit ... ok
+test unknown_fields_negative_cost_and_extreme_ranges_fail_closed ... ok
+test invalid_initial_state_cannot_be_certified ... ok
+test rollout_returns_the_complete_witness ... ok
+test terminal_is_checked_but_never_extended ... ok
+test cost_dominance_also_requires_depth_dominance ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/phase10.rs (target/release/build/safedecisions/722d29b9a197d342/out/phase10-722d29b9a197d342)
+
+running 10 tests
+test self_dependency ... ok
+test branch_cancel_reset ... ok
+test prefix_overflow ... ok
+test relevance_must_include_permissions_or_fall_back ... ok
+test reversed_chain_and_mixed_dependencies ... ok
+test counterfactuals_retain_profitable_cycles_and_report_errors ... ok
+test declaration_order ... ok
+test compact_graphs_match_permutation_oracle ... ok
+test randomized_sources_and_ordered_reals ... ok
+test large_siblings_and_chunk_boundaries ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/phase11.rs (target/release/build/safedecisions/17700e36f5d38dd9/out/phase11-17700e36f5d38dd9)
+
+running 5 tests
+test budget_replay_cannot_bypass_work_charge ... ok
+test replay_tracks_exact_parent_action_and_session ... ok
+test ordered_failure_before_later_evaluation_error ... ok
+test nested_snapshots_do_not_alias ... ok
+test differential_branch_sequences ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/search.rs (target/release/build/safedecisions/55c316c116abf023/out/search-55c316c116abf023)
+
+running 6 tests
+test budget_zero_is_incomplete ... ok
+test unsafe_successors_are_pruned ... ok
+test ucs_respects_costs ... ok
+test astar_runs_and_finds_plan ... ok
+test bfs_finds_shortest_plan ... ok
+test beam_and_mcts_run ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/verification.rs (target/release/build/safedecisions/41e8d1976e9835f4/out/verification-41e8d1976e9835f4)
+
+running 9 tests
+test compile_rejects_unknown_reference_and_duplicate_writes ... ok
+test compile_rejects_dependency_cycle ... ok
+test compile_rejects_aggregate_self_reference ... ok
+test immediate_safe_but_future_unsafe ... ok
+test selected_action_counterexample_replays_to_violation ... ok
+test plan_check_returns_counterexample ... ok
+test budget_exhaustion_is_unknown_not_safe ... ok
+test unmodeled_action_is_unknown ... ok
+test reachability_finds_forbidden_state ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests safedecisions
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

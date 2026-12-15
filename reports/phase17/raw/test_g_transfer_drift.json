@@ -1,0 +1,1337 @@
+{
+ "drift_correction": {
+  "cases": 6,
+  "detected": 6,
+  "post_repair_complete": 6,
+  "records": [
+   {
+    "change": "toggle",
+    "detected": {
+     "action": "activate",
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 6
+    },
+    "post_repair_accuracy_pct": 100.0,
+    "post_repair_complete": true,
+    "post_repair_first_error": null,
+    "preserved_rule_count": 6,
+    "repair": {
+     "preserved_rules": 6,
+     "reason": "environmental drift",
+     "repaired": [
+      {
+       "label": "activate",
+       "new_rule": "rule:cd2497e85db0a6c9",
+       "new_version": "v1+repair16",
+       "old_rule": "rule:1c5cb34d992b3d52",
+       "old_version": "v1"
+      }
+     ],
+     "unresolved": []
+    },
+    "repaired_count": 1,
+    "repaired_rule_summary": {
+     "activate": {
+      "effects": {
+       "v3": "(if (v0 != 0) then 0 else 1)"
+      },
+      "pre": "true"
+     }
+    },
+    "revalidation_actions": 80,
+    "revalidation_rounds": 1,
+    "seed": 0,
+    "steps_after_detection": 25,
+    "unaffected_rules_preserved": true
+   },
+   {
+    "change": "toggle",
+    "detected": {
+     "action": "activate",
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 6
+    },
+    "post_repair_accuracy_pct": 100.0,
+    "post_repair_complete": true,
+    "post_repair_first_error": null,
+    "preserved_rule_count": 6,
+    "repair": {
+     "preserved_rules": 6,
+     "reason": "environmental drift",
+     "repaired": [
+      {
+       "label": "activate",
+       "new_rule": "rule:cd2497e85db0a6c9",
+       "new_version": "v1+repair16",
+       "old_rule": "rule:1c5cb34d992b3d52",
+       "old_version": "v1"
+      }
+     ],
+     "unresolved": []
+    },
+    "repaired_count": 1,
+    "repaired_rule_summary": {
+     "activate": {
+      "effects": {
+       "v3": "(if (v0 != 0) then 0 else 1)"
+      },
+      "pre": "true"
+     }
+    },
+    "revalidation_actions": 80,
+    "revalidation_rounds": 1,
+    "seed": 1,
+    "steps_after_detection": 25,
+    "unaffected_rules_preserved": true
+   },
+   {
+    "change": "conditional",
+    "detected": {
+     "action": "activate",
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 4
+    },
+    "post_repair_accuracy_pct": 100.0,
+    "post_repair_complete": true,
+    "post_repair_first_error": null,
+    "preserved_rule_count": 6,
+    "repair": {
+     "preserved_rules": 6,
+     "reason": "environmental drift",
+     "repaired": [
+      {
+       "label": "activate",
+       "new_rule": "rule:752a8671c81eabf0",
+       "new_version": "v1+repair16",
+       "old_rule": "rule:1c5cb34d992b3d52",
+       "old_version": "v1"
+      }
+     ],
+     "unresolved": []
+    },
+    "repaired_count": 1,
+    "repaired_rule_summary": {
+     "activate": {
+      "effects": {
+       "v3": "v4"
+      },
+      "pre": "true"
+     }
+    },
+    "revalidation_actions": 80,
+    "revalidation_rounds": 1,
+    "seed": 0,
+    "steps_after_detection": 27,
+    "unaffected_rules_preserved": true
+   },
+   {
+    "change": "conditional",
+    "detected": {
+     "action": "activate",
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 8
+    },
+    "post_repair_accuracy_pct": 100.0,
+    "post_repair_complete": true,
+    "post_repair_first_error": null,
+    "preserved_rule_count": 6,
+    "repair": {
+     "preserved_rules": 6,
+     "reason": "environmental drift",
+     "repaired": [
+      {
+       "label": "activate",
+       "new_rule": "rule:752a8671c81eabf0",
+       "new_version": "v1+repair16",
+       "old_rule": "rule:1c5cb34d992b3d52",
+       "old_version": "v1"
+      }
+     ],
+     "unresolved": []
+    },
+    "repaired_count": 1,
+    "repaired_rule_summary": {
+     "activate": {
+      "effects": {
+       "v3": "v4"
+      },
+      "pre": "true"
+     }
+    },
+    "revalidation_actions": 80,
+    "revalidation_rounds": 1,
+    "seed": 1,
+    "steps_after_detection": 23,
+    "unaffected_rules_preserved": true
+   },
+   {
+    "change": "needs_dependency",
+    "detected": {
+     "action": "activate",
+     "kind": "behavioral_drift",
+     "reason": "acceptance/precondition rule contradicted",
+     "step": 4
+    },
+    "post_repair_accuracy_pct": 100.0,
+    "post_repair_complete": true,
+    "post_repair_first_error": null,
+    "preserved_rule_count": 6,
+    "repair": {
+     "preserved_rules": 6,
+     "reason": "revalidation counterexample",
+     "repaired": [
+      {
+       "label": "activate",
+       "new_rule": "rule:6eb7a1a1e75d2838",
+       "new_version": "v1+repair16+repair13",
+       "old_rule": "rule:19848f768aa0922b",
+       "old_version": "v1+repair16"
+      }
+     ],
+     "unresolved": []
+    },
+    "repaired_count": 1,
+    "repaired_rule_summary": {
+     "activate": {
+      "effects": {
+       "v3": "1"
+      },
+      "pre": "(v2 != v4)"
+     }
+    },
+    "revalidation_actions": 96,
+    "revalidation_rounds": 2,
+    "seed": 0,
+    "steps_after_detection": 27,
+    "unaffected_rules_preserved": true
+   },
+   {
+    "change": "needs_dependency",
+    "detected": {
+     "action": "activate",
+     "kind": "behavioral_drift",
+     "reason": "acceptance/precondition rule contradicted",
+     "step": 8
+    },
+    "post_repair_accuracy_pct": 100.0,
+    "post_repair_complete": true,
+    "post_repair_first_error": null,
+    "preserved_rule_count": 6,
+    "repair": {
+     "preserved_rules": 6,
+     "reason": "revalidation counterexample",
+     "repaired": [
+      {
+       "label": "activate",
+       "new_rule": "rule:6eb7a1a1e75d2838",
+       "new_version": "v1+repair16+repair11",
+       "old_rule": "rule:19848f768aa0922b",
+       "old_version": "v1+repair16"
+      }
+     ],
+     "unresolved": []
+    },
+    "repaired_count": 1,
+    "repaired_rule_summary": {
+     "activate": {
+      "effects": {
+       "v3": "1"
+      },
+      "pre": "(v2 != v4)"
+     }
+    },
+    "revalidation_actions": 83,
+    "revalidation_rounds": 2,
+    "seed": 1,
+    "steps_after_detection": 23,
+    "unaffected_rules_preserved": true
+   }
+  ],
+  "unaffected_rules_preserved_cases": 6
+ },
+ "hidden_polarity_after_change": {
+  "cases": 20,
+  "detected": 20,
+  "detected_pct": 100.0,
+  "records": [
+   {
+    "case": 0,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 2
+    },
+    "flip_after": 1
+   },
+   {
+    "case": 1,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 3
+    },
+    "flip_after": 2
+   },
+   {
+    "case": 2,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 4
+    },
+    "flip_after": 3
+   },
+   {
+    "case": 3,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 5
+    },
+    "flip_after": 4
+   },
+   {
+    "case": 4,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 6
+    },
+    "flip_after": 5
+   },
+   {
+    "case": 5,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 2
+    },
+    "flip_after": 1
+   },
+   {
+    "case": 6,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 3
+    },
+    "flip_after": 2
+   },
+   {
+    "case": 7,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 4
+    },
+    "flip_after": 3
+   },
+   {
+    "case": 8,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 5
+    },
+    "flip_after": 4
+   },
+   {
+    "case": 9,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 6
+    },
+    "flip_after": 5
+   },
+   {
+    "case": 10,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 2
+    },
+    "flip_after": 1
+   },
+   {
+    "case": 11,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 3
+    },
+    "flip_after": 2
+   },
+   {
+    "case": 12,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 4
+    },
+    "flip_after": 3
+   },
+   {
+    "case": 13,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 5
+    },
+    "flip_after": 4
+   },
+   {
+    "case": 14,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 6
+    },
+    "flip_after": 5
+   },
+   {
+    "case": 15,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 2
+    },
+    "flip_after": 1
+   },
+   {
+    "case": 16,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 3
+    },
+    "flip_after": 2
+   },
+   {
+    "case": 17,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 4
+    },
+    "flip_after": 3
+   },
+   {
+    "case": 18,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 5
+    },
+    "flip_after": 4
+   },
+   {
+    "case": 19,
+    "detected": true,
+    "detection": {
+     "actions_after_change": 1,
+     "kind": "behavioral_drift",
+     "reason": "observation contradicts rule",
+     "step": 6
+    },
+    "flip_after": 5
+   }
+  ]
+ },
+ "negative_and_misleading_transfer": {
+  "accepted_as_trusted_wrong": 0,
+  "cases": 15,
+  "records": [
+   {
+    "after_validation_trusted": false,
+    "case": 0,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "observed": {
+      "accepted": true,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate",
+      "activate"
+     ],
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 9,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "toggle",
+    "unvalidated_accepted_wrong_predictions": 7,
+    "unvalidated_emitted": 150
+   },
+   {
+    "after_validation_trusted": false,
+    "case": 1,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "observed": {
+      "accepted": true,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate",
+      "activate"
+     ],
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 9,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "toggle",
+    "unvalidated_accepted_wrong_predictions": 7,
+    "unvalidated_emitted": 150
+   },
+   {
+    "after_validation_trusted": false,
+    "case": 2,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      1,
+      0,
+      0,
+      1,
+      0
+     ],
+     "observed": {
+      "accepted": true,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate",
+      "activate"
+     ],
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 9,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "toggle",
+    "unvalidated_accepted_wrong_predictions": 9,
+    "unvalidated_emitted": 150
+   },
+   {
+    "after_validation_trusted": false,
+    "case": 0,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "observed": {
+      "accepted": false,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate"
+     ],
+     "tags": [
+      "acceptance",
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 1,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "needs_dependency",
+    "unvalidated_accepted_wrong_predictions": 6,
+    "unvalidated_emitted": 150
+   },
+   {
+    "after_validation_trusted": false,
+    "case": 1,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "observed": {
+      "accepted": false,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate"
+     ],
+     "tags": [
+      "acceptance",
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 1,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "needs_dependency",
+    "unvalidated_accepted_wrong_predictions": 10,
+    "unvalidated_emitted": 150
+   },
+   {
+    "after_validation_trusted": false,
+    "case": 2,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "observed": {
+      "accepted": false,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate"
+     ],
+     "tags": [
+      "acceptance",
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 1,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "needs_dependency",
+    "unvalidated_accepted_wrong_predictions": 19,
+    "unvalidated_emitted": 150
+   },
+   {
+    "after_validation_trusted": false,
+    "case": 0,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "observed": {
+      "accepted": true,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate"
+     ],
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 1,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "threshold",
+    "unvalidated_accepted_wrong_predictions": 18,
+    "unvalidated_emitted": 150
+   },
+   {
+    "after_validation_trusted": false,
+    "case": 1,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "observed": {
+      "accepted": true,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate"
+     ],
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 1,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "threshold",
+    "unvalidated_accepted_wrong_predictions": 13,
+    "unvalidated_emitted": 150
+   },
+   {
+    "after_validation_trusted": false,
+    "case": 2,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "observed": {
+      "accepted": true,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate"
+     ],
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 1,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "threshold",
+    "unvalidated_accepted_wrong_predictions": 9,
+    "unvalidated_emitted": 150
+   },
+   {
+    "after_validation_trusted": false,
+    "case": 0,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "observed": {
+      "accepted": true,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate"
+     ],
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 1,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "conditional",
+    "unvalidated_accepted_wrong_predictions": 6,
+    "unvalidated_emitted": 150
+   },
+   {
+    "after_validation_trusted": false,
+    "case": 1,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "observed": {
+      "accepted": true,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate"
+     ],
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 1,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "conditional",
+    "unvalidated_accepted_wrong_predictions": 10,
+    "unvalidated_emitted": 150
+   },
+   {
+    "after_validation_trusted": false,
+    "case": 2,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "observed": {
+      "accepted": true,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate"
+     ],
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 1,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "conditional",
+    "unvalidated_accepted_wrong_predictions": 19,
+    "unvalidated_emitted": 150
+   },
+   {
+    "after_validation_trusted": false,
+    "case": 0,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "observed": {
+      "accepted": true,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       2,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate"
+     ],
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 1,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "delayed",
+    "unvalidated_accepted_wrong_predictions": 23,
+    "unvalidated_emitted": 150
+   },
+   {
+    "after_validation_trusted": false,
+    "case": 1,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "observed": {
+      "accepted": true,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       2,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate"
+     ],
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 1,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "delayed",
+    "unvalidated_accepted_wrong_predictions": 24,
+    "unvalidated_emitted": 150
+   },
+   {
+    "after_validation_trusted": false,
+    "case": 2,
+    "counterexample": {
+     "action": "activate",
+     "before": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "observed": {
+      "accepted": true,
+      "reward": 0.0,
+      "state": [
+       0,
+       0,
+       2,
+       0,
+       0
+      ],
+      "terminated": false
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 1,
+      "state": [
+       1,
+       0,
+       0,
+       1,
+       0
+      ],
+      "terminated": false
+     },
+     "sequence": [
+      "activate"
+     ],
+     "tags": [
+      "state",
+      "reward"
+     ]
+    },
+    "probes": 1,
+    "rejected": true,
+    "status": "REJECTED_NEGATIVE_TRANSFER",
+    "target": "delayed",
+    "unvalidated_accepted_wrong_predictions": 25,
+    "unvalidated_emitted": 150
+   }
+  ],
+  "rejected": 15,
+  "rejection_pct": 100.0,
+  "unvalidated_wrong_predictions_total": 205
+ },
+ "positive_transfer": {
+  "cases": 5,
+  "observation_reduction_mean": 10.22,
+  "observation_reduction_median": 10.5,
+  "provisional_accept": 5,
+  "records": [
+   {
+    "case": 0,
+    "negative_transfer": false,
+    "observation_reduction_factor": 9.1,
+    "probes": 20,
+    "resource_limit": 3,
+    "scratch_accuracy_pct": 100.0,
+    "scratch_actions": 182,
+    "scratch_interactions": 385,
+    "status": "PROVISIONAL_WITHIN_SCOPE",
+    "transfer_accuracy_pct": 99.33333333333333,
+    "transfer_interactions": 20
+   },
+   {
+    "case": 1,
+    "negative_transfer": false,
+    "observation_reduction_factor": 10.5,
+    "probes": 20,
+    "resource_limit": 5,
+    "scratch_accuracy_pct": 100.0,
+    "scratch_actions": 210,
+    "scratch_interactions": 449,
+    "status": "PROVISIONAL_WITHIN_SCOPE",
+    "transfer_accuracy_pct": 100.0,
+    "transfer_interactions": 20
+   },
+   {
+    "case": 2,
+    "negative_transfer": false,
+    "observation_reduction_factor": 10.5,
+    "probes": 20,
+    "resource_limit": 7,
+    "scratch_accuracy_pct": 96.0,
+    "scratch_actions": 210,
+    "scratch_interactions": 452,
+    "status": "PROVISIONAL_WITHIN_SCOPE",
+    "transfer_accuracy_pct": 86.66666666666667,
+    "transfer_interactions": 20
+   },
+   {
+    "case": 3,
+    "negative_transfer": false,
+    "observation_reduction_factor": 10.5,
+    "probes": 20,
+    "resource_limit": 9,
+    "scratch_accuracy_pct": 100.0,
+    "scratch_actions": 210,
+    "scratch_interactions": 452,
+    "status": "PROVISIONAL_WITHIN_SCOPE",
+    "transfer_accuracy_pct": 94.66666666666667,
+    "transfer_interactions": 20
+   },
+   {
+    "case": 4,
+    "negative_transfer": false,
+    "observation_reduction_factor": 10.5,
+    "probes": 20,
+    "resource_limit": 11,
+    "scratch_accuracy_pct": 100.0,
+    "scratch_actions": 210,
+    "scratch_interactions": 452,
+    "status": "PROVISIONAL_WITHIN_SCOPE",
+    "transfer_accuracy_pct": 96.66666666666667,
+    "transfer_interactions": 20
+   }
+  ]
+ },
+ "wall_seconds": 1.9146745830003056
+}

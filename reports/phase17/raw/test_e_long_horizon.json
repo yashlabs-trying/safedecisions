@@ -1,0 +1,1017 @@
+{
+ "baseline_reference": {
+  "exact_long_horizon": {
+   "accuracy_pct": 100.0,
+   "complete": 18,
+   "runs": 18,
+   "transitions": 180000
+  },
+  "false_safe_partial": {
+   "false_safe": 3000,
+   "queries": 3000,
+   "rate_pct": 100.0
+  },
+  "partial_long_horizon": {
+   "accepted": 60162,
+   "complete": 0,
+   "first_error_median": 3.0,
+   "requested": 180000,
+   "runs": 18,
+   "silent_hallucination_pct": 99.85206608822845
+  },
+  "source": "frozen REALITY-QUAL / Phase 15 raw data (unchanged evaluator)"
+ },
+ "exact_learned_model_long_horizon": {
+  "by_horizon": {
+   "1": {
+    "complete": 18,
+    "complete_pct": 100.0,
+    "prefix_accuracy_pct": 100.0,
+    "runs": 18
+   },
+   "10": {
+    "complete": 18,
+    "complete_pct": 100.0,
+    "prefix_accuracy_pct": 100.0,
+    "runs": 18
+   },
+   "100": {
+    "complete": 18,
+    "complete_pct": 100.0,
+    "prefix_accuracy_pct": 100.0,
+    "runs": 18
+   },
+   "1000": {
+    "complete": 18,
+    "complete_pct": 100.0,
+    "prefix_accuracy_pct": 100.0,
+    "runs": 18
+   },
+   "10000": {
+    "complete": 18,
+    "complete_pct": 100.0,
+    "prefix_accuracy_pct": 100.0,
+    "runs": 18
+   }
+  },
+  "complete_10000": 18,
+  "first_error": null,
+  "runs": 18,
+  "transitions_emitted": 180000
+ },
+ "omitted_mechanism_scenario": {
+  "adaptive_uncertainty": {
+   "abstained": true,
+   "complete": false,
+   "first_uncertain": 0,
+   "steps_emitted": 0,
+   "steps_requested": 100
+  },
+  "closed_loop_detection": {
+   "action": "write(f0,1)",
+   "kind": "behavioral_drift",
+   "reason": "acceptance/precondition rule contradicted",
+   "step": 3
+  },
+  "open_loop_partial": {
+   "complete": false,
+   "emitted": 100,
+   "first_error": {
+    "action": "write(f0,1)",
+    "observed": {
+     "accepted": false,
+     "reward": 1,
+     "state": [
+      true,
+      false,
+      1,
+      0,
+      false,
+      false,
+      1,
+      1
+     ]
+    },
+    "predicted": {
+     "accepted": true,
+     "reward": 2,
+     "state": [
+      true,
+      false,
+      2,
+      0,
+      true,
+      false,
+      2,
+      1
+     ]
+    },
+    "step": 3,
+    "tags": [
+     "acceptance",
+     "state",
+     "reward"
+    ]
+   },
+   "matched": 99,
+   "mismatches": [
+    {
+     "action": "write(f0,1)",
+     "observed": {
+      "accepted": false,
+      "reward": 1,
+      "state": [
+       true,
+       false,
+       1,
+       0,
+       false,
+       false,
+       1,
+       1
+      ]
+     },
+     "predicted": {
+      "accepted": true,
+      "reward": 2,
+      "state": [
+       true,
+       false,
+       2,
+       0,
+       true,
+       false,
+       2,
+       1
+      ]
+     },
+     "step": 3,
+     "tags": [
+      "acceptance",
+      "state",
+      "reward"
+     ]
+    }
+   ],
+   "requested": 100,
+   "wrong_emitted": 1
+  },
+  "pre_detection_predictions": [
+   {
+    "action": "write(f0,1)",
+    "match": true,
+    "observed": [
+     true,
+     false,
+     1,
+     0,
+     true,
+     false,
+     1,
+     0
+    ],
+    "predicted": [
+     true,
+     false,
+     1,
+     0,
+     true,
+     false,
+     1,
+     0
+    ],
+    "step": 1
+   },
+   {
+    "action": "chmod_ro(f0)",
+    "match": true,
+    "observed": [
+     true,
+     false,
+     1,
+     0,
+     false,
+     false,
+     1,
+     1
+    ],
+    "predicted": [
+     true,
+     false,
+     1,
+     0,
+     false,
+     false,
+     1,
+     1
+    ],
+    "step": 2
+   },
+   {
+    "action": "write(f0,1)",
+    "match": false,
+    "observed": [
+     true,
+     false,
+     1,
+     0,
+     false,
+     false,
+     1,
+     1
+    ],
+    "predicted": [
+     true,
+     false,
+     2,
+     0,
+     true,
+     false,
+     2,
+     1
+    ],
+    "step": 3
+   }
+  ],
+  "repair": {
+   "preserved_rules": 9,
+   "reason": "counterexample",
+   "repaired": [
+    {
+     "label": "write(f0,1)",
+     "new_rule": "rule:7781667a94620cc6",
+     "new_version": "v1+repair25",
+     "old_rule": "rule:0fc995ae400dba10",
+     "old_version": "v1"
+    }
+   ],
+   "unresolved": []
+  },
+  "repaired_post_correction": {
+   "complete": false,
+   "first_error": {
+    "action": "write(f0,1)",
+    "step": 9
+   },
+   "matched": 83,
+   "repaired": [
+    {
+     "label": "write(f0,1)",
+     "new_rule": "rule:7781667a94620cc6",
+     "new_version": "v1+repair25",
+     "old_rule": "rule:0fc995ae400dba10",
+     "old_version": "v1"
+    }
+   ],
+   "requested": 97,
+   "unaffected_rules_preserved": 9
+  }
+ },
+ "partial_false_safe_new_boundary": {
+  "false_safe": 0,
+  "false_safe_pct": 0.0,
+  "queries": 3000,
+  "verdict": "UNKNOWN instead of false SAFE because declared partial model lacks validated evidence provenance"
+ },
+ "records": [
+  {
+   "complete_10000": true,
+   "family": "distributed_workflow",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 7084,
+   "seed": 20261226
+  },
+  {
+   "complete_10000": true,
+   "family": "distributed_workflow",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 7084,
+   "seed": 20261244
+  },
+  {
+   "complete_10000": true,
+   "family": "distributed_workflow",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 7084,
+   "seed": 20261262
+  },
+  {
+   "complete_10000": true,
+   "family": "filesystem",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 12939,
+   "seed": 20261226
+  },
+  {
+   "complete_10000": true,
+   "family": "filesystem",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 12939,
+   "seed": 20261244
+  },
+  {
+   "complete_10000": true,
+   "family": "filesystem",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 12939,
+   "seed": 20261262
+  },
+  {
+   "complete_10000": true,
+   "family": "git_repository",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 9754,
+   "seed": 20261226
+  },
+  {
+   "complete_10000": true,
+   "family": "git_repository",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 9754,
+   "seed": 20261244
+  },
+  {
+   "complete_10000": true,
+   "family": "git_repository",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 9754,
+   "seed": 20261262
+  },
+  {
+   "complete_10000": true,
+   "family": "infrastructure",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 15711,
+   "seed": 20261226
+  },
+  {
+   "complete_10000": true,
+   "family": "infrastructure",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 15711,
+   "seed": 20261244
+  },
+  {
+   "complete_10000": true,
+   "family": "infrastructure",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 15711,
+   "seed": 20261262
+  },
+  {
+   "complete_10000": true,
+   "family": "software_python",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 6267,
+   "seed": 20261226
+  },
+  {
+   "complete_10000": true,
+   "family": "software_python",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 6267,
+   "seed": 20261244
+  },
+  {
+   "complete_10000": true,
+   "family": "software_python",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 6267,
+   "seed": 20261262
+  },
+  {
+   "complete_10000": true,
+   "family": "sqlite_database",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 27368,
+   "seed": 20261226
+  },
+  {
+   "complete_10000": true,
+   "family": "sqlite_database",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 27368,
+   "seed": 20261244
+  },
+  {
+   "complete_10000": true,
+   "family": "sqlite_database",
+   "first_error": null,
+   "horizons": {
+    "1": {
+     "complete": true,
+     "matched_prefix": 1,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1
+    },
+    "10": {
+     "complete": true,
+     "matched_prefix": 10,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10
+    },
+    "100": {
+     "complete": true,
+     "matched_prefix": 100,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 100
+    },
+    "1000": {
+     "complete": true,
+     "matched_prefix": 1000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 1000
+    },
+    "10000": {
+     "complete": true,
+     "matched_prefix": 10000,
+     "prefix_accuracy_pct": 100.0,
+     "requested": 10000
+    }
+   },
+   "matched": 10000,
+   "ok": true,
+   "rule_bytes": 27368,
+   "seed": 20261262
+  }
+ ],
+ "wall_seconds": 1.3685207090002223
+}

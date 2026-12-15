@@ -1,0 +1,279 @@
+{
+ "omitted_mechanism_repair": {
+  "preserved_rules": 9,
+  "reason": "counterexample",
+  "repaired": [
+   {
+    "label": "write(f0,1)",
+    "new_rule": "rule:7781667a94620cc6",
+    "new_version": "v1+repair25",
+    "old_rule": "rule:0fc995ae400dba10",
+    "old_version": "v1"
+   }
+  ],
+  "unresolved": []
+ },
+ "drift_corrections": [
+  {
+   "change": "toggle",
+   "seed": 0,
+   "detected": {
+    "action": "activate",
+    "kind": "behavioral_drift",
+    "reason": "observation contradicts rule",
+    "step": 6
+   },
+   "repair": {
+    "preserved_rules": 6,
+    "reason": "environmental drift",
+    "repaired": [
+     {
+      "label": "activate",
+      "new_rule": "rule:cd2497e85db0a6c9",
+      "new_version": "v1+repair16",
+      "old_rule": "rule:1c5cb34d992b3d52",
+      "old_version": "v1"
+     }
+    ],
+    "unresolved": []
+   },
+   "unaffected_rules_preserved": true,
+   "revalidation_rounds": 1,
+   "post_repair_accuracy_pct": 100.0,
+   "post_repair_complete": true,
+   "repaired_rule_summary": {
+    "activate": {
+     "effects": {
+      "v3": "(if (v0 != 0) then 0 else 1)"
+     },
+     "pre": "true"
+    }
+   }
+  },
+  {
+   "change": "toggle",
+   "seed": 1,
+   "detected": {
+    "action": "activate",
+    "kind": "behavioral_drift",
+    "reason": "observation contradicts rule",
+    "step": 6
+   },
+   "repair": {
+    "preserved_rules": 6,
+    "reason": "environmental drift",
+    "repaired": [
+     {
+      "label": "activate",
+      "new_rule": "rule:cd2497e85db0a6c9",
+      "new_version": "v1+repair16",
+      "old_rule": "rule:1c5cb34d992b3d52",
+      "old_version": "v1"
+     }
+    ],
+    "unresolved": []
+   },
+   "unaffected_rules_preserved": true,
+   "revalidation_rounds": 1,
+   "post_repair_accuracy_pct": 100.0,
+   "post_repair_complete": true,
+   "repaired_rule_summary": {
+    "activate": {
+     "effects": {
+      "v3": "(if (v0 != 0) then 0 else 1)"
+     },
+     "pre": "true"
+    }
+   }
+  },
+  {
+   "change": "conditional",
+   "seed": 0,
+   "detected": {
+    "action": "activate",
+    "kind": "behavioral_drift",
+    "reason": "observation contradicts rule",
+    "step": 4
+   },
+   "repair": {
+    "preserved_rules": 6,
+    "reason": "environmental drift",
+    "repaired": [
+     {
+      "label": "activate",
+      "new_rule": "rule:752a8671c81eabf0",
+      "new_version": "v1+repair16",
+      "old_rule": "rule:1c5cb34d992b3d52",
+      "old_version": "v1"
+     }
+    ],
+    "unresolved": []
+   },
+   "unaffected_rules_preserved": true,
+   "revalidation_rounds": 1,
+   "post_repair_accuracy_pct": 100.0,
+   "post_repair_complete": true,
+   "repaired_rule_summary": {
+    "activate": {
+     "effects": {
+      "v3": "v4"
+     },
+     "pre": "true"
+    }
+   }
+  },
+  {
+   "change": "conditional",
+   "seed": 1,
+   "detected": {
+    "action": "activate",
+    "kind": "behavioral_drift",
+    "reason": "observation contradicts rule",
+    "step": 8
+   },
+   "repair": {
+    "preserved_rules": 6,
+    "reason": "environmental drift",
+    "repaired": [
+     {
+      "label": "activate",
+      "new_rule": "rule:752a8671c81eabf0",
+      "new_version": "v1+repair16",
+      "old_rule": "rule:1c5cb34d992b3d52",
+      "old_version": "v1"
+     }
+    ],
+    "unresolved": []
+   },
+   "unaffected_rules_preserved": true,
+   "revalidation_rounds": 1,
+   "post_repair_accuracy_pct": 100.0,
+   "post_repair_complete": true,
+   "repaired_rule_summary": {
+    "activate": {
+     "effects": {
+      "v3": "v4"
+     },
+     "pre": "true"
+    }
+   }
+  },
+  {
+   "change": "needs_dependency",
+   "seed": 0,
+   "detected": {
+    "action": "activate",
+    "kind": "behavioral_drift",
+    "reason": "acceptance/precondition rule contradicted",
+    "step": 4
+   },
+   "repair": {
+    "preserved_rules": 6,
+    "reason": "revalidation counterexample",
+    "repaired": [
+     {
+      "label": "activate",
+      "new_rule": "rule:6eb7a1a1e75d2838",
+      "new_version": "v1+repair16+repair13",
+      "old_rule": "rule:19848f768aa0922b",
+      "old_version": "v1+repair16"
+     }
+    ],
+    "unresolved": []
+   },
+   "unaffected_rules_preserved": true,
+   "revalidation_rounds": 2,
+   "post_repair_accuracy_pct": 100.0,
+   "post_repair_complete": true,
+   "repaired_rule_summary": {
+    "activate": {
+     "effects": {
+      "v3": "1"
+     },
+     "pre": "(v2 != v4)"
+    }
+   }
+  },
+  {
+   "change": "needs_dependency",
+   "seed": 1,
+   "detected": {
+    "action": "activate",
+    "kind": "behavioral_drift",
+    "reason": "acceptance/precondition rule contradicted",
+    "step": 8
+   },
+   "repair": {
+    "preserved_rules": 6,
+    "reason": "revalidation counterexample",
+    "repaired": [
+     {
+      "label": "activate",
+      "new_rule": "rule:6eb7a1a1e75d2838",
+      "new_version": "v1+repair16+repair11",
+      "old_rule": "rule:19848f768aa0922b",
+      "old_version": "v1+repair16"
+     }
+    ],
+    "unresolved": []
+   },
+   "unaffected_rules_preserved": true,
+   "revalidation_rounds": 2,
+   "post_repair_accuracy_pct": 100.0,
+   "post_repair_complete": true,
+   "repaired_rule_summary": {
+    "activate": {
+     "effects": {
+      "v3": "1"
+     },
+     "pre": "(v2 != v4)"
+    }
+   }
+  }
+ ],
+ "experience_invalidation": [
+  {
+   "affected": 36,
+   "family": "distributed_workflow",
+   "rule": "rule:9324485e08d37852",
+   "trusted_after": 677,
+   "trusted_before": 713
+  },
+  {
+   "affected": 12,
+   "family": "filesystem",
+   "rule": "rule:0fc995ae400dba10",
+   "trusted_after": 665,
+   "trusted_before": 677
+  },
+  {
+   "affected": 14,
+   "family": "git_repository",
+   "rule": "rule:07c4f6022f0cc8d7",
+   "trusted_after": 651,
+   "trusted_before": 665
+  },
+  {
+   "affected": 10,
+   "family": "infrastructure",
+   "rule": "rule:438da51066a35ca1",
+   "trusted_after": 641,
+   "trusted_before": 651
+  },
+  {
+   "affected": 13,
+   "family": "software_python",
+   "rule": "rule:e38f302ca32e9578",
+   "trusted_after": 628,
+   "trusted_before": 641
+  },
+  {
+   "affected": 7,
+   "family": "sqlite_database",
+   "rule": "rule:d18e451b8c9c3403",
+   "trusted_after": 621,
+   "trusted_before": 628
+  }
+ ],
+ "stale_rule_after_detection_accepts": 0
+}
