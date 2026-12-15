@@ -1,6 +1,6 @@
 # Combined Architecture Results
 
-Branch `research/phase18-combined-candidate` at `757554f`, created **after** V3 manifest freeze (`53f6088`). Implemented only one justified pair: **cvc5 synthesis + Phase17 model selector** on V3 arithmetic/role/token subset (18 envs). RALib, Stitch, full E–H combinations were not integrated; mark:
+Branch `research/phase18-combined-candidate` at `a0e7280`, created **after** V3 manifest freeze (`53f6088`). Implemented only one justified pair: **cvc5 synthesis + Phase17 model selector** on V3 arithmetic/role/token subset (18 envs). RALib, Stitch, full E–H combinations were not integrated; mark:
 
 | Config | Architecture | Status | Result |
 |---|---|---|---|

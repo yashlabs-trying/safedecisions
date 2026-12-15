@@ -1,6 +1,6 @@
 # Phase 18 — Parallel Research, Implementation and Adversarial Qualification
 
-**Coordinator branch:** `research/phase18-parallel-architecture-qualification` from `846f330`; worker branches `research/phase18-ralib` (`e355dcf`), cvc5 (`6efe0d7`), Stitch (`ffa31af`); combined candidate `research/phase18-combined-candidate` (`757554f`). No push.
+**Coordinator branch:** `research/phase18-parallel-architecture-qualification` from `846f330`; worker branches `research/phase18-ralib` (`e355dcf`), cvc5 (`6efe0d7`), Stitch (`ffa31af`); combined candidate `research/phase18-combined-candidate` (`a0e7280`). No push.
 
 ## Executive verdict
 
