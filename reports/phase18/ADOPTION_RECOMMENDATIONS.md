@@ -1,0 +1,7 @@
+# Adoption Recommendations
+
+- **RALib: ADAPT SELECTED MECHANISMS / KEEP OPTIONAL RESEARCH TOOL.** Reimplement a minimal finite-register/equality state-prefix learner in Rust only if a future benchmark has finite-register data abstractions; do not embed RALib/JVM; do not claim V2 hidden solved (0/20 blocked).
+- **cvc5: ADAPT SELECTED MECHANISMS / KEEP AS OPTIONAL OFFLINE RESEARCH TOOL.** Use SyGuS for modular/threshold/relational rule proposals and bounded/inductive verification as an offline/optional path; require Graph IR translation and independent validation; not a mandatory runtime dependency.
+- **Stitch: ADAPT SELECTED MECHANISMS / KEEP AS OPTIONAL RESEARCH TOOL.** Build our own two-memory layer with exact/parameterized caching, adversarial promotion and versioned invalidation. Stitch compression is useful as an offline library organizer but did not outperform parameterized caching in observation reduction; avoid direct dependency until semantic translation exists.
+- **Combined:** adopt only cvc5+Phase17 fallback/selector as an experimental offline pipeline; do not integrate RALib/Stitch/full combos without further evidence.
+- **Reimplement in Rust:** safe rule serialization/parser, persistent mechanism store, bounded verification, modular/relational synthesis primitives, finite-register/equality abstraction; reuse native Graph IR compiler/executor, no duplicate simulation engine.

@@ -1,0 +1,18 @@
+{
+ "corpus_programs": 23,
+ "inventions": 5,
+ "cost_before": 32398,
+ "cost_after": 19672,
+ "compression_ratio": 1.6469093127287515,
+ "stitch_time_ms": 7,
+ "wall_s": 0.011686791000101948,
+ "returncode": 0,
+ "output_tail": "orce_multiuse_fired: 13 }\nCost before: 22702\n0: utility: 1209 | final_cost: 20884 | 1.09x | uses: 3 | body: [fn_3 arity=3: (action true (set #2 (if (ne #2 c0) #1 #0)))]\npost processing: 0ms\nChose Invention fn_3: utility: 1209 | final_cost: 20884 | 1.09x | uses: 3 | body: [fn_3 arity=3: (action true (set #2 (if (ne #2 c0) #1 #0)))]\n\u001b[38;5;4;1m\n=======Iteration 4=======\u001b[0m\nnum_paths_to_node(): 0ms\nassociate_tasks() and other task stuff: 0ms\nnum unique tasks: 23\nnum unique programs: 23\ncost_of_node structs: 0ms\nget_zippers(): 0ms\n107 zips\narg_of_zid_node size: 107\nTracking setup: 0ms\nran analyses: 0ms\narity 0: 0ms\ngot 2 arity zero inventions\nbuilt SharedData: 0ms\nTOTAL PREP: 0ms\nrunning pattern search...\nTOTAL SEARCH: 0ms\nTOTAL PREP + SEARCH: 1ms\nStats { worklist_steps: 1483, finished: 1, calc_final_utility: 381, calc_unargcap: 31, donelist_push: 1, azero_calc_util: 27, azero_calc_unargcap: 11, upper_bound_fired: 56, free_vars_fired: 0, single_use_fired: 1484, single_task_fired: 132, useless_abstract_fired: 352, force_multiuse_fired: 9 }\nCost before: 20884\n0: utility: 908 | final_cost: 19672 | 1.06x | uses: 6 | body: [fn_4 arity=2: (action #1 (set v0 #0))]\npost processing: 0ms\nChose Invention fn_4: utility: 908 | final_cost: 19672 | 1.06x | uses: 6 | body: [fn_4 arity=2: (action #1 (set v0 #0))]\nrewritten:\n(fn_0 (+ v0 c2) c4 c1)\n(fn_4 (+ v0 cm1) (ne v0 c0))\n(fn_4 c0 (ne v0 c0))\n(fn_0 (+ v0 c2) c5 c2)\n(fn_0 (+ v0 c2) (if (ne v0 c3) c6 c5) c2)\n(fn_3 c2 c3 v0)\n(fn_3 c1 c0 v1)\n(fn_4 c1 true (set v1 c1))\n(fn_4 c0 true (set v1 c0))\n(fn_2 c4 c2)\n(fn_2 (if (ne v0 c3) c5 c4) c2)\n(fn_2 (if (ne v0 c4) c6 c5) c3)\n(fn_2 c3 c1)\n(action (ne v2 c1) (set v1 c1) (set v3 (if (eq v3 c0) c1 (if (gt v3 c2) c4 (- v3 cm1)))))\n(fn_1 c1 c1 v0)\n(fn_1 c0 c1 v0)\n(fn_1 c0 c0 v0 (set v3 c0))\n(fn_2 c4 c2 (set v1 (if (gt v1 c2) c4 (- v1 cm1))) (set v2 (if (ne v1 c0) c1 c0)))\n(fn_4 (if (le v0 c1) c0 (+ v0 cm1)) (gt v1 c1) (set v1 c0) (set v2 c0))\n(fn_2 c3 c1 (set v1 (if (ne v0 c1) c1 c0)))\n(fn_1 (if (gt v2 c1) c3 (- v2 cm1)) c0 v1)\n(fn_3 c1 c0 v3)\n(fn_4 (+ v0 cm1) (and (ne v0 c0) (ne v2 c0)) (set v2 (+ v2 cm1)))\n\u001b[38;5;4;1m\n=======Compression Summary=======\u001b[0m\nFound 5 inventions\nCost Improvement: (1.65x better) 32398 -> 19672\n\u001b[38;5;4mfn_0\u001b[0m (1.20x wrt orig): utility: 4745 | final_cost: 26944 | 1.20x | uses: 9 | body: [fn_0 arity=3: (action true (set v0 (if (gt v0 #2) #1 #0)))]\n\u001b[38;5;4mfn_1\u001b[0m (1.32x wrt orig): utility: 1715 | final_cost: 24520 | 1.10x | uses: 4 | body: [fn_1 arity=3: (action (ne #2 c0) (set v1 #1) (set v2 #0))]\n\u001b[38;5;4mfn_2\u001b[0m (1.43x wrt orig): utility: 1415 | final_cost: 22702 | 1.08x | uses: 6 | body: [fn_2 arity=0: (fn_0 (- v0 cm1))]\n\u001b[38;5;4mfn_3\u001b[0m (1.55x wrt orig): utility: 1209 | final_cost: 20884 | 1.09x | uses: 3 | body: [fn_3 arity=3: (action true (set #2 (if (ne #2 c0) #1 #0)))]\n\u001b[38;5;4mfn_4\u001b[0m (1.65x wrt orig): utility: 908 | final_cost: 19672 | 1.06x | uses: 6 | body: [fn_4 arity=2: (action #1 (set v0 #0))]\nTime: 7ms\nWrote to \"out/out.json\"\n",
+ "programs_sample": [
+  "(action true (set v0 (if (gt v0 c1) c4 (+ v0 c2))))",
+  "(action (ne v0 c0) (set v0 (+ v0 cm1)))",
+  "(action (ne v0 c0) (set v0 c0))",
+  "(action true (set v0 (if (gt v0 c2) c5 (+ v0 c2))))",
+  "(action true (set v0 (if (gt v0 c2) (if (ne v0 c3) c6 c5) (+ v0 c2))))"
+ ]
+}

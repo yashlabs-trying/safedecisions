@@ -1,0 +1,69 @@
+{
+ "baseline_phase17_v2": {
+  "construction": "56/120 (46.7%)",
+  "strict_80": "57/120 (47.5%)",
+  "hidden": "0/20",
+  "modular": "0/5",
+  "coupled": "0/4",
+  "sqlite_unique": "0/5",
+  "permissions": "0/5",
+  "knowledge": "absent",
+  "rss": "not remeasured"
+ },
+ "ralib": {
+  "construction": "NOT TESTED on V2 direct bridge (BLOCKED)",
+  "hidden": "0/20 V2 direct; native finite hidden-register padlock n=3/4/6/8 learned states 4/5/7/9",
+  "modular": "NOT APPLICABLE",
+  "coupled": "NOT APPLICABLE",
+  "sqlite": "NOT APPLICABLE",
+  "permissions": "NOT APPLICABLE",
+  "strict80": "NOT TESTED",
+  "knowledge": "NOT IMPLEMENTED",
+  "economics": "native Java/Z3; installation/JVM overhead",
+  "rss": "244\u2013314MB native tests; n=8 harness 294MB",
+  "verdict": "ADAPT SELECTED MECHANISMS; NO GO direct"
+ },
+ "cvc5": {
+  "construction": "V2 failure subset: 3/19 fully resolved at 80-step (mod1/5, coupled0/4, permissions1/5, sqlite0/5)",
+  "strict80": "same subset; no end-to-end SafeDecisions integration",
+  "hidden": "NOT APPLICABLE",
+  "modular": "1/5 resolved; mean accuracy 97.75% expanded vs37% base",
+  "coupled": "0/4 resolved; 84.06%",
+  "sqlite_unique": "0/5 resolved; 84.5%",
+  "permissions": "1/5 resolved; 95.25%",
+  "knowledge": "n/a",
+  "economics": "SyGuS 60 runs 46.5s; optional wheel 44MB",
+  "rss": "solver process not separately capped; CPU low",
+  "verdict": "ADAPT SELECTED / OPTIONAL OFFLINE; NO GO mandatory dependency"
+ },
+ "stitch": {
+  "construction": "not tested on V2; 60-env repeated curriculum cold complete54/60, exact cache56/60, parameterized56/60, persistent56/60",
+  "strict80": "curriculum only; no V2 strict80 claim",
+  "hidden": "n/a",
+  "modular": "n/a",
+  "coupled": "n/a",
+  "sqlite_unique": "n/a",
+  "permissions": "n/a",
+  "knowledge": "persistent memory reuse52/60; discovery actions 89.5\u21929.9; wall4.86\u21920.095s; negative-transfer rejects74",
+  "economics": "51\u00d7 wall reduction on repeated curriculum after validation; Stitch compression1.647\u00d7 on rule corpus; no V2 economics",
+  "rss": "Stitch native 25.9MB; memory layer experiment small",
+  "verdict": "CONDITIONAL GO for adapted two-memory; Stitch itself optional"
+ },
+ "combined_selector_v3_subset": {
+  "construction": "18-env poly/token/role subset: baseline6/18 vs selected7/18 exact80",
+  "strict80": "7/18=38.9% subset; mean accuracy poly88.5, token96.25, role100",
+  "hidden": "n/a",
+  "modular": "n/a",
+  "coupled": "n/a",
+  "sqlite_unique": "n/a",
+  "permissions": "n/a",
+  "knowledge": "not combined with memory",
+  "economics": "18-env selector wall99.2s",
+  "rss": "mixed",
+  "verdict": "CONDITIONAL GO for cvc5+bounded selector; other combinations untested"
+ },
+ "api_v1": {
+  "status": "NO GO",
+  "reasons": "V3 baseline38.9% exact80; combined subset38.9%; no hidden/modular/sqlite solve; silent V3 qualified 0.56% at66.7% coverage; no integrated knowledge accumulation; automatic economics not general"
+ }
+}
