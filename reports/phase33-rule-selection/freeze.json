@@ -1,0 +1,68 @@
+{
+  "phase": 33,
+  "base_commit": "89e7301",
+  "branch": "research/phase33-rule-selection",
+  "frozen_commit": "pending",
+  "fresh_seeds": [
+    "phase33-fresh-mixed-v1",
+    "phase33-fresh-mixed-v2"
+  ],
+  "fresh_target": 420,
+  "probing": {
+    "override_margin": 0.05,
+    "override_relative": 0.1,
+    "max_sample_candidates": 10,
+    "reference_words": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "behavior_equivalence_approx": "bounded reference-word signature",
+    "baseline_planned_probe": "next unused original baseline A trace edge whose parent history is observed; replaced only by strict predeclared score margin; planned edge discarded when overridden",
+    "refit": "survivor filtering in exhaustive frozen candidate space is exact; full rebuild only if pool empty/truncated"
+  },
+  "revised_ranking": "unified normalized complexity: compose interactions cost inter (not base12) + log2(n)+log2(k)+(b>1)+(c>1); old descriptors use frozen Phase28 complexity; ties descriptor repr",
+  "gate": "E rollout_gate unanimous survivors; stop at first disagreeing output; emits supported prefix; agreement provisional not verification",
+  "budgets": {
+    "primary_real_actions_per_world": 100,
+    "baseline_phase28": 100,
+    "phi_snapshot_restore": 0,
+    "audit_candidate_cap": 2000,
+    "audit_pair_cap": 50000
+  },
+  "files_sha256": {
+    "phase33/__init__.py": "fc399642477f4cf2087c7fe16bf3659daed01629336e1624327928d5a8e45dc0",
+    "phase33/audit54.py": "9548b765646b8d08cabd6aa0aa5a69c1fb08154792cb307f78b8c92e6e51aeb0",
+    "phase33/eval_rank.py": "e1499d2151a42617d56ff8ef793a210f7a4aa31d1281359e515ac73a560a1c4c",
+    "phase33/experiment.py": "df7d980708c6994ea73fa8e790e605f217aa334d6728ea3c2ae134ab505a39e0",
+    "phase33/fresh.py": "aa93b805a56c448d9d26e4aa945c191832cfaf9d47c86911e57d397b073dd03d",
+    "phase33/selector.py": "cde308adf531f923273372f9643d895e45e86ec88e12425b14d0eed7265ad3ff",
+    "phase33/test_phase33.py": "de1cbefdc3199058c9341f39770d7a69187113b0ff4fe8e3dd6561ba352f5c0e"
+  },
+  "note": "Frozen before fresh mixed suite generation/evaluation. Historical150 used as diagnostic development for ranking audit; fixed840 and fresh420 evaluated with frozen arms A-E. No family/world labels/truth enter selector interface."
+}
