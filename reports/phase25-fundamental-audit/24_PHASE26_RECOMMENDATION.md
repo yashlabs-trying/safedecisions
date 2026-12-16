@@ -1,0 +1,18 @@
+# Phase 26 Recommendation
+## Core recommendation
+Do **not** add another broad architecture/more feature templates yet. Run a focused **validation + identifiability/representation** phase anchored on the existing strict evaluator and actual code paths.
+1. **Fix measurement and engineering defects first (short, high-value):**
+   - Correct report/config mix (Phase24 A vs B vs Phase25 A); always report independent scorer output and per-config raw counts; pin Python version/PYTHONHASHSEED and record it for reproducibility; rerun/replace one-env divergent model or document exact interpreter.
+   - Move memory/pattern extraction hooks earlier (before timeout/after evidence milestones) or decouple from full construction; log full per-step trajectories and candidate/validation evidence for auditability; make timeouts explicit bounded failure modes.
+   - Replace hotspot `synthesize_expression` tree search for routine linear/affine/boolean rules with sparse linear/constraint solver/cache; cap/canonicalize template enumeration and prioritize distinct families; target zero timeouts on the main suite.
+   - Downgrade certificate/dual-engine/uncertainty claims to content-integrity/diagnostics; add validity/scope warnings; delete inert residual/dual overhead from production path.
+2. **Narrow scientific core (one experiment, one claim):** Identifiability-aware hidden-state discovery + sound validation:
+   - Use `raw/identifiability_audit.json`: implement an active experiment planner that deliberately constructs collision history pairs and executes 1–4 action distinguishing suffixes (shortest via BFS over learned/represented pairs), plus boundary/threshold probes; compare vs current Phase24/25 selector at budgets5/10/25/50/100 on a fresh benchmark.
+   - Implement generic structure induction for small finite witnesses: Mealy/Moore FSM induction (state-splitting/merging from observation equivalence classes), queue+delayed timer, guarded counters/booleans with explicit update order; infer unknown hidden count/type/initial/dependencies from collision histories; no benchmark-specific templates.
+   - Replace finite fresh-sequence validation with (i) reachability/product-BFS counterexample search over candidate automata/models, (ii) parameter/monotonic boundary checks, (iii) model-selection using independent active tests; require validated-precision≥80% before claiming hidden discovery. Compare model-selection oracle vs current (upper bound20/21 dual subset).
+   - Measure strict hidden80/1000, hallucination, coverage, timeouts, computation; keep Oracle runs separate; use fresh sealed benchmark with new mechanisms/compositions + 30-env audit suite; include real software interfaces where feasible.
+3. **Memory/transfer deferred until necessary tasks exist:** Use a curriculum where cold-start fails without the stored structure (different coefficients/initial parameters requiring prior support, new compositions), with memory hooks before timeout; otherwise don't run expensive memory experiments. Do not claim accumulation until heldout improvement vs empty/cache is monotonic and independent.
+4. **Remove/abandon for now:** full Rust/Rapier/rendering integration, broad hybrid family explosion (unless targeted and validated), unguided dual/residual/certificate layers, heavy template libraries without search/validation, report claims of “unified discovery” before hidden/validation problems solved.
+
+## Expected outcome/decision gates
+Success for Phase26: validated-model precision≥80%, hidden discovery≥40% fresh/audit, strict hidden1000≥30%, timeouts0 on main suites, no increase in hallucination above comparable coverage; if these fail, report honestly and stop expanding architecture.

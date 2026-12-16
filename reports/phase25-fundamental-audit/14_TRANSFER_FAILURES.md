@@ -1,0 +1,12 @@
+# Transfer Failure Audit
+## Positive/negative transfer evidence
+- Direct math adapter reuse reduces feature-search fit time ~10–12% but not success on observable affine envs (15/15 both cold and memory); changed-semantics nonlinear envs 0/5 cold/memory/adversarial; prior supports for changed semantics retrieved then rejected (5/5) and adversarial-revoked (5/5). Soft memory records rejections; adversarial avoids repeated retrieval; no wrong predictions from transferred pattern in controlled test because fallback refits.
+- In engine math curriculum, timed-out envs produce no transfer at all (174/300 training timeouts across3 methods, spatial fits0, memory writes0); checkpoints flat. In main Group1/Group3 H/I memory is blank isolated (no transfer attempted); metrics reflect certificate/uncertainty overhead, not transfer.
+- Phase24 adapter memory: schema/family parameter priors cannot map action labels; family retrieval may prime wrong family; C transient+1 at10/25 vanished; no sustained transfer. Controls false latent0.
+## Specific failures
+1. **No action-role mapping:** stored numeric params/support use label-indexed one-hot features `u_0..`; if action labels are shuffled order, support feature names do not correspond to semantic roles; retrieval matches schema/family only, so prior support can mismatch action ordering (rejected by evidence, fallback cost; no success gain).
+2. **Timeouts erase memory opportunity:** write/retrieve hooks after full construction; failures most needing negative knowledge/timeout evidence never reach memory.
+3. **Negative knowledge only partially propagated:** soft rejection keeps patterns and may retrieve repeatedly (audit incorrect support: fallback20, pattern retained with rejected20, no revocations unless adversarial); no cross-env negative-knowledge indexing for failed structures beyond schema/family.
+4. **Revalidation blocks harmful use but not at semantic scale:** changed-semantics prior rejected because exact fit failed; if wrong structure happens to fit finite observations (queue proxy), it could be accepted/persisted; memory has no reachable-state adversarial tests.
+5. **No knowledge accumulation difficulty:** math tasks cold-solvable; memory value not exercised; no heldout new-composition transfer improved.
+**Verdict:** Transfer mechanics are functional and negation-safe in tested cases, but no evidence of improved learning efficiency/success; knowledge accumulation and robust negative-transfer detection remain UNPROVEN.

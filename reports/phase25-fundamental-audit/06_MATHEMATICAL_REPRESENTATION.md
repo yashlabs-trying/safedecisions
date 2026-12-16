@@ -1,0 +1,20 @@
+# Mathematical Representation Audit (65/75 structural representation)
+## What “65/75” actually means
+The historical Phase24 hidden set has75 environments. Phase24’s own analyst mapping marked39 representable; the 36 missing split into: flag_counter5, coupled_counters5, FSM5, permissions5, queue_retry5, two_independent_counters5, rare_threshold4 (caps5/6/7/8), counter_gate1 (cap5), misleading_offset1 (initial3). Phase25 hybrid+extended parameter families add26/36 to the **implemented grammar/library** count (5 flag,5 two-indep,5 coupled,5 permissions via generic hybrid templates;6 counter cap/initial range extensions), yielding65/75=86.7%. Of these, **10/36 remain unrepresentable** (arbitrary FSM5, queue/retry5). Spatial IR as supplied adds **0/36** full discrete representations (its ODE/polynomial observed-state language lacks discrete hidden/guard/FSM/queue; numeric subcomponents only). The 65/75 is an analyst-defined library/representation proxy, not proof of automatic discovery or expressive completeness.
+
+## Layer-by-layer distinction (per environment)
+For a representative matrix (full per-env matrix in `phase25/raw/missing36_matrix.json` and `raw/hidden_failure_matrix.json`):
+| Environment class | Theoretically expressible in our languages? | Expressible in implemented grammar? | Generated within search? | Discoverable with observations? | Feasible in budget? | Actual strict auto recovery |
+|---|---:|---:|---:|---:|---:|---:|
+| Discrete visible counters/thresholds/controls | yes | yes | yes (early families) | yes (budget≥25) | often yes | controls17/20 historical; 1/25 fresh math controls via symbolic (Spatial15/25) |
+| Guarded counter (flag_counter) | yes | family exists | yes | yes (collisions+suffix) | budget100 sufficient | 0/5; guarded model adopted but prediction/path wrong |
+| Permissions/two-flag guards | yes | family exists | often family indexed late/deferred | yes | budget100/500 helps (oracle permissions strict1000) | 0/5 historical; 2/3 hidden construction audit fresh, E recovers1/3 strict hidden audit |
+| Two independent/coupled counters | yes | family exists (search space large) | yes but late; many variants | yes (suffix 1–4 actions) | sometimes | coupled4/5 80-step,0 strict1000; two_indep1/5 |
+| Cap5/6/8 and initial3 counters | yes | extended in Phase25 | searched | yes | feasible | cap5 gate strict1/1; rare variant proxy; others limited |
+| Queue/retry (cap+delay) | yes in principle with richer language | **no implemented family/update model** | no | yes (observable collision) | unknown | 0/5; one wrong counter proxy |
+| Arbitrary FSM | yes finite automaton, unbounded modes | **no general automaton representation/induction** | no | yes (collision+suffix1–2) | feasible for small K | sealed25 0/5 under A/D, E1/5 behavioral; independent audit E1/3 (not strict structural recovery) |
+| Nonlinear/outside polynomial math controls | yes algorithmic | no in Spatial poly bridge; bounded expression tree may fail | limited | evidence available | budget may timeout | audit math_control3/3 timed out A/D/E; outside_nonlinear construction1/3, no genuine |
+| Stochastic/ambiguous | no deterministic exact model | N/A | N/A | fundamentally probabilistic | N/A | 0 hidden; zero-FS by abstention/timeouts; whole refusal5/10 fresh |
+
+## Verdict
+The language is **both too narrow and too expensive to search**: missing explicit arbitrary FSM/queue/dynamic-data-structure primitives and guarded/multi-counter templates are narrowness; enumeration of hundreds-to-6457 action-parameter templates with late hybrid families and expensive Phase17 tree fitting is search cost. For the missing36, observed collisions and suffix tests (`09`) show evidence/budget is sufficient; representation/search and validation—not mathematical inexpressibility—are the immediate blockers. Discrete vs continuous interoperability is shallow: continuous native Spatial IR execution is not embedded in the Phase25 evaluator; the bridge only handles observed polynomial difference equations; no event-ordering/dynamic data structures/units end-to-end.

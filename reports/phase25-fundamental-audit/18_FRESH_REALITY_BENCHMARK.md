@@ -1,0 +1,17 @@
+# Independent Fresh Reality Benchmark (Phase25-Q Audit)
+## Design and sample
+Because fresh sealed25 included some reused mechanism families, we wrote a new independent suite of **30 environments (10 new kinds ×3 variants)** in `phase25_audit/audit_worlds.py`, frozen with manifest `raw/audit_fresh_results.json` (frozen ids/seeds/handlers; not used during Phase25 implementation). Categories: math_control (observable affine-like modular 2-state, control), hidden_counter (threshold+bonus, hidden), hidden_timer_hybrid (timer+rate-charge hybrid, hidden), coupled_counters (hidden), permissions (guarded flags, hidden), fsm_outside_grammar (4-state arbitrary map, hidden), queue_timer (queue+pending+retry, hidden), transactional_control (unique inserts/delete/rollback, 3 observable state coords), stochastic_ambiguous (stochastic), outside_nonlinear (deterministic mod/nonlinear observable, unsupported). Scope:18 hidden,9 controls (incl math/transactional/outside),3 ambiguous. Split20 dev/10 holdout. Target100 not feasible in audit budget; actual n=30 with broad diversity; report sample size explicitly. Real software tests are only abstract transactional/queue/permissions logic, not actual SQLite/Git/filesystem APIs (not feasible within budget; marked limitation).
+
+## Results (budget100 real actions, timeout2.5s, 150 runs, 79.9s)
+| Config | Hidden ≥80 /18 | Strict1000 /18 | Construction/30 | Complete1000/30 | Acc % | Cov % | Hall % | False-SAFE | Timeouts |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| A Phase24 B | 1 | 1 | 7 | 5 | 55.82 | 74.49 | 25.06 | 4,984 | 3 |
+| B Spatial-only | 0 | 0 | 3 | 1 | 13.01 | 13.33 | 2.43 | 81 | 3 |
+| D combined balanced | 1 | 1 | 7 | 4 | 53.38 | 71.95 | 25.81 | 5,029 | 3 |
+| E hybrid | **5** | **2** | **11** | 5 | 59.61 | 75.74 | 21.30 | 3,913 | 5 |
+| I full+protection | 2 | 0 | 8 | 3 | 47.69 | 53.46 | 10.80 | 1,347 | 5 |
+
+- **E hybrid outperforms A/D on this new suite**: hidden5/18 vs1/18, construction11/30 vs7/30, strict2 vs1, hall21.3 vs25.1; successful categories include coupled_counters2/3, permissions1/3? (construction3/3, hidden1), queue_retry1/3, FSM1/3, outside1. But timer/hybrid0, hidden_counter0 (construction2/3), math_control0 due timeouts, stochastic0. Timeouts5/30 E (math_control all3 timeout; timer/hybrid2). This confirms hybrid guarded/coupled families can genuinely help some fresh independent hidden mechanisms (not merely benchmark overfit) while still far from targets and causing timeouts.
+- **D gains over A vanish on this suite** for hidden (1 vs1) because math_control all timed out before spatial fallback; spatial built only4 envs? B spatial3 construction; math dynamic timing problem prevents benefit here. E is strongest on this audit sample, but had regressed on sealed25; evidence is mixed/fragile, not grounds for production claim.
+- **Transactional control:** only1/3 construction (rollback/full-state rules failed on some); outside_nonlinear1/3; stochastic zero-FS by abstention; explicit no hidden variable in controls; no benchmark leakage.
+- Targets remain unmet on this independent sample: hidden discovery5/18=27.8% (target40/70%), strict hidden1000=2/18=11.1% (target30/60%), construction11/30=36.7% (target60/80%), hall21.3% (target<10/<2%), coverage75.7% (target85), validated precision low, timeouts5/30 (target0). External validity limited by n=30 abstract synthetic, no real software APIs.

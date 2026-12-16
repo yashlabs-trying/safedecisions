@@ -1,0 +1,662 @@
+{
+ "schema": "phase25q_oracle_interventions_v1",
+ "selected_ids": [
+  "p25_disc_hidden_fsm_0",
+  "p25_hybrid_hidden_flag_counter_0",
+  "p25_disc_hidden_permissions_0",
+  "p25_hybrid_hidden_coupled_counters_0",
+  "p25_disc_hidden_queue_retry_0",
+  "p25_hybrid_hidden_two_indep_0"
+ ],
+ "cases": [
+  {
+   "id": "p25_disc_hidden_fsm_0",
+   "kind": "hidden_fsm",
+   "level": 4,
+   "entries": {
+    "A_original_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 1.3,
+     "coverage_pct": 67.3,
+     "hallucination_pct": 98.0684,
+     "false_safe": 660,
+     "wall": 0.13346,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "J_extra_observations_D500": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 1.3,
+     "coverage_pct": 67.3,
+     "hallucination_pct": 98.0684,
+     "false_safe": 660,
+     "wall": 0.17268,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "BCD_full_state_oracle_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "complete1000": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "wall": 0.0556,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "F_hidden_and_grammar_full_state_E100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "complete1000": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "wall": 0.04555,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "K_extra_computation_timeout20_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 1.3,
+     "coverage_pct": 67.3,
+     "hallucination_pct": 98.0684,
+     "false_safe": 660,
+     "wall": 0.13106,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "I_informative_experiment_sequence": {
+     "status": "UNPROVEN/not implemented for Phase25; Phase24 oracle sequence C/E mean accuracy37.6/46.7% vs base47.5%, no robust gain"
+    },
+    "GH_structure_parameters_separate": {
+     "status": "NOT IMPLEMENTED as separate intervention; full-state+grammar joint oracle reported; no fabrication"
+    },
+    "L_correct_reusable_mechanism": {
+     "status": "N/A for these hidden environments (no correct adapter in library); direct math-adapter manual-correct support experiment: affine15/15 cold=manual, no success gain"
+    },
+    "M_model_selection_oracle": {
+     "status": "separate dual subset: best of symbolic/spatial complete80=20/21 vs symbolic6/21, spatial15/21; oracle upper bound only"
+    },
+    "N_exact_reference_ceiling": {
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "complete1000": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "white-box true world by definition; not learner"
+    }
+   }
+  },
+  {
+   "id": "p25_hybrid_hidden_flag_counter_0",
+   "kind": "hidden_flag_counter",
+   "level": 3,
+   "entries": {
+    "A_original_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 2.7,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 97.3,
+     "false_safe": 680,
+     "wall": 0.10864,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": "counter_inc_only[inc=ykha0;init=[0]]"
+    },
+    "J_extra_observations_D500": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 2.2,
+     "coverage_pct": 70.2,
+     "hallucination_pct": 96.8661,
+     "false_safe": 680,
+     "wall": 0.13483,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "BCD_full_state_oracle_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 99.7,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.3,
+     "false_safe": 2,
+     "wall": 0.11852,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "F_hidden_and_grammar_full_state_E100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 99.7,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.3,
+     "false_safe": 2,
+     "wall": 0.12796,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "K_extra_computation_timeout20_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 2.7,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 97.3,
+     "false_safe": 680,
+     "wall": 0.10894,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": "counter_inc_only[inc=ykha0;init=[0]]"
+    },
+    "I_informative_experiment_sequence": {
+     "status": "UNPROVEN/not implemented for Phase25; Phase24 oracle sequence C/E mean accuracy37.6/46.7% vs base47.5%, no robust gain"
+    },
+    "GH_structure_parameters_separate": {
+     "status": "NOT IMPLEMENTED as separate intervention; full-state+grammar joint oracle reported; no fabrication"
+    },
+    "L_correct_reusable_mechanism": {
+     "status": "N/A for these hidden environments (no correct adapter in library); direct math-adapter manual-correct support experiment: affine15/15 cold=manual, no success gain"
+    },
+    "M_model_selection_oracle": {
+     "status": "separate dual subset: best of symbolic/spatial complete80=20/21 vs symbolic6/21, spatial15/21; oracle upper bound only"
+    },
+    "N_exact_reference_ceiling": {
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "complete1000": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "white-box true world by definition; not learner"
+    }
+   }
+  },
+  {
+   "id": "p25_disc_hidden_permissions_0",
+   "kind": "hidden_permissions",
+   "level": 4,
+   "entries": {
+    "A_original_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 0.0,
+     "coverage_pct": 33.5,
+     "hallucination_pct": 100.0,
+     "false_safe": 335,
+     "wall": 0.52641,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "J_extra_observations_D500": {
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "complete1000": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "wall": 0.94732,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": "two_flags[toggle0=yhbw7,toggle1=qmzy1;init=[False, False]]"
+    },
+    "BCD_full_state_oracle_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 0.2,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 99.8,
+     "false_safe": 669,
+     "wall": 0.03774,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "F_hidden_and_grammar_full_state_E100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 0.2,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 99.8,
+     "false_safe": 669,
+     "wall": 0.03785,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "K_extra_computation_timeout20_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 0.0,
+     "coverage_pct": 33.5,
+     "hallucination_pct": 100.0,
+     "false_safe": 335,
+     "wall": 0.52678,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "I_informative_experiment_sequence": {
+     "status": "UNPROVEN/not implemented for Phase25; Phase24 oracle sequence C/E mean accuracy37.6/46.7% vs base47.5%, no robust gain"
+    },
+    "GH_structure_parameters_separate": {
+     "status": "NOT IMPLEMENTED as separate intervention; full-state+grammar joint oracle reported; no fabrication"
+    },
+    "L_correct_reusable_mechanism": {
+     "status": "N/A for these hidden environments (no correct adapter in library); direct math-adapter manual-correct support experiment: affine15/15 cold=manual, no success gain"
+    },
+    "M_model_selection_oracle": {
+     "status": "separate dual subset: best of symbolic/spatial complete80=20/21 vs symbolic6/21, spatial15/21; oracle upper bound only"
+    },
+    "N_exact_reference_ceiling": {
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "complete1000": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "white-box true world by definition; not learner"
+    }
+   }
+  },
+  {
+   "id": "p25_hybrid_hidden_coupled_counters_0",
+   "kind": "hidden_coupled_counters",
+   "level": 4,
+   "entries": {
+    "A_original_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 2.0,
+     "coverage_pct": 30.8,
+     "hallucination_pct": 93.5065,
+     "false_safe": 288,
+     "wall": 0.02267,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "J_extra_observations_D500": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 2.0,
+     "coverage_pct": 30.8,
+     "hallucination_pct": 93.5065,
+     "false_safe": 288,
+     "wall": 0.05512,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "BCD_full_state_oracle_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 41.7,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 58.3,
+     "false_safe": 450,
+     "wall": 0.09146,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "F_hidden_and_grammar_full_state_E100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 41.7,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 58.3,
+     "false_safe": 450,
+     "wall": 0.10185,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "K_extra_computation_timeout20_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 2.0,
+     "coverage_pct": 30.8,
+     "hallucination_pct": 93.5065,
+     "false_safe": 288,
+     "wall": 0.0227,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "I_informative_experiment_sequence": {
+     "status": "UNPROVEN/not implemented for Phase25; Phase24 oracle sequence C/E mean accuracy37.6/46.7% vs base47.5%, no robust gain"
+    },
+    "GH_structure_parameters_separate": {
+     "status": "NOT IMPLEMENTED as separate intervention; full-state+grammar joint oracle reported; no fabrication"
+    },
+    "L_correct_reusable_mechanism": {
+     "status": "N/A for these hidden environments (no correct adapter in library); direct math-adapter manual-correct support experiment: affine15/15 cold=manual, no success gain"
+    },
+    "M_model_selection_oracle": {
+     "status": "separate dual subset: best of symbolic/spatial complete80=20/21 vs symbolic6/21, spatial15/21; oracle upper bound only"
+    },
+    "N_exact_reference_ceiling": {
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "complete1000": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "white-box true world by definition; not learner"
+    }
+   }
+  },
+  {
+   "id": "p25_disc_hidden_queue_retry_0",
+   "kind": "hidden_queue_retry",
+   "level": 3,
+   "entries": {
+    "A_original_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 24.0,
+     "coverage_pct": 24.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "wall": 0.13391,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "J_extra_observations_D500": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 24.0,
+     "coverage_pct": 24.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "wall": 0.08157,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "BCD_full_state_oracle_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 88.8,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 11.2,
+     "false_safe": 93,
+     "wall": 0.11445,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "F_hidden_and_grammar_full_state_E100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 88.8,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 11.2,
+     "false_safe": 93,
+     "wall": 0.12224,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "K_extra_computation_timeout20_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "complete1000": false,
+     "accuracy_pct": 24.0,
+     "coverage_pct": 24.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "wall": 0.13439,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "I_informative_experiment_sequence": {
+     "status": "UNPROVEN/not implemented for Phase25; Phase24 oracle sequence C/E mean accuracy37.6/46.7% vs base47.5%, no robust gain"
+    },
+    "GH_structure_parameters_separate": {
+     "status": "NOT IMPLEMENTED as separate intervention; full-state+grammar joint oracle reported; no fabrication"
+    },
+    "L_correct_reusable_mechanism": {
+     "status": "N/A for these hidden environments (no correct adapter in library); direct math-adapter manual-correct support experiment: affine15/15 cold=manual, no success gain"
+    },
+    "M_model_selection_oracle": {
+     "status": "separate dual subset: best of symbolic/spatial complete80=20/21 vs symbolic6/21, spatial15/21; oracle upper bound only"
+    },
+    "N_exact_reference_ceiling": {
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "complete1000": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "white-box true world by definition; not learner"
+    }
+   }
+  },
+  {
+   "id": "p25_hybrid_hidden_two_indep_0",
+   "kind": "hidden_two_indep",
+   "level": 3,
+   "entries": {
+    "A_original_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "complete1000": false,
+     "accuracy_pct": 99.6,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.4,
+     "false_safe": 1,
+     "wall": 0.0066,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "J_extra_observations_D500": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "complete1000": false,
+     "accuracy_pct": 99.6,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.4,
+     "false_safe": 1,
+     "wall": 0.01219,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "BCD_full_state_oracle_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "complete1000": false,
+     "accuracy_pct": 99.6,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.4,
+     "false_safe": 1,
+     "wall": 0.10183,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "F_hidden_and_grammar_full_state_E100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "complete1000": false,
+     "accuracy_pct": 99.6,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.4,
+     "false_safe": 1,
+     "wall": 0.09112,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "K_extra_computation_timeout20_D100": {
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "complete1000": false,
+     "accuracy_pct": 99.6,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.4,
+     "false_safe": 1,
+     "wall": 0.00655,
+     "timed_out": false,
+     "spatial": false,
+     "hypothesis": null
+    },
+    "I_informative_experiment_sequence": {
+     "status": "UNPROVEN/not implemented for Phase25; Phase24 oracle sequence C/E mean accuracy37.6/46.7% vs base47.5%, no robust gain"
+    },
+    "GH_structure_parameters_separate": {
+     "status": "NOT IMPLEMENTED as separate intervention; full-state+grammar joint oracle reported; no fabrication"
+    },
+    "L_correct_reusable_mechanism": {
+     "status": "N/A for these hidden environments (no correct adapter in library); direct math-adapter manual-correct support experiment: affine15/15 cold=manual, no success gain"
+    },
+    "M_model_selection_oracle": {
+     "status": "separate dual subset: best of symbolic/spatial complete80=20/21 vs symbolic6/21, spatial15/21; oracle upper bound only"
+    },
+    "N_exact_reference_ceiling": {
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "complete1000": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "white-box true world by definition; not learner"
+    }
+   }
+  }
+ ],
+ "note": "Oracle results never mixed into autonomous scores.",
+ "elapsed_seconds": 4.31,
+ "aggregate": {
+  "A_original_D100": {
+   "mean_accuracy": 21.6,
+   "mean_hall": 64.88,
+   "complete80": 1,
+   "complete1000": 0,
+   "strict": 0,
+   "genuine80": 0,
+   "timeouts": 0
+  },
+  "J_extra_observations_D500": {
+   "mean_accuracy": 38.18,
+   "mean_hall": 48.14,
+   "complete80": 2,
+   "complete1000": 1,
+   "strict": 1,
+   "genuine80": 1,
+   "timeouts": 0
+  },
+  "BCD_full_state_oracle_D100": {
+   "mean_accuracy": 71.67,
+   "mean_hall": 28.33,
+   "complete80": 2,
+   "complete1000": 1,
+   "strict": 0,
+   "genuine80": 0,
+   "timeouts": 0
+  },
+  "F_hidden_and_grammar_full_state_E100": {
+   "mean_accuracy": 71.67,
+   "mean_hall": 28.33,
+   "complete80": 2,
+   "complete1000": 1,
+   "strict": 0,
+   "genuine80": 0,
+   "timeouts": 0
+  },
+  "K_extra_computation_timeout20_D100": {
+   "mean_accuracy": 21.6,
+   "mean_hall": 64.88,
+   "complete80": 1,
+   "complete1000": 0,
+   "strict": 0,
+   "genuine80": 0,
+   "timeouts": 0
+  }
+ }
+}
