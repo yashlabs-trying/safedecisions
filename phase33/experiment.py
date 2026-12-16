@@ -86,10 +86,9 @@ def main():
         import json as _j
         sets['controls']=[allw[i] for i in _j.loads(args.fresh_ids.read_text())] if args.fresh_ids else []
     if 'fresh_mixed' in wanted:
-        allw={w['id']:w for s in ('fresh','repeat') for w in suites[s]}
-        # fresh ids must be generated from frozen Phase33 generator and saved before run
-        fresh_ids=json.loads(Path('reports/phase33-rule-selection/fresh_manifest.json').read_text())
-        gen=phase33_fresh_worlds(fresh_ids['seed']); sets['fresh_mixed']=gen
+        # frozen fresh worlds were generated once immediately after freeze commit cec91b7
+        fm=json.loads(Path('reports/phase33-rule-selection/fresh_manifest.json').read_text())
+        sets['fresh_mixed']=fm['worlds']
     manifest={'schema':'phase33_manifest_v1','sets':{k:[w['id'] for w in v] for k,v in sets.items()}}
     (args.out/'manifest.json').write_text(json.dumps(manifest,indent=1)); summ={}
     for name,wlist in sets.items():
