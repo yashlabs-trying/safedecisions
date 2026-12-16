@@ -1,7 +1,7 @@
 {
   "phase": 31,
   "base_commit": "3beac7e",
-  "frozen_commit": "pending final-freeze commit",
+  "frozen_commit": "068f65b",
   "seed": "phase31-action-verification-fresh-v1",
   "claim_policy": "state",
   "min_support": 1,
@@ -16,5 +16,12 @@
     "phase31/test_phase31.py": "50183ef456ac0eaa4ccc9b6debfa93e656dae944f85241a3fe69a5203391fac9",
     "phase31/verifier.py": "274320bf85d5d93224dcf5a8273afac219e8435ea406427defb3fc491a2bdce0"
   },
-  "note": "Final frozen Phase31 code after dev selection and bug fixes; fresh seed not used for policy tuning; extra transfer/segment diagnostics are post-hoc metrics only."
+  "note": "Final frozen Phase31 code after dev selection and bug fixes; fresh seed not used for policy tuning; extra transfer/segment diagnostics are post-hoc metrics only.",
+  "core_hashes_valid": true,
+  "post_freeze_auxiliary_scripts": [
+    "phase31/analyze.py",
+    "phase31/extra_summary.py",
+    "phase31/extract_traces.py"
+  ],
+  "report_commit_note": "Final report/results commit recorded in git log; frozen code hashes reference commit 068f65b."
 }
