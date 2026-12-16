@@ -1,0 +1,385 @@
+{
+ "source_commit_audit": "7d5eaa5",
+ "source_phase25": "d4e7839",
+ "dual_subset_reproduced": true,
+ "dual_subset_n": 21,
+ "finding": "Phase25 group3 D dual_eval subset has 21 envs: symbolic prev complete80=6, spatial complete80=20, oracle=20. Phase25 D final model selection (prefer spatial when symbolic not validated latent) already reaches complete80=20/21, not 6/21. The Phase25-Q audit report called 6/21 \"existing model selection\"; raw reproduction proves 6 is symbolic-only candidate performance, while existing D selector=20. Primary target17/21 was already met by zero-action existing D selector; AAMI matches oracle but does not exceed zero-action heuristic on this subset.",
+ "phase25q_identifiability": {
+  "schema": "phase25_audit_identifiability_v1",
+  "method": "BFS over action histories up to depth6 finding full-state collisions with identical visible observation; then BFS suffix up to length5 for first observable/acceptance divergence. Bound is a constructive upper bound, not proof of minimality beyond bound; no collision found is bounded negative evidence only.",
+  "rows": [
+   {
+    "id": "p24_hidden_counter_bonus_v0_dev",
+    "kind": "hidden_counter_bonus",
+    "n_actions": 3,
+    "n_observed": 1,
+    "n_full": 2,
+    "hidden_dim": 1,
+    "same_observation_collision_found": true,
+    "collision_histories": [
+     [
+      "wzrz7"
+     ],
+     [
+      "wzrz7",
+      "ebyx3"
+     ]
+    ],
+    "collision_history_lengths": [
+     1,
+     2
+    ],
+    "distinguishing_suffix_found": true,
+    "shortest_distinguishing_suffix_len": 3,
+    "distinguishing_example": [
+     "wzrz7",
+     "wzrz7",
+     "ebyx3"
+    ],
+    "observations_required_bound": 6
+   },
+   {
+    "id": "p24_hidden_delayed_pulse_v0_dev",
+    "kind": "hidden_delayed_pulse",
+    "n_actions": 3,
+    "n_observed": 1,
+    "n_full": 3,
+    "hidden_dim": 2,
+    "same_observation_collision_found": true,
+    "collision_histories": [
+     [],
+     [
+      "fbug7"
+     ]
+    ],
+    "collision_history_lengths": [
+     0,
+     1
+    ],
+    "distinguishing_suffix_found": true,
+    "shortest_distinguishing_suffix_len": 2,
+    "distinguishing_example": [
+     "azqv0",
+     "azqv0"
+    ],
+    "observations_required_bound": 3
+   },
+   {
+    "id": "p24_hidden_counter_gate_v0_dev",
+    "kind": "hidden_counter_gate",
+    "n_actions": 3,
+    "n_observed": 1,
+    "n_full": 2,
+    "hidden_dim": 1,
+    "same_observation_collision_found": true,
+    "collision_histories": [
+     [],
+     [
+      "kygw7"
+     ]
+    ],
+    "collision_history_lengths": [
+     0,
+     1
+    ],
+    "distinguishing_suffix_found": true,
+    "shortest_distinguishing_suffix_len": 2,
+    "distinguishing_example": [
+     "kygw7",
+     "kwzg0"
+    ],
+    "observations_required_bound": 3
+   },
+   {
+    "id": "p24_hidden_mod_v0_dev",
+    "kind": "hidden_mod",
+    "n_actions": 3,
+    "n_observed": 1,
+    "n_full": 2,
+    "hidden_dim": 1,
+    "same_observation_collision_found": true,
+    "collision_histories": [
+     [],
+     [
+      "heag6"
+     ]
+    ],
+    "collision_history_lengths": [
+     0,
+     1
+    ],
+    "distinguishing_suffix_found": true,
+    "shortest_distinguishing_suffix_len": 1,
+    "distinguishing_example": [
+     "snkq0"
+    ],
+    "observations_required_bound": 2
+   },
+   {
+    "id": "p24_hidden_flag_counter_v0_dev",
+    "kind": "hidden_flag_counter",
+    "n_actions": 3,
+    "n_observed": 1,
+    "n_full": 3,
+    "hidden_dim": 2,
+    "same_observation_collision_found": true,
+    "collision_histories": [
+     [],
+     [
+      "twvj6"
+     ]
+    ],
+    "collision_history_lengths": [
+     0,
+     1
+    ],
+    "distinguishing_suffix_found": true,
+    "shortest_distinguishing_suffix_len": 3,
+    "distinguishing_example": [
+     "tdqs9",
+     "tdqs9",
+     "xuvx8"
+    ],
+    "observations_required_bound": 4
+   },
+   {
+    "id": "p24_hidden_two_indep_v0_dev",
+    "kind": "hidden_two_indep",
+    "n_actions": 4,
+    "n_observed": 1,
+    "n_full": 3,
+    "hidden_dim": 2,
+    "same_observation_collision_found": true,
+    "collision_histories": [
+     [],
+     [
+      "exux2"
+     ]
+    ],
+    "collision_history_lengths": [
+     0,
+     1
+    ],
+    "distinguishing_suffix_found": true,
+    "shortest_distinguishing_suffix_len": 4,
+    "distinguishing_example": [
+     "exux2",
+     "hggv4",
+     "hggv4",
+     "rutt7"
+    ],
+    "observations_required_bound": 5
+   },
+   {
+    "id": "p24_hidden_coupled_counters_v0_dev",
+    "kind": "hidden_coupled_counters",
+    "n_actions": 3,
+    "n_observed": 1,
+    "n_full": 3,
+    "hidden_dim": 2,
+    "same_observation_collision_found": true,
+    "collision_histories": [
+     [],
+     [
+      "cfhd0"
+     ]
+    ],
+    "collision_history_lengths": [
+     0,
+     1
+    ],
+    "distinguishing_suffix_found": true,
+    "shortest_distinguishing_suffix_len": 1,
+    "distinguishing_example": [
+     "crft5"
+    ],
+    "observations_required_bound": 2
+   },
+   {
+    "id": "p24_hidden_permissions_v0_dev",
+    "kind": "hidden_permissions",
+    "n_actions": 3,
+    "n_observed": 1,
+    "n_full": 3,
+    "hidden_dim": 2,
+    "same_observation_collision_found": true,
+    "collision_histories": [
+     [],
+     [
+      "dsbj4"
+     ]
+    ],
+    "collision_history_lengths": [
+     0,
+     1
+    ],
+    "distinguishing_suffix_found": true,
+    "shortest_distinguishing_suffix_len": 1,
+    "distinguishing_example": [
+     "hynp1"
+    ],
+    "observations_required_bound": 2
+   },
+   {
+    "id": "p24_hidden_fsm_v0_dev",
+    "kind": "hidden_fsm",
+    "n_actions": 3,
+    "n_observed": 1,
+    "n_full": 2,
+    "hidden_dim": 1,
+    "same_observation_collision_found": true,
+    "collision_histories": [
+     [],
+     [
+      "gyah0"
+     ]
+    ],
+    "collision_history_lengths": [
+     0,
+     1
+    ],
+    "distinguishing_suffix_found": true,
+    "shortest_distinguishing_suffix_len": 1,
+    "distinguishing_example": [
+     "mzbv7"
+    ],
+    "observations_required_bound": 2
+   },
+   {
+    "id": "p24_hidden_queue_retry_v0_dev",
+    "kind": "hidden_queue_retry",
+    "n_actions": 4,
+    "n_observed": 1,
+    "n_full": 4,
+    "hidden_dim": 3,
+    "same_observation_collision_found": true,
+    "collision_histories": [
+     [],
+     [
+      "rqma8"
+     ]
+    ],
+    "collision_history_lengths": [
+     0,
+     1
+    ],
+    "distinguishing_suffix_found": true,
+    "shortest_distinguishing_suffix_len": 1,
+    "distinguishing_example": [
+     "kknp7"
+    ],
+    "observations_required_bound": 2
+   },
+   {
+    "id": "p24_hidden_state_alias_v0_dev",
+    "kind": "hidden_state_alias",
+    "n_actions": 3,
+    "n_observed": 1,
+    "n_full": 3,
+    "hidden_dim": 2,
+    "same_observation_collision_found": true,
+    "collision_histories": [
+     [],
+     [
+      "abmd8"
+     ]
+    ],
+    "collision_history_lengths": [
+     0,
+     1
+    ],
+    "distinguishing_suffix_found": true,
+    "shortest_distinguishing_suffix_len": 3,
+    "distinguishing_example": [
+     "brcr1",
+     "brcr1",
+     "ftve9"
+    ],
+    "observations_required_bound": 4
+   },
+   {
+    "id": "p24_hidden_misleading_offset_v0_dev",
+    "kind": "hidden_misleading_offset",
+    "n_actions": 3,
+    "n_observed": 1,
+    "n_full": 2,
+    "hidden_dim": 1,
+    "same_observation_collision_found": true,
+    "collision_histories": [
+     [],
+     [
+      "wuuk7"
+     ]
+    ],
+    "collision_history_lengths": [
+     0,
+     1
+    ],
+    "distinguishing_suffix_found": true,
+    "shortest_distinguishing_suffix_len": 3,
+    "distinguishing_example": [
+     "zwwg8",
+     "zwwg8",
+     "ques3"
+    ],
+    "observations_required_bound": 4
+   },
+   {
+    "id": "p24_hidden_rare_threshold_v0_dev",
+    "kind": "hidden_rare_threshold",
+    "n_actions": 3,
+    "n_observed": 1,
+    "n_full": 2,
+    "hidden_dim": 1,
+    "same_observation_collision_found": true,
+    "collision_histories": [
+     [],
+     [
+      "bwkt6"
+     ]
+    ],
+    "collision_history_lengths": [
+     0,
+     1
+    ],
+    "distinguishing_suffix_found": true,
+    "shortest_distinguishing_suffix_len": 4,
+    "distinguishing_example": [
+     "bwkt6",
+     "bwkt6",
+     "bwkt6",
+     "zwby5"
+    ],
+    "observations_required_bound": 5
+   },
+   {
+    "id": "p24_hidden_counter_gate_v3_holdout",
+    "kind": "hidden_counter_gate",
+    "n_actions": 3,
+    "n_observed": 1,
+    "n_full": 2,
+    "hidden_dim": 1,
+    "same_observation_collision_found": true,
+    "collision_histories": [
+     [],
+     [
+      "dgzd6"
+     ]
+    ],
+    "collision_history_lengths": [
+     0,
+     1
+    ],
+    "distinguishing_suffix_found": true,
+    "shortest_distinguishing_suffix_len": 4,
+    "distinguishing_example": [
+     "hypg1",
+     "hypg1",
+     "hypg1",
+     "kxug3"
+    ],
+    "observations_required_bound": 5
+   }
+  ]
+ }
+}
