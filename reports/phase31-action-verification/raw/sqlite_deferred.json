@@ -1,0 +1,64 @@
+{
+ "schema": "phase31_sqlite_deferred_test_v1",
+ "collision_histories": [
+  "grant",
+  "ping"
+ ],
+ "same_visible_before_stage": true,
+ "immediate_stage": {
+  "history_a": [
+   "grant"
+  ],
+  "history_b": [
+   "ping"
+  ],
+  "suffix": [
+   "stage"
+  ],
+  "predicted_a": [
+   0
+  ],
+  "predicted_b": [
+   0
+  ],
+  "actual_a": [
+   0
+  ],
+  "actual_b": [
+   0
+  ],
+  "immediate_outputs_agree": true
+ },
+ "later_confirm": {
+  "suffix": [
+   "confirm"
+  ],
+  "history_a": [
+   "grant",
+   "stage"
+  ],
+  "history_b": [
+   "ping",
+   "stage"
+  ],
+  "predicted_a": [
+   0
+  ],
+  "predicted_b": [
+   0
+  ],
+  "actual_a": [
+   1
+  ],
+  "actual_b": [
+   0
+  ],
+  "later_action_exposes_hidden_difference": true
+ },
+ "final_visible_status": {
+  "grant_stage_confirm": 1,
+  "ping_stage_confirm": 0
+ },
+ "verdict": "IMMEDIATE_ACTION_APPROVED_ACROSS_GROUP; LATER_ACTION_REFUTED",
+ "note": "A claim for stage/0 transfers across the READY group; passing it does not authorize confirm/0, which must have its own claim and is refuted on the grant history."
+}
