@@ -59,36 +59,68 @@ def copy_memory_file(method, path, tmp_path):
 
 
 def eval_checkpoint(method, cfg, memory_path, checkpoint, holdouts, eval_seed=2026, budget=100, timeout=2.0):
-    tmp_path = f"/tmp/p24_eval_{method}_{checkpoint}_{time.time_ns()}.json"
-    mem0 = None
+    # Preserve a frozen snapshot of the checkpoint memory; each held-out env gets its own
+    # isolated copy so evaluation-time writes cannot contaminate subsequent held-out envs.
+    base_stats = None; base_A = 0; base_B = 0
     if method != "A_empty":
-        if Path(memory_path).exists():
-            shutil.copy2(memory_path, tmp_path)
-            fn = SimpleParameterCache if method == "B_cache" else PersistentMechanismMemory
-            mem0 = fn(tmp_path, run_id=f"eval-{method}-{checkpoint}")
-        else:
-            fn = SimpleParameterCache if method == "B_cache" else PersistentMechanismMemory
-            mem0 = fn(tmp_path, run_id=f"eval-{method}-{checkpoint}")
-            mem0.persist()
+        cls = SimpleParameterCache if method == "B_cache" else PersistentMechanismMemory
+        base_mem = cls(memory_path, run_id=f"base-{method}-{checkpoint}") if Path(memory_path).exists() else None
+        if base_mem is None:
+            base_mem = cls(f"/tmp/p24_empty_{method}_{checkpoint}.json", run_id=f"base-{method}-{checkpoint}")
+            base_mem.persist()
+        base_stats = dict(base_mem.summary()["stats"])
+        base_A = base_mem.summary()["memory_A_count"]; base_B = base_mem.summary()["memory_B_count"]
     spec_map = {s["id"]: s for s in holdouts}
     records = []
+    eval_retrievals = eval_challenges = eval_applied = eval_accepted = eval_rejected = eval_revocations = eval_writes = 0
+    eval_promotions = eval_adaptations = 0
     for i, spec in enumerate(holdouts):
         make = lambda eid, sm=spec_map: Q.SealedWorld(sm[eid])
-        mem = mem0 if method != "A_empty" else None
+        tmp_path = f"/tmp/p24_eval_{method}_{checkpoint}_{i}_{time.time_ns()}.json"
+        mem = None
+        if method != "A_empty":
+            cls = SimpleParameterCache if method == "B_cache" else PersistentMechanismMemory
+            if Path(memory_path).exists():
+                shutil.copy2(memory_path, tmp_path)
+                mem = cls(tmp_path, run_id=f"eval-{method}-{checkpoint}-{i}")
+            else:
+                mem = cls(tmp_path, run_id=f"eval-{method}-{checkpoint}-{i}")
+                mem.persist()
         r = run_one(spec, cfg, budget, eval_seed, i, timeout=timeout, memory=mem, world_factory=make)
         records.append(r)
-    stats_before = {}
-    stats = mem0.summary() if mem0 is not None else None
+        if mem is not None:
+            st = mem.summary()["stats"]
+            eval_retrievals += st.get("retrievals", 0) - (base_stats.get("retrievals", 0) if base_stats else 0)
+            eval_challenges += st.get("challenges", 0) - (base_stats.get("challenges", 0) if base_stats else 0)
+            eval_applied += int(r.get("memory_applied", 0) or 0)
+            eval_accepted += st.get("accepted", 0) - (base_stats.get("accepted", 0) if base_stats else 0)
+            eval_rejected += st.get("rejected", 0) - (base_stats.get("rejected", 0) if base_stats else 0)
+            eval_revocations += st.get("revocations", 0) - (base_stats.get("revocations", 0) if base_stats else 0)
+            eval_promotions += st.get("promotions", 0) - (base_stats.get("promotions", 0) if base_stats else 0)
+            eval_adaptations += st.get("adaptations", 0) - (base_stats.get("adaptations", 0) if base_stats else 0)
+            eval_writes += st.get("writes", 0) - (base_stats.get("writes", 0) if base_stats else 0)
+        try: os.remove(tmp_path)
+        except OSError: pass
     agg = aggregate(records)
     failed_ids = [r["id"] for r in records if not r["strict1000_genuine"] and r["hidden_scope"]]
-    try:
-        os.remove(tmp_path)
-    except OSError:
-        pass
+    mem_summary = None
+    if method != "A_empty":
+        cls = SimpleParameterCache if method == "B_cache" else PersistentMechanismMemory
+        base_mem2 = cls(memory_path, run_id=f"base2-{method}-{checkpoint}") if Path(memory_path).exists() else None
+        if base_mem2 is None:
+            path0 = f"/tmp/p24_emptydisp_{method}_{checkpoint}.json"
+            if os.path.exists(path0): os.remove(path0)
+            base_mem2 = cls(path0, run_id="empty-disp"); base_mem2.persist()
+        mem_summary = base_mem2.summary()
     return {"checkpoint": checkpoint, "method": method, "config": cfg, "aggregate": agg,
-            "memory_summary": stats, "failed_hidden_ids": failed_ids,
-            "records": records}
-
+            "memory_before": {"stats": base_stats, "memory_A": base_A, "memory_B": base_B},
+            "memory_summary": mem_summary, "memory_eval_isolated_deltas": {
+                "retrievals_in_isolated_copies": eval_retrievals,
+                "challenges_in_isolated_copies": eval_challenges,
+                "applied": eval_applied, "accepted": eval_accepted, "rejected": eval_rejected,
+                "revocations": eval_revocations, "promotions": eval_promotions,
+                "adaptations": eval_adaptations, "writes": eval_writes},
+            "failed_hidden_ids": failed_ids, "records": records}
 
 def main():
     ap = argparse.ArgumentParser()
