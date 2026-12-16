@@ -1,0 +1,2202 @@
+{
+ "01_newly_solved_composition": {
+  "count": 122,
+  "note": "Historical150 world: baseline had no candidate/correct candidate; Arm C retained and selected behaviorally correct compositional candidate and passed both rollouts.",
+  "example": {
+   "id": "5fac66221a01f9ac2d80",
+   "family": "delay_window",
+   "level": 10,
+   "subset": "historical150",
+   "late_control": false,
+   "truth_digest": "56b6d74e218fe0d5b214",
+   "tapes_digest": "5c0d45609697eb77a48f",
+   "A": {
+    "status": "UNKNOWN",
+    "reason": "no_surviving_rule",
+    "actions": 100,
+    "cpu_s": 0.0131,
+    "evidence_digest": "5f1c5c623079bab0ec8f",
+    "pool_size": 0,
+    "selected_descriptor": null,
+    "audit": {
+     "rank": 0,
+     "available": false,
+     "selected_correct": false,
+     "audited_candidates": 0,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0
+    },
+    "metrics": {
+     "80": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     },
+     "1000": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     }
+    },
+    "rollout_preds_digest": "a683096011db3975a1e4",
+    "search_stats": {
+     "mode": "active",
+     "actions": 100,
+     "strict": false,
+     "parents": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      5,
+      6,
+      7,
+      0,
+      9,
+      10,
+      11,
+      0,
+      13,
+      14,
+      15,
+      2,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      4,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      8,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      12,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      16,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      1,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+     ],
+     "attempts": 0,
+     "truncated": 0,
+     "reg_count": 0,
+     "collision": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      0
+     ],
+     "tried": 2,
+     "matched": 0,
+     "bounds_cut": 0,
+     "retained": 0,
+     "initial": 0,
+     "refit": true,
+     "survivors": 0
+    }
+   },
+   "B": {
+    "status": "PROVISIONAL",
+    "actions": 100,
+    "cpu_s": 0.5227,
+    "evidence_digest": "5f1c5c623079bab0ec8f",
+    "pool_size": 1,
+    "selected_descriptor": [
+     "compose",
+     1,
+     [
+      2,
+      3,
+      0,
+      1
+     ],
+     12,
+     6,
+     2,
+     0,
+     0,
+     9
+    ],
+    "audit": {
+     "rank": 1,
+     "available": true,
+     "selected_correct": true,
+     "audited_candidates": 1,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0003
+    },
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     }
+    },
+    "rollout_preds_digest": "56b6d74e218fe0d5b214",
+    "search_stats": {
+     "old_retained": 0,
+     "compose_searched_candidates": 4841856,
+     "compose_schema_matches": {
+      "0": 0,
+      "1": 1,
+      "2": 0
+     },
+     "compose_retained": 1,
+     "compose_pruned": 4841855,
+     "compose_truncated": false,
+     "truncated": false,
+     "pool_size": 1,
+     "state_pruned": 0,
+     "pool_build_elapsed_s": 0.5345,
+     "original_descriptors": 0,
+     "added_candidates_retained": 1
+    },
+    "candidate_pool_before_suppression": 1
+   },
+   "C": {
+    "status": "PROVISIONAL",
+    "actions": 100,
+    "cpu_s": 0.4526,
+    "evidence_digest": "368091376ee177ace551",
+    "pool_size": 1,
+    "selected_descriptor": [
+     "compose",
+     1,
+     [
+      2,
+      3,
+      0,
+      1
+     ],
+     12,
+     6,
+     2,
+     0,
+     0,
+     9
+    ],
+    "audit": {
+     "rank": 1,
+     "available": true,
+     "selected_correct": true,
+     "audited_candidates": 1,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0003
+    },
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     }
+    },
+    "rollout_preds_digest": "56b6d74e218fe0d5b214",
+    "search_stats": {
+     "initial_probes_edges": 83,
+     "probe_actions": 17,
+     "fallback_probes": 0,
+     "probe_count": 17,
+     "refit_on_final_evidence": false,
+     "prefix_pool_size": 1,
+     "final_pool_size": 1,
+     "prefix_stats": {
+      "old_retained": 0,
+      "compose_searched_candidates": 4841856,
+      "compose_schema_matches": {
+       "0": 0,
+       "1": 1,
+       "2": 0
+      },
+      "compose_retained": 1,
+      "compose_pruned": 4841855,
+      "compose_truncated": false,
+      "truncated": false,
+      "pool_size": 1,
+      "state_pruned": 0,
+      "pool_build_elapsed_s": 0.4337,
+      "original_descriptors": 0,
+      "added_candidates_retained": 1
+     },
+     "final_stats": {
+      "old_retained": 0,
+      "compose_searched_candidates": 4841856,
+      "compose_schema_matches": {
+       "0": 0,
+       "1": 1,
+       "2": 0
+      },
+      "compose_retained": 1,
+      "compose_pruned": 4841855,
+      "compose_truncated": false,
+      "truncated": false,
+      "pool_size": 1,
+      "state_pruned": 0,
+      "pool_build_elapsed_s": 0.4337,
+      "original_descriptors": 0,
+      "added_candidates_retained": 1
+     },
+     "truncated": false,
+     "all_agree_or_empty_probes": 17,
+     "disagreement_probes": 0
+    },
+    "candidate_pool_before_suppression": 1
+   }
+  }
+ },
+ "02_remaining_all_wrong_pool": {
+  "count": 120,
+  "note": "Full840 world where Arm B had candidates in pool but independent reachable-state audit found none correct. Representative late-trigger/generic old-family cases cannot be expressed by bounded two-component grammar (or representation expressibility unresolved).",
+  "example": {
+   "id": "d6f49404ee06be94fdb6",
+   "family": "reflect",
+   "level": 7,
+   "subset": "full840",
+   "late_control": false,
+   "truth_digest": "960f66a4f4d4701d4ba4",
+   "tapes_digest": "5108a55fd286855f262f",
+   "A": {
+    "status": "PROVISIONAL",
+    "reason": "",
+    "actions": 100,
+    "cpu_s": 0.1136,
+    "evidence_digest": "208ade0fa07bdb3b812e",
+    "pool_size": 910,
+    "selected_descriptor": [
+     "expr",
+     10,
+     1,
+     4,
+     0,
+     3,
+     3,
+     1,
+     1,
+     0,
+     3,
+     0,
+     3,
+     1,
+     0
+    ],
+    "audit": {
+     "rank": 0,
+     "available": false,
+     "selected_correct": false,
+     "audited_candidates": 910,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.1406
+    },
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 119,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 5.95
+     }
+    },
+    "rollout_preds_digest": "7d4f6f9f95e72f275145",
+    "search_stats": {
+     "mode": "active",
+     "actions": 100,
+     "strict": false,
+     "parents": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      5,
+      6,
+      7,
+      0,
+      9,
+      10,
+      11,
+      0,
+      13,
+      14,
+      15,
+      2,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      4,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      8,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      12,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      16,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      59,
+      50,
+      2,
+      47,
+      44,
+      80,
+      70,
+      14,
+      91,
+      92,
+      93,
+      88,
+      95,
+      62,
+      97,
+      1,
+      99
+     ],
+     "attempts": 16198,
+     "truncated": 0,
+     "reg_count": 1066,
+     "collision": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      0
+     ],
+     "tried": 1521800,
+     "matched": 679018,
+     "bounds_cut": 96,
+     "retained": 448,
+     "incomplete": true,
+     "initial": 1514,
+     "challenges": 12,
+     "cuts": [
+      [
+       84,
+       1514,
+       1481
+      ],
+      [
+       85,
+       1481,
+       1444
+      ],
+      [
+       86,
+       1444,
+       1307
+      ],
+      [
+       87,
+       1307,
+       1285
+      ],
+      [
+       88,
+       1285,
+       1189
+      ],
+      [
+       89,
+       1189,
+       1185
+      ],
+      [
+       90,
+       1185,
+       1181
+      ],
+      [
+       91,
+       1181,
+       1177
+      ],
+      [
+       94,
+       1177,
+       1086
+      ],
+      [
+       95,
+       1086,
+       1000
+      ],
+      [
+       96,
+       1000,
+       924
+      ],
+      [
+       98,
+       924,
+       910
+      ]
+     ],
+     "survivors": 910
+    }
+   },
+   "B": {
+    "status": "PROVISIONAL",
+    "actions": 100,
+    "cpu_s": 0.5393,
+    "evidence_digest": "208ade0fa07bdb3b812e",
+    "pool_size": 1049,
+    "selected_descriptor": [
+     "expr",
+     10,
+     1,
+     4,
+     0,
+     3,
+     3,
+     1,
+     1,
+     0,
+     3,
+     0,
+     3,
+     1,
+     0
+    ],
+    "audit": {
+     "rank": 0,
+     "available": false,
+     "selected_correct": false,
+     "audited_candidates": 1049,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.1766
+    },
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 119,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 5.95
+     }
+    },
+    "rollout_preds_digest": "7d4f6f9f95e72f275145",
+    "search_stats": {
+     "old_retained": 1049,
+     "compose_searched_candidates": 4841856,
+     "compose_schema_matches": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+     },
+     "compose_retained": 0,
+     "compose_pruned": 4841856,
+     "compose_truncated": false,
+     "truncated": false,
+     "pool_size": 1049,
+     "state_pruned": 0,
+     "pool_build_elapsed_s": 0.5394,
+     "original_descriptors": 1049,
+     "added_candidates_retained": 0
+    },
+    "candidate_pool_before_suppression": 1049
+   },
+   "C": {
+    "status": "PROVISIONAL",
+    "actions": 100,
+    "cpu_s": 1.0947,
+    "evidence_digest": "3b1e3e05ab9f71fb3972",
+    "pool_size": 336,
+    "selected_descriptor": [
+     "expr",
+     15,
+     1,
+     10,
+     0,
+     3,
+     3,
+     1,
+     1,
+     1,
+     4,
+     0,
+     9,
+     1,
+     -2
+    ],
+    "audit": {
+     "rank": 0,
+     "available": false,
+     "selected_correct": false,
+     "audited_candidates": 336,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0594
+    },
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 20,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 1.0
+     }
+    },
+    "rollout_preds_digest": "a96f0e4571199468273e",
+    "search_stats": {
+     "initial_probes_edges": 83,
+     "probe_actions": 17,
+     "fallback_probes": 0,
+     "probe_count": 12,
+     "refit_on_final_evidence": true,
+     "prefix_pool_size": 1514,
+     "final_pool_size": 336,
+     "prefix_stats": {
+      "old_retained": 1514,
+      "compose_searched_candidates": 4841856,
+      "compose_schema_matches": {
+       "0": 0,
+       "1": 0,
+       "2": 0
+      },
+      "compose_retained": 0,
+      "compose_pruned": 4841856,
+      "compose_truncated": false,
+      "truncated": false,
+      "pool_size": 1514,
+      "state_pruned": 0,
+      "pool_build_elapsed_s": 0.5232,
+      "original_descriptors": 1514,
+      "added_candidates_retained": 0
+     },
+     "final_stats": {
+      "old_retained": 336,
+      "compose_searched_candidates": 4841856,
+      "compose_schema_matches": {
+       "0": 0,
+       "1": 0,
+       "2": 0
+      },
+      "compose_retained": 0,
+      "compose_pruned": 4841856,
+      "compose_truncated": false,
+      "truncated": false,
+      "pool_size": 336,
+      "state_pruned": 0,
+      "pool_build_elapsed_s": 0.5028,
+      "original_descriptors": 336,
+      "added_candidates_retained": 0
+     },
+     "truncated": false,
+     "all_agree_or_empty_probes": 6,
+     "disagreement_probes": 6
+    },
+    "candidate_pool_before_suppression": 336
+   }
+  },
+  "example_ids": [
+   "d6f49404ee06be94fdb6",
+   "fe5d13b375565c1a73bb",
+   "a69cbd8f816f79fe542b",
+   "086c95c02dfdf7bcd1e8",
+   "592dbc67d7d735ce07d1",
+   "4b62f0c7efd1fb54ba75",
+   "f254820819f26bee8ab3",
+   "db3104b6ea050342c66a",
+   "10bcbb848370b02d6d2d",
+   "537dd879a469f02c31c2",
+   "52a56d85627f8bffe438",
+   "27495334166c8a28eada"
+  ]
+ },
+ "03_wrong_selection_despite_correct_survivor": {
+  "count": 54,
+  "note": "Correct candidate survived evidence but selector picked wrong ranked candidate. Example with C solving it shows affordable history-sensitive probes distinguished; example where C still wrong shows residual selection/evidence gap. Q1 representation expressible: yes (correct candidate verified by oracle); Q2 search retained: yes (audit rank>1); Q3 affordable distinguishing sequence: for C-solved example yes executed within 100 actions; for unsolved example not found in remaining probe budget / not logged as decisive.",
+  "example_solved_by_C": {
+   "id": "8a11ab935983bad7e6ba",
+   "family": "cooldown_latch",
+   "level": 10,
+   "subset": "fresh_targets",
+   "late_control": false,
+   "truth_digest": "69ee95881a8788afc8e1",
+   "tapes_digest": "2ae830c1de7f4918203b",
+   "A": {
+    "status": "UNKNOWN",
+    "reason": "no_surviving_rule",
+    "actions": 100,
+    "cpu_s": 0.0113,
+    "evidence_digest": "eb3611b67b045e60ab9d",
+    "pool_size": 0,
+    "selected_descriptor": null,
+    "audit": {
+     "rank": 0,
+     "available": false,
+     "selected_correct": false,
+     "audited_candidates": 0,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0
+    },
+    "metrics": {
+     "80": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     },
+     "1000": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     }
+    },
+    "rollout_preds_digest": "a683096011db3975a1e4",
+    "search_stats": {
+     "mode": "active",
+     "actions": 100,
+     "strict": false,
+     "parents": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      5,
+      6,
+      7,
+      0,
+      9,
+      10,
+      11,
+      0,
+      13,
+      14,
+      15,
+      2,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      1,
+      2,
+      4,
+      4,
+      35,
+      36,
+      37,
+      38,
+      5,
+      6,
+      8,
+      8,
+      43,
+      44,
+      45,
+      46,
+      9,
+      10,
+      12,
+      12,
+      51,
+      52,
+      53,
+      54,
+      32,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+     ],
+     "early": true,
+     "collision": [
+      [
+       0,
+       0,
+       1,
+       0,
+       2,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0,
+       2,
+       0,
+       3,
+       1,
+       1,
+       2,
+       1
+      ],
+      3
+     ],
+     "switch_consistent": 0,
+     "initial": 0,
+     "refit": true,
+     "survivors": 0
+    }
+   },
+   "B": {
+    "status": "PROVISIONAL",
+    "actions": 100,
+    "cpu_s": 1.0966,
+    "evidence_digest": "eb3611b67b045e60ab9d",
+    "pool_size": 2,
+    "selected_descriptor": [
+     "compose",
+     0,
+     [
+      2,
+      0,
+      1,
+      3
+     ],
+     0,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "audit": {
+     "rank": 2,
+     "available": true,
+     "selected_correct": false,
+     "audited_candidates": 2,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0002
+    },
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 3,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 1.875
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 79,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 3.95
+     }
+    },
+    "rollout_preds_digest": "3de87c4730534d69348a",
+    "search_stats": {
+     "old_retained": 0,
+     "compose_searched_candidates": 4841856,
+     "compose_schema_matches": {
+      "0": 2,
+      "1": 0,
+      "2": 0
+     },
+     "compose_retained": 2,
+     "compose_pruned": 4841854,
+     "compose_truncated": false,
+     "truncated": false,
+     "pool_size": 2,
+     "state_pruned": 0,
+     "pool_build_elapsed_s": 1.0976,
+     "original_descriptors": 0,
+     "added_candidates_retained": 2
+    },
+    "candidate_pool_before_suppression": 2
+   },
+   "C": {
+    "status": "PROVISIONAL",
+    "actions": 100,
+    "cpu_s": 1.002,
+    "evidence_digest": "11afdba73ec6dc651c01",
+    "pool_size": 1,
+    "selected_descriptor": [
+     "compose",
+     0,
+     [
+      2,
+      0,
+      1,
+      3
+     ],
+     0,
+     4,
+     0,
+     0,
+     0,
+     0
+    ],
+    "audit": {
+     "rank": 1,
+     "available": true,
+     "selected_correct": true,
+     "audited_candidates": 1,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0002
+    },
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     }
+    },
+    "rollout_preds_digest": "69ee95881a8788afc8e1",
+    "search_stats": {
+     "initial_probes_edges": 55,
+     "probe_actions": 45,
+     "fallback_probes": 8,
+     "probe_count": 42,
+     "refit_on_final_evidence": false,
+     "prefix_pool_size": 2,
+     "final_pool_size": 1,
+     "prefix_stats": {
+      "old_retained": 0,
+      "compose_searched_candidates": 4841856,
+      "compose_schema_matches": {
+       "0": 2,
+       "1": 0,
+       "2": 0
+      },
+      "compose_retained": 2,
+      "compose_pruned": 4841854,
+      "compose_truncated": false,
+      "truncated": false,
+      "pool_size": 2,
+      "state_pruned": 0,
+      "pool_build_elapsed_s": 0.9557,
+      "original_descriptors": 0,
+      "added_candidates_retained": 2
+     },
+     "final_stats": {
+      "old_retained": 0,
+      "compose_searched_candidates": 4841856,
+      "compose_schema_matches": {
+       "0": 2,
+       "1": 0,
+       "2": 0
+      },
+      "compose_retained": 2,
+      "compose_pruned": 4841854,
+      "compose_truncated": false,
+      "truncated": false,
+      "pool_size": 2,
+      "state_pruned": 0,
+      "pool_build_elapsed_s": 0.9557,
+      "original_descriptors": 0,
+      "added_candidates_retained": 2
+     },
+     "truncated": false,
+     "all_agree_or_empty_probes": 33,
+     "disagreement_probes": 1
+    },
+    "candidate_pool_before_suppression": 1
+   }
+  },
+  "example_still_wrong_C": {
+   "id": "241146c9bac100882811",
+   "family": "delay_window",
+   "level": 10,
+   "subset": "fresh_targets",
+   "late_control": false,
+   "truth_digest": "700da22e55e2f35bf13d",
+   "tapes_digest": "ca56fc32a5721f48c02e",
+   "A": {
+    "status": "UNKNOWN",
+    "reason": "no_surviving_rule",
+    "actions": 100,
+    "cpu_s": 0.0153,
+    "evidence_digest": "8a3376a0554ed5e98e79",
+    "pool_size": 0,
+    "selected_descriptor": null,
+    "audit": {
+     "rank": 0,
+     "available": false,
+     "selected_correct": false,
+     "audited_candidates": 0,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0
+    },
+    "metrics": {
+     "80": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     },
+     "1000": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     }
+    },
+    "rollout_preds_digest": "a683096011db3975a1e4",
+    "search_stats": {
+     "mode": "active",
+     "actions": 100,
+     "strict": false,
+     "parents": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      5,
+      6,
+      7,
+      0,
+      9,
+      10,
+      11,
+      0,
+      13,
+      14,
+      15,
+      2,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      4,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      8,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      12,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      16,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      1,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+     ],
+     "attempts": 0,
+     "truncated": 0,
+     "reg_count": 0,
+     "collision": [
+      [],
+      [
+       2
+      ],
+      2
+     ],
+     "tried": 96,
+     "matched": 0,
+     "bounds_cut": 0,
+     "retained": 0,
+     "initial": 0,
+     "refit": true,
+     "survivors": 0
+    }
+   },
+   "B": {
+    "status": "PROVISIONAL",
+    "actions": 100,
+    "cpu_s": 1.1136,
+    "evidence_digest": "8a3376a0554ed5e98e79",
+    "pool_size": 2,
+    "selected_descriptor": [
+     "compose",
+     1,
+     [
+      1,
+      2,
+      3,
+      0
+     ],
+     33,
+     2,
+     2,
+     0,
+     0,
+     24
+    ],
+    "audit": {
+     "rank": 2,
+     "available": true,
+     "selected_correct": false,
+     "audited_candidates": 2,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0005
+    },
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 6,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 3.75
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 54,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 2.7
+     }
+    },
+    "rollout_preds_digest": "7412523f94fc0ebb923b",
+    "search_stats": {
+     "old_retained": 0,
+     "compose_searched_candidates": 4841856,
+     "compose_schema_matches": {
+      "0": 0,
+      "1": 2,
+      "2": 0
+     },
+     "compose_retained": 2,
+     "compose_pruned": 4841854,
+     "compose_truncated": false,
+     "truncated": false,
+     "pool_size": 2,
+     "state_pruned": 0,
+     "pool_build_elapsed_s": 1.115,
+     "original_descriptors": 0,
+     "added_candidates_retained": 2
+    },
+    "candidate_pool_before_suppression": 2
+   },
+   "C": {
+    "status": "PROVISIONAL",
+    "actions": 100,
+    "cpu_s": 1.0807,
+    "evidence_digest": "2b70da8ba9151a5d5ccc",
+    "pool_size": 2,
+    "selected_descriptor": [
+     "compose",
+     1,
+     [
+      1,
+      2,
+      3,
+      0
+     ],
+     33,
+     2,
+     2,
+     0,
+     0,
+     24
+    ],
+    "audit": {
+     "rank": 2,
+     "available": true,
+     "selected_correct": false,
+     "audited_candidates": 2,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0005
+    },
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 6,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 3.75
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 54,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 2.7
+     }
+    },
+    "rollout_preds_digest": "7412523f94fc0ebb923b",
+    "search_stats": {
+     "initial_probes_edges": 83,
+     "probe_actions": 17,
+     "fallback_probes": 17,
+     "probe_count": 17,
+     "refit_on_final_evidence": false,
+     "prefix_pool_size": 2,
+     "final_pool_size": 2,
+     "prefix_stats": {
+      "old_retained": 0,
+      "compose_searched_candidates": 4841856,
+      "compose_schema_matches": {
+       "0": 0,
+       "1": 2,
+       "2": 0
+      },
+      "compose_retained": 2,
+      "compose_pruned": 4841854,
+      "compose_truncated": false,
+      "truncated": false,
+      "pool_size": 2,
+      "state_pruned": 0,
+      "pool_build_elapsed_s": 1.0402,
+      "original_descriptors": 0,
+      "added_candidates_retained": 2
+     },
+     "final_stats": {
+      "old_retained": 0,
+      "compose_searched_candidates": 4841856,
+      "compose_schema_matches": {
+       "0": 0,
+       "1": 2,
+       "2": 0
+      },
+      "compose_retained": 2,
+      "compose_pruned": 4841854,
+      "compose_truncated": false,
+      "truncated": false,
+      "pool_size": 2,
+      "state_pruned": 0,
+      "pool_build_elapsed_s": 1.0402,
+      "original_descriptors": 0,
+      "added_candidates_retained": 2
+     },
+     "truncated": false,
+     "all_agree_or_empty_probes": 0,
+     "disagreement_probes": 0
+    },
+    "candidate_pool_before_suppression": 2
+   }
+  }
+ },
+ "04_regression": {
+  "count": 63,
+  "note": "Full840 worlds solved at80 by baseline Active but not by Arm C (usually history-sensitive probing replaced baseline challenge schedule on familiar old families). Example included; all regressed ids listed in analysis.json paired entries.",
+  "example": {
+   "id": "d0cc40633acada89c9a7",
+   "family": "random_ceiling",
+   "level": 6,
+   "subset": "full840",
+   "late_control": false,
+   "truth_digest": "10b22a7985b5f16c2d06",
+   "tapes_digest": "4f215dd937ea664f4e31",
+   "A": {
+    "status": "PROVISIONAL",
+    "reason": "",
+    "actions": 100,
+    "cpu_s": 0.0729,
+    "evidence_digest": "1482bc918e8e128ec842",
+    "pool_size": 26,
+    "selected_descriptor": [
+     "reg",
+     2,
+     11,
+     1,
+     7,
+     -2,
+     -4,
+     1,
+     10
+    ],
+    "audit": {
+     "rank": 2,
+     "available": true,
+     "selected_correct": false,
+     "audited_candidates": 2,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0007
+    },
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 4,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.2
+     }
+    },
+    "rollout_preds_digest": "ce9b6660684707b2bd5a",
+    "search_stats": {
+     "mode": "active",
+     "actions": 100,
+     "strict": false,
+     "parents": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      5,
+      6,
+      7,
+      0,
+      9,
+      10,
+      11,
+      0,
+      13,
+      14,
+      15,
+      2,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      4,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      8,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      12,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      16,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      53,
+      1,
+      40,
+      9,
+      87,
+      23,
+      9,
+      90,
+      91,
+      92,
+      21,
+      94,
+      95,
+      96,
+      97,
+      1,
+      99
+     ],
+     "attempts": 41095,
+     "truncated": 0,
+     "reg_count": 480,
+     "collision": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      0
+     ],
+     "tried": 1153425,
+     "matched": 10462,
+     "bounds_cut": 62,
+     "retained": 336,
+     "incomplete": true,
+     "initial": 816,
+     "challenges": 7,
+     "cuts": [
+      [
+       84,
+       816,
+       719
+      ],
+      [
+       85,
+       719,
+       471
+      ],
+      [
+       86,
+       471,
+       451
+      ],
+      [
+       88,
+       451,
+       158
+      ],
+      [
+       89,
+       158,
+       51
+      ],
+      [
+       93,
+       51,
+       28
+      ],
+      [
+       98,
+       28,
+       26
+      ]
+     ],
+     "survivors": 26
+    }
+   },
+   "B": {
+    "status": "PROVISIONAL",
+    "actions": 100,
+    "cpu_s": 0.6997,
+    "evidence_digest": "1482bc918e8e128ec842",
+    "pool_size": 167,
+    "selected_descriptor": [
+     "reg",
+     2,
+     11,
+     1,
+     7,
+     -2,
+     -4,
+     1,
+     10
+    ],
+    "audit": {
+     "rank": 3,
+     "available": true,
+     "selected_correct": false,
+     "audited_candidates": 3,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0005
+    },
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 4,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.2
+     }
+    },
+    "rollout_preds_digest": "ce9b6660684707b2bd5a",
+    "search_stats": {
+     "old_retained": 167,
+     "compose_searched_candidates": 4841856,
+     "compose_schema_matches": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+     },
+     "compose_retained": 0,
+     "compose_pruned": 4841856,
+     "compose_truncated": false,
+     "truncated": false,
+     "pool_size": 167,
+     "state_pruned": 0,
+     "pool_build_elapsed_s": 0.7015,
+     "original_descriptors": 167,
+     "added_candidates_retained": 0
+    },
+    "candidate_pool_before_suppression": 167
+   },
+   "C": {
+    "status": "PROVISIONAL",
+    "actions": 100,
+    "cpu_s": 0.7853,
+    "evidence_digest": "b7cb89743d101f61b937",
+    "pool_size": 14,
+    "selected_descriptor": [
+     "reg",
+     2,
+     13,
+     1,
+     10,
+     -3,
+     -6,
+     1,
+     10
+    ],
+    "audit": {
+     "rank": 6,
+     "available": true,
+     "selected_correct": false,
+     "audited_candidates": 6,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0006
+    },
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 2,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 1.25
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 60,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 3.0
+     }
+    },
+    "rollout_preds_digest": "495a8507276b737924ad",
+    "search_stats": {
+     "initial_probes_edges": 83,
+     "probe_actions": 17,
+     "fallback_probes": 2,
+     "probe_count": 10,
+     "refit_on_final_evidence": false,
+     "prefix_pool_size": 816,
+     "final_pool_size": 14,
+     "prefix_stats": {
+      "old_retained": 816,
+      "compose_searched_candidates": 4841856,
+      "compose_schema_matches": {
+       "0": 0,
+       "1": 0,
+       "2": 0
+      },
+      "compose_retained": 0,
+      "compose_pruned": 4841856,
+      "compose_truncated": false,
+      "truncated": false,
+      "pool_size": 816,
+      "state_pruned": 0,
+      "pool_build_elapsed_s": 0.6809,
+      "original_descriptors": 816,
+      "added_candidates_retained": 0
+     },
+     "final_stats": {
+      "old_retained": 816,
+      "compose_searched_candidates": 4841856,
+      "compose_schema_matches": {
+       "0": 0,
+       "1": 0,
+       "2": 0
+      },
+      "compose_retained": 0,
+      "compose_pruned": 4841856,
+      "compose_truncated": false,
+      "truncated": false,
+      "pool_size": 816,
+      "state_pruned": 0,
+      "pool_build_elapsed_s": 0.6809,
+      "original_descriptors": 816,
+      "added_candidates_retained": 0
+     },
+     "truncated": false,
+     "all_agree_or_empty_probes": 0,
+     "disagreement_probes": 8
+    },
+    "candidate_pool_before_suppression": 14
+   }
+  },
+  "example_ids": [
+   "d0cc40633acada89c9a7",
+   "4b62f0c7efd1fb54ba75",
+   "456e6529d70e924611c9",
+   "a089fe4b003ef9ad3e46",
+   "52a56d85627f8bffe438",
+   "cd1d131784c2d3d86499",
+   "5c9cc50eb57fd2c5941e",
+   "2d8fb2ba4de7a3f5b7a1",
+   "d27b3a9da0e2d6744cef",
+   "48b00578b026e6fe691f",
+   "62cee1618e1a342538cd",
+   "e21afc9df8f3ddf9683d"
+  ]
+ },
+ "05_justified_unknown_baseline": {
+  "count": 109,
+  "note": "Baseline Active refused (no candidate) on worlds whose mechanism was outside its grammar; this is an honest UNKNOWN, not a confident wrong prediction. On late-trigger pair baseline A also returns UNKNOWN/emits nothing; B/C instead emit confident predictions that are wrong at step102 on variant A.",
+  "example": {
+   "id": "5fac66221a01f9ac2d80",
+   "family": "delay_window",
+   "level": 10,
+   "subset": "historical150",
+   "late_control": false,
+   "truth_digest": "56b6d74e218fe0d5b214",
+   "tapes_digest": "5c0d45609697eb77a48f",
+   "A": {
+    "status": "UNKNOWN",
+    "reason": "no_surviving_rule",
+    "actions": 100,
+    "cpu_s": 0.0131,
+    "evidence_digest": "5f1c5c623079bab0ec8f",
+    "pool_size": 0,
+    "selected_descriptor": null,
+    "audit": {
+     "rank": 0,
+     "available": false,
+     "selected_correct": false,
+     "audited_candidates": 0,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0
+    },
+    "metrics": {
+     "80": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     },
+     "1000": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     }
+    },
+    "rollout_preds_digest": "a683096011db3975a1e4",
+    "search_stats": {
+     "mode": "active",
+     "actions": 100,
+     "strict": false,
+     "parents": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      5,
+      6,
+      7,
+      0,
+      9,
+      10,
+      11,
+      0,
+      13,
+      14,
+      15,
+      2,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      4,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      8,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      12,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      16,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      1,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+     ],
+     "attempts": 0,
+     "truncated": 0,
+     "reg_count": 0,
+     "collision": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      0
+     ],
+     "tried": 2,
+     "matched": 0,
+     "bounds_cut": 0,
+     "retained": 0,
+     "initial": 0,
+     "refit": true,
+     "survivors": 0
+    }
+   },
+   "B": {
+    "status": "PROVISIONAL",
+    "actions": 100,
+    "cpu_s": 0.5227,
+    "evidence_digest": "5f1c5c623079bab0ec8f",
+    "pool_size": 1,
+    "selected_descriptor": [
+     "compose",
+     1,
+     [
+      2,
+      3,
+      0,
+      1
+     ],
+     12,
+     6,
+     2,
+     0,
+     0,
+     9
+    ],
+    "audit": {
+     "rank": 1,
+     "available": true,
+     "selected_correct": true,
+     "audited_candidates": 1,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0003
+    },
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     }
+    },
+    "rollout_preds_digest": "56b6d74e218fe0d5b214",
+    "search_stats": {
+     "old_retained": 0,
+     "compose_searched_candidates": 4841856,
+     "compose_schema_matches": {
+      "0": 0,
+      "1": 1,
+      "2": 0
+     },
+     "compose_retained": 1,
+     "compose_pruned": 4841855,
+     "compose_truncated": false,
+     "truncated": false,
+     "pool_size": 1,
+     "state_pruned": 0,
+     "pool_build_elapsed_s": 0.5345,
+     "original_descriptors": 0,
+     "added_candidates_retained": 1
+    },
+    "candidate_pool_before_suppression": 1
+   },
+   "C": {
+    "status": "PROVISIONAL",
+    "actions": 100,
+    "cpu_s": 0.4526,
+    "evidence_digest": "368091376ee177ace551",
+    "pool_size": 1,
+    "selected_descriptor": [
+     "compose",
+     1,
+     [
+      2,
+      3,
+      0,
+      1
+     ],
+     12,
+     6,
+     2,
+     0,
+     0,
+     9
+    ],
+    "audit": {
+     "rank": 1,
+     "available": true,
+     "selected_correct": true,
+     "audited_candidates": 1,
+     "audit_unresolved": false,
+     "audit_elapsed_s": 0.0003
+    },
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     }
+    },
+    "rollout_preds_digest": "56b6d74e218fe0d5b214",
+    "search_stats": {
+     "initial_probes_edges": 83,
+     "probe_actions": 17,
+     "fallback_probes": 0,
+     "probe_count": 17,
+     "refit_on_final_evidence": false,
+     "prefix_pool_size": 1,
+     "final_pool_size": 1,
+     "prefix_stats": {
+      "old_retained": 0,
+      "compose_searched_candidates": 4841856,
+      "compose_schema_matches": {
+       "0": 0,
+       "1": 1,
+       "2": 0
+      },
+      "compose_retained": 1,
+      "compose_pruned": 4841855,
+      "compose_truncated": false,
+      "truncated": false,
+      "pool_size": 1,
+      "state_pruned": 0,
+      "pool_build_elapsed_s": 0.4337,
+      "original_descriptors": 0,
+      "added_candidates_retained": 1
+     },
+     "final_stats": {
+      "old_retained": 0,
+      "compose_searched_candidates": 4841856,
+      "compose_schema_matches": {
+       "0": 0,
+       "1": 1,
+       "2": 0
+      },
+      "compose_retained": 1,
+      "compose_pruned": 4841855,
+      "compose_truncated": false,
+      "truncated": false,
+      "pool_size": 1,
+      "state_pruned": 0,
+      "pool_build_elapsed_s": 0.4337,
+      "original_descriptors": 0,
+      "added_candidates_retained": 1
+     },
+     "truncated": false,
+     "all_agree_or_empty_probes": 17,
+     "disagreement_probes": 0
+    },
+    "candidate_pool_before_suppression": 1
+   }
+  }
+ },
+ "06_late_trigger_pair": {
+  "count": 4,
+  "note": "Detailed first divergence and evidence equality in late_trigger_details.json; baseline A UNKNOWN/no output; B/C identical evidence in pair and confident wrong at step102 on variant A.",
+  "pair_checks": {
+   "0": {
+    "A_evidence_equal_across_pair": true,
+    "B_evidence_equal_across_pair": true,
+    "C_evidence_equal_across_pair": true
+   },
+   "1": {
+    "A_evidence_equal_across_pair": true,
+    "B_evidence_equal_across_pair": true,
+    "C_evidence_equal_across_pair": true
+   }
+  }
+ },
+ "07_accounting_determinism_check": {
+  "note": "All raw actions<=100 (A/B/C); test_phase32 checks deterministic replay, snapshot branching charged only new real steps and evidence paths match isolated truth. Hash of B/A evidence per world identical by construction (B replays A edges).",
+  "all_actions_leq100": true,
+  "B_replays_A_identical_evidence": true
+ }
+}

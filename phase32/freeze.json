@@ -2,7 +2,7 @@
   "phase": 32,
   "base_commit": "ef51efa",
   "branch": "research/phase32-compositional-rule-discovery",
-  "frozen_commit": "pending",
+  "frozen_commit": "2368dd3",
   "seeds": {
     "fresh_targets": [
       "phase32-fresh-final-v1",
@@ -55,5 +55,13 @@
     "phase32/oracle.py": "3afa1c53c31f0a0aa2cdc24607afd8e74576f023a9c9ea43991853bcd770b748",
     "phase32/test_phase32.py": "c0bf286871c95c3f82b6918133993103f7112eee41600ae9be944f1278ed80bd"
   },
-  "note": "Frozen before final evaluation on historical150, fresh_targets, late_trigger, full840. No family labels/routing/params enter learner; generic grammar tried uniformly on all evidence. Arm B replays exact baseline Active evidence; arm C shares generic Phase28 initial fixed prefix than uses deterministic equal-output history probes."
+  "note": "Frozen before final evaluation on historical150, fresh_targets, late_trigger, full840. No family labels/routing/params enter learner; generic grammar tried uniformly on all evidence. Arm B replays exact baseline Active evidence; arm C shares generic Phase28 initial fixed prefix than uses deterministic equal-output history probes.",
+  "post_freeze_reporting_auxiliaries": [
+    "phase32/analyze.py (denominator fix)",
+    "phase32/extract_traces.py"
+  ],
+  "changed_since_freeze": [
+    "phase32/analyze.py"
+  ],
+  "core_learner_hashes_valid": true
 }

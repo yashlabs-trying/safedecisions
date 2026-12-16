@@ -18,7 +18,7 @@ def summarize(rows):
         d['errors']=sum(1 for r in items if arm in r and r[arm].get('status')=='ERROR')
         for h in ('80','1000'):
             ans=sum(r[arm]['metrics'][h]['answered'] for r in aa); wr=sum(r[arm]['metrics'][h]['wrong'] for r in aa); ex=sum(r[arm]['metrics'][h]['exact'] for r in aa)
-            d[h]={'answered':ans,'wrong':wr,'exact':ex,'coverage_pct':round(100*ans/(2*h*len(aa)),4) if aa else None,'error_pct_answered':round(100*wr/ans,4) if ans else None}
+            d[h]={'answered':ans,'wrong':wr,'exact':ex,'coverage_pct':round(100*ans/(2*int(h)*len(aa)),4) if aa else None,'error_pct_answered':round(100*wr/ans,4) if ans else None}
         d['actions']={'mean':round(sum(r[arm]['actions'] for r in aa)/len(aa),2),'max':max(r[arm]['actions'] for r in aa)}
         d['actions_leq100']=all(r[arm]['actions']<=100 for r in aa)
         d['cpu_s']={'mean':round(sum(r[arm]['cpu_s'] for r in aa)/len(aa),4),'max':max(r[arm]['cpu_s'] for r in aa),'sum':round(sum(r[arm]['cpu_s'] for r in aa),2)}
