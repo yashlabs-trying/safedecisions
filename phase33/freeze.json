@@ -2,7 +2,7 @@
   "phase": 33,
   "base_commit": "89e7301",
   "branch": "research/phase33-rule-selection",
-  "frozen_commit": "pending",
+  "frozen_commit": "cec91b7",
   "fresh_seeds": [
     "phase33-fresh-mixed-v1",
     "phase33-fresh-mixed-v2"
@@ -64,5 +64,10 @@
     "phase33/selector.py": "cde308adf531f923273372f9643d895e45e86ec88e12425b14d0eed7265ad3ff",
     "phase33/test_phase33.py": "de1cbefdc3199058c9341f39770d7a69187113b0ff4fe8e3dd6561ba352f5c0e"
   },
-  "note": "Frozen before fresh mixed suite generation/evaluation. Historical150 used as diagnostic development for ranking audit; fixed840 and fresh420 evaluated with frozen arms A-E. No family/world labels/truth enter selector interface."
+  "note": "Frozen before fresh mixed suite generation/evaluation. Historical150 used as diagnostic development for ranking audit; fixed840 and fresh420 evaluated with frozen arms A-E. No family/world labels/truth enter selector interface.",
+  "changed_since_freeze": [
+    "phase33/experiment.py"
+  ],
+  "post_freeze_note": "experiment.py loader reads pre-generated frozen fresh_manifest; analyze.py is reporting only; selector/ranking/gate/probe/audit/fresh code unchanged from freeze commit.",
+  "core_selector_hashes_valid": true
 }
