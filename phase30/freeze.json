@@ -1,7 +1,7 @@
 {
   "phase": 30,
   "base_commit": "74907db",
-  "frozen_commit": "pending freeze commit",
+  "frozen_commit": "2e5b654",
   "files_sha256": {
     "phase30/__init__.py": "38fb03301691dff563f6d6fa82eb4936c4a6c939c1a8f4b58805235dce412e80",
     "phase30/bench_manifest.json": "44973f49238d39231c67a2c2a4f98ea4da6687107f04f2aa67f5b27654d774e2",
@@ -12,5 +12,9 @@
     "phase30/test_phase30.py": "a65b770d08f2363403d3b1aad309953aa97a6bc0bbf636ab8d90158a017b60fe",
     "phase30/verifier.py": "22e312661cd6521344ac3f838194ae032f60f86983ccae15a47fd5a1f8525302"
   },
-  "note": "Verifier implementation, tests, fixed suffix, thresholds and new seed frozen before final historical/new run; Phase28 learner frozen/unmodified; evaluation profiles in phase30/experiment.py."
+  "note": "Verifier implementation, tests, fixed suffix, thresholds and new seed frozen before final historical/new run; Phase28 learner frozen/unmodified; evaluation profiles in phase30/experiment.py.",
+  "post_freeze_auxiliary_scripts": [
+    "phase30/analyze.py",
+    "phase30/extract_traces.py"
+  ]
 }

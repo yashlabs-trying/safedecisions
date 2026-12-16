@@ -1,0 +1,96 @@
+{
+ "schema": "phase30_sqlite_live_test_v1",
+ "database": "real in-memory SQLite database with actual SQL operations; serialize/deserialize snapshots free; actions charged",
+ "actions_used": 4,
+ "collision": {
+  "history_a": [
+   "grant"
+  ],
+  "history_b": [
+   "ping"
+  ],
+  "observations": [
+   0,
+   0
+  ],
+  "same_visible": true,
+  "tokens_free_snapshots": [
+   1,
+   2
+  ]
+ },
+ "frozen_prediction": {
+  "suffix": [
+   "consume"
+  ],
+  "predicted_a": [
+   0
+  ],
+  "predicted_b": [
+   0
+  ],
+  "recorded_before_execution": true
+ },
+ "outcomes": [
+  {
+   "side": "A",
+   "history": [
+    "grant"
+   ],
+   "suffix": [
+    "consume"
+   ],
+   "predicted": [
+    0
+   ],
+   "actual": [
+    1
+   ],
+   "mismatch": true
+  },
+  {
+   "side": "B",
+   "history": [
+    "ping"
+   ],
+   "suffix": [
+    "consume"
+   ],
+   "predicted": [
+    0
+   ],
+   "actual": [
+    0
+   ],
+   "mismatch": false
+  }
+ ],
+ "verdict": "REFUTED",
+ "sqlite_final_states": {
+  "A_after_consume": {
+   "visible_status": 1,
+   "tokens": 0
+  },
+  "B_after_consume": {
+   "visible_status": 0,
+   "tokens": 0
+  }
+ },
+ "counterexample": {
+  "side": "A",
+  "history": [
+   "grant"
+  ],
+  "suffix": [
+   "consume"
+  ],
+  "predicted": [
+   0
+  ],
+  "actual": [
+   1
+  ],
+  "mismatch": true
+ },
+ "note": "Training hidden token vs no token produces identical READY observations; identical consume action differs (CONSUMED=1 vs READY=0), refuting visible-state-only candidate."
+}
