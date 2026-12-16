@@ -1,0 +1,12 @@
+# Positive and Negative Transfer
+## Positive transfer
+- Mechanism-memory curriculum (C) showed a transient +1 genuine hidden discovery and +1 construction at checkpoints 10 and 25 (3/18 vs 2/18; 9/20 vs 8/20), with held-out accuracy ~72.9% vs 72.1% at 10/25; it vanished at 50 and 100. B_cache and D_adversarial were flat. No observation reduction, no sustained positive transfer, and no demonstrated transfer to unseen compositions (holdout includes 10 unseen composition envs; none became strict successes attributable to memory).
+- Instrumentation shows retrieval/challenge events at checkpoints (e.g. C cp10: 14 isolated retrievals/challenges, 6 applied, 2 rejected, 2 promotions; C cp25: 21 retrievals/challenges, 7 applied, 2 rejected; D cp10/25: 7/14 retrievals, 1/2 applied, 0 rejected) and training stores growing to 4–5 Memory A patterns. None of these translated into higher final heldout metrics at 100 prior envs.
+
+## Negative transfer and protection
+- Training stores rejected and revoked patterns (C final: 18 rejected, 3 revoked; D final: 6 rejected, 6 revoked; B cache: 6 evicted). Controlled injection (`memory_functional_test.json`): a deliberately wrong pattern was rejected on two fresh probes, revoked, and **not retrieved again**; a good pattern was promoted and its parameter adapted (cap 2→3), proving lifecycle mechanics work.
+- Isolated heldout evaluation copies show retrieval/challenges and some memory-applied candidates, but **no rejected delta in heldout copies** in the frozen curriculum run; thus "detect incorrect transfer before contamination" at 95% is **not measured as achieved** in evaluation. Config I immediate revocation under transfer protection is implemented but did not improve heldout outcomes versus C.
+- Unseen compositions in heldout: no evidence that memory family priors cause increased hallucinations (no consistent negative-transfer harm), nor positive transfer; natural adaptation events were 0 in curriculum. Negative-transfer detection target 95% is **UNPROVEN**; the mechanism can quarantine a known bad injected pattern, but this is a controlled lifecycle test, not a calibrated rate over adversarial adapters.
+
+## Verdict
+Positive transfer is weak/transient and not sustained; negative-transfer prevention is instrumented and controllable in lifecycle tests but not established at scale. Do not claim knowledge accumulation or 95% negative-transfer detection.

@@ -1,0 +1,58 @@
+{
+  "audit": "phase23_metric_integrity",
+  "source": "reports/phase23-truth-maintenance/raw/sealed23_results.json",
+  "recomputed_D_budget500": {
+    "total_envs": 24,
+    "hidden_envs": 20,
+    "ambiguous_envs": 2,
+    "control_envs": 2,
+    "complete80_all": 15,
+    "complete1000_all": 15,
+    "complete1000_hidden": 13,
+    "validated_latent_discovery_hidden": 4,
+    "genuine_hidden_discovery": 4,
+    "strict1000_genuine_hidden": 4,
+    "complete1000_hidden_without_validated_latent": 9,
+    "complete1000_controls": 2,
+    "complete1000_ambiguous": 0,
+    "accuracy_pct_recomputed": 76.112,
+    "coverage_pct_recomputed": 85.521,
+    "hallucination_pct_recomputed": 11.001,
+    "false_safe_recomputed": 2258,
+    "ambiguous_zero_false_safe_recomputed": 0,
+    "ambiguous_whole_model_refusal_recomputed": 0,
+    "reported_correct_refusal_amb": 0,
+    "hidden_without_validated_latent_complete1000_ids": [
+      "q_mono_ho",
+      "q_timer_ho",
+      "q_coupled_ho",
+      "q_mod_ho",
+      "q_res_dev",
+      "q_res_ho",
+      "q_perm_dev",
+      "q_txn_dev",
+      "q_txn_ho"
+    ],
+    "genuine_ids": [
+      "q_timer_dev",
+      "q_perm_ho",
+      "q_cool_dev",
+      "q_cool_ho"
+    ]
+  },
+  "benchmark_role_issues": [
+    "q_mono_ho uses roles inc/redeem while mono_timer_bonus expects add/claim: every action rejects; vacuous completion",
+    "q_timer_ho uses arm while countdown_delay expects start; arm/reset accepted data depend only partially",
+    "q_coupled_ho uses make/take/clear while coupled_counters_two expects prod/consume/flush: every action rejects",
+    "q_res obs_n=4 equals full state length=4: no hidden variables",
+    "q_txn obs_n=3 equals full state length=3: no hidden variables",
+    "reported strict1000 15/24 is complete trajectories over all 24 envs, not hidden-mechanism discoveries"
+  ],
+  "memory_inert_evidence": [
+    "phase23/run_phase23.py calls construct_phase23(cfg,eid,world,budget,seed=...) without passing memory",
+    "engine23 Phase23Constructor stores self.memory/memory flag but never reads memory in generation/fitting/run",
+    "phase23_memory_hits and phase23_memory_transfers are initialized but never incremented",
+    "no persistence, snapshots, curriculum or transfer challenge code exists in phase23"
+  ],
+  "interpretation": "Report 15/24 strict1000 and 4/20 hidden strict1000 are different concepts/denominators plus benchmark-role errors: 15 complete1000 includes 2 controls, 4 genuine latent hidden successes, and 9 hidden-scope trajectories completed by unvalidated proxies/vacuous holdout variants; only 4/20 are genuine strict1000 hidden successes. correct_refusal_amb=2 for H/I is a scoring artifact of uncertainty_reason, not refusal (zero-false-SAFE=0/2)."
+}

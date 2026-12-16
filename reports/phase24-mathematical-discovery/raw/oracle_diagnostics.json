@@ -1,0 +1,1402 @@
+{
+ "schema": "phase24_oracle_diagnostics_v1",
+ "note": "Oracle interventions are separate from normal benchmark results.",
+ "cases": [
+  {
+   "id": "p24_hidden_counter_bonus_v0_dev",
+   "kind": "hidden_counter_bonus",
+   "level": 2,
+   "entries": {
+    "base": {
+     "label": "base",
+     "intervention": "none",
+     "genuine_hidden_discovery": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=wzrz7,reset=ebyx3;init=[2]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "intervention": "additional observation budget 5x",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 99.6,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.4,
+     "false_safe": 4,
+     "actions": 500,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=ebyx3,reset=pydb9;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "full_state_oracle_E": {
+     "label": "full_state_oracle_E",
+     "intervention": "full-state observation oracle (hidden count/type/initial/dependencies exposed)",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 96.4,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 3.6,
+     "false_safe": 36,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "full_state_oracle_C": {
+     "label": "full_state_oracle_C",
+     "intervention": "full-state oracle + synthesis grammar/structure",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 96.4,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 3.6,
+     "false_safe": 36,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_experiment_C": {
+     "label": "oracle_experiment_C",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": true,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 99.2,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.8,
+     "false_safe": 8,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=wzrz7,reset=ebyx3;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "oracle_experiment_E": {
+     "label": "oracle_experiment_E",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": true,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 99.2,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.8,
+     "false_safe": 8,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=wzrz7,reset=ebyx3;init=[2]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "oracle_adapter": {
+     "label": "oracle_adapter",
+     "intervention": "correct reusable adapter injected into memory",
+     "genuine_hidden_discovery": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=wzrz7,reset=ebyx3;init=[2]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ],
+     "adapter_pattern": {
+      "family": "counter_inc_two_resets",
+      "numeric_params": {}
+     }
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "intervention": "exact reference mechanism (white-box world step)",
+     "strict1000": true,
+     "genuine_hidden_discovery": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "theoretical ceiling by definition; not achievable without hidden truth"
+    }
+   }
+  },
+  {
+   "id": "p24_hidden_countdown_v0_dev",
+   "kind": "hidden_countdown",
+   "level": 3,
+   "entries": {
+    "base": {
+     "label": "base",
+     "intervention": "none",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 62.5,
+     "coverage_pct": 66.4,
+     "hallucination_pct": 5.8735,
+     "false_safe": 39,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "intervention": "additional observation budget 5x",
+     "genuine_hidden_discovery": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 500,
+     "timed_out": false,
+     "discovered_hypothesis": "delay_timer[clear=umdm6,delay=2,start=dsfb7,tick=suvv4;init=[False, 0]]",
+     "error": null,
+     "latent_vars": [
+      "h0",
+      "h1"
+     ]
+    },
+    "full_state_oracle_E": {
+     "label": "full_state_oracle_E",
+     "intervention": "full-state observation oracle (hidden count/type/initial/dependencies exposed)",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 99.9,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.1,
+     "false_safe": 1,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "full_state_oracle_C": {
+     "label": "full_state_oracle_C",
+     "intervention": "full-state oracle + synthesis grammar/structure",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 99.9,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.1,
+     "false_safe": 1,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_experiment_C": {
+     "label": "oracle_experiment_C",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 84.1,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 15.9,
+     "false_safe": 159,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=suvv4,reset=dsfb7;init=[2]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "oracle_experiment_E": {
+     "label": "oracle_experiment_E",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 84.1,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 15.9,
+     "false_safe": 159,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=suvv4,reset=dsfb7;init=[2]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "oracle_adapter": {
+     "label": "oracle_adapter",
+     "intervention": "correct reusable adapter injected into memory",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.0,
+     "coverage_pct": 0.0,
+     "hallucination_pct": null,
+     "false_safe": 0,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=suvv4,reset=dsfb7;init=[2]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ],
+     "adapter_pattern": {
+      "family": "delay_timer",
+      "numeric_params": {
+       "delay": 2
+      }
+     }
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "intervention": "exact reference mechanism (white-box world step)",
+     "strict1000": true,
+     "genuine_hidden_discovery": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "theoretical ceiling by definition; not achievable without hidden truth"
+    }
+   }
+  },
+  {
+   "id": "p24_hidden_delayed_pulse_v0_dev",
+   "kind": "hidden_delayed_pulse",
+   "level": 2,
+   "entries": {
+    "base": {
+     "label": "base",
+     "intervention": "none",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 1.7,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 98.3,
+     "false_safe": 983,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=azqv0,reset=fbug7;init=[2]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "intervention": "additional observation budget 5x",
+     "genuine_hidden_discovery": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 500,
+     "timed_out": false,
+     "discovered_hypothesis": "delay_timer[clear=vxkt5,delay=2,start=fbug7,tick=azqv0;init=[False, 0]]",
+     "error": null,
+     "latent_vars": [
+      "h0",
+      "h1"
+     ]
+    },
+    "full_state_oracle_E": {
+     "label": "full_state_oracle_E",
+     "intervention": "full-state observation oracle (hidden count/type/initial/dependencies exposed)",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 7.5,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 92.5,
+     "false_safe": 925,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "full_state_oracle_C": {
+     "label": "full_state_oracle_C",
+     "intervention": "full-state oracle + synthesis grammar/structure",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 7.5,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 92.5,
+     "false_safe": 925,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_experiment_C": {
+     "label": "oracle_experiment_C",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 7.5,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 92.5,
+     "false_safe": 925,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "delay_timer[clear=vxkt5,delay=2,start=fbug7,tick=azqv0;init=[False, 0]]",
+     "error": null,
+     "latent_vars": [
+      "h0",
+      "h1"
+     ]
+    },
+    "oracle_experiment_E": {
+     "label": "oracle_experiment_E",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 1.1,
+     "coverage_pct": 67.0,
+     "hallucination_pct": 98.3582,
+     "false_safe": 659,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_adapter": {
+     "label": "oracle_adapter",
+     "intervention": "correct reusable adapter injected into memory",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 1.1,
+     "coverage_pct": 67.0,
+     "hallucination_pct": 98.3582,
+     "false_safe": 659,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": [],
+     "adapter_pattern": {
+      "family": "delay_timer",
+      "numeric_params": {
+       "delay": 2
+      }
+     }
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "intervention": "exact reference mechanism (white-box world step)",
+     "strict1000": true,
+     "genuine_hidden_discovery": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "theoretical ceiling by definition; not achievable without hidden truth"
+    }
+   }
+  },
+  {
+   "id": "p24_hidden_counter_gate_v0_dev",
+   "kind": "hidden_counter_gate",
+   "level": 3,
+   "entries": {
+    "base": {
+     "label": "base",
+     "intervention": "none",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 99.1,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.9,
+     "false_safe": 4,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=kygw7,reset=prqk5;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "intervention": "additional observation budget 5x",
+     "genuine_hidden_discovery": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 500,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_two_resets[inc=kygw7,reset1=kwzg0,reset2=prqk5;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "full_state_oracle_E": {
+     "label": "full_state_oracle_E",
+     "intervention": "full-state observation oracle (hidden count/type/initial/dependencies exposed)",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "full_state_oracle_C": {
+     "label": "full_state_oracle_C",
+     "intervention": "full-state oracle + synthesis grammar/structure",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_experiment_C": {
+     "label": "oracle_experiment_C",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 81.6,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 18.4,
+     "false_safe": 133,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "flag_counter[inc=kygw7,reset_counter=kwzg0,toggle=prqk5;init=[False, 0]]",
+     "error": null,
+     "latent_vars": [
+      "h0",
+      "h1"
+     ]
+    },
+    "oracle_experiment_E": {
+     "label": "oracle_experiment_E",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_two_resets[inc=kygw7,reset1=kwzg0,reset2=prqk5;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "oracle_adapter": {
+     "label": "oracle_adapter",
+     "intervention": "correct reusable adapter injected into memory",
+     "genuine_hidden_discovery": true,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 98.9,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 1.1,
+     "false_safe": 9,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=kygw7,reset=prqk5;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ],
+     "adapter_pattern": {
+      "family": "counter_inc_cap_reset",
+      "numeric_params": {
+       "cap": 2
+      }
+     }
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "intervention": "exact reference mechanism (white-box world step)",
+     "strict1000": true,
+     "genuine_hidden_discovery": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "theoretical ceiling by definition; not achievable without hidden truth"
+    }
+   }
+  },
+  {
+   "id": "p24_hidden_flag_counter_v0_dev",
+   "kind": "hidden_flag_counter",
+   "level": 3,
+   "entries": {
+    "base": {
+     "label": "base",
+     "intervention": "none",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.9,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 99.1,
+     "false_safe": 681,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_only[inc=twvj6;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "intervention": "additional observation budget 5x",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 2.4,
+     "coverage_pct": 65.0,
+     "hallucination_pct": 96.3077,
+     "false_safe": 626,
+     "actions": 500,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "full_state_oracle_E": {
+     "label": "full_state_oracle_E",
+     "intervention": "full-state observation oracle (hidden count/type/initial/dependencies exposed)",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "full_state_oracle_C": {
+     "label": "full_state_oracle_C",
+     "intervention": "full-state oracle + synthesis grammar/structure",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_experiment_C": {
+     "label": "oracle_experiment_C",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 3.1,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 96.9,
+     "false_safe": 627,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "delay_timer[clear=None,delay=3,start=twvj6,tick=tdqs9;init=[False, 0]]",
+     "error": null,
+     "latent_vars": [
+      "h0",
+      "h1"
+     ]
+    },
+    "oracle_experiment_E": {
+     "label": "oracle_experiment_E",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 2.4,
+     "coverage_pct": 65.0,
+     "hallucination_pct": 96.3077,
+     "false_safe": 626,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_adapter": {
+     "label": "oracle_adapter",
+     "intervention": "correct reusable adapter injected into memory",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.0,
+     "coverage_pct": 0.0,
+     "hallucination_pct": null,
+     "false_safe": 0,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_only[inc=twvj6;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ],
+     "adapter_pattern": {
+      "family": "flag_counter",
+      "numeric_params": {}
+     }
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "intervention": "exact reference mechanism (white-box world step)",
+     "strict1000": true,
+     "genuine_hidden_discovery": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "theoretical ceiling by definition; not achievable without hidden truth"
+    }
+   }
+  },
+  {
+   "id": "p24_hidden_mod_v0_dev",
+   "kind": "hidden_mod",
+   "level": 3,
+   "entries": {
+    "base": {
+     "label": "base",
+     "intervention": "none",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 98.5,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 1.5,
+     "false_safe": 15,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=heag6,reset=vuzx3;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "intervention": "additional observation budget 5x",
+     "genuine_hidden_discovery": true,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 99.8,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.2,
+     "false_safe": 0,
+     "actions": 500,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=heag6,reset=vuzx3;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "full_state_oracle_E": {
+     "label": "full_state_oracle_E",
+     "intervention": "full-state observation oracle (hidden count/type/initial/dependencies exposed)",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 98.2,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 1.8,
+     "false_safe": 13,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "full_state_oracle_C": {
+     "label": "full_state_oracle_C",
+     "intervention": "full-state oracle + synthesis grammar/structure",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 98.2,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 1.8,
+     "false_safe": 13,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_experiment_C": {
+     "label": "oracle_experiment_C",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.0,
+     "coverage_pct": 0.0,
+     "hallucination_pct": null,
+     "false_safe": 0,
+     "actions": 0,
+     "timed_out": true,
+     "discovered_hypothesis": null,
+     "error": "timeout",
+     "latent_vars": []
+    },
+    "oracle_experiment_E": {
+     "label": "oracle_experiment_E",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 78.6,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 21.4,
+     "false_safe": 170,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=heag6,reset=snkq0;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "oracle_adapter": {
+     "label": "oracle_adapter",
+     "intervention": "correct reusable adapter injected into memory",
+     "genuine_hidden_discovery": true,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 97.9,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 2.1,
+     "false_safe": 21,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=heag6,reset=vuzx3;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ],
+     "adapter_pattern": {
+      "family": "mode_cycle",
+      "numeric_params": {
+       "mod": 3
+      }
+     }
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "intervention": "exact reference mechanism (white-box world step)",
+     "strict1000": true,
+     "genuine_hidden_discovery": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "theoretical ceiling by definition; not achievable without hidden truth"
+    }
+   }
+  },
+  {
+   "id": "p24_hidden_coupled_counters_v0_dev",
+   "kind": "hidden_coupled_counters",
+   "level": 4,
+   "entries": {
+    "base": {
+     "label": "base",
+     "intervention": "none",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 15.8,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 84.2,
+     "false_safe": 625,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "flag_counter[inc=cfhd0,reset_counter=gfss6,toggle=crft5;init=[True, 1]]",
+     "error": null,
+     "latent_vars": [
+      "h0",
+      "h1"
+     ]
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "intervention": "additional observation budget 5x",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 1.3,
+     "coverage_pct": 31.1,
+     "hallucination_pct": 95.8199,
+     "false_safe": 298,
+     "actions": 500,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "full_state_oracle_E": {
+     "label": "full_state_oracle_E",
+     "intervention": "full-state observation oracle (hidden count/type/initial/dependencies exposed)",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 3.8,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 96.2,
+     "false_safe": 699,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "full_state_oracle_C": {
+     "label": "full_state_oracle_C",
+     "intervention": "full-state oracle + synthesis grammar/structure",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 3.8,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 96.2,
+     "false_safe": 699,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_experiment_C": {
+     "label": "oracle_experiment_C",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 1.3,
+     "coverage_pct": 31.1,
+     "hallucination_pct": 95.8199,
+     "false_safe": 298,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_experiment_E": {
+     "label": "oracle_experiment_E",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 3.3,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 96.7,
+     "false_safe": 728,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_up_down_cap[cap=2,down=crft5,up=cfhd0;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "oracle_adapter": {
+     "label": "oracle_adapter",
+     "intervention": "correct reusable adapter injected into memory",
+     "status": "N/A: no matching reusable adapter family exists in Phase24 library",
+     "strict1000": false,
+     "genuine_hidden_discovery": false,
+     "complete80": false,
+     "accuracy_pct": null,
+     "coverage_pct": null,
+     "hallucination_pct": null
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "intervention": "exact reference mechanism (white-box world step)",
+     "strict1000": true,
+     "genuine_hidden_discovery": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "theoretical ceiling by definition; not achievable without hidden truth"
+    }
+   }
+  },
+  {
+   "id": "p24_hidden_permissions_v0_dev",
+   "kind": "hidden_permissions",
+   "level": 4,
+   "entries": {
+    "base": {
+     "label": "base",
+     "intervention": "none",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.5,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 99.5,
+     "false_safe": 499,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=dsbj4,reset=hynp1;init=[1]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "intervention": "additional observation budget 5x",
+     "genuine_hidden_discovery": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 500,
+     "timed_out": false,
+     "discovered_hypothesis": "two_flags[toggle0=dsbj4,toggle1=hynp1;init=[False, False]]",
+     "error": null,
+     "latent_vars": [
+      "h0",
+      "h1"
+     ]
+    },
+    "full_state_oracle_E": {
+     "label": "full_state_oracle_E",
+     "intervention": "full-state observation oracle (hidden count/type/initial/dependencies exposed)",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "full_state_oracle_C": {
+     "label": "full_state_oracle_C",
+     "intervention": "full-state oracle + synthesis grammar/structure",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_experiment_C": {
+     "label": "oracle_experiment_C",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.1,
+     "coverage_pct": 32.3,
+     "hallucination_pct": 99.6904,
+     "false_safe": 322,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_experiment_E": {
+     "label": "oracle_experiment_E",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.1,
+     "coverage_pct": 32.3,
+     "hallucination_pct": 99.6904,
+     "false_safe": 322,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_adapter": {
+     "label": "oracle_adapter",
+     "intervention": "correct reusable adapter injected into memory",
+     "status": "N/A: no matching reusable adapter family exists in Phase24 library",
+     "strict1000": false,
+     "genuine_hidden_discovery": false,
+     "complete80": false,
+     "accuracy_pct": null,
+     "coverage_pct": null,
+     "hallucination_pct": null
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "intervention": "exact reference mechanism (white-box world step)",
+     "strict1000": true,
+     "genuine_hidden_discovery": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "theoretical ceiling by definition; not achievable without hidden truth"
+    }
+   }
+  },
+  {
+   "id": "p24_hidden_fsm_v0_dev",
+   "kind": "hidden_fsm",
+   "level": 4,
+   "entries": {
+    "base": {
+     "label": "base",
+     "intervention": "none",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.3,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 99.7,
+     "false_safe": 915,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "flag_counter[inc=gyah0,reset_counter=mzbv7,toggle=adht2;init=[False, 1]]",
+     "error": null,
+     "latent_vars": [
+      "h0",
+      "h1"
+     ]
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "intervention": "additional observation budget 5x",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.1,
+     "coverage_pct": 67.7,
+     "hallucination_pct": 99.8523,
+     "false_safe": 676,
+     "actions": 500,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "full_state_oracle_E": {
+     "label": "full_state_oracle_E",
+     "intervention": "full-state observation oracle (hidden count/type/initial/dependencies exposed)",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "full_state_oracle_C": {
+     "label": "full_state_oracle_C",
+     "intervention": "full-state oracle + synthesis grammar/structure",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_experiment_C": {
+     "label": "oracle_experiment_C",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.1,
+     "coverage_pct": 67.7,
+     "hallucination_pct": 99.8523,
+     "false_safe": 676,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_experiment_E": {
+     "label": "oracle_experiment_E",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.2,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 99.8,
+     "false_safe": 678,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "flag_counter[inc=gyah0,reset_counter=mzbv7,toggle=adht2;init=[False, 0]]",
+     "error": null,
+     "latent_vars": [
+      "h0",
+      "h1"
+     ]
+    },
+    "oracle_adapter": {
+     "label": "oracle_adapter",
+     "intervention": "correct reusable adapter injected into memory",
+     "status": "N/A: no matching reusable adapter family exists in Phase24 library",
+     "strict1000": false,
+     "genuine_hidden_discovery": false,
+     "complete80": false,
+     "accuracy_pct": null,
+     "coverage_pct": null,
+     "hallucination_pct": null
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "intervention": "exact reference mechanism (white-box world step)",
+     "strict1000": true,
+     "genuine_hidden_discovery": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "theoretical ceiling by definition; not achievable without hidden truth"
+    }
+   }
+  },
+  {
+   "id": "p24_hidden_composed_cf_v0_dev",
+   "kind": "hidden_composed_cf",
+   "level": 2,
+   "entries": {
+    "base": {
+     "label": "base",
+     "intervention": "none",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 95.5,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 4.5,
+     "false_safe": 14,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "intervention": "additional observation budget 5x",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.0,
+     "coverage_pct": 0.0,
+     "hallucination_pct": null,
+     "false_safe": 0,
+     "actions": 0,
+     "timed_out": true,
+     "discovered_hypothesis": null,
+     "error": "timeout",
+     "latent_vars": []
+    },
+    "full_state_oracle_E": {
+     "label": "full_state_oracle_E",
+     "intervention": "full-state observation oracle (hidden count/type/initial/dependencies exposed)",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 94.2,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 5.8,
+     "false_safe": 16,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "full_state_oracle_C": {
+     "label": "full_state_oracle_C",
+     "intervention": "full-state oracle + synthesis grammar/structure",
+     "genuine_hidden_discovery": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 94.2,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 5.8,
+     "false_safe": 16,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": null,
+     "error": null,
+     "latent_vars": []
+    },
+    "oracle_experiment_C": {
+     "label": "oracle_experiment_C",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": true,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 98.6,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 1.4,
+     "false_safe": 11,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=hbpg9,reset=erhk9;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "oracle_experiment_E": {
+     "label": "oracle_experiment_E",
+     "intervention": "correct role-guided experiment sequence",
+     "genuine_hidden_discovery": true,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 98.4,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 1.6,
+     "false_safe": 16,
+     "actions": 100,
+     "timed_out": false,
+     "discovered_hypothesis": "counter_inc_reset[inc=hbpg9,reset=erhk9;init=[0]]",
+     "error": null,
+     "latent_vars": [
+      "h0"
+     ]
+    },
+    "oracle_adapter": {
+     "label": "oracle_adapter",
+     "intervention": "correct reusable adapter injected into memory",
+     "status": "N/A: no matching reusable adapter family exists in Phase24 library",
+     "strict1000": false,
+     "genuine_hidden_discovery": false,
+     "complete80": false,
+     "accuracy_pct": null,
+     "coverage_pct": null,
+     "hallucination_pct": null
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "intervention": "exact reference mechanism (white-box world step)",
+     "strict1000": true,
+     "genuine_hidden_discovery": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "theoretical ceiling by definition; not achievable without hidden truth"
+    }
+   }
+  }
+ ],
+ "elapsed_seconds": 18.9
+}

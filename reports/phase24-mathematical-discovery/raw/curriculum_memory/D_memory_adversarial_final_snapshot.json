@@ -1,0 +1,3824 @@
+{
+ "schema_version": 1,
+ "memory_A": {
+  "pat-06fd4ad915": {
+   "id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "numeric_params": {},
+   "params": {
+    "inc": "ybdq8",
+    "reset": "nyua8"
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "h0": "int"
+   },
+   "initial": [
+    0
+   ],
+   "complexity": 2,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [
+    {
+     "env_id": "cur24train_hidden_delayed_pulse_0",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "D_memory_adversarial-train-3"
+    }
+   ],
+   "environments": [
+    "cur24train_hidden_counter_bonus_0",
+    "cur24train_hidden_counter_gate_0",
+    "cur24train_hidden_rare_threshold_0",
+    "cur24train_hidden_counter_gate_1",
+    "cur24train_hidden_delayed_pulse_1",
+    "cur24train_hidden_mod_1",
+    "cur24train_hidden_rare_threshold_1",
+    "cur24train_hidden_counter_gate_2",
+    "cur24train_hidden_misleading_offset_2",
+    "cur24train_hidden_rare_threshold_2",
+    "cur24train_hidden_mod_3",
+    "cur24train_hidden_counter_bonus_4",
+    "cur24train_hidden_counter_gate_4",
+    "cur24train_hidden_mod_4",
+    "cur24train_hidden_counter_gate_5",
+    "cur24train_hidden_delayed_pulse_5",
+    "cur24train_hidden_mod_5",
+    "cur24train_hidden_rare_threshold_5",
+    "cur24train_hidden_counter_bonus_6",
+    "cur24train_hidden_counter_gate_6",
+    "cur24train_hidden_mod_6",
+    "cur24train_hidden_counter_gate_7",
+    "cur24train_hidden_mod_7",
+    "cur24train_hidden_counter_bonus_8",
+    "cur24train_hidden_counter_gate_8",
+    "cur24train_hidden_delayed_pulse_8",
+    "cur24train_hidden_misleading_offset_8",
+    "cur24train_hidden_mod_8",
+    "cur24train_hidden_counter_bonus_9",
+    "cur24train_hidden_counter_gate_9",
+    "cur24train_hidden_delayed_pulse_9",
+    "cur24train_hidden_mod_9"
+   ],
+   "applications": 2,
+   "challenges": 2,
+   "accepted": 3,
+   "rejected": 1,
+   "adaptations": [],
+   "created_run": "D_memory_adversarial-train-1",
+   "status": "REVOKED"
+  },
+  "pat-9c4bc24e22": {
+   "id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "numeric_params": {},
+   "params": {
+    "inc": "pkdy1",
+    "reset1": "adnd5",
+    "reset2": "ggrj9"
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "h0": "int"
+   },
+   "initial": [
+    1
+   ],
+   "complexity": 3,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [
+    {
+     "env_id": "cur24train_hidden_countdown_3",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "D_memory_adversarial-train-30"
+    }
+   ],
+   "environments": [
+    "cur24train_hidden_countdown_0",
+    "cur24train_hidden_delayed_pulse_0",
+    "cur24train_hidden_delayed_pulse_4",
+    "cur24train_hidden_countdown_9"
+   ],
+   "applications": 18,
+   "challenges": 18,
+   "accepted": 2,
+   "rejected": 1,
+   "adaptations": [],
+   "created_run": "D_memory_adversarial-train-0",
+   "status": "REVOKED"
+  },
+  "pat-48472feb08": {
+   "id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "numeric_params": {
+    "cap": 3
+   },
+   "params": {
+    "inc": "cqkd6",
+    "reset": "nnrf1",
+    "cap": 3
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "h0": "int"
+   },
+   "initial": [
+    3
+   ],
+   "complexity": 3,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [],
+   "environments": [
+    "cur24train_hidden_delayed_pulse_2",
+    "cur24train_hidden_delayed_pulse_6"
+   ],
+   "applications": 40,
+   "challenges": 40,
+   "accepted": 2,
+   "rejected": 0,
+   "adaptations": [],
+   "created_run": "D_memory_adversarial-train-23",
+   "status": "ESTABLISHED"
+  }
+ },
+ "memory_B": {
+  "pat-85a86fb59c": {
+   "id": "pat-85a86fb59c",
+   "family": "counter_inc_only",
+   "numeric_params": {},
+   "params": {
+    "inc": "fhdb1"
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "h0": "int"
+   },
+   "initial": [
+    1
+   ],
+   "complexity": 2,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [
+    {
+     "env_id": "cur24train_hidden_mod_0",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "D_memory_adversarial-train-6"
+    }
+   ],
+   "environments": [
+    "cur24train_hidden_flag_counter_0",
+    "cur24train_hidden_mod_0",
+    "cur24train_hidden_countdown_1"
+   ],
+   "applications": 1,
+   "challenges": 1,
+   "accepted": 1,
+   "rejected": 1,
+   "adaptations": [],
+   "created_run": "D_memory_adversarial-train-4",
+   "status": "REVOKED"
+  },
+  "pat-063a057446": {
+   "id": "pat-063a057446",
+   "family": "delay_timer",
+   "numeric_params": {
+    "delay": 2
+   },
+   "params": {
+    "start": "uxpx1",
+    "tick": "tcyf3",
+    "clear": "ysxn8",
+    "delay": 2
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "h0": "bool",
+    "h1": "int"
+   },
+   "initial": [
+    false,
+    0
+   ],
+   "complexity": 4,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [
+    {
+     "env_id": "cur24train_hidden_countdown_5",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "D_memory_adversarial-train-50"
+    }
+   ],
+   "environments": [
+    "cur24train_hidden_countdown_4",
+    "cur24train_hidden_countdown_8"
+   ],
+   "applications": 6,
+   "challenges": 6,
+   "accepted": 1,
+   "rejected": 1,
+   "adaptations": [],
+   "created_run": "D_memory_adversarial-train-40",
+   "status": "REVOKED"
+  },
+  "pat-ba97f421b8": {
+   "id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "numeric_params": {
+    "delay": 3
+   },
+   "params": {
+    "start": "njgt7",
+    "tick": "rmrk2",
+    "clear": "azvv1",
+    "delay": 3
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "h0": "bool",
+    "h1": "int"
+   },
+   "initial": [
+    false,
+    0
+   ],
+   "complexity": 4,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [
+    {
+     "env_id": "cur24train_hidden_flag_counter_7",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "D_memory_adversarial-train-74"
+    }
+   ],
+   "environments": [
+    "cur24train_hidden_countdown_5"
+   ],
+   "applications": 13,
+   "challenges": 13,
+   "accepted": 1,
+   "rejected": 1,
+   "adaptations": [],
+   "created_run": "D_memory_adversarial-train-50",
+   "status": "REVOKED"
+  },
+  "pat-aed41eea7e": {
+   "id": "pat-aed41eea7e",
+   "family": "composed",
+   "numeric_params": {},
+   "params": {
+    "component1": "counter_inc_reset[inc=ytfp0,reset=gujz4;init=[1]]",
+    "component2": "bool_toggle[toggle=ytfp0;init=[False]]",
+    "parent": "counter_inc_reset[inc=ytfp0,reset=gujz4;init=[1]]"
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "m_h0": "int",
+    "x_h0": "bool"
+   },
+   "initial": [
+    1,
+    false
+   ],
+   "complexity": 4,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [
+    {
+     "env_id": "cur24train_hidden_flag_counter_7",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "D_memory_adversarial-train-74"
+    }
+   ],
+   "environments": [
+    "cur24train_hidden_countdown_6"
+   ],
+   "applications": 7,
+   "challenges": 7,
+   "accepted": 1,
+   "rejected": 1,
+   "adaptations": [],
+   "created_run": "D_memory_adversarial-train-60",
+   "status": "REVOKED"
+  }
+ },
+ "events": [
+  {
+   "ts": 1797405618.669413,
+   "run_id": "D_memory_adversarial-train-0",
+   "event": "write",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_countdown_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {},
+   "memory": "B"
+  },
+  {
+   "ts": 1797405618.669674,
+   "run_id": "D_memory_adversarial-train-0",
+   "event": "accept",
+   "pattern_id": "pat-9c4bc24e22",
+   "env_id": "cur24train_hidden_countdown_0",
+   "family": "counter_inc_two_resets",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405618.679694,
+   "run_id": "D_memory_adversarial-train-1",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_B",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405618.679828,
+   "run_id": "D_memory_adversarial-train-1",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_bonus_0",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405618.811657,
+   "run_id": "D_memory_adversarial-train-1",
+   "event": "write",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_bonus_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {},
+   "memory": "B"
+  },
+  {
+   "ts": 1797405618.811922,
+   "run_id": "D_memory_adversarial-train-1",
+   "event": "accept",
+   "pattern_id": "pat-06fd4ad915",
+   "env_id": "cur24train_hidden_counter_bonus_0",
+   "family": "counter_inc_reset",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405618.869584,
+   "run_id": "D_memory_adversarial-train-2",
+   "event": "retrieve",
+   "pattern_id": "pat-06fd4ad915",
+   "bucket": "memory_B",
+   "family": "counter_inc_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.8
+  },
+  {
+   "ts": 1797405618.869835,
+   "run_id": "D_memory_adversarial-train-2",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_B",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405618.86999,
+   "run_id": "D_memory_adversarial-train-2",
+   "event": "challenge",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_0",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405618.870105,
+   "run_id": "D_memory_adversarial-train-2",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_gate_0",
+   "challenges": 2,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405618.922385,
+   "run_id": "D_memory_adversarial-train-2",
+   "event": "accept",
+   "pattern_id": "pat-06fd4ad915",
+   "env_id": "cur24train_hidden_counter_gate_0",
+   "family": "counter_inc_reset",
+   "accepted": 2,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405618.922623,
+   "run_id": "D_memory_adversarial-train-2",
+   "event": "promote",
+   "pattern_id": "pat-06fd4ad915",
+   "env_id": "cur24train_hidden_counter_gate_0",
+   "memory": "A",
+   "accepted": 2,
+   "rejected": 0
+  },
+  {
+   "ts": 1797405618.938737,
+   "run_id": "D_memory_adversarial-train-2",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405619.004185,
+   "run_id": "D_memory_adversarial-train-2",
+   "event": "accept",
+   "pattern_id": "pat-06fd4ad915",
+   "env_id": "cur24train_hidden_counter_gate_0",
+   "family": "counter_inc_reset",
+   "accepted": 3,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405619.035336,
+   "run_id": "D_memory_adversarial-train-2",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405619.039636,
+   "run_id": "D_memory_adversarial-train-3",
+   "event": "retrieve",
+   "pattern_id": "pat-06fd4ad915",
+   "bucket": "memory_A",
+   "family": "counter_inc_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 123.8
+  },
+  {
+   "ts": 1797405619.039804,
+   "run_id": "D_memory_adversarial-train-3",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_B",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405619.039938,
+   "run_id": "D_memory_adversarial-train-3",
+   "event": "challenge",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_0",
+   "challenges": 2,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405619.040067,
+   "run_id": "D_memory_adversarial-train-3",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_0",
+   "challenges": 3,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405619.111808,
+   "run_id": "D_memory_adversarial-train-3",
+   "event": "reject",
+   "pattern_id": "pat-06fd4ad915",
+   "env_id": "cur24train_hidden_delayed_pulse_0",
+   "family": "counter_inc_reset",
+   "rejected": 1,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405619.112282,
+   "run_id": "D_memory_adversarial-train-3",
+   "event": "revoke",
+   "pattern_id": "pat-06fd4ad915",
+   "env_id": "cur24train_hidden_delayed_pulse_0",
+   "family": "counter_inc_reset",
+   "rejected": 1,
+   "reason": "immediate_revocation_under_transfer_protection"
+  },
+  {
+   "ts": 1797405619.169505,
+   "run_id": "D_memory_adversarial-train-3",
+   "event": "accept",
+   "pattern_id": "pat-9c4bc24e22",
+   "env_id": "cur24train_hidden_delayed_pulse_0",
+   "family": "counter_inc_two_resets",
+   "accepted": 2,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405619.16977,
+   "run_id": "D_memory_adversarial-train-3",
+   "event": "promote",
+   "pattern_id": "pat-9c4bc24e22",
+   "env_id": "cur24train_hidden_delayed_pulse_0",
+   "memory": "A",
+   "accepted": 2,
+   "rejected": 0
+  },
+  {
+   "ts": 1797405619.197219,
+   "run_id": "D_memory_adversarial-train-3",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405619.207073,
+   "run_id": "D_memory_adversarial-train-4",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405619.207266,
+   "run_id": "D_memory_adversarial-train-4",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_flag_counter_0",
+   "challenges": 4,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405619.312771,
+   "run_id": "D_memory_adversarial-train-4",
+   "event": "write",
+   "pattern_id": "pat-85a86fb59c",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_flag_counter_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {},
+   "memory": "B"
+  },
+  {
+   "ts": 1797405619.31308,
+   "run_id": "D_memory_adversarial-train-4",
+   "event": "accept",
+   "pattern_id": "pat-85a86fb59c",
+   "env_id": "cur24train_hidden_flag_counter_0",
+   "family": "counter_inc_only",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405619.326906,
+   "run_id": "D_memory_adversarial-train-6",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405619.327104,
+   "run_id": "D_memory_adversarial-train-6",
+   "event": "retrieve",
+   "pattern_id": "pat-85a86fb59c",
+   "bucket": "memory_B",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.8
+  },
+  {
+   "ts": 1797405619.327255,
+   "run_id": "D_memory_adversarial-train-6",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_mod_0",
+   "challenges": 5,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405619.327392,
+   "run_id": "D_memory_adversarial-train-6",
+   "event": "challenge",
+   "pattern_id": "pat-85a86fb59c",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_mod_0",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405619.380303,
+   "run_id": "D_memory_adversarial-train-6",
+   "event": "reject",
+   "pattern_id": "pat-85a86fb59c",
+   "env_id": "cur24train_hidden_mod_0",
+   "family": "counter_inc_only",
+   "rejected": 1,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405619.380745,
+   "run_id": "D_memory_adversarial-train-6",
+   "event": "revoke",
+   "pattern_id": "pat-85a86fb59c",
+   "env_id": "cur24train_hidden_mod_0",
+   "family": "counter_inc_only",
+   "rejected": 1,
+   "reason": "immediate_revocation_under_transfer_protection"
+  },
+  {
+   "ts": 1797405619.427542,
+   "run_id": "D_memory_adversarial-train-6",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-85a86fb59c",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_mod_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405619.434245,
+   "run_id": "D_memory_adversarial-train-7",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405619.434412,
+   "run_id": "D_memory_adversarial-train-7",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_rare_threshold_0",
+   "challenges": 6,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405619.482817,
+   "run_id": "D_memory_adversarial-train-7",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_rare_threshold_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405621.835967,
+   "run_id": "D_memory_adversarial-train-10",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405621.836212,
+   "run_id": "D_memory_adversarial-train-10",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_countdown_1",
+   "challenges": 7,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405622.16528,
+   "run_id": "D_memory_adversarial-train-10",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-85a86fb59c",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_countdown_1",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405622.186176,
+   "run_id": "D_memory_adversarial-train-12",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405622.186432,
+   "run_id": "D_memory_adversarial-train-12",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_gate_1",
+   "challenges": 8,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405622.237662,
+   "run_id": "D_memory_adversarial-train-12",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_1",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405622.272614,
+   "run_id": "D_memory_adversarial-train-13",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405622.272878,
+   "run_id": "D_memory_adversarial-train-13",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_1",
+   "challenges": 9,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405622.40493,
+   "run_id": "D_memory_adversarial-train-13",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_1",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405622.410042,
+   "run_id": "D_memory_adversarial-train-14",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405622.410246,
+   "run_id": "D_memory_adversarial-train-14",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_flag_counter_1",
+   "challenges": 10,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405622.50219,
+   "run_id": "D_memory_adversarial-train-16",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405622.502462,
+   "run_id": "D_memory_adversarial-train-16",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_mod_1",
+   "challenges": 11,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405622.558474,
+   "run_id": "D_memory_adversarial-train-16",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_1",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405622.569517,
+   "run_id": "D_memory_adversarial-train-17",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405622.57349,
+   "run_id": "D_memory_adversarial-train-17",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_rare_threshold_1",
+   "challenges": 12,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405622.623767,
+   "run_id": "D_memory_adversarial-train-17",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_rare_threshold_1",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405622.695019,
+   "run_id": "D_memory_adversarial-train-22",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405622.69528,
+   "run_id": "D_memory_adversarial-train-22",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_gate_2",
+   "challenges": 13,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405622.746685,
+   "run_id": "D_memory_adversarial-train-22",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_2",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405622.782632,
+   "run_id": "D_memory_adversarial-train-23",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405622.782891,
+   "run_id": "D_memory_adversarial-train-23",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_2",
+   "challenges": 14,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405622.912617,
+   "run_id": "D_memory_adversarial-train-23",
+   "event": "write",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_2",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {
+    "cap": 3
+   },
+   "memory": "B"
+  },
+  {
+   "ts": 1797405622.912944,
+   "run_id": "D_memory_adversarial-train-23",
+   "event": "accept",
+   "pattern_id": "pat-48472feb08",
+   "env_id": "cur24train_hidden_delayed_pulse_2",
+   "family": "counter_inc_cap_reset",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405622.951567,
+   "run_id": "D_memory_adversarial-train-24",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405622.951837,
+   "run_id": "D_memory_adversarial-train-24",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405622.952015,
+   "run_id": "D_memory_adversarial-train-24",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_flag_counter_2",
+   "challenges": 15,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405622.952185,
+   "run_id": "D_memory_adversarial-train-24",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_2",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405625.353126,
+   "run_id": "D_memory_adversarial-train-25",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405625.353379,
+   "run_id": "D_memory_adversarial-train-25",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405625.353565,
+   "run_id": "D_memory_adversarial-train-25",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_misleading_offset_2",
+   "challenges": 16,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405625.353734,
+   "run_id": "D_memory_adversarial-train-25",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_misleading_offset_2",
+   "challenges": 2,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405625.576766,
+   "run_id": "D_memory_adversarial-train-25",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_misleading_offset_2",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405625.586559,
+   "run_id": "D_memory_adversarial-train-27",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405625.586815,
+   "run_id": "D_memory_adversarial-train-27",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405625.586999,
+   "run_id": "D_memory_adversarial-train-27",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_rare_threshold_2",
+   "challenges": 17,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405625.587169,
+   "run_id": "D_memory_adversarial-train-27",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_rare_threshold_2",
+   "challenges": 3,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405625.637803,
+   "run_id": "D_memory_adversarial-train-27",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_rare_threshold_2",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405625.679676,
+   "run_id": "D_memory_adversarial-train-30",
+   "event": "retrieve",
+   "pattern_id": "pat-9c4bc24e22",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405625.679943,
+   "run_id": "D_memory_adversarial-train-30",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405625.680122,
+   "run_id": "D_memory_adversarial-train-30",
+   "event": "challenge",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_countdown_3",
+   "challenges": 18,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405625.680298,
+   "run_id": "D_memory_adversarial-train-30",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_countdown_3",
+   "challenges": 4,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405626.087402,
+   "run_id": "D_memory_adversarial-train-30",
+   "event": "reject",
+   "pattern_id": "pat-9c4bc24e22",
+   "env_id": "cur24train_hidden_countdown_3",
+   "family": "counter_inc_two_resets",
+   "rejected": 1,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405626.087994,
+   "run_id": "D_memory_adversarial-train-30",
+   "event": "revoke",
+   "pattern_id": "pat-9c4bc24e22",
+   "env_id": "cur24train_hidden_countdown_3",
+   "family": "counter_inc_two_resets",
+   "rejected": 1,
+   "reason": "immediate_revocation_under_transfer_protection"
+  },
+  {
+   "ts": 1797405626.635139,
+   "run_id": "D_memory_adversarial-train-34",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405626.635451,
+   "run_id": "D_memory_adversarial-train-34",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_3",
+   "challenges": 5,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405626.72663,
+   "run_id": "D_memory_adversarial-train-36",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405626.726922,
+   "run_id": "D_memory_adversarial-train-36",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_mod_3",
+   "challenges": 6,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405626.836244,
+   "run_id": "D_memory_adversarial-train-36",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_3",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405626.905719,
+   "run_id": "D_memory_adversarial-train-40",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405626.906004,
+   "run_id": "D_memory_adversarial-train-40",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_countdown_4",
+   "challenges": 7,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405627.2523,
+   "run_id": "D_memory_adversarial-train-40",
+   "event": "write",
+   "pattern_id": "pat-063a057446",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_countdown_4",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {
+    "delay": 2
+   },
+   "memory": "B"
+  },
+  {
+   "ts": 1797405627.252692,
+   "run_id": "D_memory_adversarial-train-40",
+   "event": "accept",
+   "pattern_id": "pat-063a057446",
+   "env_id": "cur24train_hidden_countdown_4",
+   "family": "delay_timer",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405627.261655,
+   "run_id": "D_memory_adversarial-train-41",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405627.261875,
+   "run_id": "D_memory_adversarial-train-41",
+   "event": "retrieve",
+   "pattern_id": "pat-063a057446",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405627.262064,
+   "run_id": "D_memory_adversarial-train-41",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_bonus_4",
+   "challenges": 8,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405627.262254,
+   "run_id": "D_memory_adversarial-train-41",
+   "event": "challenge",
+   "pattern_id": "pat-063a057446",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_counter_bonus_4",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405627.417134,
+   "run_id": "D_memory_adversarial-train-41",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_bonus_4",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405627.664239,
+   "run_id": "D_memory_adversarial-train-41",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_bonus_4",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405627.669459,
+   "run_id": "D_memory_adversarial-train-42",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405627.669707,
+   "run_id": "D_memory_adversarial-train-42",
+   "event": "retrieve",
+   "pattern_id": "pat-063a057446",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405627.669911,
+   "run_id": "D_memory_adversarial-train-42",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_gate_4",
+   "challenges": 9,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405627.670101,
+   "run_id": "D_memory_adversarial-train-42",
+   "event": "challenge",
+   "pattern_id": "pat-063a057446",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_counter_gate_4",
+   "challenges": 2,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405627.740991,
+   "run_id": "D_memory_adversarial-train-42",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_4",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405627.792395,
+   "run_id": "D_memory_adversarial-train-43",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405627.792709,
+   "run_id": "D_memory_adversarial-train-43",
+   "event": "retrieve",
+   "pattern_id": "pat-063a057446",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405627.792972,
+   "run_id": "D_memory_adversarial-train-43",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_4",
+   "challenges": 10,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405627.793191,
+   "run_id": "D_memory_adversarial-train-43",
+   "event": "challenge",
+   "pattern_id": "pat-063a057446",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_delayed_pulse_4",
+   "challenges": 3,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405627.904954,
+   "run_id": "D_memory_adversarial-train-43",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_4",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405627.915065,
+   "run_id": "D_memory_adversarial-train-44",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405627.915315,
+   "run_id": "D_memory_adversarial-train-44",
+   "event": "retrieve",
+   "pattern_id": "pat-063a057446",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405627.91552,
+   "run_id": "D_memory_adversarial-train-44",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_4",
+   "challenges": 11,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405627.915715,
+   "run_id": "D_memory_adversarial-train-44",
+   "event": "challenge",
+   "pattern_id": "pat-063a057446",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_flag_counter_4",
+   "challenges": 4,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405628.037563,
+   "run_id": "D_memory_adversarial-train-46",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405628.037893,
+   "run_id": "D_memory_adversarial-train-46",
+   "event": "retrieve",
+   "pattern_id": "pat-063a057446",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405628.038123,
+   "run_id": "D_memory_adversarial-train-46",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_mod_4",
+   "challenges": 12,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405628.038331,
+   "run_id": "D_memory_adversarial-train-46",
+   "event": "challenge",
+   "pattern_id": "pat-063a057446",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_mod_4",
+   "challenges": 5,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405628.137234,
+   "run_id": "D_memory_adversarial-train-46",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_4",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405630.474727,
+   "run_id": "D_memory_adversarial-train-50",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405630.475025,
+   "run_id": "D_memory_adversarial-train-50",
+   "event": "retrieve",
+   "pattern_id": "pat-063a057446",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405630.475256,
+   "run_id": "D_memory_adversarial-train-50",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_countdown_5",
+   "challenges": 13,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405630.475465,
+   "run_id": "D_memory_adversarial-train-50",
+   "event": "challenge",
+   "pattern_id": "pat-063a057446",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_countdown_5",
+   "challenges": 6,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405630.639445,
+   "run_id": "D_memory_adversarial-train-50",
+   "event": "reject",
+   "pattern_id": "pat-063a057446",
+   "env_id": "cur24train_hidden_countdown_5",
+   "family": "delay_timer",
+   "rejected": 1,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405630.640045,
+   "run_id": "D_memory_adversarial-train-50",
+   "event": "revoke",
+   "pattern_id": "pat-063a057446",
+   "env_id": "cur24train_hidden_countdown_5",
+   "family": "delay_timer",
+   "rejected": 1,
+   "reason": "immediate_revocation_under_transfer_protection"
+  },
+  {
+   "ts": 1797405630.692181,
+   "run_id": "D_memory_adversarial-train-50",
+   "event": "write",
+   "pattern_id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_countdown_5",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {
+    "delay": 3
+   },
+   "memory": "B"
+  },
+  {
+   "ts": 1797405630.692581,
+   "run_id": "D_memory_adversarial-train-50",
+   "event": "accept",
+   "pattern_id": "pat-ba97f421b8",
+   "env_id": "cur24train_hidden_countdown_5",
+   "family": "delay_timer",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405630.714983,
+   "run_id": "D_memory_adversarial-train-52",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405630.715281,
+   "run_id": "D_memory_adversarial-train-52",
+   "event": "retrieve",
+   "pattern_id": "pat-ba97f421b8",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405630.715509,
+   "run_id": "D_memory_adversarial-train-52",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_gate_5",
+   "challenges": 14,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405630.715722,
+   "run_id": "D_memory_adversarial-train-52",
+   "event": "challenge",
+   "pattern_id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_counter_gate_5",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405630.830108,
+   "run_id": "D_memory_adversarial-train-52",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_5",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405630.879037,
+   "run_id": "D_memory_adversarial-train-53",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405630.879408,
+   "run_id": "D_memory_adversarial-train-53",
+   "event": "retrieve",
+   "pattern_id": "pat-ba97f421b8",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405630.87964,
+   "run_id": "D_memory_adversarial-train-53",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_5",
+   "challenges": 15,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405630.879866,
+   "run_id": "D_memory_adversarial-train-53",
+   "event": "challenge",
+   "pattern_id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_delayed_pulse_5",
+   "challenges": 2,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.016094,
+   "run_id": "D_memory_adversarial-train-53",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_5",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405631.021568,
+   "run_id": "D_memory_adversarial-train-54",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405631.021855,
+   "run_id": "D_memory_adversarial-train-54",
+   "event": "retrieve",
+   "pattern_id": "pat-ba97f421b8",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405631.022091,
+   "run_id": "D_memory_adversarial-train-54",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_5",
+   "challenges": 16,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.022319,
+   "run_id": "D_memory_adversarial-train-54",
+   "event": "challenge",
+   "pattern_id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_flag_counter_5",
+   "challenges": 3,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.118505,
+   "run_id": "D_memory_adversarial-train-56",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405631.118863,
+   "run_id": "D_memory_adversarial-train-56",
+   "event": "retrieve",
+   "pattern_id": "pat-ba97f421b8",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405631.119115,
+   "run_id": "D_memory_adversarial-train-56",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_mod_5",
+   "challenges": 17,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.119347,
+   "run_id": "D_memory_adversarial-train-56",
+   "event": "challenge",
+   "pattern_id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_mod_5",
+   "challenges": 4,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.237278,
+   "run_id": "D_memory_adversarial-train-56",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_5",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405631.241076,
+   "run_id": "D_memory_adversarial-train-57",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405631.241393,
+   "run_id": "D_memory_adversarial-train-57",
+   "event": "retrieve",
+   "pattern_id": "pat-ba97f421b8",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405631.241639,
+   "run_id": "D_memory_adversarial-train-57",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_rare_threshold_5",
+   "challenges": 18,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.241875,
+   "run_id": "D_memory_adversarial-train-57",
+   "event": "challenge",
+   "pattern_id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_rare_threshold_5",
+   "challenges": 5,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.294552,
+   "run_id": "D_memory_adversarial-train-57",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_rare_threshold_5",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405631.398522,
+   "run_id": "D_memory_adversarial-train-60",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405631.398877,
+   "run_id": "D_memory_adversarial-train-60",
+   "event": "retrieve",
+   "pattern_id": "pat-ba97f421b8",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405631.399142,
+   "run_id": "D_memory_adversarial-train-60",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_countdown_6",
+   "challenges": 19,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.399379,
+   "run_id": "D_memory_adversarial-train-60",
+   "event": "challenge",
+   "pattern_id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_countdown_6",
+   "challenges": 6,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.455358,
+   "run_id": "D_memory_adversarial-train-60",
+   "event": "write",
+   "pattern_id": "pat-aed41eea7e",
+   "family": "composed",
+   "env_id": "cur24train_hidden_countdown_6",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {},
+   "memory": "B"
+  },
+  {
+   "ts": 1797405631.455793,
+   "run_id": "D_memory_adversarial-train-60",
+   "event": "accept",
+   "pattern_id": "pat-aed41eea7e",
+   "env_id": "cur24train_hidden_countdown_6",
+   "family": "composed",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405631.4621,
+   "run_id": "D_memory_adversarial-train-61",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405631.462428,
+   "run_id": "D_memory_adversarial-train-61",
+   "event": "retrieve",
+   "pattern_id": "pat-aed41eea7e",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405631.462701,
+   "run_id": "D_memory_adversarial-train-61",
+   "event": "retrieve",
+   "pattern_id": "pat-ba97f421b8",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405631.462947,
+   "run_id": "D_memory_adversarial-train-61",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_bonus_6",
+   "challenges": 20,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.463185,
+   "run_id": "D_memory_adversarial-train-61",
+   "event": "challenge",
+   "pattern_id": "pat-aed41eea7e",
+   "family": "composed",
+   "env_id": "cur24train_hidden_counter_bonus_6",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.463459,
+   "run_id": "D_memory_adversarial-train-61",
+   "event": "challenge",
+   "pattern_id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_counter_bonus_6",
+   "challenges": 7,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.685392,
+   "run_id": "D_memory_adversarial-train-61",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_bonus_6",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405631.690569,
+   "run_id": "D_memory_adversarial-train-62",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405631.69091,
+   "run_id": "D_memory_adversarial-train-62",
+   "event": "retrieve",
+   "pattern_id": "pat-aed41eea7e",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405631.691177,
+   "run_id": "D_memory_adversarial-train-62",
+   "event": "retrieve",
+   "pattern_id": "pat-ba97f421b8",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405631.691423,
+   "run_id": "D_memory_adversarial-train-62",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_gate_6",
+   "challenges": 21,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.691665,
+   "run_id": "D_memory_adversarial-train-62",
+   "event": "challenge",
+   "pattern_id": "pat-aed41eea7e",
+   "family": "composed",
+   "env_id": "cur24train_hidden_counter_gate_6",
+   "challenges": 2,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.691914,
+   "run_id": "D_memory_adversarial-train-62",
+   "event": "challenge",
+   "pattern_id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_counter_gate_6",
+   "challenges": 8,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.743156,
+   "run_id": "D_memory_adversarial-train-62",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_6",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405631.772689,
+   "run_id": "D_memory_adversarial-train-63",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405631.773042,
+   "run_id": "D_memory_adversarial-train-63",
+   "event": "retrieve",
+   "pattern_id": "pat-aed41eea7e",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405631.773303,
+   "run_id": "D_memory_adversarial-train-63",
+   "event": "retrieve",
+   "pattern_id": "pat-ba97f421b8",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405631.773554,
+   "run_id": "D_memory_adversarial-train-63",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_6",
+   "challenges": 22,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.773806,
+   "run_id": "D_memory_adversarial-train-63",
+   "event": "challenge",
+   "pattern_id": "pat-aed41eea7e",
+   "family": "composed",
+   "env_id": "cur24train_hidden_delayed_pulse_6",
+   "challenges": 3,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.774067,
+   "run_id": "D_memory_adversarial-train-63",
+   "event": "challenge",
+   "pattern_id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_delayed_pulse_6",
+   "challenges": 9,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.888485,
+   "run_id": "D_memory_adversarial-train-63",
+   "event": "accept",
+   "pattern_id": "pat-48472feb08",
+   "env_id": "cur24train_hidden_delayed_pulse_6",
+   "family": "counter_inc_cap_reset",
+   "accepted": 2,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405631.888934,
+   "run_id": "D_memory_adversarial-train-63",
+   "event": "promote",
+   "pattern_id": "pat-48472feb08",
+   "env_id": "cur24train_hidden_delayed_pulse_6",
+   "memory": "A",
+   "accepted": 2,
+   "rejected": 0
+  },
+  {
+   "ts": 1797405631.905123,
+   "run_id": "D_memory_adversarial-train-63",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_6",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {
+    "cap": 3
+   }
+  },
+  {
+   "ts": 1797405631.94386,
+   "run_id": "D_memory_adversarial-train-64",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405631.944227,
+   "run_id": "D_memory_adversarial-train-64",
+   "event": "retrieve",
+   "pattern_id": "pat-aed41eea7e",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405631.944492,
+   "run_id": "D_memory_adversarial-train-64",
+   "event": "retrieve",
+   "pattern_id": "pat-ba97f421b8",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405631.944744,
+   "run_id": "D_memory_adversarial-train-64",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_6",
+   "challenges": 23,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405631.944992,
+   "run_id": "D_memory_adversarial-train-64",
+   "event": "challenge",
+   "pattern_id": "pat-aed41eea7e",
+   "family": "composed",
+   "env_id": "cur24train_hidden_flag_counter_6",
+   "challenges": 4,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405631.945237,
+   "run_id": "D_memory_adversarial-train-64",
+   "event": "challenge",
+   "pattern_id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_flag_counter_6",
+   "challenges": 10,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405632.066919,
+   "run_id": "D_memory_adversarial-train-66",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405632.067289,
+   "run_id": "D_memory_adversarial-train-66",
+   "event": "retrieve",
+   "pattern_id": "pat-aed41eea7e",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405632.067575,
+   "run_id": "D_memory_adversarial-train-66",
+   "event": "retrieve",
+   "pattern_id": "pat-ba97f421b8",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405632.067838,
+   "run_id": "D_memory_adversarial-train-66",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_mod_6",
+   "challenges": 24,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405632.068097,
+   "run_id": "D_memory_adversarial-train-66",
+   "event": "challenge",
+   "pattern_id": "pat-aed41eea7e",
+   "family": "composed",
+   "env_id": "cur24train_hidden_mod_6",
+   "challenges": 5,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405632.068351,
+   "run_id": "D_memory_adversarial-train-66",
+   "event": "challenge",
+   "pattern_id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_mod_6",
+   "challenges": 11,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405632.16414,
+   "run_id": "D_memory_adversarial-train-66",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_6",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405632.23176,
+   "run_id": "D_memory_adversarial-train-72",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405632.232148,
+   "run_id": "D_memory_adversarial-train-72",
+   "event": "retrieve",
+   "pattern_id": "pat-aed41eea7e",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405632.23245,
+   "run_id": "D_memory_adversarial-train-72",
+   "event": "retrieve",
+   "pattern_id": "pat-ba97f421b8",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405632.232723,
+   "run_id": "D_memory_adversarial-train-72",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_gate_7",
+   "challenges": 25,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405632.232993,
+   "run_id": "D_memory_adversarial-train-72",
+   "event": "challenge",
+   "pattern_id": "pat-aed41eea7e",
+   "family": "composed",
+   "env_id": "cur24train_hidden_counter_gate_7",
+   "challenges": 6,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405632.233254,
+   "run_id": "D_memory_adversarial-train-72",
+   "event": "challenge",
+   "pattern_id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_counter_gate_7",
+   "challenges": 12,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405632.281848,
+   "run_id": "D_memory_adversarial-train-72",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_7",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405632.288686,
+   "run_id": "D_memory_adversarial-train-74",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405632.289,
+   "run_id": "D_memory_adversarial-train-74",
+   "event": "retrieve",
+   "pattern_id": "pat-aed41eea7e",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405632.289276,
+   "run_id": "D_memory_adversarial-train-74",
+   "event": "retrieve",
+   "pattern_id": "pat-ba97f421b8",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405632.289544,
+   "run_id": "D_memory_adversarial-train-74",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_7",
+   "challenges": 26,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405632.289812,
+   "run_id": "D_memory_adversarial-train-74",
+   "event": "challenge",
+   "pattern_id": "pat-aed41eea7e",
+   "family": "composed",
+   "env_id": "cur24train_hidden_flag_counter_7",
+   "challenges": 7,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405632.290083,
+   "run_id": "D_memory_adversarial-train-74",
+   "event": "challenge",
+   "pattern_id": "pat-ba97f421b8",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_flag_counter_7",
+   "challenges": 13,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405632.351701,
+   "run_id": "D_memory_adversarial-train-74",
+   "event": "reject",
+   "pattern_id": "pat-aed41eea7e",
+   "env_id": "cur24train_hidden_flag_counter_7",
+   "family": "composed",
+   "rejected": 1,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405632.352462,
+   "run_id": "D_memory_adversarial-train-74",
+   "event": "revoke",
+   "pattern_id": "pat-aed41eea7e",
+   "env_id": "cur24train_hidden_flag_counter_7",
+   "family": "composed",
+   "rejected": 1,
+   "reason": "immediate_revocation_under_transfer_protection"
+  },
+  {
+   "ts": 1797405632.443965,
+   "run_id": "D_memory_adversarial-train-74",
+   "event": "reject",
+   "pattern_id": "pat-ba97f421b8",
+   "env_id": "cur24train_hidden_flag_counter_7",
+   "family": "delay_timer",
+   "rejected": 1,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405632.444706,
+   "run_id": "D_memory_adversarial-train-74",
+   "event": "revoke",
+   "pattern_id": "pat-ba97f421b8",
+   "env_id": "cur24train_hidden_flag_counter_7",
+   "family": "delay_timer",
+   "rejected": 1,
+   "reason": "immediate_revocation_under_transfer_protection"
+  },
+  {
+   "ts": 1797405632.503506,
+   "run_id": "D_memory_adversarial-train-76",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405632.503874,
+   "run_id": "D_memory_adversarial-train-76",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_mod_7",
+   "challenges": 27,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405632.559102,
+   "run_id": "D_memory_adversarial-train-76",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_7",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405632.61329,
+   "run_id": "D_memory_adversarial-train-80",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405632.613695,
+   "run_id": "D_memory_adversarial-train-80",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_countdown_8",
+   "challenges": 28,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405633.028845,
+   "run_id": "D_memory_adversarial-train-80",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-063a057446",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_countdown_8",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {
+    "delay": 2
+   }
+  },
+  {
+   "ts": 1797405633.040339,
+   "run_id": "D_memory_adversarial-train-81",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405633.040754,
+   "run_id": "D_memory_adversarial-train-81",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_bonus_8",
+   "challenges": 29,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405633.22218,
+   "run_id": "D_memory_adversarial-train-81",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_bonus_8",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405633.230015,
+   "run_id": "D_memory_adversarial-train-82",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405633.230367,
+   "run_id": "D_memory_adversarial-train-82",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_gate_8",
+   "challenges": 30,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405633.375142,
+   "run_id": "D_memory_adversarial-train-82",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_8",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405633.385861,
+   "run_id": "D_memory_adversarial-train-83",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405633.386258,
+   "run_id": "D_memory_adversarial-train-83",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_8",
+   "challenges": 31,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405633.483283,
+   "run_id": "D_memory_adversarial-train-83",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_8",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405633.58195,
+   "run_id": "D_memory_adversarial-train-83",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_8",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405633.589297,
+   "run_id": "D_memory_adversarial-train-84",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405633.589647,
+   "run_id": "D_memory_adversarial-train-84",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_8",
+   "challenges": 32,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405633.703325,
+   "run_id": "D_memory_adversarial-train-85",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405633.703735,
+   "run_id": "D_memory_adversarial-train-85",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_misleading_offset_8",
+   "challenges": 33,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405633.949991,
+   "run_id": "D_memory_adversarial-train-85",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_misleading_offset_8",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405634.04314,
+   "run_id": "D_memory_adversarial-train-86",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405634.043543,
+   "run_id": "D_memory_adversarial-train-86",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_mod_8",
+   "challenges": 34,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405634.148909,
+   "run_id": "D_memory_adversarial-train-86",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_8",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405634.214603,
+   "run_id": "D_memory_adversarial-train-90",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405634.21501,
+   "run_id": "D_memory_adversarial-train-90",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_countdown_9",
+   "challenges": 35,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405634.698933,
+   "run_id": "D_memory_adversarial-train-90",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-9c4bc24e22",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_countdown_9",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405634.707886,
+   "run_id": "D_memory_adversarial-train-91",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405634.708263,
+   "run_id": "D_memory_adversarial-train-91",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_bonus_9",
+   "challenges": 36,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405634.801468,
+   "run_id": "D_memory_adversarial-train-91",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_bonus_9",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405634.81571,
+   "run_id": "D_memory_adversarial-train-92",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405634.816109,
+   "run_id": "D_memory_adversarial-train-92",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_gate_9",
+   "challenges": 37,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405634.864437,
+   "run_id": "D_memory_adversarial-train-92",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_9",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405634.869709,
+   "run_id": "D_memory_adversarial-train-93",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405634.870055,
+   "run_id": "D_memory_adversarial-train-93",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_9",
+   "challenges": 38,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405635.008585,
+   "run_id": "D_memory_adversarial-train-93",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_9",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405635.01435,
+   "run_id": "D_memory_adversarial-train-94",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405635.014724,
+   "run_id": "D_memory_adversarial-train-94",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_9",
+   "challenges": 39,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405635.106784,
+   "run_id": "D_memory_adversarial-train-96",
+   "event": "retrieve",
+   "pattern_id": "pat-48472feb08",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405635.107221,
+   "run_id": "D_memory_adversarial-train-96",
+   "event": "challenge",
+   "pattern_id": "pat-48472feb08",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_mod_9",
+   "challenges": 40,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405635.217461,
+   "run_id": "D_memory_adversarial-train-96",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-06fd4ad915",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_9",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  }
+ ],
+ "stats": {
+  "writes": 48,
+  "retrievals": 87,
+  "challenges": 87,
+  "adaptations": 0,
+  "accepted": 11,
+  "rejected": 6,
+  "promotions": 3,
+  "revocations": 6
+ }
+}

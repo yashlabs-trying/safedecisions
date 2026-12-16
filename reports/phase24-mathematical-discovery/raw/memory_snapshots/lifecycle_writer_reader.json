@@ -1,0 +1,186 @@
+{
+ "schema_version": 1,
+ "memory_A": {
+  "pat-b9f7953e46": {
+   "id": "pat-b9f7953e46",
+   "family": "controlled_pattern",
+   "numeric_params": {
+    "cap": 3
+   },
+   "params": {
+    "cap": 3
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {},
+   "initial": [],
+   "complexity": 3,
+   "source": "learned",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [],
+   "environments": [
+    "proc-env",
+    "proc-reader-env"
+   ],
+   "applications": 2,
+   "challenges": 2,
+   "accepted": 2,
+   "rejected": 0,
+   "adaptations": [
+    {
+     "env_id": "proc-reader-env",
+     "from": {
+      "cap": 2
+     },
+     "to": {
+      "cap": 3
+     },
+     "run_id": "proc-reader"
+    }
+   ],
+   "created_run": "proc-writer",
+   "status": "ESTABLISHED"
+  }
+ },
+ "memory_B": {},
+ "events": [
+  {
+   "ts": 1797405013.210463,
+   "run_id": "proc-writer",
+   "event": "write",
+   "pattern_id": "pat-b9f7953e46",
+   "family": "controlled_pattern",
+   "env_id": "proc-env",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {
+    "cap": 2
+   },
+   "memory": "B"
+  },
+  {
+   "ts": 1797405013.210662,
+   "run_id": "proc-writer",
+   "event": "retrieve",
+   "pattern_id": "pat-b9f7953e46",
+   "bucket": "memory_B",
+   "family": "controlled_pattern",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 39.7
+  },
+  {
+   "ts": 1797405013.210801,
+   "run_id": "proc-writer",
+   "event": "challenge",
+   "pattern_id": "pat-b9f7953e46",
+   "family": "controlled_pattern",
+   "env_id": "proc-env",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405013.210935,
+   "run_id": "proc-writer",
+   "event": "accept",
+   "pattern_id": "pat-b9f7953e46",
+   "env_id": "proc-env",
+   "family": "controlled_pattern",
+   "accepted": 1,
+   "reason": "independent_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405013.233995,
+   "run_id": "proc-reader",
+   "event": "retrieve",
+   "pattern_id": "pat-b9f7953e46",
+   "bucket": "memory_B",
+   "family": "controlled_pattern",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405013.234222,
+   "run_id": "proc-reader",
+   "event": "challenge",
+   "pattern_id": "pat-b9f7953e46",
+   "family": "controlled_pattern",
+   "env_id": "proc-reader-env",
+   "challenges": 2,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405013.234382,
+   "run_id": "proc-reader",
+   "event": "adapt",
+   "pattern_id": "pat-b9f7953e46",
+   "env_id": "proc-reader-env",
+   "to": {
+    "cap": 3
+   }
+  },
+  {
+   "ts": 1797405013.234511,
+   "run_id": "proc-reader",
+   "event": "accept",
+   "pattern_id": "pat-b9f7953e46",
+   "env_id": "proc-reader-env",
+   "family": "controlled_pattern",
+   "accepted": 2,
+   "reason": "independent_validation",
+   "adapted": true
+  },
+  {
+   "ts": 1797405013.234644,
+   "run_id": "proc-reader",
+   "event": "promote",
+   "pattern_id": "pat-b9f7953e46",
+   "env_id": "proc-reader-env",
+   "memory": "A",
+   "accepted": 2,
+   "rejected": 0
+  }
+ ],
+ "stats": {
+  "writes": 1,
+  "retrievals": 2,
+  "challenges": 2,
+  "adaptations": 1,
+  "accepted": 2,
+  "rejected": 0,
+  "promotions": 1,
+  "revocations": 0
+ }
+}

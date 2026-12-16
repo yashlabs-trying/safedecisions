@@ -1,0 +1,387 @@
+{
+ "schema_version": 1,
+ "memory_A": {
+  "pat-f768b5eaca": {
+   "id": "pat-f768b5eaca",
+   "family": "counter_inc_two_resets",
+   "numeric_params": {},
+   "params": {
+    "inc": "qbga7",
+    "reset1": "jqnw1",
+    "reset2": "mdgj5",
+    "initial_override": [
+     2
+    ],
+    "parent": "counter_inc_two_resets[inc=qbga7,reset1=jqnw1,reset2=mdgj5;init=[1]]"
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "h0": "int"
+   },
+   "initial": [
+    2
+   ],
+   "complexity": 3,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [],
+   "environments": [
+    "p24_hidden_counter_bonus_v1_dev",
+    "p24_hidden_counter_gate_v0_dev"
+   ],
+   "applications": 2,
+   "challenges": 2,
+   "accepted": 2,
+   "rejected": 0,
+   "adaptations": [],
+   "created_run": "engine-1",
+   "status": "ESTABLISHED"
+  }
+ },
+ "memory_B": {
+  "pat-e7342efd3d": {
+   "id": "pat-e7342efd3d",
+   "family": "counter_inc_reset",
+   "numeric_params": {},
+   "params": {
+    "inc": "wzrz7",
+    "reset": "ebyx3"
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "h0": "int"
+   },
+   "initial": [
+    2
+   ],
+   "complexity": 2,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [
+    {
+     "env_id": "p24_hidden_counter_bonus_v1_dev",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "engine-1"
+    },
+    {
+     "env_id": "p24_hidden_counter_bonus_v1_dev",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "engine-1"
+    },
+    {
+     "env_id": "p24_hidden_counter_bonus_v1_dev",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "engine-1"
+    }
+   ],
+   "environments": [
+    "p24_hidden_counter_bonus_v0_dev",
+    "p24_hidden_counter_gate_v0_dev",
+    "p24_hidden_countdown_v0_dev"
+   ],
+   "applications": 1,
+   "challenges": 1,
+   "accepted": 1,
+   "rejected": 3,
+   "adaptations": [],
+   "created_run": "engine-0",
+   "status": "REVOKED"
+  }
+ },
+ "events": [
+  {
+   "ts": 1797405013.522757,
+   "run_id": "engine-0",
+   "event": "write",
+   "pattern_id": "pat-e7342efd3d",
+   "family": "counter_inc_reset",
+   "env_id": "p24_hidden_counter_bonus_v0_dev",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {},
+   "memory": "B"
+  },
+  {
+   "ts": 1797405013.523034,
+   "run_id": "engine-0",
+   "event": "accept",
+   "pattern_id": "pat-e7342efd3d",
+   "env_id": "p24_hidden_counter_bonus_v0_dev",
+   "family": "counter_inc_reset",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405013.548986,
+   "run_id": "engine-1",
+   "event": "retrieve",
+   "pattern_id": "pat-e7342efd3d",
+   "bucket": "memory_B",
+   "family": "counter_inc_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.8
+  },
+  {
+   "ts": 1797405013.549143,
+   "run_id": "engine-1",
+   "event": "challenge",
+   "pattern_id": "pat-e7342efd3d",
+   "family": "counter_inc_reset",
+   "env_id": "p24_hidden_counter_bonus_v1_dev",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405013.65239,
+   "run_id": "engine-1",
+   "event": "reject",
+   "pattern_id": "pat-e7342efd3d",
+   "env_id": "p24_hidden_counter_bonus_v1_dev",
+   "family": "counter_inc_reset",
+   "rejected": 1,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405013.760559,
+   "run_id": "engine-1",
+   "event": "reject",
+   "pattern_id": "pat-e7342efd3d",
+   "env_id": "p24_hidden_counter_bonus_v1_dev",
+   "family": "counter_inc_reset",
+   "rejected": 2,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405013.760847,
+   "run_id": "engine-1",
+   "event": "revoke",
+   "pattern_id": "pat-e7342efd3d",
+   "env_id": "p24_hidden_counter_bonus_v1_dev",
+   "family": "counter_inc_reset",
+   "rejected": 2,
+   "reason": "repeated_validation_failure"
+  },
+  {
+   "ts": 1797405013.892225,
+   "run_id": "engine-1",
+   "event": "reject",
+   "pattern_id": "pat-e7342efd3d",
+   "env_id": "p24_hidden_counter_bonus_v1_dev",
+   "family": "counter_inc_reset",
+   "rejected": 3,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405013.892506,
+   "run_id": "engine-1",
+   "event": "revoke",
+   "pattern_id": "pat-e7342efd3d",
+   "env_id": "p24_hidden_counter_bonus_v1_dev",
+   "family": "counter_inc_reset",
+   "rejected": 3,
+   "reason": "repeated_validation_failure"
+  },
+  {
+   "ts": 1797405014.1318,
+   "run_id": "engine-1",
+   "event": "write",
+   "pattern_id": "pat-f768b5eaca",
+   "family": "counter_inc_two_resets",
+   "env_id": "p24_hidden_counter_bonus_v1_dev",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {},
+   "memory": "B"
+  },
+  {
+   "ts": 1797405014.132076,
+   "run_id": "engine-1",
+   "event": "accept",
+   "pattern_id": "pat-f768b5eaca",
+   "env_id": "p24_hidden_counter_bonus_v1_dev",
+   "family": "counter_inc_two_resets",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405014.138142,
+   "run_id": "engine-2",
+   "event": "retrieve",
+   "pattern_id": "pat-f768b5eaca",
+   "bucket": "memory_B",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405014.138321,
+   "run_id": "engine-2",
+   "event": "challenge",
+   "pattern_id": "pat-f768b5eaca",
+   "family": "counter_inc_two_resets",
+   "env_id": "p24_hidden_counter_gate_v0_dev",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405014.224929,
+   "run_id": "engine-2",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-e7342efd3d",
+   "family": "counter_inc_reset",
+   "env_id": "p24_hidden_counter_gate_v0_dev",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405014.263627,
+   "run_id": "engine-2",
+   "event": "accept",
+   "pattern_id": "pat-f768b5eaca",
+   "env_id": "p24_hidden_counter_gate_v0_dev",
+   "family": "counter_inc_two_resets",
+   "accepted": 2,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405014.263905,
+   "run_id": "engine-2",
+   "event": "promote",
+   "pattern_id": "pat-f768b5eaca",
+   "env_id": "p24_hidden_counter_gate_v0_dev",
+   "memory": "A",
+   "accepted": 2,
+   "rejected": 0
+  },
+  {
+   "ts": 1797405014.265669,
+   "run_id": "engine-2",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-f768b5eaca",
+   "family": "counter_inc_two_resets",
+   "env_id": "p24_hidden_counter_gate_v0_dev",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405014.294457,
+   "run_id": "engine-3",
+   "event": "retrieve",
+   "pattern_id": "pat-f768b5eaca",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405014.29464,
+   "run_id": "engine-3",
+   "event": "challenge",
+   "pattern_id": "pat-f768b5eaca",
+   "family": "counter_inc_two_resets",
+   "env_id": "p24_hidden_countdown_v0_dev",
+   "challenges": 2,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405014.42267,
+   "run_id": "engine-3",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-e7342efd3d",
+   "family": "counter_inc_reset",
+   "env_id": "p24_hidden_countdown_v0_dev",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  }
+ ],
+ "stats": {
+  "writes": 5,
+  "retrievals": 3,
+  "challenges": 3,
+  "adaptations": 0,
+  "accepted": 3,
+  "rejected": 3,
+  "promotions": 1,
+  "revocations": 2
+ }
+}

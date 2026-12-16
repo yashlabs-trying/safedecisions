@@ -1,0 +1,5670 @@
+{
+ "schema_version": 1,
+ "memory_A": {
+  "pat-12b2939888": {
+   "id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "numeric_params": {},
+   "params": {
+    "inc": "ybdq8",
+    "reset": "nyua8"
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "h0": "int"
+   },
+   "initial": [
+    0
+   ],
+   "complexity": 2,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [
+    {
+     "env_id": "cur24train_hidden_delayed_pulse_0",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-3"
+    },
+    {
+     "env_id": "cur24train_hidden_flag_counter_0",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-4"
+    },
+    {
+     "env_id": "cur24train_hidden_mod_0",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-6"
+    }
+   ],
+   "environments": [
+    "cur24train_hidden_counter_bonus_0",
+    "cur24train_hidden_counter_gate_0",
+    "cur24train_hidden_mod_0",
+    "cur24train_hidden_delayed_pulse_1",
+    "cur24train_hidden_countdown_4",
+    "cur24train_hidden_counter_bonus_4",
+    "cur24train_hidden_counter_gate_4",
+    "cur24train_hidden_mod_4",
+    "cur24train_hidden_counter_gate_5",
+    "cur24train_hidden_delayed_pulse_5",
+    "cur24train_hidden_mod_5",
+    "cur24train_hidden_rare_threshold_5",
+    "cur24train_hidden_counter_bonus_6",
+    "cur24train_hidden_counter_gate_6",
+    "cur24train_hidden_mod_6",
+    "cur24train_hidden_counter_gate_7",
+    "cur24train_hidden_mod_7",
+    "cur24train_hidden_counter_bonus_8",
+    "cur24train_hidden_counter_gate_8",
+    "cur24train_hidden_delayed_pulse_8",
+    "cur24train_hidden_misleading_offset_8",
+    "cur24train_hidden_mod_8",
+    "cur24train_hidden_counter_bonus_9",
+    "cur24train_hidden_counter_gate_9",
+    "cur24train_hidden_delayed_pulse_9",
+    "cur24train_hidden_mod_9"
+   ],
+   "applications": 4,
+   "challenges": 4,
+   "accepted": 3,
+   "rejected": 3,
+   "adaptations": [],
+   "created_run": "C_memory-train-1",
+   "status": "REVOKED"
+  },
+  "pat-4140e72760": {
+   "id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "numeric_params": {},
+   "params": {
+    "inc": "pkdy1",
+    "reset1": "adnd5",
+    "reset2": "ggrj9"
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "h0": "int"
+   },
+   "initial": [
+    1
+   ],
+   "complexity": 3,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [
+    {
+     "env_id": "cur24train_hidden_countdown_3",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-30"
+    }
+   ],
+   "environments": [
+    "cur24train_hidden_countdown_0",
+    "cur24train_hidden_delayed_pulse_0",
+    "cur24train_hidden_delayed_pulse_4",
+    "cur24train_hidden_countdown_9"
+   ],
+   "applications": 54,
+   "challenges": 54,
+   "accepted": 4,
+   "rejected": 1,
+   "adaptations": [],
+   "created_run": "C_memory-train-0",
+   "status": "ESTABLISHED"
+  },
+  "pat-08717b3051": {
+   "id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "numeric_params": {},
+   "params": {
+    "inc": "fhdb1"
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "h0": "int"
+   },
+   "initial": [
+    1
+   ],
+   "complexity": 2,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [
+    {
+     "env_id": "cur24train_hidden_countdown_1",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-10"
+    },
+    {
+     "env_id": "cur24train_hidden_flag_counter_1",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-14"
+    },
+    {
+     "env_id": "cur24train_hidden_flag_counter_1",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-14"
+    },
+    {
+     "env_id": "cur24train_hidden_delayed_pulse_2",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-23"
+    },
+    {
+     "env_id": "cur24train_hidden_flag_counter_2",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-24"
+    },
+    {
+     "env_id": "cur24train_hidden_misleading_offset_2",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-25"
+    },
+    {
+     "env_id": "cur24train_hidden_flag_counter_3",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-34"
+    },
+    {
+     "env_id": "cur24train_hidden_flag_counter_3",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-34"
+    },
+    {
+     "env_id": "cur24train_hidden_mod_3",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-36"
+    },
+    {
+     "env_id": "cur24train_hidden_countdown_4",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-40"
+    },
+    {
+     "env_id": "cur24train_hidden_countdown_4",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-40"
+    }
+   ],
+   "environments": [
+    "cur24train_hidden_flag_counter_0",
+    "cur24train_hidden_rare_threshold_0",
+    "cur24train_hidden_countdown_1",
+    "cur24train_hidden_counter_gate_1",
+    "cur24train_hidden_mod_1",
+    "cur24train_hidden_rare_threshold_1",
+    "cur24train_hidden_counter_gate_2",
+    "cur24train_hidden_flag_counter_2",
+    "cur24train_hidden_misleading_offset_2",
+    "cur24train_hidden_rare_threshold_2",
+    "cur24train_hidden_mod_3"
+   ],
+   "applications": 17,
+   "challenges": 17,
+   "accepted": 11,
+   "rejected": 11,
+   "adaptations": [],
+   "created_run": "C_memory-train-4",
+   "status": "REVOKED"
+  },
+  "pat-2a84ac35c4": {
+   "id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "numeric_params": {
+    "cap": 3
+   },
+   "params": {
+    "inc": "cqkd6",
+    "reset": "nnrf1",
+    "cap": 3
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "h0": "int"
+   },
+   "initial": [
+    3
+   ],
+   "complexity": 3,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [],
+   "environments": [
+    "cur24train_hidden_delayed_pulse_2",
+    "cur24train_hidden_delayed_pulse_6"
+   ],
+   "applications": 40,
+   "challenges": 40,
+   "accepted": 2,
+   "rejected": 0,
+   "adaptations": [],
+   "created_run": "C_memory-train-23",
+   "status": "ESTABLISHED"
+  }
+ },
+ "memory_B": {
+  "pat-6fc8f841b9": {
+   "id": "pat-6fc8f841b9",
+   "family": "composed",
+   "numeric_params": {},
+   "params": {
+    "component1": "counter_inc_reset[inc=ytfp0,reset=gujz4;init=[1]]",
+    "component2": "bool_toggle[toggle=ytfp0;init=[False]]",
+    "parent": "counter_inc_reset[inc=ytfp0,reset=gujz4;init=[1]]"
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "m_h0": "int",
+    "x_h0": "bool"
+   },
+   "initial": [
+    1,
+    false
+   ],
+   "complexity": 4,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [
+    {
+     "env_id": "cur24train_hidden_countdown_8",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-80"
+    },
+    {
+     "env_id": "cur24train_hidden_flag_counter_9",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-94"
+    }
+   ],
+   "environments": [
+    "cur24train_hidden_countdown_6"
+   ],
+   "applications": 20,
+   "challenges": 20,
+   "accepted": 1,
+   "rejected": 2,
+   "adaptations": [],
+   "created_run": "C_memory-train-60",
+   "status": "REVOKED"
+  },
+  "pat-0166fc83e2": {
+   "id": "pat-0166fc83e2",
+   "family": "delay_timer",
+   "numeric_params": {
+    "delay": 2
+   },
+   "params": {
+    "start": "cvfw7",
+    "tick": "pekz9",
+    "clear": "rcqb8",
+    "delay": 2
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "h0": "bool",
+    "h1": "int"
+   },
+   "initial": [
+    false,
+    0
+   ],
+   "complexity": 4,
+   "source": "validated_discovery",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [
+    {
+     "env_id": "cur24train_hidden_flag_counter_9",
+     "reason": "validation_failed:candidate_mismatch_on_fresh_sequence",
+     "run_id": "C_memory-train-94"
+    }
+   ],
+   "environments": [
+    "cur24train_hidden_countdown_8"
+   ],
+   "applications": 12,
+   "challenges": 12,
+   "accepted": 1,
+   "rejected": 1,
+   "adaptations": [],
+   "created_run": "C_memory-train-80",
+   "status": "EXPERIMENTAL"
+  }
+ },
+ "events": [
+  {
+   "ts": 1797405597.120492,
+   "run_id": "C_memory-train-0",
+   "event": "write",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_countdown_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {},
+   "memory": "B"
+  },
+  {
+   "ts": 1797405597.12075,
+   "run_id": "C_memory-train-0",
+   "event": "accept",
+   "pattern_id": "pat-4140e72760",
+   "env_id": "cur24train_hidden_countdown_0",
+   "family": "counter_inc_two_resets",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405597.130921,
+   "run_id": "C_memory-train-1",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_B",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405597.131113,
+   "run_id": "C_memory-train-1",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_bonus_0",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405597.263304,
+   "run_id": "C_memory-train-1",
+   "event": "write",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_bonus_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {},
+   "memory": "B"
+  },
+  {
+   "ts": 1797405597.263568,
+   "run_id": "C_memory-train-1",
+   "event": "accept",
+   "pattern_id": "pat-12b2939888",
+   "env_id": "cur24train_hidden_counter_bonus_0",
+   "family": "counter_inc_reset",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405597.321165,
+   "run_id": "C_memory-train-2",
+   "event": "retrieve",
+   "pattern_id": "pat-12b2939888",
+   "bucket": "memory_B",
+   "family": "counter_inc_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.8
+  },
+  {
+   "ts": 1797405597.321388,
+   "run_id": "C_memory-train-2",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_B",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405597.321517,
+   "run_id": "C_memory-train-2",
+   "event": "challenge",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_0",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405597.321635,
+   "run_id": "C_memory-train-2",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_gate_0",
+   "challenges": 2,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405597.37349,
+   "run_id": "C_memory-train-2",
+   "event": "accept",
+   "pattern_id": "pat-12b2939888",
+   "env_id": "cur24train_hidden_counter_gate_0",
+   "family": "counter_inc_reset",
+   "accepted": 2,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405597.373765,
+   "run_id": "C_memory-train-2",
+   "event": "promote",
+   "pattern_id": "pat-12b2939888",
+   "env_id": "cur24train_hidden_counter_gate_0",
+   "memory": "A",
+   "accepted": 2,
+   "rejected": 0
+  },
+  {
+   "ts": 1797405597.386094,
+   "run_id": "C_memory-train-2",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405597.451485,
+   "run_id": "C_memory-train-2",
+   "event": "accept",
+   "pattern_id": "pat-12b2939888",
+   "env_id": "cur24train_hidden_counter_gate_0",
+   "family": "counter_inc_reset",
+   "accepted": 3,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405597.483197,
+   "run_id": "C_memory-train-2",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405597.487481,
+   "run_id": "C_memory-train-3",
+   "event": "retrieve",
+   "pattern_id": "pat-12b2939888",
+   "bucket": "memory_A",
+   "family": "counter_inc_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 123.8
+  },
+  {
+   "ts": 1797405597.487659,
+   "run_id": "C_memory-train-3",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_B",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405597.487784,
+   "run_id": "C_memory-train-3",
+   "event": "challenge",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_0",
+   "challenges": 2,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405597.487901,
+   "run_id": "C_memory-train-3",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_0",
+   "challenges": 3,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405597.562283,
+   "run_id": "C_memory-train-3",
+   "event": "reject",
+   "pattern_id": "pat-12b2939888",
+   "env_id": "cur24train_hidden_delayed_pulse_0",
+   "family": "counter_inc_reset",
+   "rejected": 1,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405597.619693,
+   "run_id": "C_memory-train-3",
+   "event": "accept",
+   "pattern_id": "pat-4140e72760",
+   "env_id": "cur24train_hidden_delayed_pulse_0",
+   "family": "counter_inc_two_resets",
+   "accepted": 2,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405597.619966,
+   "run_id": "C_memory-train-3",
+   "event": "promote",
+   "pattern_id": "pat-4140e72760",
+   "env_id": "cur24train_hidden_delayed_pulse_0",
+   "memory": "A",
+   "accepted": 2,
+   "rejected": 0
+  },
+  {
+   "ts": 1797405597.647293,
+   "run_id": "C_memory-train-3",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405597.65718,
+   "run_id": "C_memory-train-4",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405597.657379,
+   "run_id": "C_memory-train-4",
+   "event": "retrieve",
+   "pattern_id": "pat-12b2939888",
+   "bucket": "memory_A",
+   "family": "counter_inc_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.8
+  },
+  {
+   "ts": 1797405597.657538,
+   "run_id": "C_memory-train-4",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_flag_counter_0",
+   "challenges": 4,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405597.657689,
+   "run_id": "C_memory-train-4",
+   "event": "challenge",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_flag_counter_0",
+   "challenges": 3,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405597.708614,
+   "run_id": "C_memory-train-4",
+   "event": "reject",
+   "pattern_id": "pat-12b2939888",
+   "env_id": "cur24train_hidden_flag_counter_0",
+   "family": "counter_inc_reset",
+   "rejected": 2,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405597.763369,
+   "run_id": "C_memory-train-4",
+   "event": "write",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_flag_counter_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {},
+   "memory": "B"
+  },
+  {
+   "ts": 1797405597.763664,
+   "run_id": "C_memory-train-4",
+   "event": "accept",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_flag_counter_0",
+   "family": "counter_inc_only",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405597.777451,
+   "run_id": "C_memory-train-6",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405597.777656,
+   "run_id": "C_memory-train-6",
+   "event": "retrieve",
+   "pattern_id": "pat-12b2939888",
+   "bucket": "memory_A",
+   "family": "counter_inc_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 103.8
+  },
+  {
+   "ts": 1797405597.777799,
+   "run_id": "C_memory-train-6",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_B",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.8
+  },
+  {
+   "ts": 1797405597.777928,
+   "run_id": "C_memory-train-6",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_mod_0",
+   "challenges": 5,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405597.778056,
+   "run_id": "C_memory-train-6",
+   "event": "challenge",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_0",
+   "challenges": 4,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405597.778187,
+   "run_id": "C_memory-train-6",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_mod_0",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405597.830251,
+   "run_id": "C_memory-train-6",
+   "event": "reject",
+   "pattern_id": "pat-12b2939888",
+   "env_id": "cur24train_hidden_mod_0",
+   "family": "counter_inc_reset",
+   "rejected": 3,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405597.830544,
+   "run_id": "C_memory-train-6",
+   "event": "revoke",
+   "pattern_id": "pat-12b2939888",
+   "env_id": "cur24train_hidden_mod_0",
+   "family": "counter_inc_reset",
+   "rejected": 3,
+   "reason": "repeated_validation_failure"
+  },
+  {
+   "ts": 1797405597.874131,
+   "run_id": "C_memory-train-6",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405597.882402,
+   "run_id": "C_memory-train-7",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405597.882573,
+   "run_id": "C_memory-train-7",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_B",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.8
+  },
+  {
+   "ts": 1797405597.882713,
+   "run_id": "C_memory-train-7",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_rare_threshold_0",
+   "challenges": 6,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405597.882851,
+   "run_id": "C_memory-train-7",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_rare_threshold_0",
+   "challenges": 2,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405597.924382,
+   "run_id": "C_memory-train-7",
+   "event": "accept",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_rare_threshold_0",
+   "family": "counter_inc_only",
+   "accepted": 2,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405597.924638,
+   "run_id": "C_memory-train-7",
+   "event": "promote",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_rare_threshold_0",
+   "memory": "A",
+   "accepted": 2,
+   "rejected": 0
+  },
+  {
+   "ts": 1797405597.931576,
+   "run_id": "C_memory-train-7",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_rare_threshold_0",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405600.258647,
+   "run_id": "C_memory-train-10",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.8
+  },
+  {
+   "ts": 1797405600.258885,
+   "run_id": "C_memory-train-10",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405600.259056,
+   "run_id": "C_memory-train-10",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_countdown_1",
+   "challenges": 3,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405600.259201,
+   "run_id": "C_memory-train-10",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_countdown_1",
+   "challenges": 7,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405600.349041,
+   "run_id": "C_memory-train-10",
+   "event": "reject",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_countdown_1",
+   "family": "counter_inc_only",
+   "rejected": 1,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405600.418948,
+   "run_id": "C_memory-train-10",
+   "event": "accept",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_countdown_1",
+   "family": "counter_inc_only",
+   "accepted": 3,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405600.451068,
+   "run_id": "C_memory-train-10",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_countdown_1",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405600.475396,
+   "run_id": "C_memory-train-12",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405600.475642,
+   "run_id": "C_memory-train-12",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.8
+  },
+  {
+   "ts": 1797405600.475804,
+   "run_id": "C_memory-train-12",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_gate_1",
+   "challenges": 8,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405600.475952,
+   "run_id": "C_memory-train-12",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_counter_gate_1",
+   "challenges": 4,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405600.519841,
+   "run_id": "C_memory-train-12",
+   "event": "accept",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_counter_gate_1",
+   "family": "counter_inc_only",
+   "accepted": 4,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405600.527715,
+   "run_id": "C_memory-train-12",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_counter_gate_1",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405600.557837,
+   "run_id": "C_memory-train-13",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 121.8
+  },
+  {
+   "ts": 1797405600.55809,
+   "run_id": "C_memory-train-13",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405600.558256,
+   "run_id": "C_memory-train-13",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_delayed_pulse_1",
+   "challenges": 5,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405600.55841,
+   "run_id": "C_memory-train-13",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_1",
+   "challenges": 9,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405600.69068,
+   "run_id": "C_memory-train-13",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_1",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405600.695643,
+   "run_id": "C_memory-train-14",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 121.8
+  },
+  {
+   "ts": 1797405600.695831,
+   "run_id": "C_memory-train-14",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405600.69599,
+   "run_id": "C_memory-train-14",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_flag_counter_1",
+   "challenges": 6,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405600.696141,
+   "run_id": "C_memory-train-14",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_flag_counter_1",
+   "challenges": 10,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405600.746874,
+   "run_id": "C_memory-train-14",
+   "event": "reject",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_flag_counter_1",
+   "family": "counter_inc_only",
+   "rejected": 2,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405600.778503,
+   "run_id": "C_memory-train-14",
+   "event": "reject",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_flag_counter_1",
+   "family": "counter_inc_only",
+   "rejected": 3,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405600.806037,
+   "run_id": "C_memory-train-16",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405600.806294,
+   "run_id": "C_memory-train-16",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 101.8
+  },
+  {
+   "ts": 1797405600.806464,
+   "run_id": "C_memory-train-16",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_mod_1",
+   "challenges": 11,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405600.80663,
+   "run_id": "C_memory-train-16",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_mod_1",
+   "challenges": 7,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405600.851168,
+   "run_id": "C_memory-train-16",
+   "event": "accept",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_mod_1",
+   "family": "counter_inc_only",
+   "accepted": 5,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405600.862909,
+   "run_id": "C_memory-train-16",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_mod_1",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405600.866672,
+   "run_id": "C_memory-train-17",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405600.866875,
+   "run_id": "C_memory-train-17",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 109.8
+  },
+  {
+   "ts": 1797405600.867037,
+   "run_id": "C_memory-train-17",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_rare_threshold_1",
+   "challenges": 12,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405600.867197,
+   "run_id": "C_memory-train-17",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_rare_threshold_1",
+   "challenges": 8,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405600.907352,
+   "run_id": "C_memory-train-17",
+   "event": "accept",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_rare_threshold_1",
+   "family": "counter_inc_only",
+   "accepted": 6,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405600.917987,
+   "run_id": "C_memory-train-17",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_rare_threshold_1",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405600.989075,
+   "run_id": "C_memory-train-22",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 117.8
+  },
+  {
+   "ts": 1797405600.989362,
+   "run_id": "C_memory-train-22",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405600.989556,
+   "run_id": "C_memory-train-22",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_counter_gate_2",
+   "challenges": 9,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405600.989727,
+   "run_id": "C_memory-train-22",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_gate_2",
+   "challenges": 13,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405601.033797,
+   "run_id": "C_memory-train-22",
+   "event": "accept",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_counter_gate_2",
+   "family": "counter_inc_only",
+   "accepted": 7,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405601.041863,
+   "run_id": "C_memory-train-22",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_counter_gate_2",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405601.072194,
+   "run_id": "C_memory-train-23",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 125.8
+  },
+  {
+   "ts": 1797405601.072463,
+   "run_id": "C_memory-train-23",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405601.072653,
+   "run_id": "C_memory-train-23",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_delayed_pulse_2",
+   "challenges": 10,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405601.072836,
+   "run_id": "C_memory-train-23",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_2",
+   "challenges": 14,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405601.145297,
+   "run_id": "C_memory-train-23",
+   "event": "reject",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_delayed_pulse_2",
+   "family": "counter_inc_only",
+   "rejected": 4,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405601.202824,
+   "run_id": "C_memory-train-23",
+   "event": "write",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_2",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {
+    "cap": 3
+   },
+   "memory": "B"
+  },
+  {
+   "ts": 1797405601.203162,
+   "run_id": "C_memory-train-23",
+   "event": "accept",
+   "pattern_id": "pat-2a84ac35c4",
+   "env_id": "cur24train_hidden_delayed_pulse_2",
+   "family": "counter_inc_cap_reset",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405601.242147,
+   "run_id": "C_memory-train-24",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.8
+  },
+  {
+   "ts": 1797405601.242432,
+   "run_id": "C_memory-train-24",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405601.242638,
+   "run_id": "C_memory-train-24",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405601.242826,
+   "run_id": "C_memory-train-24",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_flag_counter_2",
+   "challenges": 11,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405601.243012,
+   "run_id": "C_memory-train-24",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_flag_counter_2",
+   "challenges": 15,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405601.243188,
+   "run_id": "C_memory-train-24",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_2",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405601.300441,
+   "run_id": "C_memory-train-24",
+   "event": "reject",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_flag_counter_2",
+   "family": "counter_inc_only",
+   "rejected": 5,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405601.336917,
+   "run_id": "C_memory-train-24",
+   "event": "accept",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_flag_counter_2",
+   "family": "counter_inc_only",
+   "accepted": 8,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405601.348445,
+   "run_id": "C_memory-train-24",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_flag_counter_2",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405603.648494,
+   "run_id": "C_memory-train-25",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405603.648789,
+   "run_id": "C_memory-train-25",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.8
+  },
+  {
+   "ts": 1797405603.649003,
+   "run_id": "C_memory-train-25",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405603.649201,
+   "run_id": "C_memory-train-25",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_misleading_offset_2",
+   "challenges": 16,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405603.649389,
+   "run_id": "C_memory-train-25",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_misleading_offset_2",
+   "challenges": 12,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405603.649578,
+   "run_id": "C_memory-train-25",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_misleading_offset_2",
+   "challenges": 2,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405603.71918,
+   "run_id": "C_memory-train-25",
+   "event": "reject",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_misleading_offset_2",
+   "family": "counter_inc_only",
+   "rejected": 6,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405603.770356,
+   "run_id": "C_memory-train-25",
+   "event": "accept",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_misleading_offset_2",
+   "family": "counter_inc_only",
+   "accepted": 9,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405603.795664,
+   "run_id": "C_memory-train-25",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_misleading_offset_2",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405603.802368,
+   "run_id": "C_memory-train-27",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405603.802611,
+   "run_id": "C_memory-train-27",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 111.8
+  },
+  {
+   "ts": 1797405603.802818,
+   "run_id": "C_memory-train-27",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405603.803014,
+   "run_id": "C_memory-train-27",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_rare_threshold_2",
+   "challenges": 17,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405603.803206,
+   "run_id": "C_memory-train-27",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_rare_threshold_2",
+   "challenges": 13,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405603.803398,
+   "run_id": "C_memory-train-27",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_rare_threshold_2",
+   "challenges": 3,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405603.843753,
+   "run_id": "C_memory-train-27",
+   "event": "accept",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_rare_threshold_2",
+   "family": "counter_inc_only",
+   "accepted": 10,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405603.85503,
+   "run_id": "C_memory-train-27",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_rare_threshold_2",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405603.89667,
+   "run_id": "C_memory-train-30",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 119.8
+  },
+  {
+   "ts": 1797405603.896994,
+   "run_id": "C_memory-train-30",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405603.897216,
+   "run_id": "C_memory-train-30",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405603.897421,
+   "run_id": "C_memory-train-30",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_countdown_3",
+   "challenges": 14,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405603.89762,
+   "run_id": "C_memory-train-30",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_countdown_3",
+   "challenges": 18,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405603.897819,
+   "run_id": "C_memory-train-30",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_countdown_3",
+   "challenges": 4,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405604.304794,
+   "run_id": "C_memory-train-30",
+   "event": "reject",
+   "pattern_id": "pat-4140e72760",
+   "env_id": "cur24train_hidden_countdown_3",
+   "family": "counter_inc_two_resets",
+   "rejected": 1,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405604.853712,
+   "run_id": "C_memory-train-34",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 119.8
+  },
+  {
+   "ts": 1797405604.854058,
+   "run_id": "C_memory-train-34",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 105.7
+  },
+  {
+   "ts": 1797405604.854296,
+   "run_id": "C_memory-train-34",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405604.854511,
+   "run_id": "C_memory-train-34",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_flag_counter_3",
+   "challenges": 15,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405604.854726,
+   "run_id": "C_memory-train-34",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_flag_counter_3",
+   "challenges": 19,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405604.854937,
+   "run_id": "C_memory-train-34",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_3",
+   "challenges": 5,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405604.905461,
+   "run_id": "C_memory-train-34",
+   "event": "reject",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_flag_counter_3",
+   "family": "counter_inc_only",
+   "rejected": 7,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405604.937463,
+   "run_id": "C_memory-train-34",
+   "event": "reject",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_flag_counter_3",
+   "family": "counter_inc_only",
+   "rejected": 8,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405604.964443,
+   "run_id": "C_memory-train-36",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 105.7
+  },
+  {
+   "ts": 1797405604.964721,
+   "run_id": "C_memory-train-36",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 99.8
+  },
+  {
+   "ts": 1797405604.964945,
+   "run_id": "C_memory-train-36",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405604.96516,
+   "run_id": "C_memory-train-36",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_mod_3",
+   "challenges": 20,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405604.965371,
+   "run_id": "C_memory-train-36",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_mod_3",
+   "challenges": 16,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405604.965585,
+   "run_id": "C_memory-train-36",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_mod_3",
+   "challenges": 6,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405605.021534,
+   "run_id": "C_memory-train-36",
+   "event": "reject",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_mod_3",
+   "family": "counter_inc_only",
+   "rejected": 9,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405605.058226,
+   "run_id": "C_memory-train-36",
+   "event": "accept",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_mod_3",
+   "family": "counter_inc_only",
+   "accepted": 11,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405605.07758,
+   "run_id": "C_memory-train-36",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_mod_3",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405605.143358,
+   "run_id": "C_memory-train-40",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 105.7
+  },
+  {
+   "ts": 1797405605.143678,
+   "run_id": "C_memory-train-40",
+   "event": "retrieve",
+   "pattern_id": "pat-08717b3051",
+   "bucket": "memory_A",
+   "family": "counter_inc_only",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 97.8
+  },
+  {
+   "ts": 1797405605.143913,
+   "run_id": "C_memory-train-40",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405605.144149,
+   "run_id": "C_memory-train-40",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_countdown_4",
+   "challenges": 21,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405605.144371,
+   "run_id": "C_memory-train-40",
+   "event": "challenge",
+   "pattern_id": "pat-08717b3051",
+   "family": "counter_inc_only",
+   "env_id": "cur24train_hidden_countdown_4",
+   "challenges": 17,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405605.14459,
+   "run_id": "C_memory-train-40",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_countdown_4",
+   "challenges": 7,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405605.220164,
+   "run_id": "C_memory-train-40",
+   "event": "reject",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_countdown_4",
+   "family": "counter_inc_only",
+   "rejected": 10,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405605.267054,
+   "run_id": "C_memory-train-40",
+   "event": "reject",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_countdown_4",
+   "family": "counter_inc_only",
+   "rejected": 11,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405605.267418,
+   "run_id": "C_memory-train-40",
+   "event": "revoke",
+   "pattern_id": "pat-08717b3051",
+   "env_id": "cur24train_hidden_countdown_4",
+   "family": "counter_inc_only",
+   "rejected": 11,
+   "reason": "repeated_validation_failure"
+  },
+  {
+   "ts": 1797405605.613937,
+   "run_id": "C_memory-train-40",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_countdown_4",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405605.630641,
+   "run_id": "C_memory-train-41",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 105.7
+  },
+  {
+   "ts": 1797405605.630968,
+   "run_id": "C_memory-train-41",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405605.631212,
+   "run_id": "C_memory-train-41",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_bonus_4",
+   "challenges": 22,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405605.631439,
+   "run_id": "C_memory-train-41",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_bonus_4",
+   "challenges": 8,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405605.829472,
+   "run_id": "C_memory-train-41",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_bonus_4",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405606.124642,
+   "run_id": "C_memory-train-41",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_bonus_4",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405606.129955,
+   "run_id": "C_memory-train-42",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 105.7
+  },
+  {
+   "ts": 1797405606.130279,
+   "run_id": "C_memory-train-42",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405606.130536,
+   "run_id": "C_memory-train-42",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_gate_4",
+   "challenges": 23,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405606.130776,
+   "run_id": "C_memory-train-42",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_gate_4",
+   "challenges": 9,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405606.201261,
+   "run_id": "C_memory-train-42",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_4",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405606.293048,
+   "run_id": "C_memory-train-43",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 105.7
+  },
+  {
+   "ts": 1797405606.293414,
+   "run_id": "C_memory-train-43",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405606.293691,
+   "run_id": "C_memory-train-43",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_4",
+   "challenges": 24,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405606.293934,
+   "run_id": "C_memory-train-43",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_4",
+   "challenges": 10,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405606.422838,
+   "run_id": "C_memory-train-43",
+   "event": "accept",
+   "pattern_id": "pat-4140e72760",
+   "env_id": "cur24train_hidden_delayed_pulse_4",
+   "family": "counter_inc_two_resets",
+   "accepted": 3,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405606.450593,
+   "run_id": "C_memory-train-43",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_4",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405606.460875,
+   "run_id": "C_memory-train-44",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405606.461163,
+   "run_id": "C_memory-train-44",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405606.461409,
+   "run_id": "C_memory-train-44",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_flag_counter_4",
+   "challenges": 25,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405606.461645,
+   "run_id": "C_memory-train-44",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_4",
+   "challenges": 11,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405606.58403,
+   "run_id": "C_memory-train-46",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405606.584405,
+   "run_id": "C_memory-train-46",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405606.584685,
+   "run_id": "C_memory-train-46",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_mod_4",
+   "challenges": 26,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405606.584939,
+   "run_id": "C_memory-train-46",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_mod_4",
+   "challenges": 12,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405606.685317,
+   "run_id": "C_memory-train-46",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_4",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405609.021299,
+   "run_id": "C_memory-train-50",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405609.021645,
+   "run_id": "C_memory-train-50",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405609.021927,
+   "run_id": "C_memory-train-50",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_countdown_5",
+   "challenges": 27,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405609.022173,
+   "run_id": "C_memory-train-50",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_countdown_5",
+   "challenges": 13,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405609.651459,
+   "run_id": "C_memory-train-52",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405609.651851,
+   "run_id": "C_memory-train-52",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405609.652135,
+   "run_id": "C_memory-train-52",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_gate_5",
+   "challenges": 28,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405609.652398,
+   "run_id": "C_memory-train-52",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_gate_5",
+   "challenges": 14,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405609.764333,
+   "run_id": "C_memory-train-52",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_5",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405609.810851,
+   "run_id": "C_memory-train-53",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405609.811216,
+   "run_id": "C_memory-train-53",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405609.811487,
+   "run_id": "C_memory-train-53",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_5",
+   "challenges": 29,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405609.811744,
+   "run_id": "C_memory-train-53",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_5",
+   "challenges": 15,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405609.944468,
+   "run_id": "C_memory-train-53",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_5",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405609.949752,
+   "run_id": "C_memory-train-54",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405609.950066,
+   "run_id": "C_memory-train-54",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405609.950337,
+   "run_id": "C_memory-train-54",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_flag_counter_5",
+   "challenges": 30,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405609.950601,
+   "run_id": "C_memory-train-54",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_5",
+   "challenges": 16,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405610.041799,
+   "run_id": "C_memory-train-56",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405610.042206,
+   "run_id": "C_memory-train-56",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405610.04249,
+   "run_id": "C_memory-train-56",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_mod_5",
+   "challenges": 31,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405610.042756,
+   "run_id": "C_memory-train-56",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_mod_5",
+   "challenges": 17,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405610.158802,
+   "run_id": "C_memory-train-56",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_5",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405610.162627,
+   "run_id": "C_memory-train-57",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405610.162937,
+   "run_id": "C_memory-train-57",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405610.163224,
+   "run_id": "C_memory-train-57",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_rare_threshold_5",
+   "challenges": 32,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405610.163492,
+   "run_id": "C_memory-train-57",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_rare_threshold_5",
+   "challenges": 18,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405610.215213,
+   "run_id": "C_memory-train-57",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_rare_threshold_5",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405610.314829,
+   "run_id": "C_memory-train-60",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405610.315208,
+   "run_id": "C_memory-train-60",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405610.315495,
+   "run_id": "C_memory-train-60",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_countdown_6",
+   "challenges": 33,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405610.315771,
+   "run_id": "C_memory-train-60",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_countdown_6",
+   "challenges": 19,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405610.466377,
+   "run_id": "C_memory-train-60",
+   "event": "write",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_countdown_6",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {},
+   "memory": "B"
+  },
+  {
+   "ts": 1797405610.466824,
+   "run_id": "C_memory-train-60",
+   "event": "accept",
+   "pattern_id": "pat-6fc8f841b9",
+   "env_id": "cur24train_hidden_countdown_6",
+   "family": "composed",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405610.473341,
+   "run_id": "C_memory-train-61",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405610.473679,
+   "run_id": "C_memory-train-61",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405610.473963,
+   "run_id": "C_memory-train-61",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405610.474247,
+   "run_id": "C_memory-train-61",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_bonus_6",
+   "challenges": 34,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405610.474519,
+   "run_id": "C_memory-train-61",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_bonus_6",
+   "challenges": 20,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405610.474825,
+   "run_id": "C_memory-train-61",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_counter_bonus_6",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405610.692133,
+   "run_id": "C_memory-train-61",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_bonus_6",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405610.697045,
+   "run_id": "C_memory-train-62",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405610.697397,
+   "run_id": "C_memory-train-62",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405610.697693,
+   "run_id": "C_memory-train-62",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405610.697978,
+   "run_id": "C_memory-train-62",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_gate_6",
+   "challenges": 35,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405610.69826,
+   "run_id": "C_memory-train-62",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_gate_6",
+   "challenges": 21,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405610.698548,
+   "run_id": "C_memory-train-62",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_counter_gate_6",
+   "challenges": 2,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405610.750231,
+   "run_id": "C_memory-train-62",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_6",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405610.779618,
+   "run_id": "C_memory-train-63",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405610.77999,
+   "run_id": "C_memory-train-63",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_B",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405610.780298,
+   "run_id": "C_memory-train-63",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405610.780608,
+   "run_id": "C_memory-train-63",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_6",
+   "challenges": 36,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405610.780894,
+   "run_id": "C_memory-train-63",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_6",
+   "challenges": 22,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405610.781178,
+   "run_id": "C_memory-train-63",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_delayed_pulse_6",
+   "challenges": 3,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405610.895841,
+   "run_id": "C_memory-train-63",
+   "event": "accept",
+   "pattern_id": "pat-2a84ac35c4",
+   "env_id": "cur24train_hidden_delayed_pulse_6",
+   "family": "counter_inc_cap_reset",
+   "accepted": 2,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405610.89631,
+   "run_id": "C_memory-train-63",
+   "event": "promote",
+   "pattern_id": "pat-2a84ac35c4",
+   "env_id": "cur24train_hidden_delayed_pulse_6",
+   "memory": "A",
+   "accepted": 2,
+   "rejected": 0
+  },
+  {
+   "ts": 1797405610.912537,
+   "run_id": "C_memory-train-63",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_6",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {
+    "cap": 3
+   }
+  },
+  {
+   "ts": 1797405610.951674,
+   "run_id": "C_memory-train-64",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405610.952075,
+   "run_id": "C_memory-train-64",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405610.952392,
+   "run_id": "C_memory-train-64",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405610.952693,
+   "run_id": "C_memory-train-64",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_6",
+   "challenges": 23,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405610.952989,
+   "run_id": "C_memory-train-64",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_flag_counter_6",
+   "challenges": 37,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405610.953275,
+   "run_id": "C_memory-train-64",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_flag_counter_6",
+   "challenges": 4,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405611.07765,
+   "run_id": "C_memory-train-66",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405611.07807,
+   "run_id": "C_memory-train-66",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405611.078406,
+   "run_id": "C_memory-train-66",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405611.078715,
+   "run_id": "C_memory-train-66",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_mod_6",
+   "challenges": 24,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405611.079019,
+   "run_id": "C_memory-train-66",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_mod_6",
+   "challenges": 38,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405611.079316,
+   "run_id": "C_memory-train-66",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_mod_6",
+   "challenges": 5,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405611.175525,
+   "run_id": "C_memory-train-66",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_6",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405611.243282,
+   "run_id": "C_memory-train-72",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405611.243673,
+   "run_id": "C_memory-train-72",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405611.243994,
+   "run_id": "C_memory-train-72",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405611.244316,
+   "run_id": "C_memory-train-72",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_gate_7",
+   "challenges": 25,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405611.244617,
+   "run_id": "C_memory-train-72",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_gate_7",
+   "challenges": 39,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405611.244922,
+   "run_id": "C_memory-train-72",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_counter_gate_7",
+   "challenges": 6,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405611.295223,
+   "run_id": "C_memory-train-72",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_7",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405611.302443,
+   "run_id": "C_memory-train-74",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405611.302802,
+   "run_id": "C_memory-train-74",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405611.303119,
+   "run_id": "C_memory-train-74",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405611.303431,
+   "run_id": "C_memory-train-74",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_7",
+   "challenges": 26,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405611.30374,
+   "run_id": "C_memory-train-74",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_flag_counter_7",
+   "challenges": 40,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405611.304056,
+   "run_id": "C_memory-train-74",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_flag_counter_7",
+   "challenges": 7,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405611.400649,
+   "run_id": "C_memory-train-76",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405611.401106,
+   "run_id": "C_memory-train-76",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405611.401449,
+   "run_id": "C_memory-train-76",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405611.401769,
+   "run_id": "C_memory-train-76",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_mod_7",
+   "challenges": 27,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405611.402095,
+   "run_id": "C_memory-train-76",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_mod_7",
+   "challenges": 41,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405611.402421,
+   "run_id": "C_memory-train-76",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_mod_7",
+   "challenges": 8,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405611.460175,
+   "run_id": "C_memory-train-76",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_7",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405611.514136,
+   "run_id": "C_memory-train-80",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405611.514562,
+   "run_id": "C_memory-train-80",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405611.514898,
+   "run_id": "C_memory-train-80",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405611.515234,
+   "run_id": "C_memory-train-80",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_countdown_8",
+   "challenges": 28,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405611.515611,
+   "run_id": "C_memory-train-80",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_countdown_8",
+   "challenges": 42,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405611.515944,
+   "run_id": "C_memory-train-80",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_countdown_8",
+   "challenges": 9,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405611.642928,
+   "run_id": "C_memory-train-80",
+   "event": "reject",
+   "pattern_id": "pat-6fc8f841b9",
+   "env_id": "cur24train_hidden_countdown_8",
+   "family": "composed",
+   "rejected": 1,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405611.774757,
+   "run_id": "C_memory-train-80",
+   "event": "write",
+   "pattern_id": "pat-0166fc83e2",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_countdown_8",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {
+    "delay": 2
+   },
+   "memory": "B"
+  },
+  {
+   "ts": 1797405611.775332,
+   "run_id": "C_memory-train-80",
+   "event": "accept",
+   "pattern_id": "pat-0166fc83e2",
+   "env_id": "cur24train_hidden_countdown_8",
+   "family": "delay_timer",
+   "accepted": 1,
+   "reason": "validated_discovery",
+   "adapted": false
+  },
+  {
+   "ts": 1797405611.787167,
+   "run_id": "C_memory-train-81",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405611.787659,
+   "run_id": "C_memory-train-81",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405611.788013,
+   "run_id": "C_memory-train-81",
+   "event": "retrieve",
+   "pattern_id": "pat-0166fc83e2",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405611.788351,
+   "run_id": "C_memory-train-81",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 37.6
+  },
+  {
+   "ts": 1797405611.788681,
+   "run_id": "C_memory-train-81",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_bonus_8",
+   "challenges": 29,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405611.789013,
+   "run_id": "C_memory-train-81",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_bonus_8",
+   "challenges": 43,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405611.789341,
+   "run_id": "C_memory-train-81",
+   "event": "challenge",
+   "pattern_id": "pat-0166fc83e2",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_counter_bonus_8",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405611.789694,
+   "run_id": "C_memory-train-81",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_counter_bonus_8",
+   "challenges": 10,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405611.935458,
+   "run_id": "C_memory-train-81",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_bonus_8",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405611.943402,
+   "run_id": "C_memory-train-82",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405611.943807,
+   "run_id": "C_memory-train-82",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405611.944157,
+   "run_id": "C_memory-train-82",
+   "event": "retrieve",
+   "pattern_id": "pat-0166fc83e2",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405611.944484,
+   "run_id": "C_memory-train-82",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 37.6
+  },
+  {
+   "ts": 1797405611.94481,
+   "run_id": "C_memory-train-82",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_gate_8",
+   "challenges": 30,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405611.945141,
+   "run_id": "C_memory-train-82",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_gate_8",
+   "challenges": 44,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405611.945481,
+   "run_id": "C_memory-train-82",
+   "event": "challenge",
+   "pattern_id": "pat-0166fc83e2",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_counter_gate_8",
+   "challenges": 2,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405611.945846,
+   "run_id": "C_memory-train-82",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_counter_gate_8",
+   "challenges": 11,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405612.080845,
+   "run_id": "C_memory-train-82",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_8",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405612.091488,
+   "run_id": "C_memory-train-83",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405612.091896,
+   "run_id": "C_memory-train-83",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405612.092264,
+   "run_id": "C_memory-train-83",
+   "event": "retrieve",
+   "pattern_id": "pat-0166fc83e2",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405612.092609,
+   "run_id": "C_memory-train-83",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 37.6
+  },
+  {
+   "ts": 1797405612.092947,
+   "run_id": "C_memory-train-83",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_8",
+   "challenges": 31,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405612.093288,
+   "run_id": "C_memory-train-83",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_8",
+   "challenges": 45,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405612.09363,
+   "run_id": "C_memory-train-83",
+   "event": "challenge",
+   "pattern_id": "pat-0166fc83e2",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_delayed_pulse_8",
+   "challenges": 3,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405612.094011,
+   "run_id": "C_memory-train-83",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_delayed_pulse_8",
+   "challenges": 12,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405612.156637,
+   "run_id": "C_memory-train-83",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_8",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405612.228285,
+   "run_id": "C_memory-train-83",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_8",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405612.23587,
+   "run_id": "C_memory-train-84",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405612.236293,
+   "run_id": "C_memory-train-84",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405612.236654,
+   "run_id": "C_memory-train-84",
+   "event": "retrieve",
+   "pattern_id": "pat-0166fc83e2",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405612.23702,
+   "run_id": "C_memory-train-84",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 37.6
+  },
+  {
+   "ts": 1797405612.237366,
+   "run_id": "C_memory-train-84",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_8",
+   "challenges": 32,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405612.237713,
+   "run_id": "C_memory-train-84",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_flag_counter_8",
+   "challenges": 46,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405612.23807,
+   "run_id": "C_memory-train-84",
+   "event": "challenge",
+   "pattern_id": "pat-0166fc83e2",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_flag_counter_8",
+   "challenges": 4,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405612.238417,
+   "run_id": "C_memory-train-84",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_flag_counter_8",
+   "challenges": 13,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405612.351845,
+   "run_id": "C_memory-train-85",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405612.352332,
+   "run_id": "C_memory-train-85",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405612.352723,
+   "run_id": "C_memory-train-85",
+   "event": "retrieve",
+   "pattern_id": "pat-0166fc83e2",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405612.353078,
+   "run_id": "C_memory-train-85",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 37.6
+  },
+  {
+   "ts": 1797405612.353428,
+   "run_id": "C_memory-train-85",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_misleading_offset_8",
+   "challenges": 33,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405612.353775,
+   "run_id": "C_memory-train-85",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_misleading_offset_8",
+   "challenges": 47,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405612.354132,
+   "run_id": "C_memory-train-85",
+   "event": "challenge",
+   "pattern_id": "pat-0166fc83e2",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_misleading_offset_8",
+   "challenges": 5,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405612.354494,
+   "run_id": "C_memory-train-85",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_misleading_offset_8",
+   "challenges": 14,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405612.572238,
+   "run_id": "C_memory-train-85",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_misleading_offset_8",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405612.650001,
+   "run_id": "C_memory-train-86",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405612.65048,
+   "run_id": "C_memory-train-86",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405612.65088,
+   "run_id": "C_memory-train-86",
+   "event": "retrieve",
+   "pattern_id": "pat-0166fc83e2",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405612.651255,
+   "run_id": "C_memory-train-86",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 37.6
+  },
+  {
+   "ts": 1797405612.651624,
+   "run_id": "C_memory-train-86",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_mod_8",
+   "challenges": 34,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405612.651987,
+   "run_id": "C_memory-train-86",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_mod_8",
+   "challenges": 48,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405612.652367,
+   "run_id": "C_memory-train-86",
+   "event": "challenge",
+   "pattern_id": "pat-0166fc83e2",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_mod_8",
+   "challenges": 6,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405612.652728,
+   "run_id": "C_memory-train-86",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_mod_8",
+   "challenges": 15,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405612.757973,
+   "run_id": "C_memory-train-86",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_8",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405612.824637,
+   "run_id": "C_memory-train-90",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405612.825127,
+   "run_id": "C_memory-train-90",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 113.7
+  },
+  {
+   "ts": 1797405612.825578,
+   "run_id": "C_memory-train-90",
+   "event": "retrieve",
+   "pattern_id": "pat-0166fc83e2",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405612.825973,
+   "run_id": "C_memory-train-90",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 37.6
+  },
+  {
+   "ts": 1797405612.826363,
+   "run_id": "C_memory-train-90",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_countdown_9",
+   "challenges": 35,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405612.826744,
+   "run_id": "C_memory-train-90",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_countdown_9",
+   "challenges": 49,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405612.827114,
+   "run_id": "C_memory-train-90",
+   "event": "challenge",
+   "pattern_id": "pat-0166fc83e2",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_countdown_9",
+   "challenges": 7,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405612.8275,
+   "run_id": "C_memory-train-90",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_countdown_9",
+   "challenges": 16,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405613.075076,
+   "run_id": "C_memory-train-90",
+   "event": "accept",
+   "pattern_id": "pat-4140e72760",
+   "env_id": "cur24train_hidden_countdown_9",
+   "family": "counter_inc_two_resets",
+   "accepted": 4,
+   "reason": "fresh_sequence_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405613.134879,
+   "run_id": "C_memory-train-90",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_countdown_9",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405613.142762,
+   "run_id": "C_memory-train-91",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 121.7
+  },
+  {
+   "ts": 1797405613.143216,
+   "run_id": "C_memory-train-91",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405613.143619,
+   "run_id": "C_memory-train-91",
+   "event": "retrieve",
+   "pattern_id": "pat-0166fc83e2",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405613.14401,
+   "run_id": "C_memory-train-91",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 37.6
+  },
+  {
+   "ts": 1797405613.144377,
+   "run_id": "C_memory-train-91",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_bonus_9",
+   "challenges": 50,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405613.144746,
+   "run_id": "C_memory-train-91",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_bonus_9",
+   "challenges": 36,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405613.14511,
+   "run_id": "C_memory-train-91",
+   "event": "challenge",
+   "pattern_id": "pat-0166fc83e2",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_counter_bonus_9",
+   "challenges": 8,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405613.145487,
+   "run_id": "C_memory-train-91",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_counter_bonus_9",
+   "challenges": 17,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405613.223262,
+   "run_id": "C_memory-train-91",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_bonus_9",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405613.237718,
+   "run_id": "C_memory-train-92",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 121.7
+  },
+  {
+   "ts": 1797405613.238182,
+   "run_id": "C_memory-train-92",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405613.238581,
+   "run_id": "C_memory-train-92",
+   "event": "retrieve",
+   "pattern_id": "pat-0166fc83e2",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405613.238968,
+   "run_id": "C_memory-train-92",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 37.6
+  },
+  {
+   "ts": 1797405613.239365,
+   "run_id": "C_memory-train-92",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_counter_gate_9",
+   "challenges": 51,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405613.239755,
+   "run_id": "C_memory-train-92",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_counter_gate_9",
+   "challenges": 37,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405613.240143,
+   "run_id": "C_memory-train-92",
+   "event": "challenge",
+   "pattern_id": "pat-0166fc83e2",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_counter_gate_9",
+   "challenges": 9,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405613.240535,
+   "run_id": "C_memory-train-92",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_counter_gate_9",
+   "challenges": 18,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405613.292082,
+   "run_id": "C_memory-train-92",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_counter_gate_9",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405613.297614,
+   "run_id": "C_memory-train-93",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 121.7
+  },
+  {
+   "ts": 1797405613.298046,
+   "run_id": "C_memory-train-93",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405613.298446,
+   "run_id": "C_memory-train-93",
+   "event": "retrieve",
+   "pattern_id": "pat-0166fc83e2",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405613.298826,
+   "run_id": "C_memory-train-93",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 37.6
+  },
+  {
+   "ts": 1797405613.299214,
+   "run_id": "C_memory-train-93",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_delayed_pulse_9",
+   "challenges": 52,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405613.299597,
+   "run_id": "C_memory-train-93",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_9",
+   "challenges": 38,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405613.299998,
+   "run_id": "C_memory-train-93",
+   "event": "challenge",
+   "pattern_id": "pat-0166fc83e2",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_delayed_pulse_9",
+   "challenges": 10,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405613.300384,
+   "run_id": "C_memory-train-93",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_delayed_pulse_9",
+   "challenges": 19,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405613.410254,
+   "run_id": "C_memory-train-93",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_delayed_pulse_9",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  },
+  {
+   "ts": 1797405613.41617,
+   "run_id": "C_memory-train-94",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 121.7
+  },
+  {
+   "ts": 1797405613.416675,
+   "run_id": "C_memory-train-94",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405613.417087,
+   "run_id": "C_memory-train-94",
+   "event": "retrieve",
+   "pattern_id": "pat-0166fc83e2",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.6
+  },
+  {
+   "ts": 1797405613.41749,
+   "run_id": "C_memory-train-94",
+   "event": "retrieve",
+   "pattern_id": "pat-6fc8f841b9",
+   "bucket": "memory_B",
+   "family": "composed",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 37.6
+  },
+  {
+   "ts": 1797405613.417889,
+   "run_id": "C_memory-train-94",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_flag_counter_9",
+   "challenges": 53,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405613.41829,
+   "run_id": "C_memory-train-94",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_flag_counter_9",
+   "challenges": 39,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405613.418697,
+   "run_id": "C_memory-train-94",
+   "event": "challenge",
+   "pattern_id": "pat-0166fc83e2",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_flag_counter_9",
+   "challenges": 11,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405613.419089,
+   "run_id": "C_memory-train-94",
+   "event": "challenge",
+   "pattern_id": "pat-6fc8f841b9",
+   "family": "composed",
+   "env_id": "cur24train_hidden_flag_counter_9",
+   "challenges": 20,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405613.484591,
+   "run_id": "C_memory-train-94",
+   "event": "reject",
+   "pattern_id": "pat-6fc8f841b9",
+   "env_id": "cur24train_hidden_flag_counter_9",
+   "family": "composed",
+   "rejected": 2,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405613.485199,
+   "run_id": "C_memory-train-94",
+   "event": "revoke",
+   "pattern_id": "pat-6fc8f841b9",
+   "env_id": "cur24train_hidden_flag_counter_9",
+   "family": "composed",
+   "rejected": 2,
+   "reason": "repeated_validation_failure"
+  },
+  {
+   "ts": 1797405613.575599,
+   "run_id": "C_memory-train-94",
+   "event": "reject",
+   "pattern_id": "pat-0166fc83e2",
+   "env_id": "cur24train_hidden_flag_counter_9",
+   "family": "delay_timer",
+   "rejected": 1,
+   "reason": "validation_failed:candidate_mismatch_on_fresh_sequence"
+  },
+  {
+   "ts": 1797405613.635323,
+   "run_id": "C_memory-train-96",
+   "event": "retrieve",
+   "pattern_id": "pat-4140e72760",
+   "bucket": "memory_A",
+   "family": "counter_inc_two_resets",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 121.7
+  },
+  {
+   "ts": 1797405613.635829,
+   "run_id": "C_memory-train-96",
+   "event": "retrieve",
+   "pattern_id": "pat-2a84ac35c4",
+   "bucket": "memory_A",
+   "family": "counter_inc_cap_reset",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  },
+  {
+   "ts": 1797405613.636306,
+   "run_id": "C_memory-train-96",
+   "event": "retrieve",
+   "pattern_id": "pat-0166fc83e2",
+   "bucket": "memory_B",
+   "family": "delay_timer",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 37.6
+  },
+  {
+   "ts": 1797405613.636724,
+   "run_id": "C_memory-train-96",
+   "event": "challenge",
+   "pattern_id": "pat-4140e72760",
+   "family": "counter_inc_two_resets",
+   "env_id": "cur24train_hidden_mod_9",
+   "challenges": 54,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405613.637474,
+   "run_id": "C_memory-train-96",
+   "event": "challenge",
+   "pattern_id": "pat-2a84ac35c4",
+   "family": "counter_inc_cap_reset",
+   "env_id": "cur24train_hidden_mod_9",
+   "challenges": 40,
+   "status": "ESTABLISHED"
+  },
+  {
+   "ts": 1797405613.637879,
+   "run_id": "C_memory-train-96",
+   "event": "challenge",
+   "pattern_id": "pat-0166fc83e2",
+   "family": "delay_timer",
+   "env_id": "cur24train_hidden_mod_9",
+   "challenges": 12,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405613.747704,
+   "run_id": "C_memory-train-96",
+   "event": "write_existing_pattern",
+   "pattern_id": "pat-12b2939888",
+   "family": "counter_inc_reset",
+   "env_id": "cur24train_hidden_mod_9",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {}
+  }
+ ],
+ "stats": {
+  "writes": 48,
+  "retrievals": 147,
+  "challenges": 147,
+  "adaptations": 0,
+  "accepted": 22,
+  "rejected": 18,
+  "promotions": 4,
+  "revocations": 3
+ }
+}

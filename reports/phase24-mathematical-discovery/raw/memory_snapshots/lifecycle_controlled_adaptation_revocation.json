@@ -1,0 +1,319 @@
+{
+ "schema_version": 1,
+ "memory_A": {
+  "pat-5a298736e4": {
+   "id": "pat-5a298736e4",
+   "family": "controlled_mechanism",
+   "numeric_params": {
+    "cap": 3
+   },
+   "params": {
+    "cap": 3
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {
+    "h0": "int"
+   },
+   "initial": [
+    0
+   ],
+   "complexity": 3,
+   "source": "controlled",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [],
+   "environments": [
+    "ctrl-env-1",
+    "ctrl-env-2"
+   ],
+   "applications": 3,
+   "challenges": 2,
+   "accepted": 2,
+   "rejected": 0,
+   "adaptations": [
+    {
+     "env_id": "ctrl-env-2",
+     "from": {
+      "cap": 2
+     },
+     "to": {
+      "cap": 3
+     },
+     "run_id": "control-lifecycle"
+    }
+   ],
+   "created_run": "control-lifecycle",
+   "status": "ESTABLISHED"
+  }
+ },
+ "memory_B": {
+  "pat-873a71778a": {
+   "id": "pat-873a71778a",
+   "family": "deliberately_wrong_pattern",
+   "numeric_params": {
+    "cap": 9
+   },
+   "params": {
+    "cap": 9
+   },
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "schema_key": "{\"n_actions\": 3, \"n_obs\": 1, \"obs_types\": [\"int\"]}",
+   "var_types": {},
+   "initial": [],
+   "complexity": 3,
+   "source": "negative_knowledge_test",
+   "assumptions": [
+    "deterministic observed conduct",
+    "actions drawn from same interface"
+   ],
+   "preconditions": [
+    "schema compatibility",
+    "fresh-sequence validation"
+   ],
+   "counterexamples": [
+    {
+     "env_id": "ctrl-env-bad",
+     "reason": "contradicted_on_fresh_probe",
+     "run_id": "control-lifecycle"
+    },
+    {
+     "env_id": "ctrl-env-bad",
+     "reason": "contradicted_on_second_probe",
+     "run_id": "control-lifecycle"
+    }
+   ],
+   "environments": [
+    "ctrl-env-bad"
+   ],
+   "applications": 0,
+   "challenges": 1,
+   "accepted": 0,
+   "rejected": 2,
+   "adaptations": [],
+   "created_run": "control-lifecycle",
+   "status": "REVOKED"
+  }
+ },
+ "events": [
+  {
+   "ts": 1797405014.484335,
+   "run_id": "control-lifecycle",
+   "event": "write",
+   "pattern_id": "pat-5a298736e4",
+   "family": "controlled_mechanism",
+   "env_id": "ctrl-env-1",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {
+    "cap": 2
+   },
+   "memory": "B"
+  },
+  {
+   "ts": 1797405014.48457,
+   "run_id": "control-lifecycle",
+   "event": "retrieve",
+   "pattern_id": "pat-5a298736e4",
+   "bucket": "memory_B",
+   "family": "controlled_mechanism",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 39.7
+  },
+  {
+   "ts": 1797405014.484716,
+   "run_id": "control-lifecycle",
+   "event": "challenge",
+   "pattern_id": "pat-5a298736e4",
+   "family": "controlled_mechanism",
+   "env_id": "ctrl-env-1",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405014.484842,
+   "run_id": "control-lifecycle",
+   "event": "accept",
+   "pattern_id": "pat-5a298736e4",
+   "env_id": "ctrl-env-1",
+   "family": "controlled_mechanism",
+   "accepted": 1,
+   "reason": "independent_validation",
+   "adapted": false
+  },
+  {
+   "ts": 1797405014.485087,
+   "run_id": "control-lifecycle",
+   "event": "retrieve",
+   "pattern_id": "pat-5a298736e4",
+   "bucket": "memory_B",
+   "family": "controlled_mechanism",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 47.7
+  },
+  {
+   "ts": 1797405014.486613,
+   "run_id": "control-lifecycle",
+   "event": "challenge",
+   "pattern_id": "pat-5a298736e4",
+   "family": "controlled_mechanism",
+   "env_id": "ctrl-env-2",
+   "challenges": 2,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405014.486828,
+   "run_id": "control-lifecycle",
+   "event": "adapt",
+   "pattern_id": "pat-5a298736e4",
+   "env_id": "ctrl-env-2",
+   "to": {
+    "cap": 3
+   }
+  },
+  {
+   "ts": 1797405014.486954,
+   "run_id": "control-lifecycle",
+   "event": "accept",
+   "pattern_id": "pat-5a298736e4",
+   "env_id": "ctrl-env-2",
+   "family": "controlled_mechanism",
+   "accepted": 2,
+   "reason": "independent_validation",
+   "adapted": true
+  },
+  {
+   "ts": 1797405014.487071,
+   "run_id": "control-lifecycle",
+   "event": "promote",
+   "pattern_id": "pat-5a298736e4",
+   "env_id": "ctrl-env-2",
+   "memory": "A",
+   "accepted": 2,
+   "rejected": 0
+  },
+  {
+   "ts": 1797405014.487196,
+   "run_id": "control-lifecycle",
+   "event": "write",
+   "pattern_id": "pat-873a71778a",
+   "family": "deliberately_wrong_pattern",
+   "env_id": "ctrl-env-bad",
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "numeric_params": {
+    "cap": 9
+   },
+   "memory": "B"
+  },
+  {
+   "ts": 1797405014.487318,
+   "run_id": "control-lifecycle",
+   "event": "challenge",
+   "pattern_id": "pat-873a71778a",
+   "family": "deliberately_wrong_pattern",
+   "env_id": "ctrl-env-bad",
+   "challenges": 1,
+   "status": "EXPERIMENTAL"
+  },
+  {
+   "ts": 1797405014.487448,
+   "run_id": "control-lifecycle",
+   "event": "reject",
+   "pattern_id": "pat-873a71778a",
+   "env_id": "ctrl-env-bad",
+   "family": "deliberately_wrong_pattern",
+   "rejected": 1,
+   "reason": "contradicted_on_fresh_probe"
+  },
+  {
+   "ts": 1797405014.48769,
+   "run_id": "control-lifecycle",
+   "event": "reject",
+   "pattern_id": "pat-873a71778a",
+   "env_id": "ctrl-env-bad",
+   "family": "deliberately_wrong_pattern",
+   "rejected": 2,
+   "reason": "contradicted_on_second_probe"
+  },
+  {
+   "ts": 1797405014.487808,
+   "run_id": "control-lifecycle",
+   "event": "revoke",
+   "pattern_id": "pat-873a71778a",
+   "env_id": "ctrl-env-bad",
+   "family": "deliberately_wrong_pattern",
+   "rejected": 2,
+   "reason": "repeated_validation_failure"
+  },
+  {
+   "ts": 1797405014.488043,
+   "run_id": "control-lifecycle",
+   "event": "retrieve",
+   "pattern_id": "pat-5a298736e4",
+   "bucket": "memory_A",
+   "family": "controlled_mechanism",
+   "env_id": null,
+   "schema": {
+    "n_obs": 1,
+    "n_actions": 3,
+    "obs_types": [
+     "int"
+    ]
+   },
+   "score": 115.7
+  }
+ ],
+ "stats": {
+  "writes": 2,
+  "retrievals": 3,
+  "challenges": 3,
+  "adaptations": 1,
+  "accepted": 2,
+  "rejected": 2,
+  "promotions": 1,
+  "revocations": 1
+ }
+}

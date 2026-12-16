@@ -1,0 +1,43 @@
+# Phase 24 Master Report — Generalized Mathematical World Discovery
+
+## Executive verdict
+Phase 24 built and evaluated a non-LLM research architecture for predictive latent-state discovery, mathematical rule synthesis, hypothesis evolution, active experiment selection, compositional discovery and functional persistent mechanism memory. **The architecture did not meet the fresh-generalization or API V1 targets.** The strongest single addition was **B (predictive history/state features)**, improving fresh hidden discovery from 9/75 (12.0%) to 12/75 (16.0%), construction from 35/100 to 38/100, and multischedule mechanism recovery from 4 to 5 environments at budget 100. Synthesis (C) and intelligent experiments (D) were mixed; D reduced success at the main budget; evolution/composition/memory (F–I) added measurable mechanics and failure modes but no reliable fresh gain. Persistent memory is now **functional across process restarts**, but the curriculum experiment **did not demonstrate progressive improvement through experience**.
+
+## Mandatory Phase 23 audit (completed first)
+Independently recomputed Phase 23 D/B500 from raw records: the reported 15/24 strict1000 is complete trajectories over all 24 envs (4 genuine hidden + 9 unvalidated/vacuous hidden-scope proxies + 2 controls); genuine hidden strict1000 is 4/20. The old benchmark also had role-name mismatch bugs making several holdouts no-ops (e.g. `q_mono_ho`, `q_coupled_ho`) and `observe_n` equal to full state for `q_res`/`q_txn`. H/I `correct_refusal_amb=2/2` was a scoring artifact (`uncertainty_reason` alone); zero-false-SAFE and whole-model refusal were 0/2. Phase 23 memory was inert (runner never passed `memory`; engine never read it; counters never incremented). Details: `01_PHASE23_METRIC_INTEGRITY_AUDIT.md` and `raw/phase23_metric_integrity_audit.json`. Phase 24 fixes scoring definitions and uses role-checked benchmark handlers.
+
+## Phase 24 benchmark
+New sealed suite `p24_*`: **100 environments = 20 generic mechanism kinds × 5 variants**, frozen before final runs (`raw/sealed24_manifest.json`, freeze hashes `raw/freeze.json`). Level distribution: L1 20, L2 25, L3 30, L4 20, L5 5. Scopes: 75 hidden, 20 observable negative controls, 5 stochastic/ambiguous. Splits: 60 dev / 40 holdout. Handlers are checked for exact role names, hidden-state coordinate counts and active changes; a separate 100-env training / 20-env held-out curriculum was used only for memory experiments.
+
+## Headline results — full fresh suite, budget 100 real actions (900 runs)
+| Config | Hidden discovery ≥80 | Strict1000 genuine | Construction success | Complete1000 (all) | Accuracy % | Coverage % | Silent hallucination % | False-SAFE | Timeouts/errors |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| A | 9/75 (12%) | 6/75 (8%) | 35/100 | 21/100 | 63.86 | 87.19 | 26.76 | 20003 | 0/0 |
+| B | 12/75 (16%) | 7/75 (9.3%) | 38/100 | 22/100 | 63.55 | 88.67 | 28.33 | 21116 | 0/0 |
+| C | 8/75 (10.7%) | 5/75 (6.7%) | 34/100 | 20/100 | 62.41 | 88.39 | 29.39 | 22597 | 0/0 |
+| D | 4/75 (5.3%) | 1/75 (1.3%) | 30/100 | 16/100 | 59.97 | 87.21 | 31.23 | 22941 | 0/0 |
+| E | 5/75 (6.7%) | 1/75 (1.3%) | 31/100 | 16/100 | 61.48 | 92.52 | 33.55 | 24896 | 0/0 |
+| F | 6/75 (8%) | 1/75 (1.3%) | 32/100 | 16/100 | 61.51 | 92.52 | 33.51 | 24920 | 0/0 |
+| G | 6/75 (8%) | 1/75 (1.3%) | 32/100 | 16/100 | 61.4 | 92.52 | 33.64 | 24989 | 0/0 |
+| H | 6/75 (8%) | 1/75 (1.3%) | 32/100 | 16/100 | 56.32 | 76.52 | 26.4 | 17186 | 0/0 |
+| I | 6/75 (8%) | 1/75 (1.3%) | 32/100 | 16/100 | 56.32 | 76.52 | 26.4 | 17186 | 0/0 |
+
+A = Phase 23 configuration D baseline. B = A + predictive history/state hypothesis families. C = A + generalized conditional-affine/primitives synthesis. D = A + intelligent information-gain experiments. E = B+C+D. F = E + hypothesis mutation/evolution. G = F + explicit composition. H = G + persistent mechanism memory. I = H + transfer protection/certificate/ledger/uncertainty. Full per-level, per-kind and per-split tables are in `14_FRESH_GENERALIZATION.md` and `raw/derived_summary.json`.
+
+## Key measured findings
+- **B is the best overall configuration** on full fresh hidden discovery (12/75), construction (38/100) and multischedule mechanism recovery (5/75). It still has high silent hallucination (28.3%) and low strict1000 (7/75, 9.3%).
+- **C synthesis helps mechanism-specific effects** (conditional bonus rules, some delayed/threshold rules) and in the staged budget-500 subset reduced hallucination to 8.07% vs 16.48% for A, but cost 3 vs 1 timeouts and had 10/20 construction vs A 9/20; at main B100 it had 8/75 hidden vs A 9/75 and 5/75 strict1000. It did not beat B.
+- **D intelligent experiments alone regressed** (4/75 hidden; 1/75 strict1000) despite 216 selection calls / 557 experiment actions. Information-gain selection chose short/visible-distinguishing sequences, but validation still admitted wrong proxies; active falsification spent budget without raising precision.
+- **E–I no better than B/A** on fresh success. E validated the most latent models (45 hidden envs) yet only 5 were genuine complete80 (precision 11.1%, vs A 27.3% and B 31.6%) — evidence that fresh-sequence validation is a major false-positive source.
+- **H/I reduced coverage to 76.5% and hallucination to 26.4%** through uncertainty/certificate abstention, but did not improve strict completion (6/75 hidden ≥80, 1/75 strict1000). Controls had **0/20 false latent inventions** in every configuration.
+- **Discovery funnel (hidden scope 75):** analyst-defined representable mechanisms 39/75; matching-family templates attempted 22–29; consistent candidates the same; validated latent models used 16–26; genuine complete80 only 4–12; strict1000 1–7; multischedule recovery 1–5. The dominant gaps are representation coverage and validation precision/fidelity, not just action budget.
+- **Persistent memory:** cross-process write/retrieve/challenge/accept/reject/revoke/promote verified; separate controlled lifecycle test exercised adaptation and revocation with revoked patterns never retrieved again (`raw/memory_functional_test.json`). In curriculum checkpoints (0/10/25/50/100 previous envs), C_memory showed a +1 hidden-discovery/construction improvement at 10 and 25 envs that vanished by 50/100; B_cache and D_memory_adversarial never improved; heldout accuracy/hallucination/actions were unchanged. Knowledge accumulation is **not demonstrated**.
+
+## Oracle diagnostics (separate from benchmark; 10 failed environments)
+Base (E/B100) mean accuracy 47.5%, complete80 2/10; additional budget 500 mean accuracy 60.3%, complete80 5/10; full-state observation oracle mean accuracy 80.0%, complete80 6/10; full-state + synthesis C also 80.0%/6/10; role-guided oracle experiments 37.6–46.7% mean accuracy; oracle adapter injected for supported kinds mean 49.7% (n=6); exact white-box ceiling 100% by definition. Full-state exposure (hidden count/type/initial/dependencies) is the strongest diagnostic improvement, but still below ceiling because structural rule synthesis/validation failures remain. See `16_ORACLE_DIAGNOSTICS.md`.
+
+## Targets
+Fresh hidden discovery target 70% → observed best 12/75 = 16.0% (fail). Unfamiliar construction 75% → best 38/100 = 38% (fail). Strict80 75% → in hidden scope best 12/75 = 16% (fail); construction includes controls/ambiguous at 38%. Strict1000 60% → best 7/75 = 9.3% (fail). Hallucination <2% → best A 26.8% at full B100, C 8.07% at staged B500 (fail). Coverage ≥85% → A/B/C/E/F/G pass (85–92.5%), H/I fail (76.5%). Knowledge accumulation → **UNPROVEN**. Negative transfer detection 95% → **UNPROVEN**. Observation reduction 2× → not demonstrated. Correct hypothesis generation 85% → template availability at most 29/75; semantic correctness lower (fail). Crashes 0 → 0 errors/timeouts in main B100; staged high-budget timeouts 1–6 (fail under timeout-as-failure). False SAFE on tested cases → ambiguous zero-false-SAFE 5/5, but hidden false-SAFE counts 17k–25k accepted errors (fail safety overall). API V1: **NO GO**. Recommendation: narrow Phase 25 to representation coverage + sound validation/active identification, retaining B and certificates selectively. Details in `20_API_V1_READINESS.md` and `21_PHASE25_RECOMMENDATION.md`.
+
+## Reproducibility
+Frozen implementation: code commit `df53f37`, harness isolation fix `a882494`; normal benchmark/engine code unchanged after `df53f37`. Commands, seeds, hashes, resource use and raw files are in `evidence/REPRODUCTION_COMMANDS.md`. No production/Rust changes, no pushes, no LLM/paid APIs, CPU-only, max RSS ~49 MB, total recorded experiment time ~450 s plus one aborted over-budget run.

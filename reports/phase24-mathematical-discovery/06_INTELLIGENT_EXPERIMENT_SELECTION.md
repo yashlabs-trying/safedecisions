@@ -1,0 +1,11 @@
+# Intelligent Experiment Selection (Config D)
+## Implemented
+`select_sequence24` scores candidate sequences by expected information gain over competing candidates, pairwise disagreement, distinction from the visible-only model, expected elimination and real-action cost, with adaptive lengths (up to 16/24) and dynamic repeated-action boundary probes. Selected sequences are executed as real environment actions and logged (`experiment_log_tail`, summary counts). No resets are hidden from the action budget. D uses this selector on top of Phase23 D proactive probes/continuous verification; E–H use information-gain mode, I uses adaptive_info. Random/exhaustive/proactive policy modes exist in the module, but standalone full runs of all policies were not executed; only the configured A–I matrix was run.
+
+## Results (full fresh 100, budget 100)
+- D: hidden discovery 4/75 (5.3%), strict1000 1/75, construction 30/100, accuracy 59.97%, coverage 87.21%, hallucination 31.23%, false-SAFE 22,941, timeouts 0. D spent 557 experiment actions across 216 logged calls (mean length 2.58; visible-distinguished calls 216; mean info gain 0.094).
+- E: 600 experiment actions / 234 calls (mean length 2.56; mean gain 0.137); I similar 593 actions / 234 calls; both validated more latent models (45) but only 5–6 genuine complete80 (precision 11–13%). Active falsification chose sequences that discriminated candidate models in the pool but did not eliminate wrong proxies sufficiently before adoption; construction budget was diverted from exploration.
+- Staged budget curve: D is slightly better than A at budget 100 on some counts (2/15 vs 1/15) but not at 250/500; E matches/beats B at budget 100 (3/15 hidden, 8/20 construction) yet B wins at 250/500 and has better hallucination. No reliable observation-reduction (2×/5×) result was established.
+
+## Limit
+Information gain is computed over current candidate predictions, not over the true hypothesis class; without diverse correct candidates it selects experiments that distinguish wrong models. Boundary/threshold search is heuristic. The next version needs explicit uncertainty over representations and expected information per hidden-state equivalence class.
