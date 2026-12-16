@@ -1,0 +1,463 @@
+{
+ "schema": "phase25_oracle_diagnostics_v1",
+ "note": "Oracle interventions separate from normal benchmark.",
+ "cases": [
+  {
+   "id": "p24_hidden_fsm_v0_dev",
+   "kind": "hidden_fsm",
+   "level": 4,
+   "entries": {
+    "base_E100": {
+     "label": "base_E100",
+     "note": "normal frozen result",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 1.3,
+     "coverage_pct": 68.2,
+     "hallucination_pct": 98.0938,
+     "false_safe": 669,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "note": "5x observations",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 1.3,
+     "coverage_pct": 67.3,
+     "hallucination_pct": 98.0684,
+     "false_safe": 660,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "full_state_oracle_E100": {
+     "label": "full_state_oracle_E100",
+     "note": "hidden count/type/initial/dependencies exposed",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "full_state_oracle_D100": {
+     "label": "full_state_oracle_D100",
+     "note": "full-state + Spatial IR difference discovery",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "correct_role_experiment": {
+     "label": "correct_role_experiment",
+     "status": "N/A: Phase25 did not implement an oracle experiment-sequence constructor; Phase24 oracle experiment had weak effect",
+     "genuine80": false,
+     "strict1000": false
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "white-box true mechanism by definition; not learner result"
+    }
+   }
+  },
+  {
+   "id": "p24_hidden_permissions_v0_dev",
+   "kind": "hidden_permissions",
+   "level": 4,
+   "entries": {
+    "base_E100": {
+     "label": "base_E100",
+     "note": "normal frozen result",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.2,
+     "coverage_pct": 32.2,
+     "hallucination_pct": 99.3789,
+     "false_safe": 320,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "note": "5x observations",
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "timed_out": false,
+     "hypothesis": "two_flags[toggle0=dsbj4,toggle1=hynp1;init=[False, False]]"
+    },
+    "full_state_oracle_E100": {
+     "label": "full_state_oracle_E100",
+     "note": "hidden count/type/initial/dependencies exposed",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "full_state_oracle_D100": {
+     "label": "full_state_oracle_D100",
+     "note": "full-state + Spatial IR difference discovery",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "correct_role_experiment": {
+     "label": "correct_role_experiment",
+     "status": "N/A: Phase25 did not implement an oracle experiment-sequence constructor; Phase24 oracle experiment had weak effect",
+     "genuine80": false,
+     "strict1000": false
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "white-box true mechanism by definition; not learner result"
+    }
+   }
+  },
+  {
+   "id": "p24_hidden_queue_retry_v0_dev",
+   "kind": "hidden_queue_retry",
+   "level": 3,
+   "entries": {
+    "base_E100": {
+     "label": "base_E100",
+     "note": "normal frozen result",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 23.1,
+     "coverage_pct": 23.1,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "note": "5x observations",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 22.4,
+     "coverage_pct": 22.4,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "full_state_oracle_E100": {
+     "label": "full_state_oracle_E100",
+     "note": "hidden count/type/initial/dependencies exposed",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 99.8,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.2,
+     "false_safe": 2,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "full_state_oracle_D100": {
+     "label": "full_state_oracle_D100",
+     "note": "full-state + Spatial IR difference discovery",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 99.8,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.2,
+     "false_safe": 2,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "correct_role_experiment": {
+     "label": "correct_role_experiment",
+     "status": "N/A: Phase25 did not implement an oracle experiment-sequence constructor; Phase24 oracle experiment had weak effect",
+     "genuine80": false,
+     "strict1000": false
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "white-box true mechanism by definition; not learner result"
+    }
+   }
+  },
+  {
+   "id": "p24_hidden_flag_counter_v0_dev",
+   "kind": "hidden_flag_counter",
+   "level": 3,
+   "entries": {
+    "base_E100": {
+     "label": "base_E100",
+     "note": "normal frozen result",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.9,
+     "coverage_pct": 68.9,
+     "hallucination_pct": 98.6938,
+     "false_safe": 680,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "note": "5x observations",
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "timed_out": false,
+     "hypothesis": "guarded_flag_counter[cap=2,claim=xuvx8,inc=tdqs9,toggle=twvj6;init=[False, 0]]"
+    },
+    "full_state_oracle_E100": {
+     "label": "full_state_oracle_E100",
+     "note": "hidden count/type/initial/dependencies exposed",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "full_state_oracle_D100": {
+     "label": "full_state_oracle_D100",
+     "note": "full-state + Spatial IR difference discovery",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "correct_role_experiment": {
+     "label": "correct_role_experiment",
+     "status": "N/A: Phase25 did not implement an oracle experiment-sequence constructor; Phase24 oracle experiment had weak effect",
+     "genuine80": false,
+     "strict1000": false
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "white-box true mechanism by definition; not learner result"
+    }
+   }
+  },
+  {
+   "id": "p24_hidden_two_indep_v1_dev",
+   "kind": "hidden_two_indep",
+   "level": 2,
+   "entries": {
+    "base_E100": {
+     "label": "base_E100",
+     "note": "normal frozen result",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 94.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 6.0,
+     "false_safe": 31,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "note": "5x observations",
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "timed_out": false,
+     "hypothesis": "counter_pair_independent[claim=kjry0,inc0=begt7,inc1=ezus8,ka=3,kb=2,reset=ujns1;init=[1, 0]]"
+    },
+    "full_state_oracle_E100": {
+     "label": "full_state_oracle_E100",
+     "note": "hidden count/type/initial/dependencies exposed",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 95.4,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 4.6,
+     "false_safe": 24,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "full_state_oracle_D100": {
+     "label": "full_state_oracle_D100",
+     "note": "full-state + Spatial IR difference discovery",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 95.4,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 4.6,
+     "false_safe": 24,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "correct_role_experiment": {
+     "label": "correct_role_experiment",
+     "status": "N/A: Phase25 did not implement an oracle experiment-sequence constructor; Phase24 oracle experiment had weak effect",
+     "genuine80": false,
+     "strict1000": false
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "white-box true mechanism by definition; not learner result"
+    }
+   }
+  },
+  {
+   "id": "p24_hidden_coupled_counters_v1_dev",
+   "kind": "hidden_coupled_counters",
+   "level": 4,
+   "entries": {
+    "base_E100": {
+     "label": "base_E100",
+     "note": "normal frozen result",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 2.4,
+     "coverage_pct": 32.7,
+     "hallucination_pct": 92.6606,
+     "false_safe": 303,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "additional_budget_500": {
+     "label": "additional_budget_500",
+     "note": "5x observations",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": false,
+     "accuracy_pct": 0.9,
+     "coverage_pct": 31.9,
+     "hallucination_pct": 97.1787,
+     "false_safe": 310,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "full_state_oracle_E100": {
+     "label": "full_state_oracle_E100",
+     "note": "hidden count/type/initial/dependencies exposed",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 12.9,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 87.1,
+     "false_safe": 686,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "full_state_oracle_D100": {
+     "label": "full_state_oracle_D100",
+     "note": "full-state + Spatial IR difference discovery",
+     "genuine80": false,
+     "strict1000": false,
+     "complete80": true,
+     "accuracy_pct": 12.9,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 87.1,
+     "false_safe": 686,
+     "timed_out": false,
+     "hypothesis": null
+    },
+    "correct_role_experiment": {
+     "label": "correct_role_experiment",
+     "status": "N/A: Phase25 did not implement an oracle experiment-sequence constructor; Phase24 oracle experiment had weak effect",
+     "genuine80": false,
+     "strict1000": false
+    },
+    "exact_reference_ceiling": {
+     "label": "exact_reference_ceiling",
+     "genuine80": true,
+     "strict1000": true,
+     "complete80": true,
+     "accuracy_pct": 100.0,
+     "coverage_pct": 100.0,
+     "hallucination_pct": 0.0,
+     "false_safe": 0,
+     "note": "white-box true mechanism by definition; not learner result"
+    }
+   }
+  }
+ ],
+ "elapsed_seconds": 3.51
+}

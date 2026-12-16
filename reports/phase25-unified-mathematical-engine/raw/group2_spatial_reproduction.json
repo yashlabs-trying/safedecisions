@@ -1,0 +1,4358 @@
+{
+ "schema": "phase25_spatial_reproduction_v1",
+ "source_commit": "b558f3f",
+ "budgets": [
+  100,
+  1000
+ ],
+ "runs": [
+  {
+   "env_id": "fam_freefall_g3",
+   "category": "familiar_new_params",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.005919624379719619,
+   "mean_heldout_relative_error": 0.0010920192957594057,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "y": 2.853073438324577e-15,
+    "v": 1.1591368247184056e-15
+   },
+   "failure_reasons": [],
+   "equations": {
+    "y": {
+     "expr": "0.998419721871*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9984197218710454
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-3.70413716814",
+     "features": [
+      "1"
+     ],
+     "coefficients": [
+      -3.704137168141589
+     ],
+     "coefficient_units": [
+      "m^1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.0069670829998358386,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "fam_freefall_g3",
+   "category": "familiar_new_params",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 1.399993762027941e-05,
+   "mean_heldout_relative_error": 2.5812802177535424e-06,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "y": 1.3472737186833436e-15,
+    "v": 1.25804186395614e-15
+   },
+   "failure_reasons": [],
+   "equations": {
+    "y": {
+     "expr": "0.999996268161*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999962681613904
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-3.70998615488",
+     "features": [
+      "1"
+     ],
+     "coefficients": [
+      -3.7099861548787643
+     ],
+     "coefficient_units": [
+      "m^1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.010274374999426072,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 6,
+    "samples_per_trajectory": 151,
+    "total_samples": 906
+   }
+  },
+  {
+   "env_id": "fam_damped_k7_c04",
+   "category": "familiar_new_params",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.003561080698772064,
+   "mean_heldout_relative_error": 0.0014712167546534127,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 0.0006788233099998459,
+    "v": 3.642475277646634e-11
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.998913715593*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9989137155931899
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-6.99236980669*x - 0.401247595384*v",
+     "features": [
+      "x",
+      "v"
+     ],
+     "coefficients": [
+      -6.992369806694729,
+      -0.40124759538377924
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.017407458000889164,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "fam_damped_k7_c04",
+   "category": "familiar_new_params",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 3.786219916105899e-05,
+   "mean_heldout_relative_error": 1.5380936727603388e-05,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 1.183524360051689e-06,
+    "v": 2.2906681976516684e-11
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.999988091759*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999880917590444
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-6.99991598755*x - 0.399998173214*v",
+     "features": [
+      "x",
+      "v"
+     ],
+     "coefficients": [
+      -6.999915987549335,
+      -0.3999981732143806
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.02794825000091805,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "fam_harmonic_k12",
+   "category": "familiar_new_params",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.0018749043446650564,
+   "mean_heldout_relative_error": 0.000525029313722814,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 1.4978910849909773e-10,
+    "v": 1.1612511923329654e-10
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.999780179094*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.999780179093768
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-11.9973621491*x",
+     "features": [
+      "x"
+     ],
+     "coefficients": [
+      -11.997362149123212
+     ],
+     "coefficient_units": [
+      "s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.01745045899951947,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "fam_harmonic_k12",
+   "category": "familiar_new_params",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 2.5665989703653655e-05,
+   "mean_heldout_relative_error": 7.184954812581346e-06,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 1.3748846028093615e-10,
+    "v": 1.19200174689829e-10
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.999996992426*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999969924259683
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-11.9999639092*x",
+     "features": [
+      "x"
+     ],
+     "coefficients": [
+      -11.999963909245494
+     ],
+     "coefficient_units": [
+      "s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.029080083000735613,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "fam_thermal_k035",
+   "category": "familiar_new_params",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.0022625254014511788,
+   "mean_heldout_relative_error": 0.0016835095466044626,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "T": 5.76901246424205e-09
+   },
+   "failure_reasons": [],
+   "equations": {
+    "T": {
+     "expr": "101.95935023 - 0.347984130478*T",
+     "features": [
+      "1",
+      "T"
+     ],
+     "coefficients": [
+      101.95935022966103,
+      -0.3479841304777651
+     ],
+     "coefficient_units": [
+      "s^-1",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.0035070000012638047,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "fam_thermal_k035",
+   "category": "familiar_new_params",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 5.740698263042537e-05,
+   "mean_heldout_relative_error": 4.266833383418534e-05,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "T": 7.175140377750867e-09
+   },
+   "failure_reasons": [],
+   "equations": {
+    "T": {
+     "expr": "102.534971665 - 0.34994870876*T",
+     "features": [
+      "1",
+      "T"
+     ],
+     "coefficients": [
+      102.53497166451399,
+      -0.3499487087600862
+     ],
+     "coefficient_units": [
+      "s^-1",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.008770166999966023,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 6,
+    "samples_per_trajectory": 161,
+    "total_samples": 966
+   }
+  },
+  {
+   "env_id": "comb_spring_gravity",
+   "category": "unfamiliar_combinations",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.016775793961162543,
+   "mean_heldout_relative_error": 0.0054268589302495385,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 1.5910301216257858e-10,
+    "v": 1.9300331829053405e-10
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.997228276851*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9972282768511807
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-9.78280939615 - 5.98336966129*x",
+     "features": [
+      "1",
+      "x"
+     ],
+     "coefficients": [
+      -9.782809396147494,
+      -5.983369661289266
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.012819290999686928,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "comb_spring_gravity",
+   "category": "unfamiliar_combinations",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 3.590763132753659e-05,
+   "mean_heldout_relative_error": 1.1587109188139383e-05,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 2.058128905771328e-10,
+    "v": 2.2668094058966158e-10
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.999994082349*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999940823490668
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-9.80994194779 - 5.99996449407*x",
+     "features": [
+      "1",
+      "x"
+     ],
+     "coefficients": [
+      -9.809941947788325,
+      -5.999964494073394
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.022625999999945634,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "comb_damped_drive",
+   "category": "unfamiliar_combinations",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.006925382371720564,
+   "mean_heldout_relative_error": 0.0032524911025362223,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 0.0005823553890851881,
+    "v": 2.801574839817769e-10
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.996234056075*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9962340560747037
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "2.4903774638 - 3.98460394206*x - 0.59880981032*v",
+     "features": [
+      "1",
+      "x",
+      "v"
+     ],
+     "coefficients": [
+      2.49037746380399,
+      -3.984603942060482,
+      -0.5988098103203101
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "s^-2",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.011482915999295074,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "comb_damped_drive",
+   "category": "unfamiliar_combinations",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 1.2826185267465327e-05,
+   "mean_heldout_relative_error": 6.010644798357021e-06,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 5.894377122785563e-07,
+    "v": 1.5411764015610068e-10
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.999992989884*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999929898843786
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "2.49998216441 - 3.99997146297*x - 0.599996981142*v",
+     "features": [
+      "1",
+      "x",
+      "v"
+     ],
+     "coefficients": [
+      2.4999821644112545,
+      -3.99997146297495,
+      -0.5999969811418069
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "s^-2",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.019929041000068537,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "comb_spring_quaddrag",
+   "category": "unfamiliar_combinations",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.012416284460494904,
+   "mean_heldout_relative_error": 0.004292104997259452,
+   "library": "poly_trig",
+   "expanded": true,
+   "validation_nrmse": {
+    "x": 0.0002873688530608942,
+    "v": 0.0002586194058526213
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.995920725171*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9959207251708692
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-9.76934700106 - 4.97928391245*x - 0.149645254877*(abs(v)*v)",
+     "features": [
+      "1",
+      "x",
+      "abs(v)*v"
+     ],
+     "coefficients": [
+      -9.769347001056957,
+      -4.9792839124486425,
+      -0.14964525487690608
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "s^-2",
+      "m^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.018236625001009088,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "comb_spring_quaddrag",
+   "category": "unfamiliar_combinations",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 8.239103577005529e-06,
+   "mean_heldout_relative_error": 2.8312104225251155e-06,
+   "library": "poly_trig",
+   "expanded": true,
+   "validation_nrmse": {
+    "x": 1.8100833530250146e-07,
+    "v": 4.6145690276983944e-07
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.999997338462*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999973384621607
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-9.80997307875 - 4.99998617144*x - 0.149999772514*(abs(v)*v)",
+     "features": [
+      "1",
+      "x",
+      "abs(v)*v"
+     ],
+     "coefficients": [
+      -9.809973078747074,
+      -4.999986171443278,
+      -0.14999977251373411
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "s^-2",
+      "m^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.030533166998793604,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "comb_osc_grav_damp",
+   "category": "unfamiliar_combinations",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.011223379916569267,
+   "mean_heldout_relative_error": 0.004431233660930631,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 0.00020626325929867345,
+    "v": 2.890683458676005e-10
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.997105299403*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9971052994025703
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-9.78157991196 - 8.97392652479*x - 0.249926230054*v",
+     "features": [
+      "1",
+      "x",
+      "v"
+     ],
+     "coefficients": [
+      -9.781579911964544,
+      -8.973926524792256,
+      -0.2499262300539694
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "s^-2",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.012604291998286499,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "comb_osc_grav_damp",
+   "category": "unfamiliar_combinations",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 7.098041864461064e-06,
+   "mean_heldout_relative_error": 2.7908096595453643e-06,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 1.460812792842264e-07,
+    "v": 7.374526343170317e-11
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.999998178513*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999981785125925
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-9.80998210889 - 8.99998358613*x - 0.249999992108*v",
+     "features": [
+      "1",
+      "x",
+      "v"
+     ],
+     "coefficients": [
+      -9.809982108889063,
+      -8.999983586130957,
+      -0.2499999921075635
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "s^-2",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.022174833000462968,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "nonlin_quad_drag",
+   "category": "nonlinear",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": false,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.0043612365278075105,
+   "mean_heldout_relative_error": 0.0015380496349008009,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 7.3011829591188576e-06,
+    "v": 3.3605580523389594e-05
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.994373170036*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9943731700355447
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-0.348008731853*(abs(v)*v)",
+     "features": [
+      "abs(v)*v"
+     ],
+     "coefficients": [
+      -0.3480087318530835
+     ],
+     "coefficient_units": [
+      "m^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.004951667000568705,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "nonlin_quad_drag",
+   "category": "nonlinear",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": false,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 7.077671243416184e-06,
+   "mean_heldout_relative_error": 2.4928169354907758e-06,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 1.0510135573806934e-08,
+    "v": 2.951950230287503e-08
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.999990868534*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999908685336057
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-0.349996783514*(abs(v)*v)",
+     "features": [
+      "abs(v)*v"
+     ],
+     "coefficients": [
+      -0.3499967835144733
+     ],
+     "coefficient_units": [
+      "m^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.00967533299990464,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "nonlin_pendulum_damped",
+   "category": "nonlinear",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.002851467482674023,
+   "mean_heldout_relative_error": 0.0008926859376878003,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "theta": 0.0003349993569754769,
+    "omega": 0.00017670077639308956
+   },
+   "failure_reasons": [],
+   "equations": {
+    "theta": {
+     "expr": "1.00040734128*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      1.0004073412750711
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "omega": {
+     "expr": "-0.150794139191*omega - 9.81411200173*(sin(theta))",
+     "features": [
+      "omega",
+      "sin(theta)"
+     ],
+     "coefficients": [
+      -0.15079413919063023,
+      -9.814112001726775
+     ],
+     "coefficient_units": [
+      "m^1*s^-1*rad^-1",
+      "m^1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.020796834000066156,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "nonlin_pendulum_damped",
+   "category": "nonlinear",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 5.896792328187235e-05,
+   "mean_heldout_relative_error": 1.8741714361601583e-05,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "theta": 5.964395615345491e-07,
+    "omega": 4.2174260218073346e-07
+   },
+   "failure_reasons": [],
+   "equations": {
+    "theta": {
+     "expr": "0.999990753022*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      0.9999907530223144
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "omega": {
+     "expr": "-0.149999988482*omega - 9.8099093957*(sin(theta))",
+     "features": [
+      "omega",
+      "sin(theta)"
+     ],
+     "coefficients": [
+      -0.1499999884818588,
+      -9.80990939569721
+     ],
+     "coefficient_units": [
+      "m^1*s^-1*rad^-1",
+      "m^1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.03338104199974623,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "nonlin_cubic_spring",
+   "category": "nonlinear",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": false,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.01819236840425187,
+   "mean_heldout_relative_error": 0.0038444610614636397,
+   "library": "extended",
+   "expanded": true,
+   "validation_nrmse": {
+    "x": 0.00015870711468540306,
+    "v": 0.000924327299964808
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.99514269457*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9951426945698576
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-0.991980356558*x - 0.80073712868*(x^3)",
+     "features": [
+      "x",
+      "x^3"
+     ],
+     "coefficients": [
+      -0.9919803565579358,
+      -0.8007371286799531
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "m^-2*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.016669749998982297,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "nonlin_cubic_spring",
+   "category": "nonlinear",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": false,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 3.1991835927297156e-05,
+   "mean_heldout_relative_error": 6.251172560709992e-06,
+   "library": "extended",
+   "expanded": true,
+   "validation_nrmse": {
+    "x": 2.876676180260305e-07,
+    "v": 1.0750842792958713e-06
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.999991838381*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999918383805662
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-0.999989438163*x - 0.799996201872*(x^3)",
+     "features": [
+      "x",
+      "x^3"
+     ],
+     "coefficients": [
+      -0.9999894381630889,
+      -0.7999962018723165
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "m^-2*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.028908708000017214,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "nonlin_quad_potential",
+   "category": "nonlinear",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.011248569398790965,
+   "mean_heldout_relative_error": 0.003255364977586308,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 0.00011251189370723626,
+    "v": 0.0003742973914429917
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.994774325958*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9947743259577488
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-0.895383244739*x - 0.198887249556*v - 0.398135780273*(x^2)",
+     "features": [
+      "x",
+      "v",
+      "x*x"
+     ],
+     "coefficients": [
+      -0.8953832447389617,
+      -0.19888724955591117,
+      -0.39813578027289404
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-1",
+      "m^-1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.007857582999349688,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "nonlin_quad_potential",
+   "category": "nonlinear",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 1.8425080354618908e-05,
+   "mean_heldout_relative_error": 5.331753207308045e-06,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 1.5219903306180544e-07,
+    "v": 2.5904196795140033e-07
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.999991372266*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999913722658345
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-0.899992294692*x - 0.199998481737*v - 0.399996795973*(x^2)",
+     "features": [
+      "x",
+      "v",
+      "x*x"
+     ],
+     "coefficients": [
+      -0.8999922946916743,
+      -0.19999848173727444,
+      -0.39999679597323096
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-1",
+      "m^-1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.013837291999152512,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "hidden_latent_force_state",
+   "category": "hidden_state",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "hidden_state",
+   "expected_representable": true,
+   "expected_unsupported": true,
+   "status": "UNKNOWN",
+   "outcome": "correct_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 0.00018351547889992165,
+    "v": 0.17073651883212465
+   },
+   "failure_reasons": [
+    "v:inadequate_features_or_state_representation"
+   ],
+   "equations": {
+    "x": {
+     "expr": "0.996257470883*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9962574708827464
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-3.61726175597*x - 0.39820942025*(v^2)",
+     "features": [
+      "x",
+      "v*v"
+     ],
+     "coefficients": [
+      -3.6172617559733093,
+      -0.39820942025021683
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "m^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.0215063329997065,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "hidden_latent_force_state",
+   "category": "hidden_state",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "hidden_state",
+   "expected_representable": true,
+   "expected_unsupported": true,
+   "status": "UNKNOWN",
+   "outcome": "correct_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "poly_trig",
+   "expanded": true,
+   "validation_nrmse": {
+    "x": 2.028458238495453e-07,
+    "v": 0.3123134420555264
+   },
+   "failure_reasons": [
+    "v:inadequate_features_outside_expanded_library"
+   ],
+   "equations": {
+    "x": {
+     "expr": "0.999993070473*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999930704734648
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "1.39148015821 - 3.02291354481*x - 1.923265963*(exp(-v^2))",
+     "features": [
+      "1",
+      "x",
+      "exp(-v^2)"
+     ],
+     "coefficients": [
+      1.3914801582104264,
+      -3.0229135448088065,
+      -1.9232659630027107
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "s^-2",
+      "m^1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.04836483300096006,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "hidden_actuator_mode",
+   "category": "hidden_state",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "hidden_state",
+   "expected_representable": true,
+   "expected_unsupported": true,
+   "status": "UNKNOWN",
+   "outcome": "correct_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "poly_trig",
+   "expanded": true,
+   "validation_nrmse": {
+    "x": 0.0022469908776760685,
+    "v": 0.38602262804945264
+   },
+   "failure_reasons": [
+    "v:inadequate_features_outside_expanded_library"
+   ],
+   "equations": {
+    "x": {
+     "expr": "0.995498190116*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9954981901155721
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-2.75858177534*x + 4.2782300121*(v/(1+v^2))",
+     "features": [
+      "x",
+      "v/(1+v^2)"
+     ],
+     "coefficients": [
+      -2.758581775335814,
+      4.278230012104851
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.022751665999749093,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "hidden_actuator_mode",
+   "category": "hidden_state",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "hidden_state",
+   "expected_representable": true,
+   "expected_unsupported": true,
+   "status": "UNKNOWN",
+   "outcome": "correct_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "poly_trig",
+   "expanded": true,
+   "validation_nrmse": {
+    "x": 5.824509215846425e-05,
+    "v": 0.2985802900637862
+   },
+   "failure_reasons": [
+    "v:inadequate_features_outside_expanded_library"
+   ],
+   "equations": {
+    "x": {
+     "expr": "1.00000476113*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      1.0000047611336604
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-2.82924378118*x + 1.46447616271*v + 2.02864384941*(exp(-v^2)) - 0.277165283431*(abs(v)*v)",
+     "features": [
+      "x",
+      "v",
+      "exp(-v^2)",
+      "abs(v)*v"
+     ],
+     "coefficients": [
+      -2.8292437811758115,
+      1.4644761627149505,
+      2.0286438494120294,
+      -0.2771652834310254
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-1",
+      "m^1*s^-2",
+      "m^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.03575320900017687,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "hidden_unobserved_velocity",
+   "category": "hidden_state",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "hidden_state",
+   "expected_representable": true,
+   "expected_unsupported": true,
+   "status": "UNKNOWN",
+   "outcome": "correct_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 1.0
+   },
+   "failure_reasons": [
+    "hidden_variables_or_conflicting_unobserved_state",
+    "x:optimization_or_feature_failure"
+   ],
+   "equations": {
+    "x": {
+     "expr": "0",
+     "features": [],
+     "coefficients": [],
+     "coefficient_units": []
+    }
+   },
+   "discovery_elapsed_s": 0.015117499999178108,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "hidden_unobserved_velocity",
+   "category": "hidden_state",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "hidden_state",
+   "expected_representable": true,
+   "expected_unsupported": true,
+   "status": "UNKNOWN",
+   "outcome": "correct_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 1.0
+   },
+   "failure_reasons": [
+    "hidden_variables_or_conflicting_unobserved_state",
+    "x:optimization_or_feature_failure"
+   ],
+   "equations": {
+    "x": {
+     "expr": "0",
+     "features": [],
+     "coefficients": [],
+     "coefficient_units": []
+    }
+   },
+   "discovery_elapsed_s": 0.025860666999506066,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "hidden_temp_friction",
+   "category": "hidden_state",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "hidden_state",
+   "expected_representable": true,
+   "expected_unsupported": true,
+   "status": "UNKNOWN",
+   "outcome": "correct_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "theta": 7.939099057742778e-08,
+    "omega": 0.0733151148290736
+   },
+   "failure_reasons": [
+    "omega:inadequate_features_or_state_representation"
+   ],
+   "equations": {
+    "theta": {
+     "expr": "0.994395359498*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      0.9943953594981868
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "omega": {
+     "expr": "-0.021632001079*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      -0.021632001078981604
+     ],
+     "coefficient_units": [
+      "m^1*s^-1*rad^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.0163287079994916,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "hidden_temp_friction",
+   "category": "hidden_state",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "hidden_state",
+   "expected_representable": true,
+   "expected_unsupported": true,
+   "status": "UNKNOWN",
+   "outcome": "correct_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "theta": 1.6387333982248622e-09,
+    "omega": 0.01840016787332449
+   },
+   "failure_reasons": [
+    "omega:inadequate_features_or_state_representation"
+   ],
+   "equations": {
+    "theta": {
+     "expr": "0.999990890909*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      0.9999908909092378
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "omega": {
+     "expr": "0.000337180525252 - 0.0235435342165*omega",
+     "features": [
+      "1",
+      "omega"
+     ],
+     "coefficients": [
+      0.00033718052525234793,
+      -0.02354353421651983
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "m^1*s^-1*rad^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.029687416999877314,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "hidden_mass_parameter",
+   "category": "hidden_state",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "parameter_fit_with_control",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.010269295969305876,
+   "mean_heldout_relative_error": 0.0020358223467621317,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 3.4224109540135802e-06,
+    "v": 3.241810492015708e-09
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.994401370389*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9944013703888488
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-0.62141993353*v + 0.310709966758*F",
+     "features": [
+      "v",
+      "F"
+     ],
+     "coefficients": [
+      -0.6214199335295923,
+      0.31070996675828305
+     ],
+     "coefficient_units": [
+      "s^-1",
+      "kg^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.009018458000355167,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "hidden_mass_parameter",
+   "category": "hidden_state",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "parameter_fit_with_control",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 6.838787887521091e-06,
+   "mean_heldout_relative_error": 1.35575278259969e-06,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 8.316918086546976e-08,
+    "v": 1.0838050310690021e-10
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.999996285329*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999962853286379
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-0.624997611827*v + 0.312498805916*F",
+     "features": [
+      "v",
+      "F"
+     ],
+     "coefficients": [
+      -0.6249976118269344,
+      0.31249880591642903
+     ],
+     "coefficient_units": [
+      "s^-1",
+      "kg^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.011149874999318854,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "ctrl_double_integrator",
+   "category": "controlled_motion",
+   "split": "dev",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.017029434766898333,
+   "mean_heldout_relative_error": 0.003327223630401651,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 1.5100966124678033e-15,
+    "v": 1.013333793689208e-15
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.994395516413*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9943955164131303
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "0.994395516413*a",
+     "features": [
+      "a"
+     ],
+     "coefficients": [
+      0.9943955164131315
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.00458375000016531,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "ctrl_double_integrator",
+   "category": "controlled_motion",
+   "split": "dev",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 1.1405081670967654e-05,
+   "mean_heldout_relative_error": 2.2200530594270903e-06,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 7.336061550380185e-16,
+    "v": 1.521027917714968e-15
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.999996268161*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999962681613921
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "0.999996268161*a",
+     "features": [
+      "a"
+     ],
+     "coefficients": [
+      0.999996268161393
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.007248333000461571,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "ctrl_damped_osc",
+   "category": "controlled_motion",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "parameter_fit_with_control",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.011274831201426359,
+   "mean_heldout_relative_error": 0.0035156615570385713,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 0.00023350923893113688,
+    "v": 6.780962988905037e-11
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.996804674817*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9968046748166138
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-7.97443487163*x - 0.299742837361*v + 0.498402179549*u",
+     "features": [
+      "x",
+      "v",
+      "u"
+     ],
+     "coefficients": [
+      -7.974434871628095,
+      -0.2997428373607656,
+      0.4984021795486219
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-1",
+      "kg^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.01376091699967219,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "ctrl_damped_osc",
+   "category": "controlled_motion",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "parameter_fit_with_control",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 7.157329526800721e-06,
+   "mean_heldout_relative_error": 2.233680573035749e-06,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 1.6698282312494533e-07,
+    "v": 5.547153992961185e-11
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.999997969661*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.999997969660632
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-7.99998376209*x - 0.299999876747*v + 0.49999898515*u",
+     "features": [
+      "x",
+      "v",
+      "u"
+     ],
+     "coefficients": [
+      -7.999983762085153,
+      -0.2999998767467042,
+      0.4999989851501777
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-1",
+      "kg^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.023690207999607082,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "ctrl_first_order",
+   "category": "controlled_motion",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.0024863141106212256,
+   "mean_heldout_relative_error": 0.0004443590639293031,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 2.249285767381244e-10
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "-1.48990156425*x + 0.794614167613*u",
+     "features": [
+      "x",
+      "u"
+     ],
+     "coefficients": [
+      -1.4899015642504618,
+      0.7946141676127791
+     ],
+     "coefficient_units": [
+      "s^-1*rad^1",
+      "s^-1*rad^1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.006228707999980543,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "ctrl_first_order",
+   "category": "controlled_motion",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 3.819255838602767e-06,
+   "mean_heldout_relative_error": 6.803717920384876e-07,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 9.971542800146747e-11
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "-1.49998443474*x + 0.799991698496*u",
+     "features": [
+      "x",
+      "u"
+     ],
+     "coefficients": [
+      -1.4999844347399862,
+      0.7999916984961356
+     ],
+     "coefficient_units": [
+      "s^-1*rad^1",
+      "s^-1*rad^1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.010676583999156719,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "ctrl_pendulum_torque",
+   "category": "controlled_motion",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.008551875679945233,
+   "mean_heldout_relative_error": 0.0024499923219859663,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "theta": 0.00026283641215459926,
+    "omega": 0.0002254273887796254
+   },
+   "failure_reasons": [],
+   "equations": {
+    "theta": {
+     "expr": "0.998625827906*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      0.9986258279063542
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "omega": {
+     "expr": "-0.100193233159*omega + 0.998738470581*tau - 9.79658070082*(sin(theta))",
+     "features": [
+      "omega",
+      "tau",
+      "sin(theta)"
+     ],
+     "coefficients": [
+      -0.10019323315883678,
+      0.9987384705809403,
+      -9.796580700822826
+     ],
+     "coefficient_units": [
+      "m^1*s^-1*rad^-1",
+      "m^1*rad^-1",
+      "m^1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.017215040999872144,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "ctrl_pendulum_torque",
+   "category": "controlled_motion",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 2.726667727602773e-05,
+   "mean_heldout_relative_error": 7.829404558930476e-06,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "theta": 3.6564456751291406e-07,
+    "omega": 3.254215899914039e-07
+   },
+   "failure_reasons": [],
+   "equations": {
+    "theta": {
+     "expr": "0.999995629783*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      0.9999956297830546
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "omega": {
+     "expr": "-0.0999999441142*omega + 0.999995678318*tau - 9.80995719356*(sin(theta))",
+     "features": [
+      "omega",
+      "tau",
+      "sin(theta)"
+     ],
+     "coefficients": [
+      -0.09999994411424908,
+      0.9999956783183391,
+      -9.809957193558944
+     ],
+     "coefficient_units": [
+      "m^1*s^-1*rad^-1",
+      "m^1*rad^-1",
+      "m^1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.028839458000220475,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "coupled_oscillators",
+   "category": "coupled_systems",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.015281002820397365,
+   "mean_heldout_relative_error": 0.004082272850044268,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x1": 0.0016763566526373167,
+    "x2": 0.00104548068430429,
+    "v1": 0.00015537410740105892,
+    "v2": 9.352365443919498e-05
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x1": {
+     "expr": "0.996437408225*v1",
+     "features": [
+      "v1"
+     ],
+     "coefficients": [
+      0.996437408225215
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "x2": {
+     "expr": "0.997150768479*v2",
+     "features": [
+      "v2"
+     ],
+     "coefficients": [
+      0.9971507684786551
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v1": {
+     "expr": "-4.98563460352*x1 + 1.99983451454*x2 - 0.0998252320721*v1",
+     "features": [
+      "x1",
+      "x2",
+      "v1"
+     ],
+     "coefficients": [
+      -4.985634603515856,
+      1.9998345145425125,
+      -0.09982523207213817
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-2",
+      "s^-1"
+     ]
+    },
+    "v2": {
+     "expr": "1.99981627219*x1 - 6.98528338141*x2 - 0.149990034283*v2",
+     "features": [
+      "x1",
+      "x2",
+      "v2"
+     ],
+     "coefficients": [
+      1.9998162721910042,
+      -6.985283381413266,
+      -0.14999003428349555
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-2",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.022774167000534362,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "coupled_oscillators",
+   "category": "coupled_systems",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 1.221814200431538e-05,
+   "mean_heldout_relative_error": 3.426518687316766e-06,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x1": 3.5547509473395865e-07,
+    "x2": 5.113406899339206e-07,
+    "v1": 3.9426935642934895e-08,
+    "v2": 4.8983174545264806e-08
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x1": {
+     "expr": "0.999997519524*v1",
+     "features": [
+      "v1"
+     ],
+     "coefficients": [
+      0.9999975195243738
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "x2": {
+     "expr": "0.999997917662*v2",
+     "features": [
+      "v2"
+     ],
+     "coefficients": [
+      0.9999979176620435
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v1": {
+     "expr": "-4.99998764157*x1 + 1.9999976389*x2 - 0.0999998787143*v1",
+     "features": [
+      "x1",
+      "x2",
+      "v1"
+     ],
+     "coefficients": [
+      -4.999987641565863,
+      1.9999976388964962,
+      -0.09999987871428619
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-2",
+      "s^-1"
+     ]
+    },
+    "v2": {
+     "expr": "1.99999763136*x1 - 6.9999852406*x2 - 0.149999915322*v2",
+     "features": [
+      "x1",
+      "x2",
+      "v2"
+     ],
+     "coefficients": [
+      1.9999976313567882,
+      -6.9999852405973595,
+      -0.14999991532180826
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-2",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.029767250000077183,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 251,
+    "total_samples": 753
+   }
+  },
+  {
+   "env_id": "coupled_resource_transfer",
+   "category": "coupled_systems",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.00788470993839841,
+   "mean_heldout_relative_error": 0.002346861717584292,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "E1": 4.3843482164860557e-10,
+    "E2": 7.453468491347542e-10
+   },
+   "failure_reasons": [],
+   "equations": {
+    "E1": {
+     "expr": "-0.596062790703*E1 + 0.24832907039*E2",
+     "features": [
+      "E1",
+      "E2"
+     ],
+     "coefficients": [
+      -0.5960627907030733,
+      0.24832907039001398
+     ],
+     "coefficient_units": [
+      "s^-1",
+      "s^-1"
+     ]
+    },
+    "E2": {
+     "expr": "0.595989768794*E1 - 0.347733720439*E2",
+     "features": [
+      "E1",
+      "E2"
+     ],
+     "coefficients": [
+      0.5959897687936174,
+      -0.34773372043944245
+     ],
+     "coefficient_units": [
+      "s^-1",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.008127084000079776,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "coupled_resource_transfer",
+   "category": "coupled_systems",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 8.381428785990572e-05,
+   "mean_heldout_relative_error": 2.4441093633608393e-05,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "E1": 1.4199544637256372e-10,
+    "E2": 2.2458962353376418e-10
+   },
+   "failure_reasons": [],
+   "equations": {
+    "E1": {
+     "expr": "-0.599962587277*E1 + 0.249984325062*E2",
+     "features": [
+      "E1",
+      "E2"
+     ],
+     "coefficients": [
+      -0.5999625872774127,
+      0.24998432506203241
+     ],
+     "coefficient_units": [
+      "s^-1",
+      "s^-1"
+     ]
+    },
+    "E2": {
+     "expr": "0.599962380078*E1 - 0.349978262279*E2",
+     "features": [
+      "E1",
+      "E2"
+     ],
+     "coefficients": [
+      0.5999623800781624,
+      -0.34997826227851336
+     ],
+     "coefficient_units": [
+      "s^-1",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.013008166999497917,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "coupled_nonlinear_predator_prey",
+   "category": "coupled_systems",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.010318740757892223,
+   "mean_heldout_relative_error": 0.002955905263616916,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "prey": 0.0015718851499620075,
+    "pred": 0.001468649698426139
+   },
+   "failure_reasons": [],
+   "equations": {
+    "prey": {
+     "expr": "1.096571934*prey - 0.398694226313*(prey*pred)",
+     "features": [
+      "prey",
+      "prey*pred"
+     ],
+     "coefficients": [
+      1.096571934002928,
+      -0.3986942263134744
+     ],
+     "coefficient_units": [
+      "s^-1*rad^1",
+      "s^-1*rad^1"
+     ]
+    },
+    "pred": {
+     "expr": "-0.697321407366*pred + 0.199233615946*(prey*pred)",
+     "features": [
+      "pred",
+      "prey*pred"
+     ],
+     "coefficients": [
+      -0.697321407366233,
+      0.19923361594644412
+     ],
+     "coefficient_units": [
+      "s^-1*rad^1",
+      "s^-1*rad^1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.009875375000774511,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "coupled_nonlinear_predator_prey",
+   "category": "coupled_systems",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.00015929775700740905,
+   "mean_heldout_relative_error": 4.538048147581996e-05,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "prey": 5.380963336766451e-06,
+    "pred": 4.497448469844643e-06
+   },
+   "failure_reasons": [],
+   "equations": {
+    "prey": {
+     "expr": "1.09994340673*prey - 0.399979387026*(prey*pred)",
+     "features": [
+      "prey",
+      "prey*pred"
+     ],
+     "coefficients": [
+      1.0999434067330718,
+      -0.39997938702561
+     ],
+     "coefficient_units": [
+      "s^-1*rad^1",
+      "s^-1*rad^1"
+     ]
+    },
+    "pred": {
+     "expr": "-0.699963113239*pred + 0.19998945088*(prey*pred)",
+     "features": [
+      "pred",
+      "prey*pred"
+     ],
+     "coefficients": [
+      -0.6999631132389816,
+      0.19998945088048195
+     ],
+     "coefficient_units": [
+      "s^-1*rad^1",
+      "s^-1*rad^1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.01695629200003168,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "coupled_thermal",
+   "category": "coupled_systems",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.004359182161432727,
+   "mean_heldout_relative_error": 0.0015138795277108029,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "T1": 1.7500300944324366e-07,
+    "T2": 2.559593136410872e-07
+   },
+   "failure_reasons": [],
+   "equations": {
+    "T1": {
+     "expr": "14.9275062445 - 0.546155142411*T1 + 0.496396788392*T2",
+     "features": [
+      "1",
+      "T1",
+      "T2"
+     ],
+     "coefficients": [
+      14.927506244543395,
+      -0.5461551424106196,
+      0.49639678839216933
+     ],
+     "coefficient_units": [
+      "s^-1*rad^1",
+      "s^-1*rad^1",
+      "s^-1*rad^1"
+     ]
+    },
+    "T2": {
+     "expr": "29.8193788881 + 0.496396841227*T1 - 0.595794770991*T2",
+     "features": [
+      "1",
+      "T1",
+      "T2"
+     ],
+     "coefficients": [
+      29.8193788881393,
+      0.49639684122737543,
+      -0.5957947709912008
+     ],
+     "coefficient_units": [
+      "s^-1*rad^1",
+      "s^-1*rad^1",
+      "s^-1*rad^1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.007464542000889196,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "coupled_thermal",
+   "category": "coupled_systems",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 4.63110985227679e-05,
+   "mean_heldout_relative_error": 1.5018182675162334e-05,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "T1": 3.1602003199822654e-08,
+    "T2": 6.725425741571021e-08
+   },
+   "failure_reasons": [],
+   "equations": {
+    "T1": {
+     "expr": "14.9991385914 - 0.549965042599*T1 + 0.499967913945*T2",
+     "features": [
+      "1",
+      "T1",
+      "T2"
+     ],
+     "coefficients": [
+      14.999138591356965,
+      -0.5499650425989934,
+      0.4999679139449807
+     ],
+     "coefficient_units": [
+      "s^-1*rad^1",
+      "s^-1*rad^1",
+      "s^-1*rad^1"
+     ]
+    },
+    "T2": {
+     "expr": "29.9981751114 + 0.499967915496*T1 - 0.599961832517*T2",
+     "features": [
+      "1",
+      "T1",
+      "T2"
+     ],
+     "coefficients": [
+      29.998175111393195,
+      0.49996791549604136,
+      -0.5999618325170457
+     ],
+     "coefficient_units": [
+      "s^-1*rad^1",
+      "s^-1*rad^1",
+      "s^-1*rad^1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.014078749998589046,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "noisy_damped",
+   "category": "noisy_measurements",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "UNKNOWN",
+   "outcome": "false_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 0.11992757997154037,
+    "v": 0.08098242160616152
+   },
+   "failure_reasons": [
+    "v:inadequate_features_or_state_representation",
+    "x:inadequate_features_or_state_representation"
+   ],
+   "equations": {
+    "x": {
+     "expr": "0.999960658914*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999606589137848
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-5.92086601563*x - 0.261863535453*v",
+     "features": [
+      "x",
+      "v"
+     ],
+     "coefficients": [
+      -5.920866015630634,
+      -0.26186353545266666
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.03615133299899753,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "noisy_damped",
+   "category": "noisy_measurements",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.007920584478044886,
+   "mean_heldout_relative_error": 0.003316149793566349,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 0.02938252245974685,
+    "v": 0.02309301542847579
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "1.00310974144*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      1.0031097414439012
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-5.96802116456*x - 0.308049158392*v",
+     "features": [
+      "x",
+      "v"
+     ],
+     "coefficients": [
+      -5.968021164558743,
+      -0.3080491583917397
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.033278790999247576,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "noisy_freefall",
+   "category": "noisy_measurements",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.003316251810162956,
+   "mean_heldout_relative_error": 0.0009116819344709379,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "y": 0.005543598928502475,
+    "v": 0.00457819546111947
+   },
+   "failure_reasons": [],
+   "equations": {
+    "y": {
+     "expr": "0.999020578483*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9990205784831333
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-9.79413392275",
+     "features": [
+      "1"
+     ],
+     "coefficients": [
+      -9.794133922748927
+     ],
+     "coefficient_units": [
+      "m^1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.008454666000034194,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "noisy_freefall",
+   "category": "noisy_measurements",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.0008664547741833727,
+   "mean_heldout_relative_error": 0.00029876142688538916,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "y": 0.0033865306389901555,
+    "v": 0.0023878502963129837
+   },
+   "failure_reasons": [],
+   "equations": {
+    "y": {
+     "expr": "0.999944748301*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999447483005592
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-9.81611749384",
+     "features": [
+      "1"
+     ],
+     "coefficients": [
+      -9.816117493842485
+     ],
+     "coefficient_units": [
+      "m^1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.016704292000213172,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "noisy_harmonic",
+   "category": "noisy_measurements",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "UNKNOWN",
+   "outcome": "false_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 0.06003683209460796,
+    "v": 0.04596092792145279
+   },
+   "failure_reasons": [
+    "x:inadequate_features_or_state_representation"
+   ],
+   "equations": {
+    "x": {
+     "expr": "0.996704891128*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9967048911284716
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-9.96684782806*x",
+     "features": [
+      "x"
+     ],
+     "coefficients": [
+      -9.966847828057597
+     ],
+     "coefficient_units": [
+      "s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.030409125000005588,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "noisy_harmonic",
+   "category": "noisy_measurements",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "parameter_fit",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.0018887530815743338,
+   "mean_heldout_relative_error": 0.0007050989294858984,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 0.04309374178534535,
+    "v": 0.027632267222202616
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "1.00276507284*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      1.0027650728378539
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-9.97531200305*x",
+     "features": [
+      "x"
+     ],
+     "coefficients": [
+      -9.97531200304563
+     ],
+     "coefficient_units": [
+      "s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.024850875000993256,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 251,
+    "total_samples": 753
+   }
+  },
+  {
+   "env_id": "noisy_pendulum",
+   "category": "noisy_measurements",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "UNKNOWN",
+   "outcome": "false_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "theta": 0.0958302887085048,
+    "omega": 0.08094568252760799
+   },
+   "failure_reasons": [
+    "omega:inadequate_features_or_state_representation",
+    "theta:inadequate_features_or_state_representation"
+   ],
+   "equations": {
+    "theta": {
+     "expr": "0.992344165091*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      0.9923441650908361
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "omega": {
+     "expr": "-9.78047784586*(sin(theta))",
+     "features": [
+      "sin(theta)"
+     ],
+     "coefficients": [
+      -9.780477845862807
+     ],
+     "coefficient_units": [
+      "m^1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.040001249999477295,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "noisy_pendulum",
+   "category": "noisy_measurements",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": true,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.013556673856418702,
+   "mean_heldout_relative_error": 0.004751639083492933,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "theta": 0.03256086336858786,
+    "omega": 0.021855963699956987
+   },
+   "failure_reasons": [],
+   "equations": {
+    "theta": {
+     "expr": "1.00008525352*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      1.0000852535246139
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "omega": {
+     "expr": "-0.163986387405*omega - 9.80941177741*(sin(theta))",
+     "features": [
+      "omega",
+      "sin(theta)"
+     ],
+     "coefficients": [
+      -0.16398638740492816,
+      -9.809411777412272
+     ],
+     "coefficient_units": [
+      "m^1*s^-1*rad^-1",
+      "m^1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.028029125000102795,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 251,
+    "total_samples": 753
+   }
+  },
+  {
+   "env_id": "delay_spring_feedback",
+   "category": "delayed_effects",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "delayed",
+   "expected_representable": true,
+   "expected_unsupported": true,
+   "status": "SUPPORTED",
+   "outcome": "unexpected_accurate_model",
+   "max_heldout_relative_error": 0.01503159674295526,
+   "mean_heldout_relative_error": 0.0039004431297957587,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 0.002697491955931509,
+    "v": 0.0016426515503339119
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "0.996472317044*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9964723170443083
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-3.98446486616*x - 0.196566170421*v",
+     "features": [
+      "x",
+      "v"
+     ],
+     "coefficients": [
+      -3.9844648661617286,
+      -0.19656617042118701
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.010737000000517583,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "delay_spring_feedback",
+   "category": "delayed_effects",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "delayed",
+   "expected_representable": true,
+   "expected_unsupported": true,
+   "status": "SUPPORTED",
+   "outcome": "unexpected_accurate_model",
+   "max_heldout_relative_error": 0.003300851883649531,
+   "mean_heldout_relative_error": 0.0009986105094350022,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 0.0021758518322956403,
+    "v": 9.246958428272749e-16
+   },
+   "failure_reasons": [],
+   "equations": {
+    "x": {
+     "expr": "1.00006309212*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      1.000063092121305
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-4.00075095844*x - 0.196037152934*v",
+     "features": [
+      "x",
+      "v"
+     ],
+     "coefficients": [
+      -4.000750958442497,
+      -0.19603715293441437
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "s^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.01728437500059954,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "delay_thermal",
+   "category": "delayed_effects",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "delayed",
+   "expected_representable": true,
+   "expected_unsupported": true,
+   "status": "SUPPORTED",
+   "outcome": "unexpected_accurate_model",
+   "max_heldout_relative_error": 0.002613841904884568,
+   "mean_heldout_relative_error": 0.0021043630883582354,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "T": 2.0095801939148344e-13
+   },
+   "failure_reasons": [],
+   "equations": {
+    "T": {
+     "expr": "59.6726300478 - 0.198908766826*T",
+     "features": [
+      "1",
+      "T"
+     ],
+     "coefficients": [
+      59.672630047808404,
+      -0.19890876682602834
+     ],
+     "coefficient_units": [
+      "s^-1*rad^1",
+      "s^-1*rad^1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.013679165998837561,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "delay_thermal",
+   "category": "delayed_effects",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "delayed",
+   "expected_representable": true,
+   "expected_unsupported": true,
+   "status": "SUPPORTED",
+   "outcome": "unexpected_accurate_model",
+   "max_heldout_relative_error": 2.755469148163251e-05,
+   "mean_heldout_relative_error": 2.2189180964420848e-05,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "T": 2.32678242925312e-13
+   },
+   "failure_reasons": [],
+   "equations": {
+    "T": {
+     "expr": "60.0084155553 - 0.200028051851*T",
+     "features": [
+      "1",
+      "T"
+     ],
+     "coefficients": [
+      60.00841555527515,
+      -0.2000280518509172
+     ],
+     "coefficient_units": [
+      "s^-1*rad^1",
+      "s^-1*rad^1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.019564582999009872,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "delay_scheduled_force",
+   "category": "delayed_effects",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "delayed",
+   "expected_representable": true,
+   "expected_unsupported": true,
+   "status": "UNKNOWN",
+   "outcome": "correct_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 0.000926427139916993,
+    "v": 0.367422224556978
+   },
+   "failure_reasons": [
+    "v:inadequate_features_or_state_representation"
+   ],
+   "equations": {
+    "x": {
+     "expr": "0.995824705889*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9958247058893608
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-2.18340202137*x + 0.294670662709*(x*v) + 0.421291560423*(v^2)",
+     "features": [
+      "x",
+      "x*v",
+      "v*v"
+     ],
+     "coefficients": [
+      -2.1834020213676864,
+      0.29467066270919284,
+      0.42129156042279714
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "m^-1*s^-1",
+      "m^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.019752833000893588,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "delay_scheduled_force",
+   "category": "delayed_effects",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "delayed",
+   "expected_representable": true,
+   "expected_unsupported": true,
+   "status": "UNKNOWN",
+   "outcome": "correct_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "poly_trig",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 4.315173082817982e-05,
+    "v": 0.5696313535854034
+   },
+   "failure_reasons": [
+    "v:inadequate_features_or_state_representation"
+   ],
+   "equations": {
+    "x": {
+     "expr": "0.99999556435*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999955643501008
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "0.636445360512 - 1.18583855862*(x^2)",
+     "features": [
+      "1",
+      "x*x"
+     ],
+     "coefficients": [
+      0.6364453605121237,
+      -1.1858385586216595
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "m^-1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.03347704100087867,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "outside_angle_sin_product",
+   "category": "outside_library",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": false,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.024765376800138107,
+   "mean_heldout_relative_error": 0.0022509289626087108,
+   "library": "extended",
+   "expanded": true,
+   "validation_nrmse": {
+    "theta": 0.001091788340748304,
+    "omega": 0.0014156274673810486
+   },
+   "failure_reasons": [],
+   "equations": {
+    "theta": {
+     "expr": "0.995494327061*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      0.9954943270610442
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "omega": {
+     "expr": "-0.149250509461*omega - 1.19540242393*(theta*sin(theta))",
+     "features": [
+      "omega",
+      "theta*sin(theta)"
+     ],
+     "coefficients": [
+      -0.14925050946125543,
+      -1.1954024239328878
+     ],
+     "coefficient_units": [
+      "m^1*s^-1*rad^-1",
+      "m^1*s^-2*rad^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.021379208999860566,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "outside_angle_sin_product",
+   "category": "outside_library",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": false,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 4.4138192446243596e-05,
+   "mean_heldout_relative_error": 3.986351223386648e-06,
+   "library": "extended",
+   "expanded": true,
+   "validation_nrmse": {
+    "theta": 8.735175683352533e-07,
+    "omega": 1.3449279523903282e-06
+   },
+   "failure_reasons": [],
+   "equations": {
+    "theta": {
+     "expr": "0.999992141295*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      0.9999921412949172
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "omega": {
+     "expr": "-0.149998612877*omega - 1.199991564*(theta*sin(theta))",
+     "features": [
+      "omega",
+      "theta*sin(theta)"
+     ],
+     "coefficients": [
+      -0.14999861287705205,
+      -1.19999156399574
+     ],
+     "coefficient_units": [
+      "m^1*s^-1*rad^-1",
+      "m^1*s^-2*rad^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.03874070799975016,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "outside_omega2_sin",
+   "category": "outside_library",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": false,
+   "expected_unsupported": true,
+   "status": "SUPPORTED",
+   "outcome": "unexpected_accurate_model",
+   "max_heldout_relative_error": 0.01244786268617469,
+   "mean_heldout_relative_error": 0.003173465514298673,
+   "library": "extended",
+   "expanded": true,
+   "validation_nrmse": {
+    "theta": 1.227318787443659e-05,
+    "omega": 0.0005911869850179458
+   },
+   "failure_reasons": [],
+   "equations": {
+    "theta": {
+     "expr": "0.994775838864*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      0.994775838864278
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "omega": {
+     "expr": "-1.41405410725*(sin(theta)) + 0.618730297502*(sin(theta)*cos(omega))",
+     "features": [
+      "sin(theta)",
+      "sin(theta)*cos(omega)"
+     ],
+     "coefficients": [
+      -1.4140541072537958,
+      0.6187302975015366
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "m^1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.021791500001199893,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "outside_omega2_sin",
+   "category": "outside_library",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": false,
+   "expected_unsupported": true,
+   "status": "SUPPORTED",
+   "outcome": "unexpected_accurate_model",
+   "max_heldout_relative_error": 0.00048555205811252644,
+   "mean_heldout_relative_error": 6.230052581280497e-05,
+   "library": "extended",
+   "expanded": true,
+   "validation_nrmse": {
+    "theta": 1.0708101402683574e-07,
+    "omega": 0.0020145225632119583
+   },
+   "failure_reasons": [],
+   "equations": {
+    "theta": {
+     "expr": "0.999991321995*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      0.9999913219954201
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "omega": {
+     "expr": "-1.41279140774*(sin(theta)) + 0.61296088637*(sin(theta)*cos(omega))",
+     "features": [
+      "sin(theta)",
+      "sin(theta)*cos(omega)"
+     ],
+     "coefficients": [
+      -1.4127914077410137,
+      0.6129608863704793
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "m^1*s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.03813024999908521,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "outside_exp_damping",
+   "category": "outside_library",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": false,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 0.00942348167959416,
+   "mean_heldout_relative_error": 0.0029488327239940706,
+   "library": "extended",
+   "expanded": true,
+   "validation_nrmse": {
+    "theta": 8.042216527755524e-05,
+    "omega": 2.5135086805050384e-05
+   },
+   "failure_reasons": [],
+   "equations": {
+    "theta": {
+     "expr": "0.994866780366*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      0.9948667803661604
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "omega": {
+     "expr": "-0.994849514556*(sin(theta)) - 0.199052676418*(omega*exp(-theta^2))",
+     "features": [
+      "sin(theta)",
+      "omega*exp(-theta^2)"
+     ],
+     "coefficients": [
+      -0.9948495145563984,
+      -0.1990526764178267
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "m^1*s^-1*rad^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.022060916999180336,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "outside_exp_damping",
+   "category": "outside_library",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": false,
+   "expected_unsupported": false,
+   "status": "SUPPORTED",
+   "outcome": "discovered_within_tolerance",
+   "max_heldout_relative_error": 1.572403810320105e-05,
+   "mean_heldout_relative_error": 4.911018286443534e-06,
+   "library": "extended",
+   "expanded": true,
+   "validation_nrmse": {
+    "theta": 8.684962325414425e-08,
+    "omega": 1.4503090036087352e-07
+   },
+   "failure_reasons": [],
+   "equations": {
+    "theta": {
+     "expr": "0.999991433018*omega",
+     "features": [
+      "omega"
+     ],
+     "coefficients": [
+      0.9999914330183719
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "omega": {
+     "expr": "-0.999991418196*(sin(theta)) - 0.19999838087*(omega*exp(-theta^2))",
+     "features": [
+      "sin(theta)",
+      "omega*exp(-theta^2)"
+     ],
+     "coefficients": [
+      -0.999991418196469,
+      -0.1999983808704586
+     ],
+     "coefficient_units": [
+      "m^1*s^-2",
+      "m^1*s^-1*rad^-1"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.03821537499970873,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  {
+   "env_id": "outside_conditional_feedback",
+   "category": "outside_library",
+   "split": "holdout",
+   "budget": 100,
+   "task_type": "structure_discovery",
+   "expected_representable": false,
+   "expected_unsupported": true,
+   "status": "UNKNOWN",
+   "outcome": "correct_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "extended",
+   "expanded": false,
+   "validation_nrmse": {
+    "x": 0.0001297312503113825,
+    "v": 0.9662083674463686
+   },
+   "failure_reasons": [
+    "v:inadequate_features_or_state_representation"
+   ],
+   "equations": {
+    "x": {
+     "expr": "0.995347695916*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9953476959160626
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "-0.0532816365655*x",
+     "features": [
+      "x"
+     ],
+     "coefficients": [
+      -0.053281636565493784
+     ],
+     "coefficient_units": [
+      "s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.01330824999968172,
+   "data": {
+    "budget_samples": 100,
+    "independent_trajectories": 3,
+    "samples_per_trajectory": 33,
+    "total_samples": 99
+   }
+  },
+  {
+   "env_id": "outside_conditional_feedback",
+   "category": "outside_library",
+   "split": "holdout",
+   "budget": 1000,
+   "task_type": "structure_discovery",
+   "expected_representable": false,
+   "expected_unsupported": true,
+   "status": "UNKNOWN",
+   "outcome": "correct_refusal",
+   "max_heldout_relative_error": null,
+   "mean_heldout_relative_error": null,
+   "library": "extended",
+   "expanded": true,
+   "validation_nrmse": {
+    "x": 1.4505218668084673e-07,
+    "v": 0.17209076683877483
+   },
+   "failure_reasons": [
+    "v:inadequate_features_outside_expanded_library"
+   ],
+   "equations": {
+    "x": {
+     "expr": "0.999991974796*v",
+     "features": [
+      "v"
+     ],
+     "coefficients": [
+      0.9999919747964077
+     ],
+     "coefficient_units": [
+      "1"
+     ]
+    },
+    "v": {
+     "expr": "35.8943534811*x - 31.4722317464*(abs(x)*x) + 8.36354315843*(x^3) - 26.5569824562*(x/(1+x^2))",
+     "features": [
+      "x",
+      "abs(x)*x",
+      "x^3",
+      "x/(1+x^2)"
+     ],
+     "coefficients": [
+      35.8943534810663,
+      -31.47223174642014,
+      8.363543158427296,
+      -26.556982456166445
+     ],
+     "coefficient_units": [
+      "s^-2",
+      "m^-1*s^-2",
+      "m^-2*s^-2",
+      "s^-2"
+     ]
+    }
+   },
+   "discovery_elapsed_s": 0.039178917000754154,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  }
+ ],
+ "by_budget": {
+  "100": {
+   "n": 36,
+   "discovered_within_tolerance": 24,
+   "wrong_supported_model": 0,
+   "false_refusal": 3,
+   "correct_refusal": 6,
+   "unexpected_accurate_model": 3,
+   "silent_wrong_model": 0,
+   "supported": 27,
+   "expected_representable_success": 20,
+   "expected_representable_n": 30
+  },
+  "1000": {
+   "n": 36,
+   "discovered_within_tolerance": 27,
+   "wrong_supported_model": 0,
+   "false_refusal": 0,
+   "correct_refusal": 6,
+   "unexpected_accurate_model": 3,
+   "silent_wrong_model": 0,
+   "supported": 30,
+   "expected_representable_success": 23,
+   "expected_representable_n": 30
+  }
+ },
+ "hidden_state": {
+  "state_conflict": {
+   "hidden_latent_force_state": {
+    "n_observed": 804,
+    "n_conflicting_state_buckets": 4,
+    "max_conflict_abs": 1.6165451440268006,
+    "conflict_ratio": 1.036203423521919,
+    "data": {
+     "budget_samples": 1000,
+     "independent_trajectories": 4,
+     "samples_per_trajectory": 201,
+     "total_samples": 804
+    },
+    "hidden_state_dim": 1,
+    "hidden_description": "latent state z with z'=-0.3z coupled as +1.5z"
+   },
+   "hidden_actuator_mode": {
+    "n_observed": 804,
+    "n_conflicting_state_buckets": 0,
+    "max_conflict_abs": 0.0,
+    "conflict_ratio": 0.0,
+    "data": {
+     "budget_samples": 1000,
+     "independent_trajectories": 4,
+     "samples_per_trajectory": 201,
+     "total_samples": 804
+    },
+    "hidden_state_dim": 0,
+    "hidden_description": "hidden two-state actuator mode toggled at t=2s (history/time dependent, no integrated latent variable)"
+   },
+   "hidden_unobserved_velocity": {
+    "n_observed": 804,
+    "n_conflicting_state_buckets": 144,
+    "max_conflict_abs": 1.8891470419659826,
+    "conflict_ratio": 1.9994278886607022,
+    "data": {
+     "budget_samples": 1000,
+     "independent_trajectories": 4,
+     "samples_per_trajectory": 201,
+     "total_samples": 804
+    },
+    "hidden_state_dim": 1,
+    "hidden_description": "unobserved velocity; state augmentation can recover it from dx/dt"
+   },
+   "hidden_temp_friction": {
+    "n_observed": 804,
+    "n_conflicting_state_buckets": 115,
+    "max_conflict_abs": 0.00011388013306079525,
+    "conflict_ratio": 0.00037686917555389596,
+    "data": {
+     "budget_samples": 1000,
+     "independent_trajectories": 4,
+     "samples_per_trajectory": 201,
+     "total_samples": 804
+    },
+    "hidden_state_dim": 1,
+    "hidden_description": "latent temperature T affects friction"
+   },
+   "hidden_mass_parameter": {
+    "n_observed": 804,
+    "n_conflicting_state_buckets": 124,
+    "max_conflict_abs": 0.004766675090108308,
+    "conflict_ratio": 0.014725610133793289,
+    "data": {
+     "budget_samples": 1000,
+     "independent_trajectories": 4,
+     "samples_per_trajectory": 201,
+     "total_samples": 804
+    },
+    "hidden_state_dim": 0,
+    "hidden_description": "unknown constant mass parameter with known applied force; parameter estimation category, not latent-state discovery"
+   }
+  },
+  "linear_latent_fits": {
+   "hidden_latent_force_state": {
+    "env": "hidden_latent_force_state",
+    "status": "latent_mode_detected_parameters_uncertain",
+    "base_val_relative_rmse": 0.4852593300967247,
+    "data": {
+     "budget_samples": 1000,
+     "independent_trajectories": 4,
+     "samples_per_trajectory": 201,
+     "total_samples": 804
+    },
+    "base_val_rmse": 0.42786255954339086,
+    "latent_val_rmse": 0.18973633921751942,
+    "base_train_rmse": 0.25146376394954456,
+    "latent_train_rmse": 0.12132259991746458,
+    "val_improvement_fraction": 0.5565483939048009,
+    "n_latent_state_dim": 1,
+    "latent_parameters": {
+     "c_z": 0.18273137522763505,
+     "decay_a": 1.1520256790073955,
+     "z0_val_estimate": 3.631165331353629
+    },
+    "observed_terms": {
+     "1": -0.09398384307555209,
+     "x": -3.7978480506686907,
+     "v": -0.1897514172912423,
+     "x*x": 0.08110925122969967,
+     "x*v": 0.0788778947433034,
+     "v*v": 0.17937473999363213
+    },
+    "n_validation_windows": 17
+   },
+   "hidden_actuator_mode": {
+    "env": "hidden_actuator_mode",
+    "status": "not_identified",
+    "base_val_relative_rmse": 1.2883533611976812,
+    "data": {
+     "budget_samples": 1000,
+     "independent_trajectories": 4,
+     "samples_per_trajectory": 201,
+     "total_samples": 804
+    },
+    "base_val_rmse": 0.688828523794904,
+    "latent_val_rmse": 0.775293240604939,
+    "base_train_rmse": 0.25634495087170045,
+    "latent_train_rmse": 0.2201246663783262,
+    "val_improvement_fraction": -0.12552429788139774,
+    "n_latent_state_dim": 1,
+    "latent_parameters": {
+     "c_z": 0.8775904767942959,
+     "decay_a": -0.5615252350165374,
+     "z0_val_estimate": -2.1054335261920243
+    },
+    "observed_terms": {
+     "1": 2.31296099944067,
+     "x": -2.725730937190408,
+     "v": 0.027654932064876476,
+     "x*x": -0.7926185184510325,
+     "x*v": 0.4690585508449911,
+     "v*v": -0.33647754952533726
+    },
+    "n_validation_windows": 13
+   },
+   "hidden_temp_friction": {
+    "env": "hidden_temp_friction",
+    "status": "latent_mode_detected_parameters_uncertain",
+    "base_val_relative_rmse": 0.04337758427873847,
+    "data": {
+     "budget_samples": 1000,
+     "independent_trajectories": 4,
+     "samples_per_trajectory": 201,
+     "total_samples": 804
+    },
+    "base_val_rmse": 0.00024477939144923585,
+    "latent_val_rmse": 2.0147175344660238e-05,
+    "base_train_rmse": 3.017339542642829e-06,
+    "latent_train_rmse": 1.9026518092747303e-08,
+    "val_improvement_fraction": 0.9176925180450148,
+    "n_latent_state_dim": 1,
+    "latent_parameters": {
+     "c_z": 0.6385149151183807,
+     "decay_a": -1.5215005879913248,
+     "z0_val_estimate": 0.7049549671551743
+    },
+    "observed_terms": {
+     "1": -0.1512143011544668,
+     "theta": -0.0022245108425946675,
+     "omega": -0.11693411982892958,
+     "theta*theta": -2.560808478660602e-05,
+     "theta*omega": -0.0019088610621721164,
+     "omega*omega": -0.041931093086878486,
+     "sin(theta)": 7.1853727709632865e-06,
+     "cos(theta)": 6.621798406878076e-07
+    },
+    "n_validation_windows": 17
+   }
+  },
+  "hidden_velocity": {
+   "env": "hidden_unobserved_velocity",
+   "status": "recovered_by_state_augmentation",
+   "discovery_status": "SUPPORTED",
+   "equations": {
+    "x": "1.00000862256*v",
+    "v": "-4.99989122125*x - 0.14999910768*v"
+   },
+   "heldout_position_max_relative_error": 0.013867616805051898,
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   },
+   "note": "velocity is a hidden state variable; finite-difference state augmentation recovers it from dx/dt"
+  },
+  "mass_parameter": {
+   "env": "hidden_mass_parameter",
+   "status": "parameter_identified",
+   "equations": {
+    "x": "0.999996303003*v",
+    "v": "-0.62499761184*v + 0.312498805924*F"
+   },
+   "estimated_mass": 3.2000122273853004,
+   "true_mass": 3.2,
+   "mass_relative_error": 3.82105790633358e-06,
+   "note": "unknown mass with known applied force is a parameter estimation problem, not latent-state discovery",
+   "data": {
+    "budget_samples": 1000,
+    "independent_trajectories": 4,
+    "samples_per_trajectory": 201,
+    "total_samples": 804
+   }
+  },
+  "active_experiment": {
+   "candidates": [
+    {
+     "name": "mass_3.2_no_bias",
+     "alpha": 0.3125,
+     "beta": -0.625,
+     "gamma": 0.0
+    },
+    {
+     "name": "mass_1_plus_bias",
+     "alpha": 1.0,
+     "beta": -2.5,
+     "gamma": 0.15
+    }
+   ],
+   "best_experiment": {
+    "control_F": 8.0,
+    "initial_v": -2.0,
+    "predicted_a_A": 3.75,
+    "predicted_a_B": 13.15,
+    "divergence": 9.4
+   },
+   "top_experiments": [
+    {
+     "control_F": 8.0,
+     "initial_v": -2.0,
+     "predicted_a_A": 3.75,
+     "predicted_a_B": 13.15,
+     "divergence": 9.4
+    },
+    {
+     "control_F": 4.0,
+     "initial_v": -2.0,
+     "predicted_a_A": 2.5,
+     "predicted_a_B": 9.15,
+     "divergence": 6.65
+    },
+    {
+     "control_F": 8.0,
+     "initial_v": 0.0,
+     "predicted_a_A": 2.5,
+     "predicted_a_B": 8.15,
+     "divergence": 5.65
+    },
+    {
+     "control_F": 2.0,
+     "initial_v": -2.0,
+     "predicted_a_A": 1.875,
+     "predicted_a_B": 7.15,
+     "divergence": 5.275
+    },
+    {
+     "control_F": 1.0,
+     "initial_v": -2.0,
+     "predicted_a_A": 1.5625,
+     "predicted_a_B": 6.15,
+     "divergence": 4.5875
+    }
+   ],
+   "note": "a single constant-force experiment cannot separate unknown mass from additive bias; varying the control force does"
+  }
+ },
+ "elapsed_seconds": 6.48,
+ "note": "Uses actual Spatial IR discovery/eval/hidden_state code copied from b558f3f; synthetic Level-C only; not directly comparable to discrete Phase24 budgets."
+}
