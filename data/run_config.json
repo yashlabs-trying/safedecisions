@@ -1,0 +1,61 @@
+{
+ "commands": [
+  "cargo test --release --locked",
+  "cargo build --release --locked --example model15",
+  "cargo build --release --manifest-path reality_qual/rust_driver/Cargo.toml",
+  "python3 reality_qual/test_a_correctness.py",
+  "python3 reality_qual/test_a_branch.py",
+  "python3 reality_qual/test_b_auto.py",
+  "python3 reality_qual/test_c_data.py",
+  "python3 reality_qual/test_d_fidelity.py",
+  "python3 reality_qual/test_real_envs.py",
+  "python3 reality_qual/test_suite.py",
+  "python3 reality_qual/test_e_hallucination.py",
+  "python3 reality_qual/test_f_counterfactual.py",
+  "python3 reality_qual/test_g_transfer.py",
+  "python3 reality_qual/test_h_drift.py",
+  "python3 reality_qual/test_i_planning.py",
+  "python3 reality_qual/test_j_rl.py",
+  "python3 reality_qual/test_l_performance.py",
+  "python3 experimental/phase15/checks.py",
+  "python3 experimental/phase15/review.py  # FAILS: archive hash mismatch"
+ ],
+ "constraints": {
+  "cloud_gpu": false,
+  "local_cpu_only": true,
+  "max_wall_clock_minutes": 235,
+  "paid_api": false,
+  "repository_production_code_modified": false,
+  "simulation_core_modified": false
+ },
+ "hardware": {
+  "cpu": "Apple M5",
+  "machine": "arm64",
+  "memory_bytes": 17179869184,
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "3.15.0 (main, Oct  9 2026, 11:16:41) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "run_id": "dcbf151d-96e0-423f-a5c6-78994658eeb5",
+  "seed": 20261214
+ },
+ "harness": "REALITY-QUAL",
+ "notes": [
+  "Time-boxed qualification: no wall-clock timer was exhausted; long-horizon experiments used lightweight independently implemented executable worlds plus short real-environment validation.",
+  "Every reported metric comes from data/*.json produced by the listed commands; no results were fabricated or tuned after seeing sealed cases.",
+  "The 120-instance manifest is frozen in data/environment_suite.json. Exact arms use manually supplied Graph IR, not automatic construction."
+ ],
+ "run_date": "2026-12-14T21:45:48+0530",
+ "seed": 20261214,
+ "system_under_test": {
+  "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+  "clone_main_status": "",
+  "evaluation_worktree_initial_status": "clean before adding reality_qual/, data/, reports/REALITY_QUAL_*",
+  "main_commit": "a90c012a32bf7778ef474e2d94261e03ef508f24",
+  "main_head_subject": "Initial SafeDecisions engine: compile-once Graph IR, incremental execution, COW branching, search, verification, benchmarks, and reports",
+  "primary_branch": "origin/codex/phase15-automatic-world-modeling",
+  "primary_commit": "1da5337d85afa272182e8027dfb10b032b4d97ca",
+  "primary_commit_date": "2026-12-14T18:54:16+05:30",
+  "primary_worktree_branch": "reality-qual/eval-phase15",
+  "repository": "https://github.com/yashlabs-trying/safedecisions",
+  "toolchain": "rustc 1.100.1 (20ddd0171 2026-11-25)"
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "edge_cases": {
+  "derived_write_compile": {
+   "error": "type error: action 'write' writes 'q', which is derived and may only be computed by a rule",
+   "ok": false,
+   "stage": "compile"
+  },
+  "determinism_a": {
+   "final": [
+    9223372036854775800,
+    0,
+    0.0
+   ],
+   "initial": [
+    9223372036854775800,
+    2,
+    5.0
+   ],
+   "initial_hash": "90e9c55d0ec2fabc",
+   "ok": true,
+   "steps": [
+    {
+     "changed_slots": 2,
+     "hash": "fa9e191d82202dd9",
+     "invariants": [],
+     "reward": 0.0,
+     "rule_slots_evaluated": 1,
+     "rules_evaluated": 1,
+     "state": [
+      9223372036854775800,
+      0,
+      0.0
+     ],
+     "terminated": false
+    }
+   ]
+  },
+  "determinism_b": {
+   "final": [
+    9223372036854775800,
+    0,
+    0.0
+   ],
+   "initial": [
+    9223372036854775800,
+    2,
+    5.0
+   ],
+   "initial_hash": "90e9c55d0ec2fabc",
+   "ok": true,
+   "steps": [
+    {
+     "changed_slots": 2,
+     "hash": "fa9e191d82202dd9",
+     "invariants": [],
+     "reward": 0.0,
+     "rule_slots_evaluated": 1,
+     "rules_evaluated": 1,
+     "state": [
+      9223372036854775800,
+      0,
+      0.0
+     ],
+     "terminated": false
+    }
+   ]
+  },
+  "division_by_zero": {
+   "at": 0,
+   "error": "division by zero: 10.0 / 0",
+   "initial": [
+    2,
+    5.0
+   ],
+   "ok": false,
+   "stage": "step",
+   "steps": []
+  },
+  "overflow": {
+   "at": 0,
+   "error": "arithmetic overflow: 9223372036854775800 + 10",
+   "initial": [
+    9223372036854775800,
+    2,
+    5.0
+   ],
+   "ok": false,
+   "stage": "step",
+   "steps": []
+  },
+  "overshoot_bound": {
+   "at": 0,
+   "error": "evaluation error: value 9 of 'den' is above max 5",
+   "initial": [
+    9223372036854775800,
+    2,
+    5.0
+   ],
+   "ok": false,
+   "stage": "step",
+   "steps": []
+  },
+  "unknown_action": {
+   "at": 0,
+   "error": "action rejected (does_not_exist): no grounded action matches",
+   "initial": [
+    9223372036854775800,
+    2,
+    5.0
+   ],
+   "ok": false,
+   "stage": "lookup",
+   "steps": []
+  }
+ },
+ "failures": [],
+ "incremental": {
+  "length_mismatch": 0,
+  "matched": 96000,
+  "mismatches": 0,
+  "runs": 960,
+  "runtime_errors": 0,
+  "transitions": 96000
+ },
+ "reference": {
+  "length_mismatch": 0,
+  "matched": 96000,
+  "mismatches": 0,
+  "runs": 960,
+  "runtime_errors": 0,
+  "transitions": 96000
+ },
+ "rejection_mismatches": 0,
+ "rejections_checked": 4,
+ "summary": {
+  "incremental_accuracy_pct": 100.0,
+  "reference_accuracy_pct": 100.0,
+  "total_comparisons": 192000,
+  "transition_100k_target_met": true,
+  "zero_mismatch": true
+ },
+ "wall_seconds": 1.568391041999348
+}

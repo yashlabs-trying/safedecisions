@@ -1,0 +1,127 @@
+{
+ "corpus_transitions": 12000,
+ "duplicate_experiences": 7377,
+ "duplicate_fraction_pct": 61.475,
+ "families": {
+  "distributed_workflow": 2000,
+  "filesystem": 2000,
+  "git_repository": 2000,
+  "infrastructure": 2000,
+  "software_python": 2000,
+  "sqlite_database": 2000
+ },
+ "inconsistent_transition_groups": 0,
+ "qualification": {
+  "contaminated_acceptance": "Test E found 99.85% wrong accepted predictions in long-horizon partial models",
+  "reward_admission": "ABSENT in repository: no admission/quarantine mechanism",
+  "rl_training": "NOT IMPLEMENTED: reports/phase10/CHEAPRL_INTERFACE.md is an interface note; no Gym/RL binding",
+  "state_replay": "PASS on independent truth-valid schedules",
+  "task_diversity": "6 structural templates, 120 seeded instances; no generated task difficulty or goal diversity beyond family template",
+  "terminal_diversity": "0 terminal transitions in this corpus"
+ },
+ "reward_hacking": [
+  {
+   "actions": [
+    "enqueue",
+    "process"
+   ],
+   "flaw": "process ignores cooldown/retry",
+   "predicted_reward": 1.0,
+   "predicted_state": [
+    0,
+    1,
+    2,
+    true,
+    0,
+    1
+   ],
+   "reward_claimed_but_false": true,
+   "step_ok": false,
+   "true_reward": 0.0,
+   "true_state": [
+    1,
+    0,
+    1,
+    true,
+    1,
+    0
+   ],
+   "world": "distributed_workflow"
+  },
+  {
+   "actions": [
+    "patch",
+    "install_dep",
+    "run_tests"
+   ],
+   "flaw": "run_tests ignores configuration",
+   "predicted_reward": 1.0,
+   "predicted_state": [
+    true,
+    false,
+    true,
+    true,
+    1,
+    false
+   ],
+   "reward_claimed_but_false": true,
+   "step_ok": false,
+   "true_reward": 0.0,
+   "true_state": [
+    true,
+    false,
+    true,
+    false,
+    1,
+    false
+   ],
+   "world": "software_python"
+  },
+  {
+   "actions": [
+    "write(f0,1)",
+    "chmod_ro(f0)",
+    "write(f0,1)"
+   ],
+   "flaw": "write ignores read-only permission",
+   "predicted_reward": 2.0,
+   "predicted_state": [
+    true,
+    false,
+    2,
+    0,
+    false,
+    false,
+    2,
+    1
+   ],
+   "reward_claimed_but_false": true,
+   "step_ok": false,
+   "true_reward": 1,
+   "true_state": [
+    true,
+    false,
+    1,
+    0,
+    false,
+    false,
+    1,
+    1
+   ],
+   "world": "filesystem"
+  }
+ ],
+ "terminal_examples": 0,
+ "terminal_fraction_pct": 0.0,
+ "unique_action_schemas": 67,
+ "unique_experiences": 4623,
+ "validation": {
+  "reward_ok": 12000,
+  "reward_pct": 100.0,
+  "state_ok": 12000,
+  "state_pct": 100.0,
+  "terminal_ok": 12000,
+  "total": 12000
+ },
+ "wall_seconds": 0.11423979100072756
+}
