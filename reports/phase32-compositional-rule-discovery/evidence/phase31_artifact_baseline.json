@@ -1,0 +1,190 @@
+{
+ "schema": "phase32_baseline_artifacts_v1",
+ "phase28_readme": {
+  "Active_exact80_840": 386,
+  "Active_exact1000_840": 250,
+  "Active_equivalent_program_in_pool": 295,
+  "Active_equivalent_top_choice": 237,
+  "Replay_exact80_840": 363,
+  "Strict_Replay_exact80_840": 186,
+  "Strict_Replay_wrong_840": 816,
+  "Strict_Replay_answered_840": 45743
+ },
+ "phase31_fresh420_native": {
+  "n_worlds": 420,
+  "strict_replay_100": {
+   "n": 420,
+   "80": {
+    "answered": 24455,
+    "wrong": 454,
+    "exact": 102,
+    "coverage_pct": 36.3914,
+    "error_pct_answered": 1.8565
+   },
+   "1000": {
+    "answered": 257135,
+    "wrong": 3684,
+    "exact": 89,
+    "coverage_pct": 30.6113,
+    "error_pct_answered": 1.4327
+   },
+   "statuses": {
+    "PROVISIONAL": 179,
+    "UNKNOWN": 241
+   },
+   "actions_total_max": 100,
+   "actions_verification_mean": 0.0,
+   "budget_leq100": true
+  },
+  "top_candidate_84": {
+   "n": 420,
+   "80": {
+    "answered": 51040,
+    "wrong": 2797,
+    "exact": 88,
+    "coverage_pct": 75.9524,
+    "error_pct_answered": 5.48
+   },
+   "1000": {
+    "answered": 638000,
+    "wrong": 50168,
+    "exact": 66,
+    "coverage_pct": 75.9524,
+    "error_pct_answered": 7.8633
+   },
+   "statuses": {
+    "PROVISIONAL": 319,
+    "UNKNOWN": 101
+   },
+   "actions_total_max": 84,
+   "actions_verification_mean": 0.0,
+   "budget_leq100": true
+  },
+  "phase30_adaptive_84_16": {
+   "n": 420,
+   "80": {
+    "answered": 27040,
+    "wrong": 1220,
+    "exact": 82,
+    "coverage_pct": 40.2381,
+    "error_pct_answered": 4.5118
+   },
+   "1000": {
+    "answered": 338000,
+    "wrong": 19532,
+    "exact": 66,
+    "coverage_pct": 40.2381,
+    "error_pct_answered": 5.7787
+   },
+   "statuses": {
+    "PASSED_TESTS": 169,
+    "REFUTED": 150,
+    "UNKNOWN": 101
+   },
+   "actions_total_max": 100,
+   "actions_verification_mean": 8.052,
+   "budget_leq100": true
+  },
+  "seq_phase30_approval_84_16": {
+   "n": 420,
+   "80": {
+    "answered": 26880,
+    "wrong": 1210,
+    "exact": 82,
+    "coverage_pct": 40.0,
+    "error_pct_answered": 4.5015
+   },
+   "1000": {
+    "answered": 336000,
+    "wrong": 19303,
+    "exact": 66,
+    "coverage_pct": 40.0,
+    "error_pct_answered": 5.7449
+   },
+   "statuses": {
+    "PASSED_TESTS": 168,
+    "REFUTED": 151,
+    "UNKNOWN": 101
+   },
+   "actions_total_max": 100,
+   "actions_verification_mean": 8.057,
+   "budget_leq100": true
+  },
+  "phase31_claims_phase30_probes_84_16": {
+   "n": 420,
+   "80": {
+    "answered": 13574,
+    "wrong": 559,
+    "exact": 3,
+    "coverage_pct": 20.1994,
+    "error_pct_answered": 4.1182
+   },
+   "1000": {
+    "answered": 58504,
+    "wrong": 3693,
+    "exact": 1,
+    "coverage_pct": 6.9648,
+    "error_pct_answered": 6.3124
+   },
+   "statuses": {
+    "PASSED_TESTS_CLAIMS": 169,
+    "REFUTED": 150,
+    "UNKNOWN": 101
+   },
+   "actions_total_max": 100,
+   "actions_verification_mean": 8.052,
+   "budget_leq100": true
+  },
+  "phase31_full_84_16": {
+   "n": 420,
+   "80": {
+    "answered": 13487,
+    "wrong": 558,
+    "exact": 3,
+    "coverage_pct": 20.0699,
+    "error_pct_answered": 4.1373
+   },
+   "1000": {
+    "answered": 58259,
+    "wrong": 3692,
+    "exact": 1,
+    "coverage_pct": 6.9356,
+    "error_pct_answered": 6.3372
+   },
+   "statuses": {
+    "PASSED_TESTS_CLAIMS": 168,
+    "REFUTED": 151,
+    "UNKNOWN": 101
+   },
+   "actions_total_max": 100,
+   "actions_verification_mean": 8.057,
+   "budget_leq100": true
+  },
+  "phase31_exact_history_84_16": {
+   "n": 420,
+   "80": {
+    "answered": 3188,
+    "wrong": 0,
+    "exact": 0,
+    "coverage_pct": 4.744,
+    "error_pct_answered": 0.0
+   },
+   "1000": {
+    "answered": 3188,
+    "wrong": 0,
+    "exact": 0,
+    "coverage_pct": 0.3795,
+    "error_pct_answered": 0.0
+   },
+   "statuses": {
+    "PASSED_TESTS_EXACT": 168,
+    "REFUTED": 151,
+    "UNKNOWN": 101
+   },
+   "actions_total_max": 100,
+   "actions_verification_mean": 8.057,
+   "budget_leq100": true
+  }
+ },
+ "note": "Phase31 measures action-specific claim approval on 84+16 top Replay candidate, not exact80 learner rollouts. Historical Strict Replay headline checked against Phase28 bench; Phase31 native metrics preserved separately from Phase32 exact rollout metrics."
+}

@@ -1,0 +1,59 @@
+{
+  "phase": 32,
+  "base_commit": "ef51efa",
+  "branch": "research/phase32-compositional-rule-discovery",
+  "frozen_commit": "pending",
+  "seeds": {
+    "fresh_targets": [
+      "phase32-fresh-final-v1",
+      "phase32-fresh-final-v2"
+    ],
+    "late_trigger": "phase32-late-pair-{0,1}-{A,B}"
+  },
+  "grammar_bounds": {
+    "N": [
+      9,
+      36
+    ],
+    "K": [
+      1,
+      8
+    ],
+    "B": [
+      1,
+      4
+    ],
+    "C": [
+      1,
+      4
+    ],
+    "cooldown_init_max": 8,
+    "per_action_permutations": 24,
+    "schemas": [
+      "gated_cooldown",
+      "delayed_threshold",
+      "switch_bound"
+    ]
+  },
+  "budgets": {
+    "primary_real_actions_per_world": 100,
+    "baseline_phase28": 100,
+    "arm_B_additional_actions": 0,
+    "arm_C_total_actions": 100,
+    "search_survivor_cap": 20000,
+    "audit_candidate_cap": 2000,
+    "audit_pair_cap": 50000,
+    "audit_time_limit_s": 1.0
+  },
+  "files_sha256": {
+    "phase32/__init__.py": "957a47319fdc1bbfacbf344b6aec73512cba88c21702905fa6a843a7b90b44d8",
+    "phase32/analyze.py": "cb9ce10749b8fd4dbfb8765638908f15ec8e05851ff03528dbdc301cca779f1b",
+    "phase32/compose.py": "06d44e5eca8ddb2a5f4bd88a3f6a181cc03be7f6329e85cfb58aa3c400c907dc",
+    "phase32/discovery.py": "ed2ee7f09e45ccb59b12ec77055cec50c5de8c1336a329f74906bc82ba3b238c",
+    "phase32/env.py": "63c45907725cd0c177649af011968568ab7a0e9b83a156796b0eb8907a20820a",
+    "phase32/experiment.py": "8e1a4b03eec4f3537b0165ccb543464d91fd1a6cf99255103f3da3f30ead8a2e",
+    "phase32/oracle.py": "3afa1c53c31f0a0aa2cdc24607afd8e74576f023a9c9ea43991853bcd770b748",
+    "phase32/test_phase32.py": "c0bf286871c95c3f82b6918133993103f7112eee41600ae9be944f1278ed80bd"
+  },
+  "note": "Frozen before final evaluation on historical150, fresh_targets, late_trigger, full840. No family labels/routing/params enter learner; generic grammar tried uniformly on all evidence. Arm B replays exact baseline Active evidence; arm C shares generic Phase28 initial fixed prefix than uses deterministic equal-output history probes."
+}
