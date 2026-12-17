@@ -1,0 +1,36 @@
+{
+  "phase": 34,
+  "base_commit": "4f3e49c",
+  "branch": "research/phase34-sequential-elimination",
+  "frozen_commit": "pending",
+  "fresh_seeds": [
+    "phase34-fresh-mixed-v1",
+    "phase34-fresh-mixed-v2"
+  ],
+  "fresh_target": 420,
+  "selector": {
+    "bfs_state_cap": 20000,
+    "bfs_time_cap_s": 0.12,
+    "max_pair_bfs_per_round": 48,
+    "max_score_classes": 32,
+    "equivalence": "exact descriptor dedupe + product-state BFS proof when <=40 descriptors; caps/unproved pairs recorded and never merged; >40 uses identity_only mode",
+    "score": "(scored behavior classes - largest predicted output group size)/new real action cost; higher is better; deterministic tie-break score,cost,history,word",
+    "trigger": "after generic initial fixed prefix, live when >1 surviving behavior class and affordable pair-BFS witness exists; one-probe arm disables after first live experiment and spends rest on baseline trace continuation",
+    "budget": "100 total real actions; snapshot restore free; existing edges free, new edges charged; baseline continuation preserved when no live trigger"
+  },
+  "arms": [
+    "A Frozen Phase32 B",
+    "B_one one live experiment then baseline continuation",
+    "C_repeat repeated live elimination",
+    "D_gate same C trace/pool with unanimous-survivor gate",
+    "H_hindsight privileged correctness labels choose among same experiments/snapshots/budget"
+  ],
+  "files_sha256": {
+    "phase34/__init__.py": "4b6dbf089edee69527aee9ef5edf9a0f9fe83da50fa3e233b570d10d295c0ef3",
+    "phase34/elimination.py": "13021f14afa2792b129e2527ceb41e7d558b3a9ed104f525a44d3a54143c8fa4",
+    "phase34/experiment.py": "aa0351302cc65e9240b9eb8222aca2e3e5cc9aee868c8eb37e6db4948990ff41",
+    "phase34/fresh.py": "318aa1a26ceaadc69dc079d5ba4c7f23faa677a6b38a050a099fd504f3622b65",
+    "phase34/test_phase34.py": "23798e967cc513c5367d6cf8c64135fd9fa1e20717ce9547c1fe85e17829d350"
+  },
+  "note": "Frozen before fresh mixed generation. Live selector sees only tree/action outputs/snapshot handles/surviving candidates/remaining budget; hindsight is evaluator-only diagnostic."
+}
