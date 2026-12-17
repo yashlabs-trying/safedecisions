@@ -2,7 +2,7 @@
   "phase": 34,
   "base_commit": "4f3e49c",
   "branch": "research/phase34-sequential-elimination",
-  "frozen_commit": "pending",
+  "frozen_commit": "6f44642",
   "fresh_seeds": [
     "phase34-fresh-mixed-v1",
     "phase34-fresh-mixed-v2"
@@ -32,5 +32,10 @@
     "phase34/fresh.py": "318aa1a26ceaadc69dc079d5ba4c7f23faa677a6b38a050a099fd504f3622b65",
     "phase34/test_phase34.py": "23798e967cc513c5367d6cf8c64135fd9fa1e20717ce9547c1fe85e17829d350"
   },
-  "note": "Frozen before fresh mixed generation. Live selector sees only tree/action outputs/snapshot handles/surviving candidates/remaining budget; hindsight is evaluator-only diagnostic."
+  "note": "Frozen before fresh mixed generation. Live selector sees only tree/action outputs/snapshot handles/surviving candidates/remaining budget; hindsight is evaluator-only diagnostic.",
+  "changed_since_freeze": [
+    "phase34/experiment.py"
+  ],
+  "core_selector_hashes_valid": true,
+  "frozen_commit_note": "post-freeze changes: experiment.py streaming output + late-control tick fix only; core elimination/fresh unchanged"
 }

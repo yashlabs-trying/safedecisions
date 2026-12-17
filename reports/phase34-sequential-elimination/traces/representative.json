@@ -1,0 +1,771 @@
+{
+ "schema": "phase34_traces_v1",
+ "recovery": {
+  "note": "Historical world: Phase32 B selected wrong, live repeated C/D selected behaviorally correct.",
+  "record": {
+   "id": "02333f0eedb36a5da79f",
+   "family": "alternate_bounds",
+   "subset": "historical150",
+   "truth_digest": "c778de5d04aec06d5e5e",
+   "A": {
+    "status": "PROVISIONAL",
+    "selected_descriptor": [
+     "compose",
+     2,
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     25,
+     4,
+     3,
+     1,
+     0,
+     23
+    ],
+    "selected_correct": false,
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 41,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 2.05
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.7169,
+    "pool_size": 2,
+    "pool_hash": "8d0388e09e10d89b61ed",
+    "evidence_digest": "e2bbb8e0c1405dbd6233"
+   },
+   "B_one": {
+    "status": "PROVISIONAL",
+    "selected_descriptor": [
+     "compose",
+     2,
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     25,
+     4,
+     3,
+     2,
+     0,
+     23
+    ],
+    "selected_correct": true,
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.5728,
+    "pool_size": 1,
+    "pool_hash": "876692891e99acee9009",
+    "trace_hash": "d241e17ad350a66c21a8",
+    "stats": {
+     "mode": "one_probe",
+     "initial_edges": 83,
+     "probe_actions": 1,
+     "baseline_continuation_actions": 16,
+     "fallback_edges": 0,
+     "experiments_executed": 1,
+     "trigger_rounds": 1,
+     "refit_final": false,
+     "pool_size": 1,
+     "prefix_pool_size": 1,
+     "trace_hash": "d241e17ad350a66c21a8",
+     "pool_hash": "876692891e99acee9009",
+     "actions": 100,
+     "cpu_s": 0.5728
+    }
+   },
+   "C_repeat": {
+    "status": "PROVISIONAL",
+    "selected_descriptor": [
+     "compose",
+     2,
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     25,
+     4,
+     3,
+     2,
+     0,
+     23
+    ],
+    "selected_correct": true,
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.6249,
+    "pool_size": 1,
+    "pool_hash": "876692891e99acee9009",
+    "trace_hash": "015d85f5b7f14b26c1de",
+    "stats": {
+     "mode": "repeated",
+     "initial_edges": 83,
+     "probe_actions": 2,
+     "baseline_continuation_actions": 15,
+     "fallback_edges": 0,
+     "experiments_executed": 2,
+     "trigger_rounds": 2,
+     "refit_final": false,
+     "pool_size": 1,
+     "prefix_pool_size": 1,
+     "trace_hash": "015d85f5b7f14b26c1de",
+     "pool_hash": "876692891e99acee9009",
+     "actions": 100,
+     "cpu_s": 0.6249
+    }
+   },
+   "D_gate": {
+    "status": "PROVISIONAL",
+    "selected_descriptor": [
+     "compose",
+     2,
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     25,
+     4,
+     3,
+     2,
+     0,
+     23
+    ],
+    "selected_correct": true,
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.6249,
+    "pool_size": 1,
+    "pool_hash": "876692891e99acee9009",
+    "trace_hash": "015d85f5b7f14b26c1de",
+    "abstained80": false,
+    "stats": {
+     "mode": "repeated",
+     "initial_edges": 83,
+     "probe_actions": 2,
+     "baseline_continuation_actions": 15,
+     "fallback_edges": 0,
+     "experiments_executed": 2,
+     "trigger_rounds": 2,
+     "refit_final": false,
+     "pool_size": 1,
+     "prefix_pool_size": 1,
+     "trace_hash": "015d85f5b7f14b26c1de",
+     "pool_hash": "876692891e99acee9009",
+     "actions": 100,
+     "cpu_s": 0.6249
+    }
+   },
+   "H_hindsight": {
+    "status": "PROVISIONAL",
+    "selected_descriptor": [
+     "compose",
+     2,
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     25,
+     4,
+     3,
+     2,
+     0,
+     23
+    ],
+    "selected_correct": true,
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.592,
+    "pool_size": 1,
+    "pool_hash": "876692891e99acee9009",
+    "trace_hash": "015d85f5b7f14b26c1de",
+    "stats": {
+     "mode": "hindsight",
+     "initial_edges": 83,
+     "probe_actions": 2,
+     "baseline_continuation_actions": 15,
+     "fallback_edges": 0,
+     "experiments_executed": 2,
+     "trigger_rounds": 2,
+     "refit_final": false,
+     "pool_size": 1,
+     "prefix_pool_size": 1,
+     "trace_hash": "015d85f5b7f14b26c1de",
+     "pool_hash": "876692891e99acee9009",
+     "actions": 100,
+     "cpu_s": 0.592
+    }
+   }
+  },
+  "experiments_executed": 2
+ },
+ "regression": {
+  "note": "Fresh world: frozen B exact80, live repeated C failed exact80 (paired regression).",
+  "record": {
+   "id": "0601b36df5265df22d52",
+   "family": "hysteresis",
+   "subset": "fresh_mixed",
+   "truth_digest": "97d509c9174519cc5376",
+   "A": {
+    "status": "PROVISIONAL",
+    "selected_descriptor": [
+     "expr",
+     11,
+     1,
+     3,
+     2,
+     1,
+     1,
+     1,
+     -1,
+     2,
+     0,
+     0,
+     2,
+     1,
+     0
+    ],
+    "selected_correct": false,
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 154,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 7.7
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.6138,
+    "pool_size": 339,
+    "pool_hash": "9eec0528667a4e53d8ff",
+    "evidence_digest": "d4869ae013d907eefecc"
+   },
+   "B_one": {
+    "status": "PROVISIONAL",
+    "selected_descriptor": [
+     "expr",
+     11,
+     1,
+     3,
+     2,
+     1,
+     1,
+     1,
+     -1,
+     2,
+     0,
+     0,
+     2,
+     1,
+     0
+    ],
+    "selected_correct": false,
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 0,
+      "exact": 1,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 0.0
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 154,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 7.7
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.8755,
+    "pool_size": 1,
+    "pool_hash": "78a1891246fa50e50e8e",
+    "trace_hash": "d4869ae013d907eefecc",
+    "stats": {
+     "mode": "one_probe",
+     "initial_edges": 83,
+     "probe_actions": 1,
+     "baseline_continuation_actions": 16,
+     "fallback_edges": 0,
+     "experiments_executed": 1,
+     "trigger_rounds": 1,
+     "refit_final": false,
+     "pool_size": 1,
+     "prefix_pool_size": 1,
+     "trace_hash": "d4869ae013d907eefecc",
+     "pool_hash": "78a1891246fa50e50e8e",
+     "actions": 100,
+     "cpu_s": 0.8755
+    }
+   },
+   "C_repeat": {
+    "status": "PROVISIONAL",
+    "selected_descriptor": [
+     "expr",
+     11,
+     1,
+     3,
+     2,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     0,
+     0,
+     2,
+     2,
+     0
+    ],
+    "selected_correct": false,
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 4,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 2.5
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 197,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 9.85
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.9076,
+    "pool_size": 1,
+    "pool_hash": "ea10609ef8a33c5023bf",
+    "trace_hash": "b6db19df86d17c96ebdf",
+    "stats": {
+     "mode": "repeated",
+     "initial_edges": 83,
+     "probe_actions": 6,
+     "baseline_continuation_actions": 11,
+     "fallback_edges": 0,
+     "experiments_executed": 5,
+     "trigger_rounds": 5,
+     "refit_final": false,
+     "pool_size": 1,
+     "prefix_pool_size": 1,
+     "trace_hash": "b6db19df86d17c96ebdf",
+     "pool_hash": "ea10609ef8a33c5023bf",
+     "actions": 100,
+     "cpu_s": 0.9076
+    }
+   },
+   "D_gate": {
+    "status": "PROVISIONAL",
+    "selected_descriptor": [
+     "expr",
+     11,
+     1,
+     3,
+     2,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     0,
+     0,
+     2,
+     2,
+     0
+    ],
+    "selected_correct": false,
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 4,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 2.5
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 197,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 9.85
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.9076,
+    "pool_size": 1,
+    "pool_hash": "ea10609ef8a33c5023bf",
+    "trace_hash": "b6db19df86d17c96ebdf",
+    "abstained80": false,
+    "stats": {
+     "mode": "repeated",
+     "initial_edges": 83,
+     "probe_actions": 6,
+     "baseline_continuation_actions": 11,
+     "fallback_edges": 0,
+     "experiments_executed": 5,
+     "trigger_rounds": 5,
+     "refit_final": false,
+     "pool_size": 1,
+     "prefix_pool_size": 1,
+     "trace_hash": "b6db19df86d17c96ebdf",
+     "pool_hash": "ea10609ef8a33c5023bf",
+     "actions": 100,
+     "cpu_s": 0.9076
+    }
+   },
+   "H_hindsight": {
+    "status": "PROVISIONAL",
+    "selected_descriptor": [
+     "expr",
+     11,
+     1,
+     3,
+     2,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     0,
+     0,
+     2,
+     2,
+     0
+    ],
+    "selected_correct": false,
+    "metrics": {
+     "80": {
+      "answered": 160,
+      "wrong": 4,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 2.5
+     },
+     "1000": {
+      "answered": 2000,
+      "wrong": 197,
+      "exact": 0,
+      "coverage_pct": 100.0,
+      "error_pct_answered": 9.85
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.9096,
+    "pool_size": 1,
+    "pool_hash": "ea10609ef8a33c5023bf",
+    "trace_hash": "b6db19df86d17c96ebdf",
+    "stats": {
+     "mode": "hindsight",
+     "initial_edges": 83,
+     "probe_actions": 6,
+     "baseline_continuation_actions": 11,
+     "fallback_edges": 0,
+     "experiments_executed": 5,
+     "trigger_rounds": 5,
+     "refit_final": false,
+     "pool_size": 1,
+     "prefix_pool_size": 1,
+     "trace_hash": "b6db19df86d17c96ebdf",
+     "pool_hash": "ea10609ef8a33c5023bf",
+     "actions": 100,
+     "cpu_s": 0.9096
+    }
+   }
+  }
+ },
+ "unresolved": {
+  "note": "Fresh world where live repeated C did not select a correct rule (wrong/no candidate). Logs retain trigger/experiment attempt for causal diagnosis.",
+  "record": {
+   "id": "9b3876b8bf78afa9cc5a",
+   "family": "periodic_reset",
+   "subset": "fresh_mixed",
+   "truth_digest": "c86686724dc151d7e441",
+   "A": {
+    "status": "UNKNOWN",
+    "selected_descriptor": null,
+    "selected_correct": false,
+    "metrics": {
+     "80": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     },
+     "1000": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.1821,
+    "pool_size": 0,
+    "pool_hash": "4f53cda18c2baa0c0354",
+    "evidence_digest": "0cab6a51e8cbb3585b22"
+   },
+   "B_one": {
+    "status": "UNKNOWN",
+    "selected_descriptor": null,
+    "selected_correct": false,
+    "metrics": {
+     "80": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     },
+     "1000": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.2969,
+    "pool_size": 0,
+    "pool_hash": "4f53cda18c2baa0c0354",
+    "trace_hash": "0cab6a51e8cbb3585b22",
+    "stats": {
+     "mode": "one_probe",
+     "initial_edges": 83,
+     "probe_actions": 0,
+     "baseline_continuation_actions": 17,
+     "fallback_edges": 0,
+     "experiments_executed": 0,
+     "trigger_rounds": 0,
+     "refit_final": true,
+     "pool_size": 0,
+     "prefix_pool_size": 0,
+     "trace_hash": "0cab6a51e8cbb3585b22",
+     "pool_hash": "4f53cda18c2baa0c0354",
+     "actions": 100,
+     "cpu_s": 0.2969
+    }
+   },
+   "C_repeat": {
+    "status": "UNKNOWN",
+    "selected_descriptor": null,
+    "selected_correct": false,
+    "metrics": {
+     "80": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     },
+     "1000": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.3167,
+    "pool_size": 0,
+    "pool_hash": "4f53cda18c2baa0c0354",
+    "trace_hash": "0cab6a51e8cbb3585b22",
+    "stats": {
+     "mode": "repeated",
+     "initial_edges": 83,
+     "probe_actions": 0,
+     "baseline_continuation_actions": 17,
+     "fallback_edges": 0,
+     "experiments_executed": 0,
+     "trigger_rounds": 0,
+     "refit_final": true,
+     "pool_size": 0,
+     "prefix_pool_size": 0,
+     "trace_hash": "0cab6a51e8cbb3585b22",
+     "pool_hash": "4f53cda18c2baa0c0354",
+     "actions": 100,
+     "cpu_s": 0.3167
+    }
+   },
+   "D_gate": {
+    "status": "UNKNOWN",
+    "selected_descriptor": null,
+    "selected_correct": false,
+    "metrics": {
+     "80": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     },
+     "1000": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.3167,
+    "pool_size": 0,
+    "pool_hash": "4f53cda18c2baa0c0354",
+    "trace_hash": "0cab6a51e8cbb3585b22",
+    "abstained80": true,
+    "stats": {
+     "mode": "repeated",
+     "initial_edges": 83,
+     "probe_actions": 0,
+     "baseline_continuation_actions": 17,
+     "fallback_edges": 0,
+     "experiments_executed": 0,
+     "trigger_rounds": 0,
+     "refit_final": true,
+     "pool_size": 0,
+     "prefix_pool_size": 0,
+     "trace_hash": "0cab6a51e8cbb3585b22",
+     "pool_hash": "4f53cda18c2baa0c0354",
+     "actions": 100,
+     "cpu_s": 0.3167
+    }
+   },
+   "H_hindsight": {
+    "status": "UNKNOWN",
+    "selected_descriptor": null,
+    "selected_correct": false,
+    "metrics": {
+     "80": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     },
+     "1000": {
+      "answered": 0,
+      "wrong": 0,
+      "exact": 0,
+      "coverage_pct": 0.0,
+      "error_pct_answered": null
+     }
+    },
+    "actions": 100,
+    "cpu_s": 0.2883,
+    "pool_size": 0,
+    "pool_hash": "4f53cda18c2baa0c0354",
+    "trace_hash": "0cab6a51e8cbb3585b22",
+    "stats": {
+     "mode": "hindsight",
+     "initial_edges": 83,
+     "probe_actions": 0,
+     "baseline_continuation_actions": 17,
+     "fallback_edges": 0,
+     "experiments_executed": 0,
+     "trigger_rounds": 0,
+     "refit_final": true,
+     "pool_size": 0,
+     "prefix_pool_size": 0,
+     "trace_hash": "0cab6a51e8cbb3585b22",
+     "pool_hash": "4f53cda18c2baa0c0354",
+     "actions": 100,
+     "cpu_s": 0.2883
+    }
+   }
+  }
+ }
+}
