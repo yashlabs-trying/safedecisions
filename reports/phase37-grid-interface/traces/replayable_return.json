@@ -1,0 +1,291 @@
+{
+ "initial_grid": [
+  [
+   "<empty>",
+   "<empty>",
+   "<empty>",
+   "<empty>"
+  ],
+  [
+   "<empty>",
+   "red",
+   "<empty>",
+   "<empty>"
+  ],
+  [
+   "<empty>",
+   "<empty>",
+   "<empty>",
+   "<empty>"
+  ],
+  [
+   "<empty>",
+   "<empty>",
+   "<empty>",
+   "<empty>"
+  ],
+  [
+   "<empty>",
+   "<empty>",
+   "<empty>",
+   "<empty>"
+  ]
+ ],
+ "typed_actions": [
+  "right",
+  "right",
+  "down"
+ ],
+ "observed_final_masked": [
+  [
+   "<empty>",
+   "<empty>",
+   "<empty>",
+   "<empty>"
+  ],
+  [
+   "<empty>",
+   "<empty>",
+   "<masked>",
+   "<masked>"
+  ],
+  [
+   "<empty>",
+   "<empty>",
+   "<masked>",
+   "<masked>"
+  ],
+  [
+   "<empty>",
+   "<empty>",
+   "<empty>",
+   "<empty>"
+  ],
+  [
+   "<empty>",
+   "<empty>",
+   "<empty>",
+   "<empty>"
+  ]
+ ],
+ "candidate_survivors": [
+  "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/stay;down:move(1, 0)/stay;click/identity/None/()",
+  "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/stay;down:move(1, 0)/clamp;click/identity/None/()",
+  "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/clamp;down:move(1, 0)/stay;click/identity/None/()",
+  "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/clamp;down:move(1, 0)/clamp;click/identity/None/()",
+  "left:move(0, -1)/stay;right:move(0, 1)/clamp;up:move(-1, 0)/stay;down:move(1, 0)/stay;click/identity/None/()",
+  "left:move(0, -1)/stay;right:move(0, 1)/clamp;up:move(-1, 0)/stay;down:move(1, 0)/clamp;click/identity/None/()",
+  "left:move(0, -1)/stay;right:move(0, 1)/clamp;up:move(-1, 0)/clamp;down:move(1, 0)/stay;click/identity/None/()",
+  "left:move(0, -1)/stay;right:move(0, 1)/clamp;up:move(-1, 0)/clamp;down:move(1, 0)/clamp;click/identity/None/()",
+  "left:move(0, -1)/clamp;right:move(0, 1)/stay;up:move(-1, 0)/stay;down:move(1, 0)/stay;click/identity/None/()",
+  "left:move(0, -1)/clamp;right:move(0, 1)/stay;up:move(-1, 0)/stay;down:move(1, 0)/clamp;click/identity/None/()",
+  "left:move(0, -1)/clamp;right:move(0, 1)/stay;up:move(-1, 0)/clamp;down:move(1, 0)/stay;click/identity/None/()",
+  "left:move(0, -1)/clamp;right:move(0, 1)/stay;up:move(-1, 0)/clamp;down:move(1, 0)/clamp;click/identity/None/()",
+  "left:move(0, -1)/clamp;right:move(0, 1)/clamp;up:move(-1, 0)/stay;down:move(1, 0)/stay;click/identity/None/()",
+  "left:move(0, -1)/clamp;right:move(0, 1)/clamp;up:move(-1, 0)/stay;down:move(1, 0)/clamp;click/identity/None/()",
+  "left:move(0, -1)/clamp;right:move(0, 1)/clamp;up:move(-1, 0)/clamp;down:move(1, 0)/stay;click/identity/None/()",
+  "left:move(0, -1)/clamp;right:move(0, 1)/clamp;up:move(-1, 0)/clamp;down:move(1, 0)/clamp;click/identity/None/()"
+ ],
+ "eliminations": [
+  {
+   "candidate": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/stay;down:move(1, 0)/wrap;click/identity/None/()",
+   "witness_index": 11,
+   "action": "down",
+   "before_hash": "2fece5d17ebb0e12d53a027a933f9265404b569b79848d6027b51a9f995d90a1",
+   "observed_hash": "2fece5d17ebb0e12d53a027a933f9265404b569b79848d6027b51a9f995d90a1",
+   "predicted_hash": "dd4eb3d9c84c77b55d16ab3bffa6f371eb2deb9357ac9fa5a5b3570a1f229401"
+  },
+  {
+   "candidate": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/stay;down:move(0, 0)/stay;click/identity/None/()",
+   "witness_index": 6,
+   "action": "down",
+   "before_hash": "fde18ecd728b4a2c8a66e101206ef0762d38a2da155a53b222d39f531bb551db",
+   "observed_hash": "48f3197e7c137a10c1fd01efa4a8899f58398eb831cccd6e2caaa2ee8ab754be",
+   "predicted_hash": "fde18ecd728b4a2c8a66e101206ef0762d38a2da155a53b222d39f531bb551db"
+  },
+  {
+   "candidate": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/wrap;down:move(1, 0)/stay;click/identity/None/()",
+   "witness_index": 10,
+   "action": "up",
+   "before_hash": "dd4eb3d9c84c77b55d16ab3bffa6f371eb2deb9357ac9fa5a5b3570a1f229401",
+   "observed_hash": "dd4eb3d9c84c77b55d16ab3bffa6f371eb2deb9357ac9fa5a5b3570a1f229401",
+   "predicted_hash": "2fece5d17ebb0e12d53a027a933f9265404b569b79848d6027b51a9f995d90a1"
+  },
+  {
+   "candidate": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/wrap;down:move(1, 0)/wrap;click/identity/None/()",
+   "witness_index": 10,
+   "action": "up",
+   "before_hash": "dd4eb3d9c84c77b55d16ab3bffa6f371eb2deb9357ac9fa5a5b3570a1f229401",
+   "observed_hash": "dd4eb3d9c84c77b55d16ab3bffa6f371eb2deb9357ac9fa5a5b3570a1f229401",
+   "predicted_hash": "2fece5d17ebb0e12d53a027a933f9265404b569b79848d6027b51a9f995d90a1"
+  },
+  {
+   "candidate": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/wrap;down:move(1, 0)/clamp;click/identity/None/()",
+   "witness_index": 10,
+   "action": "up",
+   "before_hash": "dd4eb3d9c84c77b55d16ab3bffa6f371eb2deb9357ac9fa5a5b3570a1f229401",
+   "observed_hash": "dd4eb3d9c84c77b55d16ab3bffa6f371eb2deb9357ac9fa5a5b3570a1f229401",
+   "predicted_hash": "2fece5d17ebb0e12d53a027a933f9265404b569b79848d6027b51a9f995d90a1"
+  },
+  {
+   "candidate": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/wrap;down:move(0, 0)/stay;click/identity/None/()",
+   "witness_index": 6,
+   "action": "down",
+   "before_hash": "fde18ecd728b4a2c8a66e101206ef0762d38a2da155a53b222d39f531bb551db",
+   "observed_hash": "48f3197e7c137a10c1fd01efa4a8899f58398eb831cccd6e2caaa2ee8ab754be",
+   "predicted_hash": "fde18ecd728b4a2c8a66e101206ef0762d38a2da155a53b222d39f531bb551db"
+  },
+  {
+   "candidate": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/clamp;down:move(1, 0)/wrap;click/identity/None/()",
+   "witness_index": 11,
+   "action": "down",
+   "before_hash": "2fece5d17ebb0e12d53a027a933f9265404b569b79848d6027b51a9f995d90a1",
+   "observed_hash": "2fece5d17ebb0e12d53a027a933f9265404b569b79848d6027b51a9f995d90a1",
+   "predicted_hash": "dd4eb3d9c84c77b55d16ab3bffa6f371eb2deb9357ac9fa5a5b3570a1f229401"
+  },
+  {
+   "candidate": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/clamp;down:move(0, 0)/stay;click/identity/None/()",
+   "witness_index": 6,
+   "action": "down",
+   "before_hash": "fde18ecd728b4a2c8a66e101206ef0762d38a2da155a53b222d39f531bb551db",
+   "observed_hash": "48f3197e7c137a10c1fd01efa4a8899f58398eb831cccd6e2caaa2ee8ab754be",
+   "predicted_hash": "fde18ecd728b4a2c8a66e101206ef0762d38a2da155a53b222d39f531bb551db"
+  },
+  {
+   "candidate": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(0, 0)/stay;down:move(1, 0)/stay;click/identity/None/()",
+   "witness_index": 4,
+   "action": "up",
+   "before_hash": "fde18ecd728b4a2c8a66e101206ef0762d38a2da155a53b222d39f531bb551db",
+   "observed_hash": "b5060931fda9bc3de045fd01a3307554944c1c5d762e1b2081b2353139ad61c4",
+   "predicted_hash": "fde18ecd728b4a2c8a66e101206ef0762d38a2da155a53b222d39f531bb551db"
+  },
+  {
+   "candidate": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(0, 0)/stay;down:move(1, 0)/wrap;click/identity/None/()",
+   "witness_index": 4,
+   "action": "up",
+   "before_hash": "fde18ecd728b4a2c8a66e101206ef0762d38a2da155a53b222d39f531bb551db",
+   "observed_hash": "b5060931fda9bc3de045fd01a3307554944c1c5d762e1b2081b2353139ad61c4",
+   "predicted_hash": "fde18ecd728b4a2c8a66e101206ef0762d38a2da155a53b222d39f531bb551db"
+  }
+ ],
+ "forecast": {
+  "status": "SELECTED",
+  "choice": 1,
+  "competing_explanations": [
+   {
+    "candidate": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/stay;down:move(1, 0)/stay;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/stay;down:move(1, 0)/clamp;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/clamp;down:move(1, 0)/stay;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-1, 0)/clamp;down:move(1, 0)/clamp;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/stay;right:move(0, 1)/clamp;up:move(-1, 0)/stay;down:move(1, 0)/stay;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/stay;right:move(0, 1)/clamp;up:move(-1, 0)/stay;down:move(1, 0)/clamp;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/stay;right:move(0, 1)/clamp;up:move(-1, 0)/clamp;down:move(1, 0)/stay;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/stay;right:move(0, 1)/clamp;up:move(-1, 0)/clamp;down:move(1, 0)/clamp;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/clamp;right:move(0, 1)/stay;up:move(-1, 0)/stay;down:move(1, 0)/stay;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/clamp;right:move(0, 1)/stay;up:move(-1, 0)/stay;down:move(1, 0)/clamp;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/clamp;right:move(0, 1)/stay;up:move(-1, 0)/clamp;down:move(1, 0)/stay;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/clamp;right:move(0, 1)/stay;up:move(-1, 0)/clamp;down:move(1, 0)/clamp;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/clamp;right:move(0, 1)/clamp;up:move(-1, 0)/stay;down:move(1, 0)/stay;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/clamp;right:move(0, 1)/clamp;up:move(-1, 0)/stay;down:move(1, 0)/clamp;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/clamp;right:move(0, 1)/clamp;up:move(-1, 0)/clamp;down:move(1, 0)/stay;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   },
+   {
+    "candidate": "left:move(0, -1)/clamp;right:move(0, 1)/clamp;up:move(-1, 0)/clamp;down:move(1, 0)/clamp;click/identity/None/()",
+    "matching_choices": [
+     1
+    ],
+    "predicted_hash": "d9a61bd97009424b60e169820e41482e1762c0c6bb9918abf60b62792c7af95c"
+   }
+  ],
+  "eliminated": []
+ },
+ "outcome": "choice_1_selected"
+}
