@@ -36,7 +36,7 @@ class Phase40AdapterServicer:
         self.episodes=[]; self.episode=None; self.explore_actions=0; self.resets=0; self.probes=[]; self.probe_queue=[]
         self.mfp_frames=[]; self.mfp_actions=[]; self.mfp_choices=None; self.last_video=None; self.submissions=0; self.score=0.0; self.trace=[]
         if self.current_grid is not None:
-            self.episode=Episode(self.current_grid,[],[self.current_grid])
+            self.episode=Episode(self.current_grid,[],[self.current_grid]); self.episodes=[self.episode]
         self._log('agent_reset',grid_size=[self.current_grid.height,self.current_grid.width] if self.current_grid else None)
         return agent_pb2.AgentResetResponse(success=True)
     # ----- logging -----
@@ -71,7 +71,10 @@ class Phase40AdapterServicer:
         self.trace.append({'kind':action.kind,'text':action.text,'row':action.row,'col':action.col,'before':before.hash(),'after':after.hash()})
     def _emit(self,ga,names):
         if ga.kind=='click':
-            # map internal (row,col) to a legal runner click action text; runner text click col row
+            # clip fixed/probe click to legal public board bounds (same legality handling as frozen A)
+            if self.current_grid is not None:
+                rr=min(max(ga.row or 0,0),self.current_grid.height-1); cc=min(max(ga.col or 0,0),self.current_grid.width-1)
+                ga=GridAction.click(rr,cc)
             txt=ga.to_runner(self.current_grid) if self.current_grid else f'click {ga.col} {ga.row}'
             if not any(n==txt or (n.startswith('click [') and ga.kind=='click') for n in names):
                 # choose any legal click range/action if exact not listed (runner accepts range declaration)

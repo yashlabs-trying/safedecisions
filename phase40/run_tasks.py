@@ -22,7 +22,7 @@ def init_db(db):
  con.commit(); return con
 def classify(outcome,reward,results_exists,timed,rc):
  if timed: return 'timeout',False,None
- if outcome is None and not results_exists: return 'infrastructure_failure',False,None
+ if outcome is None: return 'infrastructure_failure',False,None
  if outcome is not None and outcome.get('status')=='UNKNOWN': return 'unknown_no_submission',False,None
  if reward is not None:
   if reward>=0.999: return 'full_credit',True,reward
