@@ -1,0 +1,796 @@
+{
+ "schema": "phase35_representative_traces_v1",
+ "largest_coverage_cause_by_steps_and_worlds": {
+  "cause": "no_matching_candidate_in_bounded_grammar",
+  "world_id": "0623aaa207d2e8cbbeb1",
+  "world": {
+   "world_id": "0623aaa207d2e8cbbeb1",
+   "family": "small_fsm",
+   "suite": "full840",
+   "replay_matches_baseline": true,
+   "replay_mismatch_details": {
+    "selected_descriptor": null,
+    "trace_hash": "519cb789c1099b167141",
+    "pool_hash": "4f53cda18c2baa0c0354",
+    "actions": 100,
+    "exact80": false,
+    "answered80": 0,
+    "selected_correct": false
+   },
+   "pool_size": 0,
+   "selected_descriptor": null,
+   "selected_correct_from_db": false,
+   "exact80": false,
+   "metrics80": {
+    "answered": 0,
+    "wrong": 0,
+    "exact": 0,
+    "coverage_pct": 0.0,
+    "error_pct_answered": null
+   },
+   "metrics1000": {
+    "answered": 0,
+    "wrong": 0,
+    "exact": 0,
+    "coverage_pct": 0.0,
+    "error_pct_answered": null
+   },
+   "candidate_pool_empty": true,
+   "empty_pool_cause": "no_matching_candidate_in_bounded_grammar",
+   "empty_diag": {
+    "initial_pool_size": 0,
+    "final_build_stats": {
+     "old_retained": 0,
+     "compose_schema_matches": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+     },
+     "compose_searched_candidates": 4841856,
+     "compose_truncated": false,
+     "truncated": false,
+     "pool_size": 0,
+     "state_pruned": 0
+    },
+    "matches_sum": 0,
+    "old_retained": 0,
+    "truncated": false
+   },
+   "any_candidate_passes_both80": false,
+   "n_candidates_passing_both80": 0,
+   "behaviorally_correct_candidate_available": "NO",
+   "behavioral_reason": "bounded_two_component_grammar_plus_original_grammar_zero_survivors_non_truncated",
+   "selection_opportunity": false,
+   "runtime_defect_caused_stop": false,
+   "actions": 100,
+   "stats_selected": {
+    "probe_actions": 0,
+    "baseline_continuation_actions": 17,
+    "experiments_executed": 0,
+    "trigger_rounds": 0,
+    "refit_final": true,
+    "pool_size": 0,
+    "prefix_pool_size": 0
+   },
+   "prefix_stats_summary": {
+    "old_retained": 0,
+    "compose_searched_candidates": 4841856,
+    "compose_schema_matches": {
+     "0": 0,
+     "1": 0,
+     "2": 0
+    },
+    "compose_truncated": false,
+    "truncated": false,
+    "pool_size": 0,
+    "state_pruned": 0
+   },
+   "logs_summary": {
+    "events": 17,
+    "live_experiments": 0,
+    "baseline_continuations": 17,
+    "fallbacks": 0,
+    "pool_after_trace": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bfs_caps": 0,
+    "bfs_timeouts": 0
+   },
+   "b32_fallback": {
+    "source": "Phase32 B selected_descriptor",
+    "available": false,
+    "answered80": 0,
+    "wrong80": 0,
+    "exact80": false,
+    "error_pct": null
+   },
+   "trajectory_totals": {
+    "requested80": 160,
+    "answered80": 0,
+    "unanswered80": 160,
+    "wrong80": 0
+   }
+  },
+  "trajectories": [
+   {
+    "emitted_steps": 0,
+    "unanswered_steps": 80,
+    "first_wrong": null,
+    "first_unanswered": {
+     "step": 1,
+     "actual_return_status": "UNKNOWN",
+     "code_path": "explicit_refusal_empty_candidate_pool_rollout_returns_empty_prefix",
+     "predicted": null,
+     "observed": 1
+    },
+    "earliest_event": 1,
+    "later_wrong_outputs": 0,
+    "actual_return_status": "UNKNOWN",
+    "code_path": "explicit_refusal_empty_candidate_pool_rollout_returns_empty_prefix",
+    "world_id": "0623aaa207d2e8cbbeb1",
+    "tape": 0
+   },
+   {
+    "emitted_steps": 0,
+    "unanswered_steps": 80,
+    "first_wrong": null,
+    "first_unanswered": {
+     "step": 1,
+     "actual_return_status": "UNKNOWN",
+     "code_path": "explicit_refusal_empty_candidate_pool_rollout_returns_empty_prefix",
+     "predicted": null,
+     "observed": 0
+    },
+    "earliest_event": 1,
+    "later_wrong_outputs": 0,
+    "actual_return_status": "UNKNOWN",
+    "code_path": "explicit_refusal_empty_candidate_pool_rollout_returns_empty_prefix",
+    "world_id": "0623aaa207d2e8cbbeb1",
+    "tape": 1
+   }
+  ],
+  "replay_command": "cd /Users/harshvardhansinghshekhawat/phase35-verifier && PYTHONPATH=. /Users/harshvardhansinghshekhawat/spatial-ir-research/.venv/bin/python -c \"from phase28.bench import worlds; from phase34.elimination import run_selector; w=next(x for s in (\\\"fresh\\\",\\\"repeat\\\") for x in worlds.suites()[s] if x[\\\"id\\\"]==\\\"0623aaa207d2e8cbbeb1\\\"); r=run_selector(w,\\\"repeated\\\"); print(r[\\\"selected\\\"][2] if r[\\\"selected\\\"] else None, r[\\\"stats\\\"])\""
+ },
+ "second_coverage_cause_filtering_eliminated_all": {
+  "cause": "filtering_eliminated_all_candidates_after_evidence",
+  "world_id": "1f129aadad484d9f17bd",
+  "world": {
+   "world_id": "1f129aadad484d9f17bd",
+   "family": "small_fsm",
+   "suite": "full840",
+   "replay_matches_baseline": true,
+   "replay_mismatch_details": {
+    "selected_descriptor": null,
+    "trace_hash": "5ede6f9169a95bf43880",
+    "pool_hash": "4f53cda18c2baa0c0354",
+    "actions": 100,
+    "exact80": false,
+    "answered80": 0,
+    "selected_correct": false
+   },
+   "pool_size": 0,
+   "selected_descriptor": null,
+   "selected_correct_from_db": false,
+   "exact80": false,
+   "metrics80": {
+    "answered": 0,
+    "wrong": 0,
+    "exact": 0,
+    "coverage_pct": 0.0,
+    "error_pct_answered": null
+   },
+   "metrics1000": {
+    "answered": 0,
+    "wrong": 0,
+    "exact": 0,
+    "coverage_pct": 0.0,
+    "error_pct_answered": null
+   },
+   "candidate_pool_empty": true,
+   "empty_pool_cause": "filtering_eliminated_all_candidates_after_evidence",
+   "empty_diag": {
+    "initial_pool_size": 3,
+    "final_build_stats": {
+     "old_retained": 0,
+     "compose_schema_matches": {
+      "0": 0,
+      "1": 0,
+      "2": 0
+     },
+     "compose_searched_candidates": 4841856,
+     "compose_truncated": false,
+     "truncated": false,
+     "pool_size": 0,
+     "state_pruned": 0
+    },
+    "matches_sum": 0,
+    "old_retained": 0,
+    "truncated": false
+   },
+   "any_candidate_passes_both80": false,
+   "n_candidates_passing_both80": 0,
+   "behaviorally_correct_candidate_available": "NO",
+   "behavioral_reason": "no_candidate_in_final_pool_non_truncated_exhaustive",
+   "selection_opportunity": false,
+   "runtime_defect_caused_stop": false,
+   "actions": 100,
+   "stats_selected": {
+    "probe_actions": 2,
+    "baseline_continuation_actions": 15,
+    "experiments_executed": 2,
+    "trigger_rounds": 2,
+    "refit_final": true,
+    "pool_size": 0,
+    "prefix_pool_size": 0
+   },
+   "prefix_stats_summary": {
+    "old_retained": 3,
+    "compose_searched_candidates": 4841856,
+    "compose_schema_matches": {
+     "0": 0,
+     "1": 0,
+     "2": 0
+    },
+    "compose_truncated": false,
+    "truncated": false,
+    "pool_size": 3,
+    "state_pruned": 0
+   },
+   "logs_summary": {
+    "events": 17,
+    "live_experiments": 2,
+    "baseline_continuations": 15,
+    "fallbacks": 0,
+    "pool_after_trace": [
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "bfs_caps": 0,
+    "bfs_timeouts": 0
+   },
+   "b32_fallback": {
+    "source": "Phase32 B selected_descriptor",
+    "available": false,
+    "answered80": 0,
+    "wrong80": 0,
+    "exact80": false,
+    "error_pct": null
+   },
+   "trajectory_totals": {
+    "requested80": 160,
+    "answered80": 0,
+    "unanswered80": 160,
+    "wrong80": 0
+   }
+  },
+  "trajectories": [
+   {
+    "emitted_steps": 0,
+    "unanswered_steps": 80,
+    "first_wrong": null,
+    "first_unanswered": {
+     "step": 1,
+     "actual_return_status": "UNKNOWN",
+     "code_path": "explicit_refusal_empty_candidate_pool_rollout_returns_empty_prefix",
+     "predicted": null,
+     "observed": 0
+    },
+    "earliest_event": 1,
+    "later_wrong_outputs": 0,
+    "actual_return_status": "UNKNOWN",
+    "code_path": "explicit_refusal_empty_candidate_pool_rollout_returns_empty_prefix",
+    "world_id": "1f129aadad484d9f17bd",
+    "tape": 0
+   },
+   {
+    "emitted_steps": 0,
+    "unanswered_steps": 80,
+    "first_wrong": null,
+    "first_unanswered": {
+     "step": 1,
+     "actual_return_status": "UNKNOWN",
+     "code_path": "explicit_refusal_empty_candidate_pool_rollout_returns_empty_prefix",
+     "predicted": null,
+     "observed": 0
+    },
+    "earliest_event": 1,
+    "later_wrong_outputs": 0,
+    "actual_return_status": "UNKNOWN",
+    "code_path": "explicit_refusal_empty_candidate_pool_rollout_returns_empty_prefix",
+    "world_id": "1f129aadad484d9f17bd",
+    "tape": 1
+   }
+  ],
+  "replay_command": "cd /Users/harshvardhansinghshekhawat/phase35-verifier && PYTHONPATH=. /Users/harshvardhansinghshekhawat/spatial-ir-research/.venv/bin/python -c \"from phase28.bench import worlds; from phase34.elimination import run_selector; w=next(x for s in (\\\"fresh\\\",\\\"repeat\\\") for x in worlds.suites()[s] if x[\\\"id\\\"]==\\\"1f129aadad484d9f17bd\\\"); r=run_selector(w,\\\"repeated\\\"); print(r[\\\"selected\\\"][2] if r[\\\"selected\\\"] else None, r[\\\"stats\\\"])\""
+ },
+ "selection_opportunity_candidate_passes_both80": {
+  "world_id": "0a2dd7ee749d673765b8",
+  "world": {
+   "world_id": "0a2dd7ee749d673765b8",
+   "family": "reflect",
+   "suite": "full840",
+   "replay_matches_baseline": true,
+   "replay_mismatch_details": {
+    "selected_descriptor": [
+     "reg",
+     2,
+     6,
+     1,
+     6,
+     0,
+     -1,
+     10,
+     -1
+    ],
+    "trace_hash": "60a7802962f7d686c2ab",
+    "pool_hash": "16847909984cd1292a15",
+    "actions": 100,
+    "exact80": false,
+    "answered80": 160,
+    "selected_correct": false
+   },
+   "pool_size": 1177,
+   "selected_descriptor": [
+    "reg",
+    2,
+    6,
+    1,
+    6,
+    0,
+    -1,
+    10,
+    -1
+   ],
+   "selected_correct_from_db": false,
+   "exact80": false,
+   "metrics80": {
+    "answered": 160,
+    "wrong": 2,
+    "exact": 0,
+    "coverage_pct": 100.0,
+    "error_pct_answered": 1.25
+   },
+   "metrics1000": {
+    "answered": 2000,
+    "wrong": 235,
+    "exact": 0,
+    "coverage_pct": 100.0,
+    "error_pct_answered": 11.75
+   },
+   "candidate_pool_empty": false,
+   "empty_pool_cause": null,
+   "empty_diag": null,
+   "any_candidate_passes_both80": true,
+   "n_candidates_passing_both80": 127,
+   "behaviorally_correct_candidate_available": "NO",
+   "behavioral_reason": "pass80_candidates_all_failed_equivalence_non_truncated",
+   "selection_opportunity": true,
+   "runtime_defect_caused_stop": false,
+   "actions": 100,
+   "stats_selected": {
+    "probe_actions": 5,
+    "baseline_continuation_actions": 0,
+    "experiments_executed": 4,
+    "trigger_rounds": 4,
+    "refit_final": false,
+    "pool_size": 1177,
+    "prefix_pool_size": 1177
+   },
+   "prefix_stats_summary": {
+    "old_retained": 4433,
+    "compose_searched_candidates": 4841856,
+    "compose_schema_matches": {
+     "0": 0,
+     "1": 0,
+     "2": 0
+    },
+    "compose_truncated": false,
+    "truncated": false,
+    "pool_size": 4433,
+    "state_pruned": 0
+   },
+   "logs_summary": {
+    "events": 4,
+    "live_experiments": 4,
+    "baseline_continuations": 0,
+    "fallbacks": 0,
+    "pool_after_trace": [
+     3313,
+     2460,
+     1708,
+     1177
+    ],
+    "bfs_caps": 0,
+    "bfs_timeouts": 0
+   },
+   "b32_fallback": null,
+   "trajectory_totals": {
+    "requested80": 160,
+    "answered80": 160,
+    "unanswered80": 0,
+    "wrong80": 2
+   }
+  },
+  "trajectories": [
+   {
+    "emitted_steps": 80,
+    "unanswered_steps": 0,
+    "first_wrong": {
+     "step": 57,
+     "predicted": 1,
+     "observed": 0
+    },
+    "first_unanswered": null,
+    "earliest_event": 57,
+    "later_wrong_outputs": 1,
+    "actual_return_status": "completed",
+    "code_path": "rollout_steps_exhausted",
+    "world_id": "0a2dd7ee749d673765b8",
+    "tape": 0
+   },
+   {
+    "emitted_steps": 80,
+    "unanswered_steps": 0,
+    "first_wrong": null,
+    "first_unanswered": null,
+    "earliest_event": null,
+    "later_wrong_outputs": 0,
+    "actual_return_status": "completed",
+    "code_path": "rollout_steps_exhausted",
+    "world_id": "0a2dd7ee749d673765b8",
+    "tape": 1
+   }
+  ],
+  "replay_command": "cd /Users/harshvardhansinghshekhawat/phase35-verifier && PYTHONPATH=. /Users/harshvardhansinghshekhawat/spatial-ir-research/.venv/bin/python -c \"from phase28.bench import worlds; from phase34.elimination import run_selector; w=next(x for s in (\\\"fresh\\\",\\\"repeat\\\") for x in worlds.suites()[s] if x[\\\"id\\\"]==\\\"0a2dd7ee749d673765b8\\\"); r=run_selector(w,\\\"repeated\\\"); print(r[\\\"selected\\\"][2] if r[\\\"selected\\\"] else None, r[\\\"stats\\\"])\""
+ },
+ "behaviorally_correct_candidate_available": {
+  "world_id": "c017428076d66f38f6d7",
+  "world": {
+   "world_id": "c017428076d66f38f6d7",
+   "family": "random_floor",
+   "suite": "full840",
+   "replay_matches_baseline": true,
+   "replay_mismatch_details": {
+    "selected_descriptor": [
+     "reg",
+     2,
+     12,
+     1,
+     5,
+     -5,
+     10,
+     5,
+     -1
+    ],
+    "trace_hash": "539563c7a61a6ad864de",
+    "pool_hash": "812eeb5bc8a5af37d0e6",
+    "actions": 100,
+    "exact80": false,
+    "answered80": 160,
+    "selected_correct": false
+   },
+   "pool_size": 65,
+   "selected_descriptor": [
+    "reg",
+    2,
+    12,
+    1,
+    5,
+    -5,
+    10,
+    5,
+    -1
+   ],
+   "selected_correct_from_db": false,
+   "exact80": false,
+   "metrics80": {
+    "answered": 160,
+    "wrong": 2,
+    "exact": 0,
+    "coverage_pct": 100.0,
+    "error_pct_answered": 1.25
+   },
+   "metrics1000": {
+    "answered": 2000,
+    "wrong": 30,
+    "exact": 0,
+    "coverage_pct": 100.0,
+    "error_pct_answered": 1.5
+   },
+   "candidate_pool_empty": false,
+   "empty_pool_cause": null,
+   "empty_diag": null,
+   "any_candidate_passes_both80": true,
+   "n_candidates_passing_both80": 28,
+   "behaviorally_correct_candidate_available": "YES",
+   "behavioral_reason": "independent_equivalence_proved_correct_candidate_in_pool",
+   "selection_opportunity": true,
+   "runtime_defect_caused_stop": false,
+   "actions": 100,
+   "stats_selected": {
+    "probe_actions": 5,
+    "baseline_continuation_actions": 0,
+    "experiments_executed": 5,
+    "trigger_rounds": 5,
+    "refit_final": false,
+    "pool_size": 65,
+    "prefix_pool_size": 65
+   },
+   "prefix_stats_summary": {
+    "old_retained": 2406,
+    "compose_searched_candidates": 4841856,
+    "compose_schema_matches": {
+     "0": 0,
+     "1": 0,
+     "2": 0
+    },
+    "compose_truncated": false,
+    "truncated": false,
+    "pool_size": 2406,
+    "state_pruned": 0
+   },
+   "logs_summary": {
+    "events": 5,
+    "live_experiments": 5,
+    "baseline_continuations": 0,
+    "fallbacks": 0,
+    "pool_after_trace": [
+     1354,
+     733,
+     465,
+     336,
+     65
+    ],
+    "bfs_caps": 0,
+    "bfs_timeouts": 0
+   },
+   "b32_fallback": null,
+   "trajectory_totals": {
+    "requested80": 160,
+    "answered80": 160,
+    "unanswered80": 0,
+    "wrong80": 2
+   }
+  },
+  "trajectories": [
+   {
+    "emitted_steps": 80,
+    "unanswered_steps": 0,
+    "first_wrong": {
+     "step": 35,
+     "predicted": 1,
+     "observed": 0
+    },
+    "first_unanswered": null,
+    "earliest_event": 35,
+    "later_wrong_outputs": 1,
+    "actual_return_status": "completed",
+    "code_path": "rollout_steps_exhausted",
+    "world_id": "c017428076d66f38f6d7",
+    "tape": 0
+   },
+   {
+    "emitted_steps": 80,
+    "unanswered_steps": 0,
+    "first_wrong": null,
+    "first_unanswered": null,
+    "earliest_event": null,
+    "later_wrong_outputs": 0,
+    "actual_return_status": "completed",
+    "code_path": "rollout_steps_exhausted",
+    "world_id": "c017428076d66f38f6d7",
+    "tape": 1
+   }
+  ],
+  "replay_command": "cd /Users/harshvardhansinghshekhawat/phase35-verifier && PYTHONPATH=. /Users/harshvardhansinghshekhawat/spatial-ir-research/.venv/bin/python -c \"from phase28.bench import worlds; from phase34.elimination import run_selector; w=next(x for s in (\\\"fresh\\\",\\\"repeat\\\") for x in worlds.suites()[s] if x[\\\"id\\\"]==\\\"c017428076d66f38f6d7\\\"); r=run_selector(w,\\\"repeated\\\"); print(r[\\\"selected\\\"][2] if r[\\\"selected\\\"] else None, r[\\\"stats\\\"])\""
+ },
+ "regression_example": {
+  "world_id": "2520609b53688d553b92",
+  "world": {
+   "world_id": "2520609b53688d553b92",
+   "family": "hysteresis",
+   "suite": "full840",
+   "replay_matches_baseline": true,
+   "replay_mismatch_details": {
+    "selected_descriptor": [
+     "expr",
+     21,
+     3,
+     14,
+     0,
+     3,
+     13,
+     1,
+     1,
+     0,
+     13,
+     1,
+     -3,
+     1,
+     -3
+    ],
+    "trace_hash": "4d915904cfd4c8fca586",
+    "pool_hash": "122fe8a7a018e1e8e0c5",
+    "actions": 100,
+    "exact80": false,
+    "answered80": 160,
+    "selected_correct": false
+   },
+   "pool_size": 1,
+   "selected_descriptor": [
+    "expr",
+    21,
+    3,
+    14,
+    0,
+    3,
+    13,
+    1,
+    1,
+    0,
+    13,
+    1,
+    -3,
+    1,
+    -3
+   ],
+   "selected_correct_from_db": false,
+   "exact80": false,
+   "metrics80": {
+    "answered": 160,
+    "wrong": 1,
+    "exact": 0,
+    "coverage_pct": 100.0,
+    "error_pct_answered": 0.625
+   },
+   "metrics1000": {
+    "answered": 2000,
+    "wrong": 39,
+    "exact": 0,
+    "coverage_pct": 100.0,
+    "error_pct_answered": 1.95
+   },
+   "candidate_pool_empty": false,
+   "empty_pool_cause": null,
+   "empty_diag": null,
+   "any_candidate_passes_both80": false,
+   "n_candidates_passing_both80": 0,
+   "behaviorally_correct_candidate_available": "NO",
+   "behavioral_reason": "no_pool_candidate_passes_both80_tapes",
+   "selection_opportunity": false,
+   "runtime_defect_caused_stop": false,
+   "actions": 100,
+   "stats_selected": {
+    "probe_actions": 13,
+    "baseline_continuation_actions": 4,
+    "experiments_executed": 10,
+    "trigger_rounds": 10,
+    "refit_final": false,
+    "pool_size": 1,
+    "prefix_pool_size": 1
+   },
+   "prefix_stats_summary": {
+    "old_retained": 351,
+    "compose_searched_candidates": 4841856,
+    "compose_schema_matches": {
+     "0": 0,
+     "1": 0,
+     "2": 0
+    },
+    "compose_truncated": false,
+    "truncated": false,
+    "pool_size": 351,
+    "state_pruned": 0
+   },
+   "logs_summary": {
+    "events": 14,
+    "live_experiments": 10,
+    "baseline_continuations": 4,
+    "fallbacks": 0,
+    "pool_after_trace": [
+     184,
+     120,
+     53,
+     34,
+     20,
+     11,
+     5,
+     3,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "bfs_caps": 0,
+    "bfs_timeouts": 0
+   },
+   "b32_fallback": null,
+   "trajectory_totals": {
+    "requested80": 160,
+    "answered80": 160,
+    "unanswered80": 0,
+    "wrong80": 1
+   }
+  },
+  "trajectories": [
+   {
+    "emitted_steps": 80,
+    "unanswered_steps": 0,
+    "first_wrong": {
+     "step": 63,
+     "predicted": 0,
+     "observed": 1
+    },
+    "first_unanswered": null,
+    "earliest_event": 63,
+    "later_wrong_outputs": 0,
+    "actual_return_status": "completed",
+    "code_path": "rollout_steps_exhausted",
+    "world_id": "2520609b53688d553b92",
+    "tape": 0
+   },
+   {
+    "emitted_steps": 80,
+    "unanswered_steps": 0,
+    "first_wrong": null,
+    "first_unanswered": null,
+    "earliest_event": null,
+    "later_wrong_outputs": 0,
+    "actual_return_status": "completed",
+    "code_path": "rollout_steps_exhausted",
+    "world_id": "2520609b53688d553b92",
+    "tape": 1
+   }
+  ],
+  "replay_command": "cd /Users/harshvardhansinghshekhawat/phase35-verifier && PYTHONPATH=. /Users/harshvardhansinghshekhawat/spatial-ir-research/.venv/bin/python -c \"from phase28.bench import worlds; from phase34.elimination import run_selector; w=next(x for s in (\\\"fresh\\\",\\\"repeat\\\") for x in worlds.suites()[s] if x[\\\"id\\\"]==\\\"2520609b53688d553b92\\\"); r=run_selector(w,\\\"repeated\\\"); print(r[\\\"selected\\\"][2] if r[\\\"selected\\\"] else None, r[\\\"stats\\\"])\"",
+  "review": {
+   "world_id": "2520609b53688d553b92",
+   "family": "hysteresis",
+   "empty": false,
+   "empty_cause": null,
+   "any_pass80": false,
+   "behavioral": "NO",
+   "runtime_defect": false,
+   "first_bad": {
+    "tape": 0,
+    "step": 63,
+    "kind": "wrong"
+   },
+   "correct_candidate_available_phase34": false
+  }
+ },
+ "unresolved_examples": "none: 307/307 replay matched baseline and exhaustive candidate checks had no caps"
+}

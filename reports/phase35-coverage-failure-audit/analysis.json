@@ -1,0 +1,345 @@
+{
+ "schema": "phase35_analysis_v1",
+ "baseline_recount": {
+  "n_worlds": 840,
+  "requested80": 134400,
+  "answered80": 104480,
+  "wrong80": 1745,
+  "unanswered80": 29920,
+  "coverage_pct": 77.7381,
+  "error_pct_answered": 1.6702,
+  "exact80": 533,
+  "failed80": 307,
+  "exact1000": 433,
+  "selected_correct": 418,
+  "no_candidate_worlds": 187,
+  "target85_answers": 114240,
+  "gap_to_85_answers": 9760,
+  "needed_worlds_full160": 61.0,
+  "db_hashes": {
+   "manifest_hash": "1854c5eca17fe29a4af7a82cc157795bea467714166559fc92cd2b9b43b927fd",
+   "impl_hash": "751039432ab8ceb7f1a29e567917baa6e97c98d35de362e9f0b9f0c2fa0cac45",
+   "config_hash": "7b830f156405383a5e6abceb785597aa90fa959c3a3397c7609ef643f9d9b2a8"
+  },
+  "failure_records_retry_history": 187
+ },
+ "world_accounting": {
+  "nonempty_pool_no_candidate_passes_both80": 86,
+  "nonempty_pool_selection_opportunity_candidate_passes_both80": 34,
+  "empty_pool__no_matching_candidate_in_bounded_grammar": 152,
+  "empty_pool__filtering_eliminated_all_candidates_after_evidence": 35
+ },
+ "empty_pool_causes": {
+  "no_matching_candidate_in_bounded_grammar": 152,
+  "filtering_eliminated_all_candidates_after_evidence": 35
+ },
+ "behavioral_correct_availability": {
+  "NO": 286,
+  "YES": 21
+ },
+ "behavioral_by_pool": {
+  "(False, 'NO')": 99,
+  "(False, 'YES')": 21,
+  "(True, 'NO')": 187
+ },
+ "runtime_defect_worlds": 0,
+ "selection_opportunity_worlds": 34,
+ "unresolved_replay_ids": [],
+ "trajectory_accounting": {
+  "n_trajectories": 614,
+  "requested_steps": 49120,
+  "emitted_steps": 19200,
+  "unanswered_steps": 29920,
+  "traj_with_first_wrong": 133,
+  "traj_with_first_unanswered": 374,
+  "first_unanswered_step_counts": {
+   "1": 374
+  },
+  "actual_return_status_counts": {
+   "completed": 240,
+   "UNKNOWN": 374
+  },
+  "code_path_counts": {
+   "rollout_steps_exhausted": 240,
+   "explicit_refusal_empty_candidate_pool_rollout_returns_empty_prefix": 374
+  },
+  "earliest_event_step_counts_top": {
+   "1": 374,
+   "null": 107,
+   "20": 10,
+   "21": 9,
+   "32": 8,
+   "34": 7,
+   "19": 6,
+   "25": 6,
+   "5": 5,
+   "4": 4
+  },
+  "later_wrong_outputs_total": 1612
+ },
+ "cause_ranking": [
+  {
+   "cause": "empty_pool__no_matching_candidate_in_bounded_grammar",
+   "worlds": 152,
+   "unanswered_steps": 24320,
+   "needed_if_all_recovered": 0,
+   "b32_fallback": {
+    "worlds": 152,
+    "avail_worlds": 0,
+    "answered": 0,
+    "wrong": 0,
+    "exact80": 0
+   },
+   "needed_from_group_for_85": 9760
+  },
+  {
+   "cause": "empty_pool__filtering_eliminated_all_candidates_after_evidence",
+   "worlds": 35,
+   "unanswered_steps": 5600,
+   "needed_if_all_recovered": 0,
+   "b32_fallback": {
+    "worlds": 35,
+    "avail_worlds": 16,
+    "answered": 2560,
+    "wrong": 72,
+    "exact80": 4
+   },
+   "needed_from_group_for_85": 0
+  },
+  {
+   "cause": "nonempty_pool_no_candidate_passes_both80",
+   "worlds": 86,
+   "unanswered_steps": 0,
+   "needed_if_all_recovered": 0,
+   "b32_fallback": {
+    "worlds": 0,
+    "avail_worlds": 0,
+    "answered": 0,
+    "wrong": 0,
+    "exact80": 0
+   },
+   "needed_from_group_for_85": 0
+  },
+  {
+   "cause": "nonempty_pool_selection_opportunity_candidate_passes_both80",
+   "worlds": 34,
+   "unanswered_steps": 0,
+   "needed_if_all_recovered": 0,
+   "b32_fallback": {
+    "worlds": 0,
+    "avail_worlds": 0,
+    "answered": 0,
+    "wrong": 0,
+    "exact80": 0
+   },
+   "needed_from_group_for_85": 0
+  }
+ ],
+ "concrete_fallback_B32": {
+  "fallback_available_worlds": 16,
+  "additional_answered80": 2560,
+  "additional_wrong80": 72,
+  "combined_answered80": 107040,
+  "combined_coverage_pct": 79.6429,
+  "combined_wrong80": 1817,
+  "combined_error_pct": 1.6975,
+  "combined_exact80": 537,
+  "meets85_and_2pct": false
+ },
+ "perfect_selection": {
+  "baseline_exact80": 533,
+  "failed_worlds_with_existing_candidate_passing_both80": 34,
+  "perfect_selection_exact80_ceiling": 567,
+  "gain_over_533": 34,
+  "reaches_630": false,
+  "unresolved_worlds": 0,
+  "note": "Exhaustive test of every frozen final-pool candidate on both80 tapes; no cap; selected candidate failed in all307; no lower/upper bound gap"
+ },
+ "regressions_12": [
+  {
+   "world_id": "2520609b53688d553b92",
+   "family": "hysteresis",
+   "empty": false,
+   "empty_cause": null,
+   "any_pass80": false,
+   "behavioral": "NO",
+   "runtime_defect": false,
+   "first_bad": {
+    "tape": 0,
+    "step": 63,
+    "kind": "wrong"
+   },
+   "correct_candidate_available_phase34": false
+  },
+  {
+   "world_id": "3ae59f32eb13e4f53bde",
+   "family": "reflect",
+   "empty": false,
+   "empty_cause": null,
+   "any_pass80": false,
+   "behavioral": "NO",
+   "runtime_defect": false,
+   "first_bad": {
+    "tape": 0,
+    "step": 4,
+    "kind": "wrong"
+   },
+   "correct_candidate_available_phase34": false
+  },
+  {
+   "world_id": "5015429db9d7405aa02c",
+   "family": "random_ceiling",
+   "empty": false,
+   "empty_cause": null,
+   "any_pass80": true,
+   "behavioral": "YES",
+   "runtime_defect": false,
+   "first_bad": {
+    "tape": 0,
+    "step": 72,
+    "kind": "wrong"
+   },
+   "correct_candidate_available_phase34": true
+  },
+  {
+   "world_id": "5f77c0e8f9d3acf84a61",
+   "family": "conditional_read",
+   "empty": true,
+   "empty_cause": "filtering_eliminated_all_candidates_after_evidence",
+   "any_pass80": false,
+   "behavioral": "NO",
+   "runtime_defect": false,
+   "first_bad": {
+    "tape": 0,
+    "step": 1,
+    "kind": "unanswered"
+   },
+   "correct_candidate_available_phase34": false
+  },
+  {
+   "world_id": "6e28d3b398f1f4043b6e",
+   "family": "random_ceiling",
+   "empty": false,
+   "empty_cause": null,
+   "any_pass80": true,
+   "behavioral": "YES",
+   "runtime_defect": false,
+   "first_bad": {
+    "tape": 0,
+    "step": 30,
+    "kind": "wrong"
+   },
+   "correct_candidate_available_phase34": true
+  },
+  {
+   "world_id": "742e40dd0d307586d26e",
+   "family": "timer",
+   "empty": false,
+   "empty_cause": null,
+   "any_pass80": true,
+   "behavioral": "YES",
+   "runtime_defect": false,
+   "first_bad": {
+    "tape": 0,
+    "step": 13,
+    "kind": "wrong"
+   },
+   "correct_candidate_available_phase34": true
+  },
+  {
+   "world_id": "79c85c9696295cbefd3c",
+   "family": "random_pulse",
+   "empty": false,
+   "empty_cause": null,
+   "any_pass80": true,
+   "behavioral": "NO",
+   "runtime_defect": false,
+   "first_bad": {
+    "tape": 0,
+    "step": 5,
+    "kind": "wrong"
+   },
+   "correct_candidate_available_phase34": false
+  },
+  {
+   "world_id": "9024c6e1428dd9ac75e7",
+   "family": "reflect",
+   "empty": false,
+   "empty_cause": null,
+   "any_pass80": true,
+   "behavioral": "NO",
+   "runtime_defect": false,
+   "first_bad": {
+    "tape": 0,
+    "step": 9,
+    "kind": "wrong"
+   },
+   "correct_candidate_available_phase34": false
+  },
+  {
+   "world_id": "976edc02aa204643d814",
+   "family": "conditional_read",
+   "empty": true,
+   "empty_cause": "filtering_eliminated_all_candidates_after_evidence",
+   "any_pass80": false,
+   "behavioral": "NO",
+   "runtime_defect": false,
+   "first_bad": {
+    "tape": 0,
+    "step": 1,
+    "kind": "unanswered"
+   },
+   "correct_candidate_available_phase34": false
+  },
+  {
+   "world_id": "ac828c660b0b9cee1d18",
+   "family": "conditional_read",
+   "empty": true,
+   "empty_cause": "filtering_eliminated_all_candidates_after_evidence",
+   "any_pass80": false,
+   "behavioral": "NO",
+   "runtime_defect": false,
+   "first_bad": {
+    "tape": 0,
+    "step": 1,
+    "kind": "unanswered"
+   },
+   "correct_candidate_available_phase34": false
+  },
+  {
+   "world_id": "c4b440916fa6c2947bea",
+   "family": "conditional_read",
+   "empty": true,
+   "empty_cause": "filtering_eliminated_all_candidates_after_evidence",
+   "any_pass80": false,
+   "behavioral": "NO",
+   "runtime_defect": false,
+   "first_bad": {
+    "tape": 0,
+    "step": 1,
+    "kind": "unanswered"
+   },
+   "correct_candidate_available_phase34": false
+  },
+  {
+   "world_id": "f0ca7b6f631e6c1a49a3",
+   "family": "reflect",
+   "empty": false,
+   "empty_cause": null,
+   "any_pass80": true,
+   "behavioral": "NO",
+   "runtime_defect": false,
+   "first_bad": {
+    "tape": 0,
+    "step": 14,
+    "kind": "wrong"
+   },
+   "correct_candidate_available_phase34": false
+  }
+ ],
+ "world_behavior_counts": {
+  "had_existing_candidate_pass_both80": 34,
+  "no_such_candidate": 273,
+  "unresolved": 0
+ }
+}
