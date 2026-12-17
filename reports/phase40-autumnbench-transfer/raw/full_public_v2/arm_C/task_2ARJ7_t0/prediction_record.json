@@ -1,0 +1,72 @@
+{
+ "task_id": "7WWW9",
+ "arm": "C",
+ "family": "masked_frame_prediction",
+ "n_frames": 12,
+ "n_actions": 11,
+ "typed_actions": [
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "right",
+  "noop",
+  "noop",
+  "noop",
+  "up",
+  "noop",
+  "noop"
+ ],
+ "candidate_counts": {
+  "before_fitting_rules_generated": 18,
+  "after_exploration_fitting": 3,
+  "after_visible_frame_checks": 3,
+  "after_choice_mapping": 3
+ },
+ "survivors": 3,
+ "eliminations": 15,
+ "episodes": 1,
+ "explore_actions": 10,
+ "resets": 0,
+ "probes": [],
+ "supporting_candidates": [
+  "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=None click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+  "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'blue') click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+  "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'red') click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None"
+ ],
+ "agreement": true,
+ "chosen_choice": 1,
+ "available_choices": [
+  "step",
+  "rewind",
+  "choose_option_0",
+  "choose_option_1",
+  "choose_option_2",
+  "choose_option_3",
+  "choose_option_4",
+  "choose_option_5"
+ ],
+ "recorded_epoch": 1797521598.9647071,
+ "competing": [
+  {
+   "candidate": "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=None click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+   "matches": [
+    1
+   ]
+  },
+  {
+   "candidate": "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'blue') click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+   "matches": [
+    1
+   ]
+  },
+  {
+   "candidate": "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'red') click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+   "matches": [
+    1
+   ]
+  }
+ ],
+ "status": "SELECTED",
+ "reason": "unique_supported_choice"
+}

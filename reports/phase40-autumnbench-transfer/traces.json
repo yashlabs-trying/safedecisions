@@ -1,0 +1,1909 @@
+{
+ "note": "Representative v2 public rows; replay via phase40/run_tasks.py or inspect task_dir logs. Hidden answers/programs not read.",
+ "traces": [
+  {
+   "task_id": "2ARJ7",
+   "program": "7WWW9",
+   "arm": "A",
+   "category": "unknown_no_submission",
+   "reward": null,
+   "outcome": {
+    "status": "UNKNOWN",
+    "family_gap": "mfp_grid_learner_cannot_represent_world",
+    "submission": null,
+    "reason": "learner_returned_UNKNOWN",
+    "evidence": {
+     "task_id": "7WWW9",
+     "family": "masked_frame_prediction",
+     "n_frames": 12,
+     "n_actions": 11,
+     "typed_actions": [
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "right",
+      "noop",
+      "noop",
+      "noop",
+      "up",
+      "noop",
+      "noop"
+     ],
+     "candidate_count": 256,
+     "survivors": 0,
+     "eliminations": 256,
+     "prediction": {
+      "status": "UNKNOWN",
+      "reason": "no_candidate_fits_unmasked_final",
+      "competing_explanations": [],
+      "eliminated": [],
+      "predicted_choices": []
+     },
+     "available_choices": [
+      "step",
+      "rewind",
+      "choose_option_0",
+      "choose_option_1",
+      "choose_option_2",
+      "choose_option_3",
+      "choose_option_4",
+      "choose_option_5"
+     ],
+     "recorded_epoch": 1797521571.8966138
+    }
+   },
+   "prediction_record": {
+    "task_id": "7WWW9",
+    "family": "masked_frame_prediction",
+    "n_frames": 12,
+    "n_actions": 11,
+    "typed_actions": [
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "right",
+     "noop",
+     "noop",
+     "noop",
+     "up",
+     "noop",
+     "noop"
+    ],
+    "candidate_count": 256,
+    "survivors": 0,
+    "eliminations": 256,
+    "prediction": {
+     "status": "UNKNOWN",
+     "reason": "no_candidate_fits_unmasked_final",
+     "competing_explanations": [],
+     "eliminated": [],
+     "predicted_choices": []
+    },
+    "available_choices": [
+     "step",
+     "rewind",
+     "choose_option_0",
+     "choose_option_1",
+     "choose_option_2",
+     "choose_option_3",
+     "choose_option_4",
+     "choose_option_5"
+    ],
+    "recorded_epoch": 1797521571.8966138
+   },
+   "exploration_trace": null,
+   "task_dir": "/Users/harshvardhansinghshekhawat/phase40-autumnbench-transfer/reports/phase40-autumnbench-transfer/raw/full_public_v2/arm_A/task_2ARJ7_t0"
+  },
+  {
+   "task_id": "2ARJ7",
+   "program": "7WWW9",
+   "arm": "B",
+   "category": "submitted_negative",
+   "reward": -1.0,
+   "outcome": {
+    "status": "submitted",
+    "family_gap": null,
+    "submission": "choose_option_1",
+    "reason": "unique_supported_choice",
+    "evidence": {
+     "choice": 1,
+     "agreement": true,
+     "candidate_counts": {
+      "before_fitting_rules_generated": 18,
+      "after_exploration_fitting": 3,
+      "after_visible_frame_checks": 3,
+      "after_choice_mapping": 3
+     }
+    },
+    "reward": -1.0,
+    "scored": true,
+    "episode_success": false,
+    "num_steps": 23,
+    "explore_actions": 10,
+    "mfp_steps": 11,
+    "resets": 0,
+    "submissions": 1,
+    "elapsed": 0.05489706993103027
+   },
+   "prediction_record": {
+    "task_id": "7WWW9",
+    "arm": "B",
+    "family": "masked_frame_prediction",
+    "n_frames": 12,
+    "n_actions": 11,
+    "typed_actions": [
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "right",
+     "noop",
+     "noop",
+     "noop",
+     "up",
+     "noop",
+     "noop"
+    ],
+    "candidate_counts": {
+     "before_fitting_rules_generated": 18,
+     "after_exploration_fitting": 3,
+     "after_visible_frame_checks": 3,
+     "after_choice_mapping": 3
+    },
+    "survivors": 3,
+    "eliminations": 15,
+    "episodes": 1,
+    "explore_actions": 10,
+    "resets": 0,
+    "probes": [],
+    "supporting_candidates": [
+     "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=None click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+     "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'blue') click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+     "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'red') click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None"
+    ],
+    "agreement": true,
+    "chosen_choice": 1,
+    "available_choices": [
+     "step",
+     "rewind",
+     "choose_option_0",
+     "choose_option_1",
+     "choose_option_2",
+     "choose_option_3",
+     "choose_option_4",
+     "choose_option_5"
+    ],
+    "recorded_epoch": 1797521584.929603,
+    "competing": [
+     {
+      "candidate": "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=None click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+      "matches": [
+       1
+      ]
+     },
+     {
+      "candidate": "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'blue') click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+      "matches": [
+       1
+      ]
+     },
+     {
+      "candidate": "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'red') click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+      "matches": [
+       1
+      ]
+     }
+    ],
+    "status": "SELECTED",
+    "reason": "unique_supported_choice"
+   },
+   "exploration_trace": {
+    "arm": "B",
+    "max_explore_actions": 100,
+    "explore_actions": 10,
+    "resets": 0,
+    "episode_count": 1,
+    "initial_hash": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+    "trace": [
+     {
+      "kind": "move_left",
+      "text": "left",
+      "row": null,
+      "col": null,
+      "before": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+      "after": "2f77baaf3198afebef79cf915727dcd72c77d7eecf80403f2fd7e4ffbe45b38a"
+     },
+     {
+      "kind": "move_right",
+      "text": "right",
+      "row": null,
+      "col": null,
+      "before": "2f77baaf3198afebef79cf915727dcd72c77d7eecf80403f2fd7e4ffbe45b38a",
+      "after": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89"
+     },
+     {
+      "kind": "move_up",
+      "text": "up",
+      "row": null,
+      "col": null,
+      "before": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+      "after": "56797d23d444e267f08cb8fdcce7b1e3305d58bae4dcd1ef27425451b39784bb"
+     },
+     {
+      "kind": "move_down",
+      "text": "down",
+      "row": null,
+      "col": null,
+      "before": "56797d23d444e267f08cb8fdcce7b1e3305d58bae4dcd1ef27425451b39784bb",
+      "after": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89"
+     },
+     {
+      "kind": "noop",
+      "text": "noop",
+      "row": null,
+      "col": null,
+      "before": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+      "after": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89"
+     },
+     {
+      "kind": "noop",
+      "text": "noop",
+      "row": null,
+      "col": null,
+      "before": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+      "after": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89"
+     },
+     {
+      "kind": "move_left",
+      "text": "left",
+      "row": null,
+      "col": null,
+      "before": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+      "after": "2f77baaf3198afebef79cf915727dcd72c77d7eecf80403f2fd7e4ffbe45b38a"
+     },
+     {
+      "kind": "move_right",
+      "text": "right",
+      "row": null,
+      "col": null,
+      "before": "2f77baaf3198afebef79cf915727dcd72c77d7eecf80403f2fd7e4ffbe45b38a",
+      "after": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89"
+     },
+     {
+      "kind": "move_up",
+      "text": "up",
+      "row": null,
+      "col": null,
+      "before": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+      "after": "56797d23d444e267f08cb8fdcce7b1e3305d58bae4dcd1ef27425451b39784bb"
+     },
+     {
+      "kind": "move_down",
+      "text": "down",
+      "row": null,
+      "col": null,
+      "before": "56797d23d444e267f08cb8fdcce7b1e3305d58bae4dcd1ef27425451b39784bb",
+      "after": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89"
+     },
+     {
+      "kind": "go_to_test",
+      "text": "go-to-test",
+      "row": null,
+      "col": null,
+      "before": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+      "after": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89"
+     }
+    ],
+    "probes": []
+   },
+   "task_dir": "/Users/harshvardhansinghshekhawat/phase40-autumnbench-transfer/reports/phase40-autumnbench-transfer/raw/full_public_v2/arm_B/task_2ARJ7_t0"
+  },
+  {
+   "task_id": "2ARJ7",
+   "program": "7WWW9",
+   "arm": "C",
+   "category": "submitted_negative",
+   "reward": -1.0,
+   "outcome": {
+    "status": "submitted",
+    "family_gap": null,
+    "submission": "choose_option_1",
+    "reason": "unique_supported_choice",
+    "evidence": {
+     "choice": 1,
+     "agreement": true,
+     "candidate_counts": {
+      "before_fitting_rules_generated": 18,
+      "after_exploration_fitting": 3,
+      "after_visible_frame_checks": 3,
+      "after_choice_mapping": 3
+     }
+    },
+    "reward": -1.0,
+    "scored": true,
+    "episode_success": false,
+    "num_steps": 23,
+    "explore_actions": 10,
+    "mfp_steps": 11,
+    "resets": 0,
+    "submissions": 1,
+    "elapsed": 0.05900382995605469
+   },
+   "prediction_record": {
+    "task_id": "7WWW9",
+    "arm": "C",
+    "family": "masked_frame_prediction",
+    "n_frames": 12,
+    "n_actions": 11,
+    "typed_actions": [
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "right",
+     "noop",
+     "noop",
+     "noop",
+     "up",
+     "noop",
+     "noop"
+    ],
+    "candidate_counts": {
+     "before_fitting_rules_generated": 18,
+     "after_exploration_fitting": 3,
+     "after_visible_frame_checks": 3,
+     "after_choice_mapping": 3
+    },
+    "survivors": 3,
+    "eliminations": 15,
+    "episodes": 1,
+    "explore_actions": 10,
+    "resets": 0,
+    "probes": [],
+    "supporting_candidates": [
+     "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=None click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+     "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'blue') click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+     "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'red') click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None"
+    ],
+    "agreement": true,
+    "chosen_choice": 1,
+    "available_choices": [
+     "step",
+     "rewind",
+     "choose_option_0",
+     "choose_option_1",
+     "choose_option_2",
+     "choose_option_3",
+     "choose_option_4",
+     "choose_option_5"
+    ],
+    "recorded_epoch": 1797521598.9647071,
+    "competing": [
+     {
+      "candidate": "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=None click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+      "matches": [
+       1
+      ]
+     },
+     {
+      "candidate": "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'blue') click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+      "matches": [
+       1
+      ]
+     },
+     {
+      "candidate": "A[C_coins/bridge] ctrl=('color', 'blue') deltas={'left': (0, -1), 'right': (0, 1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'red') click=False/global/{} trig=none target=None open=None delay=0 timer=0 sw=None/None",
+      "matches": [
+       1
+      ]
+     }
+    ],
+    "status": "SELECTED",
+    "reason": "unique_supported_choice"
+   },
+   "exploration_trace": {
+    "arm": "C",
+    "max_explore_actions": 100,
+    "explore_actions": 10,
+    "resets": 0,
+    "episode_count": 1,
+    "initial_hash": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+    "trace": [
+     {
+      "kind": "move_left",
+      "text": "left",
+      "row": null,
+      "col": null,
+      "before": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+      "after": "2f77baaf3198afebef79cf915727dcd72c77d7eecf80403f2fd7e4ffbe45b38a"
+     },
+     {
+      "kind": "move_right",
+      "text": "right",
+      "row": null,
+      "col": null,
+      "before": "2f77baaf3198afebef79cf915727dcd72c77d7eecf80403f2fd7e4ffbe45b38a",
+      "after": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89"
+     },
+     {
+      "kind": "move_up",
+      "text": "up",
+      "row": null,
+      "col": null,
+      "before": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+      "after": "56797d23d444e267f08cb8fdcce7b1e3305d58bae4dcd1ef27425451b39784bb"
+     },
+     {
+      "kind": "move_down",
+      "text": "down",
+      "row": null,
+      "col": null,
+      "before": "56797d23d444e267f08cb8fdcce7b1e3305d58bae4dcd1ef27425451b39784bb",
+      "after": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89"
+     },
+     {
+      "kind": "noop",
+      "text": "noop",
+      "row": null,
+      "col": null,
+      "before": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+      "after": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89"
+     },
+     {
+      "kind": "noop",
+      "text": "noop",
+      "row": null,
+      "col": null,
+      "before": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+      "after": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89"
+     },
+     {
+      "kind": "move_left",
+      "text": "left",
+      "row": null,
+      "col": null,
+      "before": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+      "after": "2f77baaf3198afebef79cf915727dcd72c77d7eecf80403f2fd7e4ffbe45b38a"
+     },
+     {
+      "kind": "move_right",
+      "text": "right",
+      "row": null,
+      "col": null,
+      "before": "2f77baaf3198afebef79cf915727dcd72c77d7eecf80403f2fd7e4ffbe45b38a",
+      "after": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89"
+     },
+     {
+      "kind": "move_up",
+      "text": "up",
+      "row": null,
+      "col": null,
+      "before": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+      "after": "56797d23d444e267f08cb8fdcce7b1e3305d58bae4dcd1ef27425451b39784bb"
+     },
+     {
+      "kind": "move_down",
+      "text": "down",
+      "row": null,
+      "col": null,
+      "before": "56797d23d444e267f08cb8fdcce7b1e3305d58bae4dcd1ef27425451b39784bb",
+      "after": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89"
+     },
+     {
+      "kind": "go_to_test",
+      "text": "go-to-test",
+      "row": null,
+      "col": null,
+      "before": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+      "after": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89"
+     }
+    ],
+    "probes": []
+   },
+   "task_dir": "/Users/harshvardhansinghshekhawat/phase40-autumnbench-transfer/reports/phase40-autumnbench-transfer/raw/full_public_v2/arm_C/task_2ARJ7_t0"
+  },
+  {
+   "task_id": "6AM85",
+   "program": "ADA85",
+   "arm": "A",
+   "category": "submitted_negative",
+   "reward": -1.0,
+   "outcome": {
+    "status": "submitted",
+    "family_gap": null,
+    "submission": "choose_option_1",
+    "reason": "unique_choice",
+    "evidence": {
+     "status": "SELECTED",
+     "choice": 1,
+     "competing_explanations": [
+      {
+       "candidate": "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/identity/None/()",
+       "matching_choices": [
+        1
+       ],
+       "predicted_hash": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+      },
+      {
+       "candidate": "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/map_default/None/()",
+       "matching_choices": [
+        1
+       ],
+       "predicted_hash": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+      }
+     ],
+     "eliminated": []
+    },
+    "reward": -1.0,
+    "scored": true,
+    "episode_success": false,
+    "num_steps": 54,
+    "explore_actions": 11,
+    "mfp_steps": 42,
+    "mfp_frames": 43,
+    "resets": 0,
+    "phase_changes": 0,
+    "submissions": 1,
+    "elapsed": 0.03027200698852539
+   },
+   "prediction_record": {
+    "task_id": "ADA85",
+    "family": "masked_frame_prediction",
+    "n_frames": 43,
+    "n_actions": 42,
+    "typed_actions": [
+     "noop",
+     "click 0 10",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "click 0 0",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "click 0 10",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "click 0 0",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop"
+    ],
+    "candidate_count": 2,
+    "survivors": 2,
+    "eliminations": 0,
+    "prediction": {
+     "status": "SELECTED",
+     "choice": 1,
+     "competing_explanations": [
+      {
+       "candidate": "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/identity/None/()",
+       "matching_choices": [
+        1
+       ],
+       "predicted_hash": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+      },
+      {
+       "candidate": "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/map_default/None/()",
+       "matching_choices": [
+        1
+       ],
+       "predicted_hash": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+      }
+     ],
+     "eliminated": []
+    },
+    "available_choices": [
+     "step",
+     "rewind",
+     "choose_option_0",
+     "choose_option_1",
+     "choose_option_2",
+     "choose_option_3",
+     "choose_option_4",
+     "choose_option_5"
+    ],
+    "recorded_epoch": 1797521574.3357701
+   },
+   "exploration_trace": null,
+   "task_dir": "/Users/harshvardhansinghshekhawat/phase40-autumnbench-transfer/reports/phase40-autumnbench-transfer/raw/full_public_v2/arm_A/task_6AM85_t0"
+  },
+  {
+   "task_id": "6AM85",
+   "program": "ADA85",
+   "arm": "B",
+   "category": "unknown_no_submission",
+   "reward": null,
+   "outcome": {
+    "status": "UNKNOWN",
+    "family_gap": "frozen_bridge_cannot_express_or_predict",
+    "submission": null,
+    "reason": "UNKNOWN_mfp:no_visible_frame_survivor",
+    "evidence": {
+     "task_id": "ADA85",
+     "arm": "B",
+     "family": "masked_frame_prediction",
+     "n_frames": 43,
+     "n_actions": 42,
+     "typed_actions": [
+      "noop",
+      "click 0 10",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "click 0 0",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "click 0 10",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "click 0 0",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop"
+     ],
+     "candidate_counts": {
+      "before_fitting_rules_generated": 60,
+      "after_exploration_fitting": 30,
+      "after_visible_frame_checks": 0,
+      "after_choice_mapping": 0
+     },
+     "survivors": 30,
+     "eliminations": 30,
+     "episodes": 1,
+     "explore_actions": 10,
+     "resets": 0,
+     "probes": [],
+     "supporting_candidates": [],
+     "agreement": false,
+     "chosen_choice": null,
+     "available_choices": [
+      "step",
+      "rewind",
+      "choose_option_0",
+      "choose_option_1",
+      "choose_option_2",
+      "choose_option_3",
+      "choose_option_4",
+      "choose_option_5"
+     ],
+     "recorded_epoch": 1797521587.559592,
+     "competing": [],
+     "status": "UNKNOWN",
+     "reason": "no_visible_frame_survivor"
+    }
+   },
+   "prediction_record": {
+    "task_id": "ADA85",
+    "arm": "B",
+    "family": "masked_frame_prediction",
+    "n_frames": 43,
+    "n_actions": 42,
+    "typed_actions": [
+     "noop",
+     "click 0 10",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "click 0 0",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "click 0 10",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "click 0 0",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop"
+    ],
+    "candidate_counts": {
+     "before_fitting_rules_generated": 60,
+     "after_exploration_fitting": 30,
+     "after_visible_frame_checks": 0,
+     "after_choice_mapping": 0
+    },
+    "survivors": 30,
+    "eliminations": 30,
+    "episodes": 1,
+    "explore_actions": 10,
+    "resets": 0,
+    "probes": [],
+    "supporting_candidates": [],
+    "agreement": false,
+    "chosen_choice": null,
+    "available_choices": [
+     "step",
+     "rewind",
+     "choose_option_0",
+     "choose_option_1",
+     "choose_option_2",
+     "choose_option_3",
+     "choose_option_4",
+     "choose_option_5"
+    ],
+    "recorded_epoch": 1797521587.559592,
+    "competing": [],
+    "status": "UNKNOWN",
+    "reason": "no_visible_frame_survivor"
+   },
+   "exploration_trace": {
+    "arm": "B",
+    "max_explore_actions": 100,
+    "explore_actions": 10,
+    "resets": 0,
+    "episode_count": 1,
+    "initial_hash": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f",
+    "trace": [
+     {
+      "kind": "move_left",
+      "text": "left",
+      "row": null,
+      "col": null,
+      "before": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f",
+      "after": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+     },
+     {
+      "kind": "move_right",
+      "text": "right",
+      "row": null,
+      "col": null,
+      "before": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f",
+      "after": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+     },
+     {
+      "kind": "move_up",
+      "text": "up",
+      "row": null,
+      "col": null,
+      "before": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f",
+      "after": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+     },
+     {
+      "kind": "move_down",
+      "text": "down",
+      "row": null,
+      "col": null,
+      "before": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f",
+      "after": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+     },
+     {
+      "kind": "noop",
+      "text": "noop",
+      "row": null,
+      "col": null,
+      "before": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f",
+      "after": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+     },
+     {
+      "kind": "noop",
+      "text": "noop",
+      "row": null,
+      "col": null,
+      "before": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f",
+      "after": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+     },
+     {
+      "kind": "move_left",
+      "text": "left",
+      "row": null,
+      "col": null,
+      "before": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f",
+      "after": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+     },
+     {
+      "kind": "move_right",
+      "text": "right",
+      "row": null,
+      "col": null,
+      "before": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f",
+      "after": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+     },
+     {
+      "kind": "move_up",
+      "text": "up",
+      "row": null,
+      "col": null,
+      "before": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f",
+      "after": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+     },
+     {
+      "kind": "move_down",
+      "text": "down",
+      "row": null,
+      "col": null,
+      "before": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f",
+      "after": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+     },
+     {
+      "kind": "go_to_test",
+      "text": "go-to-test",
+      "row": null,
+      "col": null,
+      "before": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f",
+      "after": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+     }
+    ],
+    "probes": []
+   },
+   "task_dir": "/Users/harshvardhansinghshekhawat/phase40-autumnbench-transfer/reports/phase40-autumnbench-transfer/raw/full_public_v2/arm_B/task_6AM85_t0"
+  },
+  {
+   "task_id": "EPKHP",
+   "program": "NRDF6",
+   "arm": "B",
+   "category": "unknown_no_submission",
+   "reward": null,
+   "outcome": {
+    "status": "UNKNOWN",
+    "family_gap": "frozen_bridge_cannot_express_or_predict",
+    "submission": null,
+    "reason": "UNKNOWN_mfp:no_visible_frame_survivor",
+    "evidence": {
+     "task_id": "NRDF6",
+     "arm": "B",
+     "family": "masked_frame_prediction",
+     "n_frames": 40,
+     "n_actions": 39,
+     "typed_actions": [
+      "noop",
+      "click 0 0",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "click 0 0",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "click 6 0",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "click 6 0",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "click 3 0",
+      "noop",
+      "noop",
+      "click 2 0",
+      "noop",
+      "noop",
+      "noop",
+      "noop"
+     ],
+     "candidate_counts": {
+      "before_fitting_rules_generated": 12,
+      "after_exploration_fitting": 9,
+      "after_visible_frame_checks": 0,
+      "after_choice_mapping": 0
+     },
+     "survivors": 9,
+     "eliminations": 3,
+     "episodes": 1,
+     "explore_actions": 10,
+     "resets": 0,
+     "probes": [],
+     "supporting_candidates": [],
+     "agreement": false,
+     "chosen_choice": null,
+     "available_choices": [
+      "step",
+      "rewind",
+      "choose_option_0",
+      "choose_option_1",
+      "choose_option_2",
+      "choose_option_3",
+      "choose_option_4",
+      "choose_option_5"
+     ],
+     "recorded_epoch": 1797521593.18997,
+     "competing": [],
+     "status": "UNKNOWN",
+     "reason": "no_visible_frame_survivor"
+    }
+   },
+   "prediction_record": {
+    "task_id": "NRDF6",
+    "arm": "B",
+    "family": "masked_frame_prediction",
+    "n_frames": 40,
+    "n_actions": 39,
+    "typed_actions": [
+     "noop",
+     "click 0 0",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "click 0 0",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "click 6 0",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "click 6 0",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "click 3 0",
+     "noop",
+     "noop",
+     "click 2 0",
+     "noop",
+     "noop",
+     "noop",
+     "noop"
+    ],
+    "candidate_counts": {
+     "before_fitting_rules_generated": 12,
+     "after_exploration_fitting": 9,
+     "after_visible_frame_checks": 0,
+     "after_choice_mapping": 0
+    },
+    "survivors": 9,
+    "eliminations": 3,
+    "episodes": 1,
+    "explore_actions": 10,
+    "resets": 0,
+    "probes": [],
+    "supporting_candidates": [],
+    "agreement": false,
+    "chosen_choice": null,
+    "available_choices": [
+     "step",
+     "rewind",
+     "choose_option_0",
+     "choose_option_1",
+     "choose_option_2",
+     "choose_option_3",
+     "choose_option_4",
+     "choose_option_5"
+    ],
+    "recorded_epoch": 1797521593.18997,
+    "competing": [],
+    "status": "UNKNOWN",
+    "reason": "no_visible_frame_survivor"
+   },
+   "exploration_trace": {
+    "arm": "B",
+    "max_explore_actions": 100,
+    "explore_actions": 10,
+    "resets": 0,
+    "episode_count": 1,
+    "initial_hash": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd",
+    "trace": [
+     {
+      "kind": "move_left",
+      "text": "left",
+      "row": null,
+      "col": null,
+      "before": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd",
+      "after": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd"
+     },
+     {
+      "kind": "move_right",
+      "text": "right",
+      "row": null,
+      "col": null,
+      "before": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd",
+      "after": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd"
+     },
+     {
+      "kind": "move_up",
+      "text": "up",
+      "row": null,
+      "col": null,
+      "before": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd",
+      "after": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd"
+     },
+     {
+      "kind": "move_down",
+      "text": "down",
+      "row": null,
+      "col": null,
+      "before": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd",
+      "after": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd"
+     },
+     {
+      "kind": "noop",
+      "text": "noop",
+      "row": null,
+      "col": null,
+      "before": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd",
+      "after": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd"
+     },
+     {
+      "kind": "noop",
+      "text": "noop",
+      "row": null,
+      "col": null,
+      "before": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd",
+      "after": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd"
+     },
+     {
+      "kind": "move_left",
+      "text": "left",
+      "row": null,
+      "col": null,
+      "before": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd",
+      "after": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd"
+     },
+     {
+      "kind": "move_right",
+      "text": "right",
+      "row": null,
+      "col": null,
+      "before": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd",
+      "after": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd"
+     },
+     {
+      "kind": "move_up",
+      "text": "up",
+      "row": null,
+      "col": null,
+      "before": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd",
+      "after": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd"
+     },
+     {
+      "kind": "move_down",
+      "text": "down",
+      "row": null,
+      "col": null,
+      "before": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd",
+      "after": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd"
+     },
+     {
+      "kind": "go_to_test",
+      "text": "go-to-test",
+      "row": null,
+      "col": null,
+      "before": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd",
+      "after": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd"
+     }
+    ],
+    "probes": []
+   },
+   "task_dir": "/Users/harshvardhansinghshekhawat/phase40-autumnbench-transfer/reports/phase40-autumnbench-transfer/raw/full_public_v2/arm_B/task_EPKHP_t0"
+  },
+  {
+   "task_id": "5QQDP",
+   "program": "DQ8GC",
+   "arm": "B",
+   "category": "unknown_no_submission",
+   "reward": null,
+   "outcome": {
+    "status": "UNKNOWN",
+    "family_gap": "frozen_bridge_cannot_express_or_predict",
+    "submission": null,
+    "reason": "UNKNOWN_mfp:no_visible_frame_survivor",
+    "evidence": {
+     "task_id": "DQ8GC",
+     "arm": "B",
+     "family": "masked_frame_prediction",
+     "n_frames": 29,
+     "n_actions": 28,
+     "typed_actions": [
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "right",
+      "noop",
+      "noop",
+      "click 3 5",
+      "noop",
+      "up",
+      "noop",
+      "noop",
+      "click 7 5",
+      "noop",
+      "up",
+      "noop",
+      "left",
+      "noop",
+      "left",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "click 3 2",
+      "noop",
+      "down",
+      "noop",
+      "noop"
+     ],
+     "candidate_counts": {
+      "before_fitting_rules_generated": 54,
+      "after_exploration_fitting": 3,
+      "after_visible_frame_checks": 0,
+      "after_choice_mapping": 0
+     },
+     "survivors": 3,
+     "eliminations": 51,
+     "episodes": 1,
+     "explore_actions": 10,
+     "resets": 0,
+     "probes": [],
+     "supporting_candidates": [],
+     "agreement": false,
+     "chosen_choice": null,
+     "available_choices": [
+      "step",
+      "rewind",
+      "choose_option_0",
+      "choose_option_1",
+      "choose_option_2",
+      "choose_option_3",
+      "choose_option_4",
+      "choose_option_5"
+     ],
+     "recorded_epoch": 1797521586.927667,
+     "competing": [],
+     "status": "UNKNOWN",
+     "reason": "no_visible_frame_survivor"
+    }
+   },
+   "prediction_record": {
+    "task_id": "DQ8GC",
+    "arm": "B",
+    "family": "masked_frame_prediction",
+    "n_frames": 29,
+    "n_actions": 28,
+    "typed_actions": [
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "right",
+     "noop",
+     "noop",
+     "click 3 5",
+     "noop",
+     "up",
+     "noop",
+     "noop",
+     "click 7 5",
+     "noop",
+     "up",
+     "noop",
+     "left",
+     "noop",
+     "left",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "click 3 2",
+     "noop",
+     "down",
+     "noop",
+     "noop"
+    ],
+    "candidate_counts": {
+     "before_fitting_rules_generated": 54,
+     "after_exploration_fitting": 3,
+     "after_visible_frame_checks": 0,
+     "after_choice_mapping": 0
+    },
+    "survivors": 3,
+    "eliminations": 51,
+    "episodes": 1,
+    "explore_actions": 10,
+    "resets": 0,
+    "probes": [],
+    "supporting_candidates": [],
+    "agreement": false,
+    "chosen_choice": null,
+    "available_choices": [
+     "step",
+     "rewind",
+     "choose_option_0",
+     "choose_option_1",
+     "choose_option_2",
+     "choose_option_3",
+     "choose_option_4",
+     "choose_option_5"
+    ],
+    "recorded_epoch": 1797521586.927667,
+    "competing": [],
+    "status": "UNKNOWN",
+    "reason": "no_visible_frame_survivor"
+   },
+   "exploration_trace": {
+    "arm": "B",
+    "max_explore_actions": 100,
+    "explore_actions": 10,
+    "resets": 0,
+    "episode_count": 1,
+    "initial_hash": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+    "trace": [
+     {
+      "kind": "move_left",
+      "text": "left",
+      "row": null,
+      "col": null,
+      "before": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+      "after": "1c5b17d3d15d6b6a8a12b66e3b56fa4d76d5ded9c0944604ca3c7e035fb2ce5b"
+     },
+     {
+      "kind": "move_right",
+      "text": "right",
+      "row": null,
+      "col": null,
+      "before": "1c5b17d3d15d6b6a8a12b66e3b56fa4d76d5ded9c0944604ca3c7e035fb2ce5b",
+      "after": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e"
+     },
+     {
+      "kind": "move_up",
+      "text": "up",
+      "row": null,
+      "col": null,
+      "before": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+      "after": "cef66641c57f67754bf712e6f3cd3747f2a9ad9f021ccaee7e9bc08f4b141e89"
+     },
+     {
+      "kind": "move_down",
+      "text": "down",
+      "row": null,
+      "col": null,
+      "before": "cef66641c57f67754bf712e6f3cd3747f2a9ad9f021ccaee7e9bc08f4b141e89",
+      "after": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e"
+     },
+     {
+      "kind": "noop",
+      "text": "noop",
+      "row": null,
+      "col": null,
+      "before": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+      "after": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e"
+     },
+     {
+      "kind": "noop",
+      "text": "noop",
+      "row": null,
+      "col": null,
+      "before": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+      "after": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e"
+     },
+     {
+      "kind": "move_left",
+      "text": "left",
+      "row": null,
+      "col": null,
+      "before": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+      "after": "1c5b17d3d15d6b6a8a12b66e3b56fa4d76d5ded9c0944604ca3c7e035fb2ce5b"
+     },
+     {
+      "kind": "move_right",
+      "text": "right",
+      "row": null,
+      "col": null,
+      "before": "1c5b17d3d15d6b6a8a12b66e3b56fa4d76d5ded9c0944604ca3c7e035fb2ce5b",
+      "after": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e"
+     },
+     {
+      "kind": "move_up",
+      "text": "up",
+      "row": null,
+      "col": null,
+      "before": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+      "after": "cef66641c57f67754bf712e6f3cd3747f2a9ad9f021ccaee7e9bc08f4b141e89"
+     },
+     {
+      "kind": "move_down",
+      "text": "down",
+      "row": null,
+      "col": null,
+      "before": "cef66641c57f67754bf712e6f3cd3747f2a9ad9f021ccaee7e9bc08f4b141e89",
+      "after": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e"
+     },
+     {
+      "kind": "go_to_test",
+      "text": "go-to-test",
+      "row": null,
+      "col": null,
+      "before": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+      "after": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e"
+     }
+    ],
+    "probes": []
+   },
+   "task_dir": "/Users/harshvardhansinghshekhawat/phase40-autumnbench-transfer/reports/phase40-autumnbench-transfer/raw/full_public_v2/arm_B/task_5QQDP_t0"
+  },
+  {
+   "task_id": "5QQDP",
+   "program": "DQ8GC",
+   "arm": "C",
+   "category": "unknown_no_submission",
+   "reward": null,
+   "outcome": {
+    "status": "UNKNOWN",
+    "family_gap": "frozen_bridge_cannot_express_or_predict",
+    "submission": null,
+    "reason": "UNKNOWN_mfp:no_visible_frame_survivor",
+    "evidence": {
+     "task_id": "DQ8GC",
+     "arm": "C",
+     "family": "masked_frame_prediction",
+     "n_frames": 29,
+     "n_actions": 28,
+     "typed_actions": [
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "right",
+      "noop",
+      "noop",
+      "click 3 5",
+      "noop",
+      "up",
+      "noop",
+      "noop",
+      "click 7 5",
+      "noop",
+      "up",
+      "noop",
+      "left",
+      "noop",
+      "left",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "click 3 2",
+      "noop",
+      "down",
+      "noop",
+      "noop"
+     ],
+     "candidate_counts": {
+      "before_fitting_rules_generated": 54,
+      "after_exploration_fitting": 3,
+      "after_visible_frame_checks": 0,
+      "after_choice_mapping": 0
+     },
+     "survivors": 3,
+     "eliminations": 51,
+     "episodes": 1,
+     "explore_actions": 10,
+     "resets": 0,
+     "probes": [],
+     "supporting_candidates": [],
+     "agreement": false,
+     "chosen_choice": null,
+     "available_choices": [
+      "step",
+      "rewind",
+      "choose_option_0",
+      "choose_option_1",
+      "choose_option_2",
+      "choose_option_3",
+      "choose_option_4",
+      "choose_option_5"
+     ],
+     "recorded_epoch": 1797521601.010342,
+     "competing": [],
+     "status": "UNKNOWN",
+     "reason": "no_visible_frame_survivor"
+    }
+   },
+   "prediction_record": {
+    "task_id": "DQ8GC",
+    "arm": "C",
+    "family": "masked_frame_prediction",
+    "n_frames": 29,
+    "n_actions": 28,
+    "typed_actions": [
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "right",
+     "noop",
+     "noop",
+     "click 3 5",
+     "noop",
+     "up",
+     "noop",
+     "noop",
+     "click 7 5",
+     "noop",
+     "up",
+     "noop",
+     "left",
+     "noop",
+     "left",
+     "noop",
+     "noop",
+     "noop",
+     "noop",
+     "click 3 2",
+     "noop",
+     "down",
+     "noop",
+     "noop"
+    ],
+    "candidate_counts": {
+     "before_fitting_rules_generated": 54,
+     "after_exploration_fitting": 3,
+     "after_visible_frame_checks": 0,
+     "after_choice_mapping": 0
+    },
+    "survivors": 3,
+    "eliminations": 51,
+    "episodes": 1,
+    "explore_actions": 10,
+    "resets": 0,
+    "probes": [],
+    "supporting_candidates": [],
+    "agreement": false,
+    "chosen_choice": null,
+    "available_choices": [
+     "step",
+     "rewind",
+     "choose_option_0",
+     "choose_option_1",
+     "choose_option_2",
+     "choose_option_3",
+     "choose_option_4",
+     "choose_option_5"
+    ],
+    "recorded_epoch": 1797521601.010342,
+    "competing": [],
+    "status": "UNKNOWN",
+    "reason": "no_visible_frame_survivor"
+   },
+   "exploration_trace": {
+    "arm": "C",
+    "max_explore_actions": 100,
+    "explore_actions": 10,
+    "resets": 0,
+    "episode_count": 1,
+    "initial_hash": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+    "trace": [
+     {
+      "kind": "move_left",
+      "text": "left",
+      "row": null,
+      "col": null,
+      "before": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+      "after": "1c5b17d3d15d6b6a8a12b66e3b56fa4d76d5ded9c0944604ca3c7e035fb2ce5b"
+     },
+     {
+      "kind": "move_right",
+      "text": "right",
+      "row": null,
+      "col": null,
+      "before": "1c5b17d3d15d6b6a8a12b66e3b56fa4d76d5ded9c0944604ca3c7e035fb2ce5b",
+      "after": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e"
+     },
+     {
+      "kind": "move_up",
+      "text": "up",
+      "row": null,
+      "col": null,
+      "before": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+      "after": "cef66641c57f67754bf712e6f3cd3747f2a9ad9f021ccaee7e9bc08f4b141e89"
+     },
+     {
+      "kind": "move_down",
+      "text": "down",
+      "row": null,
+      "col": null,
+      "before": "cef66641c57f67754bf712e6f3cd3747f2a9ad9f021ccaee7e9bc08f4b141e89",
+      "after": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e"
+     },
+     {
+      "kind": "noop",
+      "text": "noop",
+      "row": null,
+      "col": null,
+      "before": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+      "after": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e"
+     },
+     {
+      "kind": "noop",
+      "text": "noop",
+      "row": null,
+      "col": null,
+      "before": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+      "after": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e"
+     },
+     {
+      "kind": "move_left",
+      "text": "left",
+      "row": null,
+      "col": null,
+      "before": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+      "after": "1c5b17d3d15d6b6a8a12b66e3b56fa4d76d5ded9c0944604ca3c7e035fb2ce5b"
+     },
+     {
+      "kind": "move_right",
+      "text": "right",
+      "row": null,
+      "col": null,
+      "before": "1c5b17d3d15d6b6a8a12b66e3b56fa4d76d5ded9c0944604ca3c7e035fb2ce5b",
+      "after": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e"
+     },
+     {
+      "kind": "move_up",
+      "text": "up",
+      "row": null,
+      "col": null,
+      "before": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+      "after": "cef66641c57f67754bf712e6f3cd3747f2a9ad9f021ccaee7e9bc08f4b141e89"
+     },
+     {
+      "kind": "move_down",
+      "text": "down",
+      "row": null,
+      "col": null,
+      "before": "cef66641c57f67754bf712e6f3cd3747f2a9ad9f021ccaee7e9bc08f4b141e89",
+      "after": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e"
+     },
+     {
+      "kind": "go_to_test",
+      "text": "go-to-test",
+      "row": null,
+      "col": null,
+      "before": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e",
+      "after": "204090669edcee274a21e4dddfd24cb1b9950b48791c3422cca96bf774a5286e"
+     }
+    ],
+    "probes": []
+   },
+   "task_dir": "/Users/harshvardhansinghshekhawat/phase40-autumnbench-transfer/reports/phase40-autumnbench-transfer/raw/full_public_v2/arm_C/task_5QQDP_t0"
+  },
+  {
+   "task_id": "7Y97N",
+   "program": "E3V6M",
+   "arm": "C",
+   "category": "unknown_no_submission",
+   "reward": null,
+   "outcome": {
+    "status": "UNKNOWN",
+    "family_gap": "frozen_bridge_cannot_express_or_predict",
+    "submission": null,
+    "reason": "UNKNOWN_mfp:no_visible_frame_survivor",
+    "evidence": {
+     "task_id": "E3V6M",
+     "arm": "C",
+     "family": "masked_frame_prediction",
+     "n_frames": 26,
+     "n_actions": 25,
+     "typed_actions": [
+      "noop",
+      "up",
+      "noop",
+      "left",
+      "noop",
+      "down",
+      "noop",
+      "right",
+      "noop",
+      "click 7 7",
+      "noop",
+      "up",
+      "noop",
+      "up",
+      "noop",
+      "down",
+      "noop",
+      "down",
+      "noop",
+      "click 7 7",
+      "noop",
+      "right",
+      "noop",
+      "down",
+      "noop"
+     ],
+     "candidate_counts": {
+      "before_fitting_rules_generated": 24,
+      "after_exploration_fitting": 2,
+      "after_visible_frame_checks": 0,
+      "after_choice_mapping": 0
+     },
+     "survivors": 2,
+     "eliminations": 22,
+     "episodes": 1,
+     "explore_actions": 10,
+     "resets": 0,
+     "probes": [],
+     "supporting_candidates": [],
+     "agreement": false,
+     "chosen_choice": null,
+     "available_choices": [
+      "step",
+      "rewind",
+      "choose_option_0",
+      "choose_option_1",
+      "choose_option_2",
+      "choose_option_3",
+      "choose_option_4",
+      "choose_option_5"
+     ],
+     "recorded_epoch": 1797521602.8802712,
+     "competing": [],
+     "status": "UNKNOWN",
+     "reason": "no_visible_frame_survivor"
+    }
+   },
+   "prediction_record": {
+    "task_id": "E3V6M",
+    "arm": "C",
+    "family": "masked_frame_prediction",
+    "n_frames": 26,
+    "n_actions": 25,
+    "typed_actions": [
+     "noop",
+     "up",
+     "noop",
+     "left",
+     "noop",
+     "down",
+     "noop",
+     "right",
+     "noop",
+     "click 7 7",
+     "noop",
+     "up",
+     "noop",
+     "up",
+     "noop",
+     "down",
+     "noop",
+     "down",
+     "noop",
+     "click 7 7",
+     "noop",
+     "right",
+     "noop",
+     "down",
+     "noop"
+    ],
+    "candidate_counts": {
+     "before_fitting_rules_generated": 24,
+     "after_exploration_fitting": 2,
+     "after_visible_frame_checks": 0,
+     "after_choice_mapping": 0
+    },
+    "survivors": 2,
+    "eliminations": 22,
+    "episodes": 1,
+    "explore_actions": 10,
+    "resets": 0,
+    "probes": [],
+    "supporting_candidates": [],
+    "agreement": false,
+    "chosen_choice": null,
+    "available_choices": [
+     "step",
+     "rewind",
+     "choose_option_0",
+     "choose_option_1",
+     "choose_option_2",
+     "choose_option_3",
+     "choose_option_4",
+     "choose_option_5"
+    ],
+    "recorded_epoch": 1797521602.8802712,
+    "competing": [],
+    "status": "UNKNOWN",
+    "reason": "no_visible_frame_survivor"
+   },
+   "exploration_trace": {
+    "arm": "C",
+    "max_explore_actions": 100,
+    "explore_actions": 10,
+    "resets": 0,
+    "episode_count": 1,
+    "initial_hash": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a",
+    "trace": [
+     {
+      "kind": "move_left",
+      "text": "left",
+      "row": null,
+      "col": null,
+      "before": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a",
+      "after": "c7afb14d77aae1bbd75d7f1619d659db2f856bc4869339f7644461d668d3033d"
+     },
+     {
+      "kind": "move_right",
+      "text": "right",
+      "row": null,
+      "col": null,
+      "before": "c7afb14d77aae1bbd75d7f1619d659db2f856bc4869339f7644461d668d3033d",
+      "after": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a"
+     },
+     {
+      "kind": "move_up",
+      "text": "up",
+      "row": null,
+      "col": null,
+      "before": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a",
+      "after": "7ceb5fb09748f0bfe75059e1cd92c6e6a012d24046269cd060b50f1b3b58d362"
+     },
+     {
+      "kind": "move_down",
+      "text": "down",
+      "row": null,
+      "col": null,
+      "before": "7ceb5fb09748f0bfe75059e1cd92c6e6a012d24046269cd060b50f1b3b58d362",
+      "after": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a"
+     },
+     {
+      "kind": "noop",
+      "text": "noop",
+      "row": null,
+      "col": null,
+      "before": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a",
+      "after": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a"
+     },
+     {
+      "kind": "noop",
+      "text": "noop",
+      "row": null,
+      "col": null,
+      "before": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a",
+      "after": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a"
+     },
+     {
+      "kind": "move_left",
+      "text": "left",
+      "row": null,
+      "col": null,
+      "before": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a",
+      "after": "c7afb14d77aae1bbd75d7f1619d659db2f856bc4869339f7644461d668d3033d"
+     },
+     {
+      "kind": "move_right",
+      "text": "right",
+      "row": null,
+      "col": null,
+      "before": "c7afb14d77aae1bbd75d7f1619d659db2f856bc4869339f7644461d668d3033d",
+      "after": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a"
+     },
+     {
+      "kind": "move_up",
+      "text": "up",
+      "row": null,
+      "col": null,
+      "before": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a",
+      "after": "7ceb5fb09748f0bfe75059e1cd92c6e6a012d24046269cd060b50f1b3b58d362"
+     },
+     {
+      "kind": "move_down",
+      "text": "down",
+      "row": null,
+      "col": null,
+      "before": "7ceb5fb09748f0bfe75059e1cd92c6e6a012d24046269cd060b50f1b3b58d362",
+      "after": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a"
+     },
+     {
+      "kind": "go_to_test",
+      "text": "go-to-test",
+      "row": null,
+      "col": null,
+      "before": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a",
+      "after": "e7d83549d05f14d5c52559bd6f656ac23b41dbac00aa0411583ca5f28236184a"
+     }
+    ],
+    "probes": []
+   },
+   "task_dir": "/Users/harshvardhansinghshekhawat/phase40-autumnbench-transfer/reports/phase40-autumnbench-transfer/raw/full_public_v2/arm_C/task_7Y97N_t0"
+  }
+ ]
+}
