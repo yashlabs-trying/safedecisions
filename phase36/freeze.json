@@ -1,0 +1,93 @@
+{
+  "phase": 36,
+  "base_commit": "3436eed",
+  "branch": "research/phase36-rule-discovery-expansion",
+  "frozen_commit": "pending",
+  "fresh_seeds": [
+    "phase36-fresh-mixed-v1",
+    "phase36-fresh-mixed-v2",
+    "phase36-fresh-mixed-v3"
+  ],
+  "fresh_target": 420,
+  "transfer_seed": "phase36-transfer-v1",
+  "expansions": [
+    "unconditional existing expression synthesis",
+    "gated_ctr (counter + action-gated threshold readout)",
+    "periodic_ctr (clock-conditioned value update)",
+    "affine_ctr (affine multiply-add/decrement/reset/increment counter)"
+  ],
+  "search_bounds": {
+    "gated_ctr": {
+      "n": [
+        9,
+        36
+      ],
+      "k": [
+        1,
+        8
+      ],
+      "b": [
+        1,
+        4
+      ]
+    },
+    "affine_ctr": {
+      "n": [
+        9,
+        36
+      ],
+      "k": [
+        1,
+        8
+      ],
+      "M": [
+        2,
+        3
+      ],
+      "C": [
+        1,
+        4
+      ],
+      "deltas": [
+        -2,
+        3
+      ]
+    },
+    "periodic_ctr": {
+      "K": [
+        2,
+        8
+      ],
+      "B": [
+        1,
+        4
+      ],
+      "C": [
+        1,
+        4
+      ],
+      "init_start": [
+        0,
+        8
+      ],
+      "init_reset": [
+        0,
+        8
+      ]
+    },
+    "max_survivors_per_schema": 20000
+  },
+  "frozen_components": {
+    "selector": "phase34/elimination.py matches6f44642",
+    "budget": 100,
+    "evaluator": "two open-loop tapes, exact both"
+  },
+  "files_sha256": {
+    "phase36/__init__.py": "61479b584a2d82a2ee689f3a97cbf4e5bf7ba8fbab65d9f9d735be22f41dccf2",
+    "phase36/experiment.py": "6368a849a4d53e97b799e4145e2e05cce1d11d552cdb3658c1334135ffa853b4",
+    "phase36/oracle.py": "42d7ccb5d77f8507f85b7d3a02ce38398e0c927b3fe9d024ad0bc6c73109dd13",
+    "phase36/rules.py": "cf604581e668dfe5ebca944c310fa8f99c7ae1c466e2927ac2b5be46a273f13f",
+    "phase36/transfer.py": "207e853135914e75a121fcea13522cef355a4db1aa92686c39c0e2086717cce3"
+  },
+  "note": "Frozen before fresh generation; Phase34 selector/prediction/action budget/evaluator unchanged; new candidate pool builder only."
+}
