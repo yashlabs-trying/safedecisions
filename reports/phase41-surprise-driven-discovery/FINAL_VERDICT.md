@@ -1,6 +1,6 @@
 # Phase 41 — Surprise-driven discovery verdict
 
-**After a surprise, the best system generated a correct rival in 9/12 sealed world cases (4/6 sealed pairs), executed a distinguishing probe in 11/12 eligible worlds, and predicted both held-out outcomes in 4/6 sealed pairs. On public AutumnBench it earned no new score (not evaluated: frozen winner not yet wired into public MARA adapter); Phase 40 remains 0 correct, 1 wrong, 19 abstentions, −1 raw point.**
+**After a surprise, the best system generated a correct rival in 9/12 sealed world cases (4/6 sealed pairs), executed a distinguishing probe in 10/12 eligible worlds (all 10 non-outside-language worlds), and predicted both held-out outcomes in 4/6 sealed pairs. On public AutumnBench it earned no new score (not evaluated: frozen winner not yet wired into public MARA adapter); Phase 40 remains 0 correct, 1 wrong, 19 abstentions, −1 raw point.**
 
 **Adoption decision: keep population-based model generation (Approach B), paired with the existing Phase34 selector, and do not separately adopt the Bongard disagreement selector on this evidence.** B/D matched A/C at **4/6 sealed pairs** and **9/12 correct held-out worlds**, while using fewer actions (**34 vs 38** total; max 5 vs 7) and fewer probes (**11 vs 13**). The disagreement selector never outperformed Phase34 on matched pools; C/D were not better than A/B, so it earns no independent claim. The component that earned its place is **expanding executable generation from color/instance selectors to click-memory (`last_clicked` supplied primitive and composed `clicked_target`) plus prior switch/timer triggers**: frozen Phase40 baseline got **1/6 sealed pairs (6/12 worlds)**; adding these primitives raised both A-D to **4/6 pairs (9/12)**. The randomized controls still fail (stochastic one world overclaimed, outside-language abstained), so uncertainty/noise handling is the next limit.
 
@@ -16,7 +16,7 @@
 | **Pairs both correct** | **1/6** | **4/6** | **4/6** | **4/6** | **4/6** |
 | **Worlds correct / abstained** | 6 / 3 | 9 / 2 | 9 / 2 | 9 / 2 | 9 / 2 |
 | Total actions / max world | 50 / 6 | 38 / 7 | **34 / 5** | 38 / 7 | **34 / 5** |
-| Probes executed (world cases) | 8 | 13 | 11 | 13 | 11 |
+| Probes executed (total; world cases) | 8; 6 | 13; 10 | 11; 10 | 13; 10 | 11; 10 |
 
 Primary metric counts both worlds of a pair (randomized colors/positions/orientations, identical early evidence within pair, fresh held-out board); guessing one explanation cannot pass. Dev (`seed_base=1000`) matched these pair outcomes: baseline 2/6, A-D 4/6.
 
