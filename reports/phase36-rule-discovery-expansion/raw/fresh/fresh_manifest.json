@@ -1,0 +1,12280 @@
+{
+ "count": 420,
+ "target": 420,
+ "family_counts": {
+  "random_floor": 25,
+  "conditional_read": 25,
+  "reflect": 25,
+  "periodic_reset": 25,
+  "delay_window": 25,
+  "random_pulse": 25,
+  "random_window": 25,
+  "random_ceiling": 25,
+  "timer": 25,
+  "two_rates": 25,
+  "alternate_bounds": 25,
+  "hysteresis": 25,
+  "small_fsm": 20,
+  "double": 25,
+  "affine_mix": 25,
+  "stack": 25,
+  "cooldown_latch": 25
+ },
+ "desired_counts": {
+  "conditional_read": 25,
+  "alternate_bounds": 25,
+  "two_rates": 25,
+  "random_floor": 25,
+  "random_window": 25,
+  "delay_window": 25,
+  "random_pulse": 25,
+  "reflect": 25,
+  "affine_mix": 25,
+  "double": 25,
+  "periodic_reset": 25,
+  "stack": 25,
+  "small_fsm": 20,
+  "random_ceiling": 25,
+  "hysteresis": 25,
+  "cooldown_latch": 25,
+  "timer": 25
+ },
+ "per_seed": {
+  "phase36-fresh-mixed-v1": {
+   "kept": 388,
+   "skipped": 32
+  },
+  "phase36-fresh-mixed-v2": {
+   "kept": 26,
+   "skipped": 394
+  },
+  "phase36-fresh-mixed-v3": {
+   "kept": 6,
+   "skipped": 126
+  }
+ },
+ "proportions_match": true,
+ "overlap_checked_against": [
+  "phase28_historical840",
+  "phase33_fresh420",
+  "phase34_fresh420"
+ ],
+ "limitation": "same Phase28 generators; overlap replacements stratified to canonical family counts",
+ "worlds": [
+  {
+   "family": "random_floor",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "level": 6,
+   "params": [
+    16,
+    6,
+    [
+     8,
+     -8,
+     -6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    11,
+    0
+   ],
+   "tape": "233a58bc56a0e7dae73c5d0981955d318f5adc64ab1f0c9855f97d9e0d205d35",
+   "id": "606cacb4d26a4b2abb32"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "level": 6,
+   "params": [
+    32,
+    3,
+    [
+     4,
+     -7,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    19,
+    0
+   ],
+   "tape": "f5671939257564a10fb6ffa1029bb4a5f06c739f94ef3599e95f7b9ba73c75a8",
+   "id": "671b05896ae908b4dd55"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    18,
+    6,
+    3,
+    2,
+    7
+   ],
+   "init": [
+    0,
+    4,
+    0
+   ],
+   "tape": "40d0f02907c55fa67ba6268b9302665b7e5be7afe112aff93f8a407db1488a9b",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "id": "eec712152eb3e352be88"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "level": 7,
+   "params": [
+    18,
+    1,
+    [
+     3,
+     -1,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "d8d1d816ca19a087e370df602186f65c40fb1461b987f86625c20094cc6bdf7b",
+   "id": "14a2925cb6b3f1b26568"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    28,
+    3,
+    3,
+    2,
+    7
+   ],
+   "init": [
+    7,
+    0,
+    0
+   ],
+   "tape": "de4b991076c9d4b9d410d00c05ffa31f061f22845cda1896729bf123cd3618ea",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "id": "c8638545fe4e727e8ee3"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "level": 7,
+   "params": [
+    12,
+    4,
+    [
+     2,
+     -5,
+     5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "b0c369cdf680df63e670cab6f4d89ed43a49934f303ab57cae8704b1984ebd40",
+   "id": "045b40eea0c8f1b88a0e"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    20,
+    4,
+    3,
+    2,
+    1
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "06f49e0de93648d969dbcbd1d8b6ef3427a0549f1d62e2adadda05508f937175",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "id": "31491fc19be60c8bcee5"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "level": 6,
+   "params": [
+    26,
+    5,
+    [
+     6,
+     -2,
+     -8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "29338be4e2f9e7a69e9c412cf6afe1d3c7f7843f25124c27fbf53f78e9a5a212",
+   "id": "38afb565e1fc25afab17"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "level": 6,
+   "params": [
+    18,
+    4,
+    [
+     5,
+     -1,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    8,
+    0
+   ],
+   "tape": "8a905e6d1d7f7a558971c0ed2f3f97778facba646a595012537d6de25fc60a3f",
+   "id": "c18cb6c2ac06f645d33b"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "level": 6,
+   "params": [
+    17,
+    3,
+    [
+     4,
+     -1,
+     6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "76853d229a0e8b3db744046dc5ee76cab29fc2af6b9e427f54ce29f50ff1482d",
+   "id": "ccb9ef8fb2a518c74198"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "level": 7,
+   "params": [
+    16,
+    1,
+    [
+     4,
+     -5,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    12,
+    0
+   ],
+   "tape": "c2b200f0ea465947c52caf18a4630d23b38769a8822f9560135c9ee2f6d1139e",
+   "id": "0c7d515805e17cabf14e"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    17,
+    4,
+    2,
+    1,
+    6
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "ee11ec1277aa0091d35e1313d1ba55a047461dd532d2f5c630a6ae8957fb735d",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "abde1dd860bffed7b977"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    31,
+    6,
+    3,
+    4,
+    7
+   ],
+   "init": [
+    1,
+    3,
+    0
+   ],
+   "tape": "c0f445c617c9452dfc90eee5b28b8cb852c8a04f974c8994d116fa7f976847e2",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "id": "f7b428574d6878be05e5"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "level": 7,
+   "params": [
+    12,
+    3,
+    [
+     4,
+     -3,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "71575f84313b105c82d92485f8702d144ccba96bbc4011eb44c7070741735c4c",
+   "id": "9adffea49e6968335fb8"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "level": 7,
+   "params": [
+    29,
+    7,
+    [
+     6,
+     -3,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "52a7ce0b7a68da0ea06fa382b64637ddaa09f8bacb4ef10793b141a45cbf11e6",
+   "id": "81631a51cee98c5ca924"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "level": 6,
+   "params": [
+    22,
+    8,
+    [
+     3,
+     -5,
+     -8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "56452ddce69324a898100ae111d9641d5fd78d6669c0a13ffd510e9d9196ef90",
+   "id": "37a65db22388968ab1a8"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "level": 8,
+   "params": [
+    38,
+    5,
+    [
+     3,
+     -2,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "a7c8070cc3ca6f93025f80257b148c4fcc5e7c067f79698b4f270a034583a47f",
+   "mealy": [
+    [
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    [
+     [
+      1,
+      4
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   ],
+   "id": "a989c9524f7908e168ae"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "level": 7,
+   "params": [
+    28,
+    2,
+    [
+     5,
+     -8,
+     -6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    23,
+    0
+   ],
+   "tape": "523a8c18de4aba9cfecd5f67031c54fc2e07215c11d4be2f94642ded808121aa",
+   "id": "8b5c0e1498206992d064"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    14,
+    6,
+    3,
+    1,
+    2
+   ],
+   "init": [
+    0,
+    3,
+    0
+   ],
+   "tape": "3e82b77aeaa3d9c189c56ed989972808fa6fe050579339fbb787b4c9e874309d",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "id": "333e80a525fb672e067a"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    22,
+    7,
+    3,
+    2,
+    1
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "fb4af49b78e2ba258040ab5e943d25203ba01171ffb6668aa6aafa1a7ad6a43c",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "id": "1f9a1d56b02e407b2f9c"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    21,
+    4,
+    3,
+    1,
+    2
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "8c3c9c22331ec364c5bd2d91ce26274fcb5ae9953adb2d689e91d75f7461fd18",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "id": "9e591b295beac2db1b12"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "level": 7,
+   "params": [
+    17,
+    6,
+    [
+     4,
+     -7,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "017cfc891aa4cd73e11ea680efe63de999568836e131ed86f4857755dfe9ccb7",
+   "id": "f9d6d35afee946f915d8"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "level": 8,
+   "params": [
+    29,
+    7,
+    [
+     2,
+     -7,
+     -2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "d297ea39eaffcfad4a10f17715c8c96d64a4a9d475997edc46ae178684220ae4",
+   "mealy": [
+    [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    [
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      3
+     ]
+    ]
+   ],
+   "id": "9b9dfac7ac3b08758b74"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    13,
+    4,
+    2,
+    1,
+    4
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "fde5bdcf79a894c51d46733e1ff8d366494c59511f750fd1a14043a5e090a20b",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "id": "3e09e0c3798c2cf520c6"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "level": 6,
+   "params": [
+    17,
+    4,
+    [
+     5,
+     -8,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "81811a15cbcf7671cbf4679bed0e669774012d68bfdb2ca9804d91d448ae2dfc",
+   "id": "b9b1ccf4c00891457bf0"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "level": 6,
+   "params": [
+    20,
+    3,
+    [
+     5,
+     -1,
+     1,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "5b5ce921d25b8cdc54ab3f702aa395bc5f4ec9ad51812cb5b7cc965a3fe01223",
+   "id": "547eb2f5f926c813a797"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "level": 7,
+   "params": [
+    11,
+    5,
+    [
+     5,
+     -3,
+     -2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    8,
+    0
+   ],
+   "tape": "e88edd7671ad8ba4d81abc2d612204633ebb59b680eb682efd6dc42532dfc2cf",
+   "id": "8f2143927d71d9f9960d"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    29,
+    2,
+    3,
+    4,
+    4
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "080ac7bfd6a24e81450acd3145f0155b2a178d2d71473b353387185cd02c28af",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "id": "4092a10e1a00f899a281"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "level": 7,
+   "params": [
+    17,
+    1,
+    [
+     7,
+     -8,
+     -7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "bc83781ddf0d31606eb32b69eb0c9f308324068376e349a3374439d7898970d2",
+   "id": "c85620e98f4d5add71bd"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "level": 6,
+   "params": [
+    30,
+    2,
+    [
+     1,
+     -1,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    20,
+    0
+   ],
+   "tape": "a064a8fa2427203cbe621ac922e475a9c66669657fe5cebcb666a306fcb60407",
+   "id": "f11ae33e175f2db871f4"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "level": 6,
+   "params": [
+    11,
+    1,
+    [
+     7,
+     -6,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    3,
+    0
+   ],
+   "tape": "0c0dbff3400f6262dceca91b36b4690b08b2439ec3b13c0e0ebae8d994c22b0e",
+   "id": "a831b864ff6a11dadb81"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    31,
+    5,
+    2,
+    1,
+    1
+   ],
+   "init": [
+    0,
+    17,
+    0
+   ],
+   "tape": "62f66444ff67f00176e2fa6a787a0b8ad1464cb0e772722c6b124fdf4090bdd8",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "92ec212fe1930be86075"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "level": 6,
+   "params": [
+    34,
+    6,
+    [
+     8,
+     -6,
+     -7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "1a0eb2233e64cbc53196a7487a531e7178f8a9cefbf7478142e87ba48b3af74e",
+   "id": "05751b3c77ffa0bb6176"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "level": 7,
+   "params": [
+    35,
+    6,
+    [
+     8,
+     -4,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    33,
+    0
+   ],
+   "tape": "71757a0b9d8cb52d007d4acbe020e9a90b4c0d0e8344d6808a77787d5deb7fcc",
+   "id": "63f381184aa5246d9d81"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "level": 7,
+   "params": [
+    18,
+    8,
+    [
+     5,
+     -6,
+     8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "c535bf19672d8b5bd8dacfe7d8b8bc1aac968c3d8ddf265a513869786fb5013b",
+   "id": "5628c4c315d2d73abdff"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "level": 8,
+   "params": [
+    36,
+    1,
+    [
+     2,
+     -4,
+     7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "c26776acb02b80de3885e12b9a99582308c34c6812f004c4e2f51c6ab4780ddb",
+   "mealy": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ],
+   "id": "da2a9d74a5e676923db7"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "level": 6,
+   "params": [
+    17,
+    2,
+    [
+     5,
+     -8,
+     7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "a0c79fd473b399318f6693bcb2cc526ca80bac7920c338181b7f0ad5ad78890b",
+   "id": "6abc1fa9010d584888a9"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "level": 6,
+   "params": [
+    24,
+    6,
+    [
+     8,
+     -3,
+     5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    9,
+    0
+   ],
+   "tape": "07706174d918886bf6bb295b63c98f526fe3afd7800641376f730728f45371fe",
+   "id": "4152d9583e5869369602"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    24,
+    5,
+    3,
+    4,
+    8
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "cc3fa548a4141b2a835ddf0aa67c8f7bc4674c7a3c9c6fb4798221f0c42fcfb1",
+   "permutation": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "id": "8c513358c6faf251e9ba"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    13,
+    4,
+    3,
+    1,
+    6
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "10cd398b8a934842c00f543ac8d3bc656de3bdf8e8d65fcc2401cf1ab8a19747",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "id": "d2f2f427a37589525923"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "level": 6,
+   "params": [
+    14,
+    2,
+    [
+     5,
+     -7,
+     1,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    9,
+    0
+   ],
+   "tape": "20b3ee7cd6a7d036b90eefb1ee6408d62d5988eec376eaadc7e2b76e44ab1ea3",
+   "id": "24328fe8487bb383a036"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "level": 6,
+   "params": [
+    30,
+    1,
+    [
+     4,
+     -2,
+     5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "dfb15c7a9c2ac7f01a88a721ca9132c6a0686b7dbb02c92252bd56c7b1e54e65",
+   "id": "e971ebec2295e410794e"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "level": 7,
+   "params": [
+    20,
+    6,
+    [
+     5,
+     -2,
+     -4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "4b40d0d145dd4e041490459ff35ee7355be00506c68c6730bf45c8b303855c02",
+   "id": "48fd4dabaa8a998e654e"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    33,
+    2,
+    2,
+    3,
+    7
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "8580d7d49a7783fc2f682e4036fa0381764471b5581b070b5fd0341f7974384e",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "id": "49b79d6e184d5d68d48a"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    27,
+    4,
+    2,
+    1,
+    5
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "18a90a244fa34912ce6e752b3eee824ca8b3e1a4bdd2c6eb68e43360523f9ea5",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "id": "18653f3c1617ad74d571"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    12,
+    3,
+    3,
+    4,
+    2
+   ],
+   "init": [
+    2,
+    0,
+    0
+   ],
+   "tape": "023b330b2e901001300c88e62a451c44518fe9640ac7b61a50a09fb1ee9893cc",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "id": "488878f7a1c322d79e2f"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "level": 7,
+   "params": [
+    27,
+    6,
+    [
+     8,
+     -7,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    8,
+    0
+   ],
+   "tape": "7df17ee3d315cd300b74cc8f04b9bbb5c98abe5fca91c3345ef2d43818972fd5",
+   "id": "47d0552f2d593eaa373d"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    29,
+    3,
+    3,
+    2,
+    2
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "fb90338d04239c4330b67787a3b9a7e78fe4edd7a29b6ee37e3917d570b7a286",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "id": "c7f9fe81500649aa5bdc"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "level": 8,
+   "params": [
+    29,
+    2,
+    [
+     2,
+     -8,
+     8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "12624be7216ee280a3effd9c0172ab7023ce0ce80b110ac5cd86cb57ef2067f4",
+   "mealy": [
+    [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   ],
+   "id": "23f4c89fc811a39027c0"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "level": 6,
+   "params": [
+    28,
+    1,
+    [
+     5,
+     -1,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "d7a28029db98e8af20ca9c3039981a04e08050abca88c94d98085921d55b52f9",
+   "id": "792390b852c06aafe363"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    26,
+    7,
+    2,
+    4,
+    5
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "fec3e5a43bf373fb9a7a6ceadfb1f5a477a67205f51a8c48697ceb7db23e5f41",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "emissions": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ],
+   "id": "8510304e88bef0078dc3"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    15,
+    6,
+    3,
+    2,
+    6
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "2f023311c44e78ad3cb22b68c009f093183a471222830e4cc353b32eb48f34df",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "id": "15c61cc5489b90e17d8b"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    33,
+    2,
+    2,
+    3,
+    7
+   ],
+   "init": [
+    0,
+    30,
+    0
+   ],
+   "tape": "0fc9c3e8497f2e204ae66a3db772c96ea2d1b16610decaf5a00c4d5eaa8e3c4e",
+   "permutation": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "id": "0ac15c2bf332a81a6aeb"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "level": 6,
+   "params": [
+    31,
+    2,
+    [
+     5,
+     -3,
+     -6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    29,
+    0
+   ],
+   "tape": "0f4560565b9e46c2f18f5f8a38a80c78da17fb96d4409e81c338b06c8b073cbc",
+   "id": "e963b38d79044545e10e"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    25,
+    4,
+    3,
+    2,
+    6
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "4da7cecae101cabe33005ee3d0db022d3c1f92cc463a82ea1ba0ca2bc1ac7cc5",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "id": "b0f5596c48653732a395"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    23,
+    2,
+    2,
+    1,
+    2
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "576acef91323ed024f7510cc8a1e6deed6c14dffdd4eb0440a52a36ea8986e8e",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "emissions": [
+    2,
+    4,
+    1,
+    0,
+    3
+   ],
+   "id": "94385ab447a10ee76ec8"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    29,
+    3,
+    3,
+    1,
+    2
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "61ed4ceecb3bf9e50c7ae0e905da3727024800c610aa5261edf503b55e62ab30",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "id": "0fa775b509a1b4e3fb74"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    28,
+    7,
+    2,
+    3,
+    7
+   ],
+   "init": [
+    7,
+    0,
+    0
+   ],
+   "tape": "a5325de48a87e69e4298a2e9cac21a0be41b5886cf597da5a23459c661dc7e2b",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "id": "f8163c1510fddc0a9178"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    30,
+    7,
+    2,
+    1,
+    3
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "0e3b72365688858f22cdc2f0996c27925da2b1f118c9cf700b9f5e69fba3cec7",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "a42c2d38d19635bf7b4a"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "level": 7,
+   "params": [
+    35,
+    7,
+    [
+     6,
+     -8,
+     -1,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    3,
+    0
+   ],
+   "tape": "faad278b248a797054dbb491c5233d873158bb99776c06d40b4c1349bfe56afd",
+   "id": "0b77f31736e932318ecb"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    35,
+    3,
+    2,
+    3,
+    4
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "1e674ebf4d3a5d448c6ebcae97599074b784ec753acdcb5f8d66cb5638090be4",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "id": "ecf6ab36a62049536886"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "level": 7,
+   "params": [
+    34,
+    7,
+    [
+     3,
+     -8,
+     -7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    11,
+    0
+   ],
+   "tape": "29a6edabb3f411a8896c06270d55f1cf4c951fa5ad04fb34c0e1e050ea54c206",
+   "id": "f903c52f270cc4ca51c2"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    33,
+    5,
+    3,
+    1,
+    3
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "30ab7f6923e06ccff95483682d643c232faa508f2cb1e84403016cfd9ac62e56",
+   "permutation": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "id": "b057213e64c89234b0fa"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    22,
+    2,
+    3,
+    4,
+    4
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "d367b679fe0a32a30cf737d6486cd74a87c13ad46acb845c9f8153ce01f43e56",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "emissions": [
+    2,
+    4,
+    1,
+    3,
+    0
+   ],
+   "id": "fe21d833e848c3c2279a"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    17,
+    7,
+    2,
+    3,
+    4
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "f918b2f764856784e9afc20644753f79613ee26093c4a06781c8393ed08b0439",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "id": "75fd4b19e23456dd77fc"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "level": 7,
+   "params": [
+    26,
+    4,
+    [
+     3,
+     -7,
+     7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    11,
+    0
+   ],
+   "tape": "917e75d5908bfa0bddb0de9b81bbc2a7bd91fb159cf024cf2f5070c10d9a5468",
+   "id": "a862d0295b13fa344081"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "level": 6,
+   "params": [
+    12,
+    5,
+    [
+     6,
+     -4,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "24505e4f1a604a11cec6f1f2645374dcdb578226b978ca435cebfb56e7a0d9ba",
+   "id": "5df00b5507da3361b2bb"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    18,
+    5,
+    2,
+    3,
+    3
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "f227109dd8c29f00c5d414426d9ac20ee3ba36983a11624e888696d349842aaa",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "emissions": [
+    0,
+    2,
+    4,
+    3,
+    1
+   ],
+   "id": "8967b7351d900cbe78d4"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "level": 7,
+   "params": [
+    32,
+    1,
+    [
+     8,
+     -2,
+     -6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    9,
+    0
+   ],
+   "tape": "402277ae906b767f5db392d7a08c24cd3dbc622ffaae04872d8f1500c23c8a21",
+   "id": "e7b467af8e5568464fb4"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    31,
+    4,
+    2,
+    3,
+    6
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "7b99fbd51803d9d7cb285b1a79d61c96805ae664d95d6fb784b2b75ec22b8f5a",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "emissions": [
+    1,
+    4,
+    2,
+    0,
+    3
+   ],
+   "id": "2d9d99a749ae2d194e52"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "level": 6,
+   "params": [
+    23,
+    2,
+    [
+     5,
+     -4,
+     -4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "3bc24a88072509c5a5ad5a4b7e7e70146d4f123610286badbc26a9a19edebf63",
+   "id": "b2c8e8a6915ffa1f1574"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    20,
+    3,
+    3,
+    1,
+    3
+   ],
+   "init": [
+    3,
+    0,
+    0
+   ],
+   "tape": "593739ea021e3633ad73379bf168a5370f47e30a0063a682c8592ab9d95e402b",
+   "permutation": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "id": "0fbbfada12f2f518973f"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    11,
+    5,
+    3,
+    1,
+    8
+   ],
+   "init": [
+    1,
+    2,
+    0
+   ],
+   "tape": "6f4d48611bc954f7f22713f8763a507b7bf5315f7c88c663ba4c50ad7377221f",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "id": "26b2d7b974741e96c476"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    27,
+    6,
+    2,
+    3,
+    2
+   ],
+   "init": [
+    1,
+    5,
+    0
+   ],
+   "tape": "9c8c6ca204a31174b5c2c88d98d3f64e846061557e9b659d8f565c3da64008d6",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "id": "66e263e491b89dac0a02"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    34,
+    6,
+    3,
+    4,
+    2
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "50fa5eec31670f89426519a850214e3cec183bad33a20f2e5694cc4d4b2a23e5",
+   "permutation": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "emissions": [
+    3,
+    1,
+    2,
+    4,
+    0
+   ],
+   "id": "9d14861037d4681a1837"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    34,
+    6,
+    2,
+    3,
+    4
+   ],
+   "init": [
+    0,
+    3,
+    0
+   ],
+   "tape": "2f596945622ae71ac2d7290cc772f2c123dca90268767b8eef53c623430a658f",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "id": "48d04d4cd616e042b266"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    16,
+    4,
+    3,
+    1,
+    3
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "b2a0d5e690aaa2b6de72aba04247d0706d2a7e8b8fd0da8c7f254bcad15ffb79",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "id": "5f976f0f941f566a9c08"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "level": 7,
+   "params": [
+    17,
+    5,
+    [
+     4,
+     -1,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "7a032ecde186905a1c2f73a012c92de8c414080405317752d7fdc90298869472",
+   "id": "4dfbcc139ab8a19a97c3"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    20,
+    2,
+    2,
+    1,
+    3
+   ],
+   "init": [
+    0,
+    7,
+    0
+   ],
+   "tape": "baf758348ae5de77dcc98937d608a3eac8d62ed2af9dc650d31497224a27e504",
+   "permutation": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "id": "7b20e88351ae8950c1e2"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    14,
+    3,
+    2,
+    3,
+    5
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "a12cf3261177ab7ef778a9c1a60fb66b6e66c2bdb65861df4977d5aba21e21de",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "id": "3f063e0926bac37d3f45"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "level": 8,
+   "params": [
+    17,
+    8,
+    [
+     3,
+     -6,
+     -7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "993822c572903c0795e941213375b1d8f8ec167251bec7fa8dc655eb54265e16",
+   "mealy": [
+    [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "id": "bbdf9f5eebabcfa4ca92"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    32,
+    2,
+    2,
+    3,
+    1
+   ],
+   "init": [
+    0,
+    18,
+    0
+   ],
+   "tape": "ace50dc55eb4f4c235e4cc67651037bb299dde716d59cccd122807d13d5645c7",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "id": "cd34572ef663eecd6594"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    35,
+    6,
+    2,
+    2,
+    2
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "163ba2126557757cd863bab9cfbb0836591ff0f040d31f5260b1fb4ec6608bbe",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "6654d4ca55520faece8e"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "level": 6,
+   "params": [
+    31,
+    2,
+    [
+     7,
+     -1,
+     5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    7,
+    0
+   ],
+   "tape": "59c37f56014e2201c78d88d8bb8c40490d2224238386a46144ae0545b280f9b7",
+   "id": "60ab28fe572767ccdd7c"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "level": 6,
+   "params": [
+    38,
+    4,
+    [
+     4,
+     -2,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "d959fa5b99a44b8db72aeecd86a8a7546c641ec7b43bc75c3c4dd1047202669f",
+   "id": "5d85d00e57d14b5e38dd"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "level": 7,
+   "params": [
+    14,
+    5,
+    [
+     7,
+     -3,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "4d2c1171d107209c9a32a3a125be8d6a25ec806ea5a5ec381a22a840b7bd1f67",
+   "id": "88d24803f4f4ec12b7da"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "level": 6,
+   "params": [
+    21,
+    3,
+    [
+     5,
+     -4,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    11,
+    0
+   ],
+   "tape": "b6b7d1a298050f9e7938151ffd407cf91504302d653c9a48b59cc7d5c174b88c",
+   "id": "670c1092129bea1b93a5"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    12,
+    4,
+    3,
+    4,
+    3
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "9ae1cbbc62f828d3624c0bab12d3e7d37f0101e5d37ea7297fdf900b5514eb9b",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "emissions": [
+    0,
+    1,
+    2,
+    4,
+    3
+   ],
+   "id": "ec7049517aa397be47eb"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    33,
+    4,
+    3,
+    3,
+    5
+   ],
+   "init": [
+    0,
+    22,
+    0
+   ],
+   "tape": "60f5a0a0329c7521348eb95f70e334f49fa58d1a6e7a809101466b4712b9ae84",
+   "permutation": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "id": "b7807eaa6dc94951e686"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    27,
+    6,
+    3,
+    1,
+    6
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "25ee491447408658c212f86e610480bf929e34518c5c73d2b27cf6a5d27f48c9",
+   "permutation": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "id": "b2584bc2445db403a1cf"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    18,
+    3,
+    3,
+    4,
+    8
+   ],
+   "init": [
+    0,
+    17,
+    0
+   ],
+   "tape": "77b443dceb61fbee4f4ebac3fb58a0fc88d0ce75dd24d364ac6cbba04d2afac2",
+   "permutation": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "id": "6cf31c43a8ca85ac7003"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    25,
+    2,
+    3,
+    4,
+    8
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "a67fcec7c5d8514cca7e3dce0e9402f9e15fea3cdb398da3ed14a23095f13060",
+   "permutation": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "id": "5f1d6afe57876c6cc000"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    20,
+    4,
+    2,
+    3,
+    5
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "e6559ee1e637d6ef1b3c186def6adea8398abfd08cb11be7177a4cd296cb6bfa",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "06a34c22ec6f085bfe38"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "level": 6,
+   "params": [
+    21,
+    6,
+    [
+     5,
+     -7,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    17,
+    0
+   ],
+   "tape": "bb1c8a51e86221ed9e46c7d3c19d70c980cc83c3433533ee3dce71f48ba532a2",
+   "id": "e3e4b2f26a29f8d26a42"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "level": 7,
+   "params": [
+    38,
+    7,
+    [
+     1,
+     -4,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    20,
+    0
+   ],
+   "tape": "035f2c47c0469d236dcb99dca5de380efee46d992fc5f8d58be06d72de8ecd60",
+   "id": "c03b4467fe31dfc9ea60"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    22,
+    3,
+    3,
+    4,
+    8
+   ],
+   "init": [
+    1,
+    1,
+    0
+   ],
+   "tape": "0e50c7c5241991ba940095669446d65d22d0fb5e73ba77690d8b9500f72a9318",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "id": "eaf6bb27cd9c04633b4d"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "level": 8,
+   "params": [
+    35,
+    8,
+    [
+     6,
+     -4,
+     5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "9e1c9b6d2482d0898b802c3a6d06c26b34e70374f1dcbcd9d3c061fb6bbd5853",
+   "mealy": [
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   ],
+   "id": "c658a5d114f40d8bf8a3"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    33,
+    5,
+    3,
+    3,
+    8
+   ],
+   "init": [
+    0,
+    26,
+    0
+   ],
+   "tape": "c6cb8d53e20aa2c0c60d13485e71b44541806032cb84dfee49214089e5881c41",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "id": "be7d5bbe2c6fa63e82d8"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "level": 7,
+   "params": [
+    34,
+    5,
+    [
+     2,
+     -6,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    28,
+    0
+   ],
+   "tape": "01803a9ee22ab5fa20f8955d619e3525af2bb6b23cfda12139ff2076eb9ce6df",
+   "id": "142104c5cc01c6f5e8b2"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "level": 7,
+   "params": [
+    16,
+    6,
+    [
+     4,
+     -2,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    1,
+    0
+   ],
+   "tape": "e4674ee4eed4a66548478d68685c026606bb4fbe327852fbf4e6032cb25768d4",
+   "id": "bb3bb888ff7147cc0e0c"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "level": 6,
+   "params": [
+    22,
+    1,
+    [
+     4,
+     -1,
+     -2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    9,
+    0
+   ],
+   "tape": "4afd91807d7effdd8a101b9f9b9b5a6a6c9a485a94aeb9701b924da8940fd4fe",
+   "id": "e2d527ed4de7062895a5"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "level": 6,
+   "params": [
+    11,
+    2,
+    [
+     7,
+     -6,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    4,
+    0
+   ],
+   "tape": "4904edb506ac71bc4378d570b0608b38ecb4ecbf40240d593457a1630bc5508e",
+   "id": "6670cf3a90840ed5cf2a"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "level": 7,
+   "params": [
+    31,
+    6,
+    [
+     2,
+     -8,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "7dbdb2274722aa3c350be1fadc02675fa523c7b6a9e84adf585b03fbc8f1f806",
+   "id": "64426c63926b59164b71"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    30,
+    6,
+    3,
+    3,
+    1
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "0e42247a263209457551f1937f508b767d52f595cb02cc122359b802853125f0",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "emissions": [
+    3,
+    0,
+    1,
+    2,
+    4
+   ],
+   "id": "2383f939a1ea63a30b6d"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    21,
+    5,
+    2,
+    1,
+    6
+   ],
+   "init": [
+    6,
+    0,
+    0
+   ],
+   "tape": "b0009bcaaaa005e35162dd1b541ef1a6011ad8902d6d901062ca55243f09aa55",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "id": "f3706e271dd671387cb5"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "level": 6,
+   "params": [
+    25,
+    5,
+    [
+     3,
+     -1,
+     5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    3,
+    0
+   ],
+   "tape": "5366eb3e31f8a2532dbd614b4146a8b1f3406f106913f2f5945383572f2700b3",
+   "id": "601389ede38dbc475975"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    24,
+    6,
+    2,
+    2,
+    6
+   ],
+   "init": [
+    6,
+    0,
+    0
+   ],
+   "tape": "c7d6992409f05293cb9d4be65ece2b70b3d3b13738c2f7477a5d5df06ed10392",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "id": "20f7fea80d73510e45af"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    28,
+    5,
+    2,
+    3,
+    8
+   ],
+   "init": [
+    0,
+    19,
+    0
+   ],
+   "tape": "85b66e051da5d442c4cd1823b7359ca17fdb4ba612ad70f619c8d81a887b54aa",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "id": "d23a2bfb59bf65f97922"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    11,
+    3,
+    2,
+    2,
+    7
+   ],
+   "init": [
+    0,
+    8,
+    0
+   ],
+   "tape": "f20e2f94ae6285fa839656f81061b21eaa982e90159887b19fc10121df947928",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "id": "9a8d3f5c2ee5fa130638"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "level": 6,
+   "params": [
+    30,
+    1,
+    [
+     7,
+     -2,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    14,
+    0
+   ],
+   "tape": "e0ae363ec0c44e7279305e172401d4383c055c4928811d8834a60131cb3c7cc0",
+   "id": "45b2afc2360d9f22c433"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "level": 6,
+   "params": [
+    38,
+    6,
+    [
+     5,
+     -8,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    15,
+    0
+   ],
+   "tape": "a95fd803887b55a98f4fa604f602f53983fda422052586c43624635543c2fff4",
+   "id": "74adb5d4909cf57f3fb1"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "level": 8,
+   "params": [
+    24,
+    6,
+    [
+     3,
+     -2,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "46e7f5b1bba273756ae139079d9555c7d9fa1c4ee2a687c22b71b7a2f870068a",
+   "mealy": [
+    [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    [
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   ],
+   "id": "db0ec5eef937de290c9d"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "level": 6,
+   "params": [
+    9,
+    3,
+    [
+     2,
+     -2,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "729751f16cdf83e2baeb3e3998f1ebefc1a5f9dc0003668e5c73a127b3555879",
+   "id": "4279d83c8d090e5627d2"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "level": 6,
+   "params": [
+    15,
+    3,
+    [
+     4,
+     -6,
+     7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    11,
+    0
+   ],
+   "tape": "8102c6c1908bd3888505ad49e895769320de5997f9296b0d8979820991b5bb68",
+   "id": "11cea9085d18ccea9074"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "level": 7,
+   "params": [
+    36,
+    7,
+    [
+     3,
+     -4,
+     7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    9,
+    0
+   ],
+   "tape": "5ad958aaa1ec08e0c5165d41311ad295f9163d349f43f511b289326c59890592",
+   "id": "5585c17feb571e6d7bdb"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "level": 6,
+   "params": [
+    26,
+    6,
+    [
+     4,
+     -6,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "9588900e60011a77d14dca7d48ee2e28c61d5fd4c0535b90cc48cc4d88a2bf39",
+   "id": "3044c2e1cdd8a94d0d67"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    12,
+    5,
+    3,
+    1,
+    1
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "f241d70b1ebf2c8a7ac866b1f9521b18d82923870aeb53933e98cb6c93f72e46",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "ecd5a131dfa668afe98d"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    36,
+    6,
+    2,
+    3,
+    3
+   ],
+   "init": [
+    0,
+    35,
+    0
+   ],
+   "tape": "869de026cab42225314a2e831daadd6d2532d69332ead3b0da2931bf603eda23",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "21251c042666ebf24c3c"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "level": 7,
+   "params": [
+    13,
+    1,
+    [
+     8,
+     -2,
+     -2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    11,
+    0
+   ],
+   "tape": "a2d2240175dd245cd13996ad16f1e41b7a51279a918849580ab752194e3bed83",
+   "id": "dc0508827c74f42c0e41"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    14,
+    5,
+    3,
+    4,
+    3
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "a14bde2d1e2ac52c0d528e4a990f66cada0bcdcdee7fbec40684a01a3a7d43f6",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emissions": [
+    2,
+    3,
+    4,
+    1,
+    0
+   ],
+   "id": "32383f21eb27aa8d7bdb"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "level": 6,
+   "params": [
+    9,
+    1,
+    [
+     5,
+     -2,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "e229ae0aae026dde3fba1122534c9400961d54875fa4e4deaabae39fbc66a8da",
+   "id": "f3f1a99ccf08c0dcb876"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "level": 7,
+   "params": [
+    34,
+    8,
+    [
+     6,
+     -6,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "7485f3ef8f5c6d1efbba59f7ccc142e449c353ecbe082c44ef4362751524a53b",
+   "id": "ab9eca8083213c0c517d"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "level": 6,
+   "params": [
+    31,
+    8,
+    [
+     4,
+     -5,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    8,
+    0
+   ],
+   "tape": "1044b73f3133e2a9c68f054b1e34c6b473e145493a24f2b6f05618ae9dcb99a9",
+   "id": "71c491dc7a3ee9df3b9a"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    23,
+    6,
+    2,
+    2,
+    2
+   ],
+   "init": [
+    2,
+    0,
+    0
+   ],
+   "tape": "82e900e76b934f0a57fc6a6df34da88930021077535dbb16bbd4d0d642faaf89",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "ee4108007dfbf7a10df5"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    30,
+    4,
+    3,
+    2,
+    8
+   ],
+   "init": [
+    0,
+    18,
+    0
+   ],
+   "tape": "b01e2880d06772830e8b60e20e15f64cd0655b64da394ac0d64a13c5142fbf89",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "id": "bc059e0414da9ce4c5e9"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "level": 6,
+   "params": [
+    26,
+    7,
+    [
+     3,
+     -8,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    20,
+    0
+   ],
+   "tape": "c3da9c89c5c84312f3dc79be2dc7fe9b21e50f7aee995b7e8250fad5afbff297",
+   "id": "5d0353bf80a2ec1d88a7"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "level": 8,
+   "params": [
+    27,
+    3,
+    [
+     4,
+     -6,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "45892932c6ff56d9007d22abf53b07f743ad5cb50bb2ae2894ec2a9612071729",
+   "mealy": [
+    [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    [
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ],
+   "id": "2c5a69f8bc8c3ef80b4f"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "level": 7,
+   "params": [
+    34,
+    6,
+    [
+     7,
+     -5,
+     -7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    23,
+    0
+   ],
+   "tape": "f46d9b7df227829cc66b78f7853e572d1b56a5da93d7336e56e13fc4155a91f6",
+   "id": "708bf66590f36ca1cb56"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    18,
+    2,
+    3,
+    3,
+    2
+   ],
+   "init": [
+    0,
+    14,
+    0
+   ],
+   "tape": "7d7e800601f05979ba999b35f66b41649b84397d50175c8735ffcf680ff8068c",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "id": "b687949caefe79e44e77"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "level": 6,
+   "params": [
+    13,
+    1,
+    [
+     7,
+     -4,
+     6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    12,
+    0
+   ],
+   "tape": "d8c15fd40c2019e4aebc92b09ed608c25145b47060601fc73f3dc877c8d87ba7",
+   "id": "5a53b26ff1c6e2bed0dd"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    28,
+    4,
+    2,
+    3,
+    3
+   ],
+   "init": [
+    3,
+    0,
+    0
+   ],
+   "tape": "0bdde7757127311ec8999093f9d86ac8becc76e16cdf94baa94539f4bb718659",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "id": "3523faa92f5222d171ec"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    26,
+    2,
+    2,
+    4,
+    4
+   ],
+   "init": [
+    0,
+    3,
+    0
+   ],
+   "tape": "4d7d2cc085771b2e1670c19338d0763c1bfc3a54920ab1efd01f7bbc910d0b1c",
+   "permutation": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "id": "13a4ab9e57c772c71f42"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "level": 7,
+   "params": [
+    36,
+    1,
+    [
+     3,
+     -2,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    9,
+    0
+   ],
+   "tape": "e3eaf743904f9b55dcd7a67b10316e3ece547bb8f0ae336b19f72aa32ff1ea1c",
+   "id": "d3d14c8a93e7c6e98e8c"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    13,
+    4,
+    3,
+    3,
+    8
+   ],
+   "init": [
+    8,
+    0,
+    0
+   ],
+   "tape": "2304b667abe608b30a04455ced6b52c29914363e7efcd181cdb3c301ed5301d9",
+   "permutation": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "id": "327c628be28cd8dfc514"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "level": 7,
+   "params": [
+    23,
+    1,
+    [
+     4,
+     -5,
+     6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    20,
+    0
+   ],
+   "tape": "5b6679685618f0806c8ae1f44281920bdf9c38d116fff5e0e3821f79df43df2a",
+   "id": "8d175244b1de78dfbaa5"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "level": 7,
+   "params": [
+    10,
+    4,
+    [
+     5,
+     -5,
+     1,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    7,
+    0
+   ],
+   "tape": "5a229a18af3f88d1ec355d2f7032ee760407d2dc5e8ac1665c64ff37ff39482a",
+   "id": "49e1c2eeb9536ac456ac"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    23,
+    5,
+    2,
+    1,
+    2
+   ],
+   "init": [
+    0,
+    11,
+    0
+   ],
+   "tape": "225fd67cbb8e5e9c8c3a34c98a225d47fba5940acccd66c7a3ab548522fd679e",
+   "permutation": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "id": "a0b746cd6249fbf6303a"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "level": 6,
+   "params": [
+    37,
+    3,
+    [
+     5,
+     -5,
+     -2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    28,
+    0
+   ],
+   "tape": "d9ef616266338e08d89c2bdb42cb5bc1e552ad03a1210b9bee4774023b947f50",
+   "id": "5d2c1d5c3f5571d04dc7"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    23,
+    3,
+    2,
+    2,
+    1
+   ],
+   "init": [
+    0,
+    17,
+    0
+   ],
+   "tape": "b34934bce7b4c261ad8b2b335480fd9d9f1dfc43f9ea0ec9c4512ccfd03fea06",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "id": "13104ce7ddbe08270134"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "level": 6,
+   "params": [
+    25,
+    1,
+    [
+     2,
+     -6,
+     -8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "bc11bf33a700f9df1f5f382dfc0c5ea7fed2a338406ba567732194b2ee0b65af",
+   "id": "3feee9015e854f433063"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "level": 7,
+   "params": [
+    25,
+    2,
+    [
+     2,
+     -7,
+     -8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    4,
+    0
+   ],
+   "tape": "14cf53324db47d188892fc76034adaf4e2e25df399d36e13ac252c58ede3aae5",
+   "id": "5cc6b0daf220fa3ce70d"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "level": 6,
+   "params": [
+    14,
+    6,
+    [
+     8,
+     -3,
+     7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "7abd0ada8b87eeff1917e6b0df777851815a20d83eedfd19c5ab82320b73c102",
+   "id": "77b8000cdb0c5699cd4c"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "level": 7,
+   "params": [
+    22,
+    6,
+    [
+     1,
+     -3,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    20,
+    0
+   ],
+   "tape": "b17c03bb4693138c273f8e6da016df11996bfe70757a3bc4937b8e05932fb3c3",
+   "id": "4813e283bb40d5dfc048"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "level": 7,
+   "params": [
+    39,
+    6,
+    [
+     1,
+     -8,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    35,
+    0
+   ],
+   "tape": "6aa90c96c916e90c97d36d3467ab604018dff78d94a4aad8618330b9877a0957",
+   "id": "c2cd7b20a70de0b761a7"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "level": 6,
+   "params": [
+    10,
+    4,
+    [
+     8,
+     -1,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "2baf05421ac72f8f3158afb9fe8b6cc2db5bf097c07ea1c28deac7dd58d16fb0",
+   "id": "dd6787007cc335118f5c"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "level": 6,
+   "params": [
+    14,
+    5,
+    [
+     7,
+     -4,
+     -4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "ff74035d1c38024c21eb6c2e2a833d0b6e3b58c072bd7b1bb7eece16128dc941",
+   "id": "5db55b76b479b901cd0b"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    31,
+    6,
+    3,
+    2,
+    7
+   ],
+   "init": [
+    0,
+    20,
+    0
+   ],
+   "tape": "36e0f2fababbbba4e2a609766ee4f86b934c1c8b0fa774110a75aa9fbc98ee61",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "id": "29ddd329bd192b9df090"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "level": 6,
+   "params": [
+    35,
+    3,
+    [
+     7,
+     -8,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    15,
+    0
+   ],
+   "tape": "73aa34f65870af96ef431059e964696fb1f079935599d3167cb5dd40ccd429f2",
+   "id": "4e56412c0e83d1910b01"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    36,
+    5,
+    3,
+    1,
+    3
+   ],
+   "init": [
+    0,
+    15,
+    0
+   ],
+   "tape": "552d822ef4c83c8d56cb21326aa61ab2a1f8b51a8b783d6ed9f20c909c59eddb",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "506408169e6ef8d06aa9"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "level": 6,
+   "params": [
+    23,
+    3,
+    [
+     5,
+     -2,
+     1,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "ce5ea0aae836bfb7816c14524cecde9fada32206e0f78bb7661b0b09c136b01d",
+   "id": "6b96bb87fe78f0f43442"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "level": 6,
+   "params": [
+    12,
+    4,
+    [
+     3,
+     -1,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "c445f283857190277f4381c860d1390bebfd526de925c6ab15b3e4904c388588",
+   "id": "b4152ebd8972e509ac5f"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    32,
+    4,
+    2,
+    2,
+    2
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "af993837c86f44afbeb276812570c4e72f6087d6f609668694a3f329d7c0726d",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "id": "b6efd1b77f8efd4f52c2"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    13,
+    7,
+    3,
+    4,
+    3
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "9479b0218bf8a239d703ff28a320cfc383e9e6b0b691ae5d5b4f966a5ecfcca5",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "id": "225270f11e06b49439d3"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "level": 7,
+   "params": [
+    22,
+    7,
+    [
+     7,
+     -7,
+     6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    4,
+    0
+   ],
+   "tape": "61b49672362b29080be96b92887b82c2d18a28af15918ceb5a3866fbd63fa35c",
+   "id": "636f84a5edaf9f14fbc2"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "level": 7,
+   "params": [
+    15,
+    4,
+    [
+     2,
+     -2,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "64fbfaec25207ba5533c360561f5c5243a3f0e56c3520f4c746226e9b34bdfd8",
+   "id": "94c27ad0f3332f8656f5"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    19,
+    4,
+    3,
+    4,
+    2
+   ],
+   "init": [
+    0,
+    16,
+    0
+   ],
+   "tape": "37bed3bd142f483fcbe4380fc7697c41a08637e53a6afbf8127d856f6ed17c85",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "c7dc41be91171d7e90f9"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    17,
+    6,
+    2,
+    1,
+    4
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "e7403c296dcf8905480ff8fede092fc0769459fd12986360d1affd2544317394",
+   "permutation": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "id": "c2eee883756c8ff82b55"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    26,
+    3,
+    2,
+    2,
+    2
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "06a0ca8c6eab8078899cd3fdc3027e6213e00996a0885719a580ddbe4a901fea",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "id": "5c041082b327a4d2a170"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "level": 6,
+   "params": [
+    15,
+    1,
+    [
+     7,
+     -5,
+     -6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "50f72691787d50fcc84c1534fd807cbda9aa187d6d1b0dbde11b057cd39f0d7e",
+   "id": "e924baf1a114d7cc4c57"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "level": 7,
+   "params": [
+    39,
+    1,
+    [
+     8,
+     -4,
+     -1,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    9,
+    0
+   ],
+   "tape": "85c01fc65308d05354c707d3233a0122e9f6b501a91cfb5cc9f35b7da6dfe3ca",
+   "id": "dbf7627c9c232ec268f4"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    13,
+    5,
+    3,
+    1,
+    2
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "a33fbdb41618b74966e552a1e2204c95339923d79098535c106a2498024c5090",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "id": "0bd47fbb42674b36891a"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    15,
+    4,
+    2,
+    3,
+    7
+   ],
+   "init": [
+    0,
+    8,
+    0
+   ],
+   "tape": "218a82c0a567e7044ba0cbb81549edc2ebc2a0703ba9cebd93644208543d112e",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "id": "d3a081e30059957244d6"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    11,
+    3,
+    2,
+    3,
+    7
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "1a549be1e69c13a1b9fb2e55fbd09fdedd3d9e26ab70eec10706085effc4dff4",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "id": "4a8add5d0e0c9b899fef"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "level": 7,
+   "params": [
+    37,
+    8,
+    [
+     7,
+     -7,
+     5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    33,
+    0
+   ],
+   "tape": "94e2d3327a2ba1e4f183dc8a6332a2c2c6f651adf036976c18c33386e30444a0",
+   "id": "42236537560943d560de"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "level": 7,
+   "params": [
+    23,
+    5,
+    [
+     5,
+     -2,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    22,
+    0
+   ],
+   "tape": "e70a7570d9352fa1c41729a67523f7c4301ba0f4504201a75a6571a3d0981b66",
+   "id": "f488029bff754661b06b"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "level": 7,
+   "params": [
+    27,
+    8,
+    [
+     2,
+     -2,
+     6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    7,
+    0
+   ],
+   "tape": "f9148c54c2b48b8404c33fa5768eb1e17476e8b1d6534648dddb4f33ecfd2d7a",
+   "id": "2a66791f0f9cece963c7"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    34,
+    7,
+    3,
+    3,
+    4
+   ],
+   "init": [
+    0,
+    27,
+    0
+   ],
+   "tape": "dbf380fa491163f3f702ce03ad7d8da48ebe8d64fd405e523322cdda9c93c041",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "id": "62e615d502dbfb14d476"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "level": 6,
+   "params": [
+    17,
+    2,
+    [
+     7,
+     -6,
+     6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "ffb792bdbe773682bd99305baf7f7cc086f974542b096f4ccbf081076dcb9b5e",
+   "id": "4cb15ea99537fc20c5d4"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "level": 7,
+   "params": [
+    34,
+    3,
+    [
+     1,
+     -6,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    28,
+    0
+   ],
+   "tape": "f44ea7910665f888a1dcec812c1c6ab79c3ee79ac2fa585c6913f495d312ec70",
+   "id": "8d7cbf0167e3fcba6ad8"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "level": 7,
+   "params": [
+    14,
+    6,
+    [
+     1,
+     -1,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "15c719baaeeeb2343092f5b4c7849fc2e518acde4c1d649797e4423a9b5b1584",
+   "id": "d8d891fa33d14a45a9e7"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    29,
+    6,
+    3,
+    3,
+    8
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "76546fb68166678ed8e6c1a76574246ba753418863997b888a5875db189e2eee",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "e2d92700fb577e721254"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    30,
+    7,
+    2,
+    1,
+    4
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "6c5340154cae2c950502640c7a56551c8f0783ece42b4a24c9bb0fec58a974af",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "id": "0901cb62c9164c3a7a3b"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    33,
+    6,
+    3,
+    4,
+    3
+   ],
+   "init": [
+    0,
+    29,
+    0
+   ],
+   "tape": "b85054e598421448dad4d1c05807e4ebf7aa3bcbd1946ad6185960ec6640b7e9",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "72e27a69356fa617fd5b"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "level": 7,
+   "params": [
+    22,
+    5,
+    [
+     8,
+     -7,
+     7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    7,
+    0
+   ],
+   "tape": "24b3c102a7f34a7e4e3480610ae07f4e7e56ff2c48f04f7fb5265d36071cc1ef",
+   "id": "a86b55c56f15da3c01e1"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "level": 6,
+   "params": [
+    27,
+    8,
+    [
+     7,
+     -3,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    25,
+    0
+   ],
+   "tape": "e30648c37b86f91fd5ebb082d8283309bb486a4ef195f7a636628c706441149a",
+   "id": "be5d8a51af71395b2ceb"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    17,
+    2,
+    2,
+    1,
+    2
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "0ec729aa3491d54bfbc543ec7a5d6fa4d8158593774e2f900e63fffe1a99ce0e",
+   "permutation": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "id": "b774fdf7aeec2e36db87"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "level": 6,
+   "params": [
+    27,
+    5,
+    [
+     6,
+     -3,
+     -1,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    24,
+    0
+   ],
+   "tape": "f74dd9078e6f2d63e3f779db833228216cff5e99de457c74524d3cd50d17ba0b",
+   "id": "cc59156e7b249182742e"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    28,
+    6,
+    2,
+    4,
+    1
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "4713ff221e80eaae196a1b03c8ab0015f96d6c83cc16dd1aa833eaeadca12216",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "id": "c515fdcf5df00ff31f2d"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    28,
+    7,
+    3,
+    1,
+    8
+   ],
+   "init": [
+    0,
+    21,
+    0
+   ],
+   "tape": "de775bd9dcc8205b678dd1fd76f5da7ec08af4856d04eaaa4985ed4cf1535149",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "id": "8b824b3f3f089bace46c"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "level": 7,
+   "params": [
+    14,
+    3,
+    [
+     3,
+     -4,
+     -4,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    11,
+    0
+   ],
+   "tape": "b736d1ce384acc3a499e5b92e07920f0bdc366b2ce540e5278380e9412106bbe",
+   "id": "b0cbad0388be142d21b4"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "level": 8,
+   "params": [
+    37,
+    4,
+    [
+     5,
+     -1,
+     -6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "c07f7a9ecf8861a4dc4cf29bf39d667eb6d996603511d455f68492a9790dd2e9",
+   "mealy": [
+    [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ]
+   ],
+   "id": "cb09bea58cdbbe3d397f"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "level": 6,
+   "params": [
+    9,
+    3,
+    [
+     1,
+     -2,
+     7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "ad168b9f2112bc3a36b878a9ccb6639eba6ea672111b039454288b1fea105e46",
+   "id": "2d5ef383d0db96b423b6"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "level": 8,
+   "params": [
+    14,
+    5,
+    [
+     5,
+     -3,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "45224c8e59297e5ea84826b73b8c60ff616a2a036982890c8c3cfc36baaba141",
+   "mealy": [
+    [
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "id": "2d32b775e90905621b6a"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "level": 6,
+   "params": [
+    11,
+    2,
+    [
+     1,
+     -1,
+     -1,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "631635574378e431d8f60051bda86374a18e0bb77522b95c12f90fa98f668a79",
+   "id": "1217ec185dd5badbcedb"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    22,
+    2,
+    3,
+    3,
+    1
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "86e1e819cc7f0e34e44bebc3df2c7b73fda9135277a74cde5b96ae73005f5be3",
+   "permutation": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "id": "251d1fdeeff297a669d1"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    18,
+    5,
+    2,
+    4,
+    4
+   ],
+   "init": [
+    1,
+    4,
+    0
+   ],
+   "tape": "b4a5737e6a0e2e605e5b9920b32f3a1cf575251daf9c5e25adf8c32990785f0b",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "id": "9aaed70545920866613c"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "level": 7,
+   "params": [
+    31,
+    3,
+    [
+     8,
+     -6,
+     6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    26,
+    0
+   ],
+   "tape": "d73a326c1c567981fee239bee325f2300deb7b300c52081e006405dcc7dab918",
+   "id": "aff32a5212762ed68058"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "level": 7,
+   "params": [
+    17,
+    6,
+    [
+     2,
+     -7,
+     -7,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    3,
+    0
+   ],
+   "tape": "ffcda224dbea2b5b47c12637cc480cecd73fa9539059f67cfebbfcc556c4e13d",
+   "id": "ab89de56ee444337e0e8"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    14,
+    3,
+    3,
+    2,
+    5
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "827db083db6850d68bdacf184e84a3c774448f91e23fdaf5cdfebb6ee9b95645",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "id": "925bfaddff3ea33b19af"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "level": 7,
+   "params": [
+    33,
+    3,
+    [
+     4,
+     -3,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    4,
+    0
+   ],
+   "tape": "1145687f2573c6d2f156c57f57a34550bd0026481687db8a42a2995f367d9694",
+   "id": "c84b7a1cea2eef899ee3"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "level": 8,
+   "params": [
+    21,
+    5,
+    [
+     3,
+     -6,
+     -4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "dbd2255d67be752dc9b55c7e3317e8b740af922dcd8a49a322fd06df66ae2215",
+   "mealy": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   ],
+   "id": "eafad387c2703cdaae38"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    25,
+    2,
+    2,
+    3,
+    7
+   ],
+   "init": [
+    7,
+    0,
+    0
+   ],
+   "tape": "bec161178e66969c2cdec1ff6a3c11589d49badf3c1ab160c49e240fdb4b840c",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "96898447c31a649ba813"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "level": 7,
+   "params": [
+    18,
+    2,
+    [
+     6,
+     -3,
+     -8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    4,
+    0
+   ],
+   "tape": "07412b0b1cb3a5c81463493bfd47ddd12ab48d3a824e6d5be2de04325e0ea8c3",
+   "id": "3cfcde56474d0f68816f"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "level": 6,
+   "params": [
+    14,
+    5,
+    [
+     3,
+     -4,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "ef3237a7489b9b8cf94e48264d001f2847f5c2d251daeb7257dd7e13af2767b1",
+   "id": "695510c87d1a0eb437c6"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    14,
+    2,
+    3,
+    3,
+    8
+   ],
+   "init": [
+    0,
+    12,
+    0
+   ],
+   "tape": "4d8cdf60af97802802b458473f6f0d2417f301d7d468adf19e6bf1c699677aa7",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "id": "3cee164e535e1320fcaf"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    29,
+    6,
+    3,
+    1,
+    6
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "52d41478c0298c350505678408d7b74fc06e1cd1edd27f0f7fba48721c00c0b8",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "emissions": [
+    3,
+    0,
+    1,
+    2,
+    4
+   ],
+   "id": "5f840065407eb80a2840"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "level": 6,
+   "params": [
+    12,
+    4,
+    [
+     1,
+     -2,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    7,
+    0
+   ],
+   "tape": "76c6333ef1c4597d20fc7246e85902bebf32a03c9b777f3b0425eb5f731ce975",
+   "id": "2f6ea710736b633985c6"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "level": 7,
+   "params": [
+    35,
+    3,
+    [
+     2,
+     -6,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    27,
+    0
+   ],
+   "tape": "0f4b7182d8f5a84b789b21e9752dcdd923ba8c47e3c56995e8a1a0d86eb4dc4a",
+   "id": "daa5da268d54335e985b"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "level": 7,
+   "params": [
+    25,
+    6,
+    [
+     2,
+     -8,
+     -6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "5cb038935118de64ab2e106dbe6c8cd52981adfa402f95f91ab953d08fb79dfd",
+   "id": "eadc0e7d1e79b79240e9"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    19,
+    4,
+    2,
+    3,
+    8
+   ],
+   "init": [
+    8,
+    0,
+    0
+   ],
+   "tape": "edf09202382183209c8c7e9240f233083bd21a335f6e2ab8bb72b2060002deee",
+   "permutation": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "id": "5d58e339ea817277113c"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    27,
+    2,
+    2,
+    1,
+    1
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "f123e7de323c55b597805cb11a5f48913875b65a1ac2fb24a49d6775cfd8ce71",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "id": "84cacff992b3af42d847"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    19,
+    4,
+    2,
+    2,
+    7
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "26b3f9a03bd5fac1c24c86cf17bb51557196b70019a5937159aed687c849137e",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "id": "0e39dc22cc3874b4f41f"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "level": 7,
+   "params": [
+    28,
+    1,
+    [
+     5,
+     -8,
+     1,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "91dc75aa64a2386441bfa480efbb1d0ff85dce691d36d6c5277b739d4b5903c0",
+   "id": "ded8510580c5a6b7b8cc"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    27,
+    5,
+    3,
+    2,
+    7
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "4c609c667599ecd586f0f753711be9a7f85a8b52df33415c2d44ba391a2521c6",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "776869642c074cd7053f"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "level": 8,
+   "params": [
+    24,
+    2,
+    [
+     2,
+     -1,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "0a439de4e9d2b9702ebc6c36e92e28bf0dddac6cc243d8985be96e36c1d0bc50",
+   "mealy": [
+    [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      3
+     ]
+    ]
+   ],
+   "id": "3acd3df0a71f0cb0dd1c"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    24,
+    4,
+    3,
+    2,
+    1
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "e3d55e1f744b9ca0c1d5d0cd2a348e54d3bad419c393e1644e0bb26005021e3c",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "id": "90f607d4b296d1621ea2"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "level": 6,
+   "params": [
+    22,
+    4,
+    [
+     7,
+     -5,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    20,
+    0
+   ],
+   "tape": "afa1798a5b7d08724b77d614f27e7912723fb3e713f1f925cb79e2e89d001a75",
+   "id": "c5dc96bb30c46f588bd0"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "level": 7,
+   "params": [
+    19,
+    8,
+    [
+     4,
+     -8,
+     -8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "d74f4e0891bc54181ccf9edc50fa4282ab41c3613f191bc683d880639e9d3895",
+   "id": "572d1fcbdcf8cd4af916"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    19,
+    7,
+    3,
+    2,
+    8
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "ee2187234ba983fbbae2837062c3725444bd9e2880e363f5db83be9e0ebd862a",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "id": "3bc143c9725011ba9710"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "level": 7,
+   "params": [
+    24,
+    2,
+    [
+     1,
+     -3,
+     -6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "1bba834c54d7c778d991ffa78016baee2ecf7ae80b77b112d317b5139b6dda4e",
+   "id": "23d653f1367d84e56f94"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "level": 6,
+   "params": [
+    31,
+    8,
+    [
+     4,
+     -7,
+     8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    15,
+    0
+   ],
+   "tape": "cccca13f1cfb95cdc1de30bd6a139b0bcbeeee88bd36d046c9068797882a0c52",
+   "id": "5ae2358489632afe34a1"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    24,
+    2,
+    3,
+    3,
+    7
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "52b36d87f62701799853b2953e07ff2e61d0c93963395ac48093546ef8d1d43a",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "id": "216d133054228f801f1d"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "level": 7,
+   "params": [
+    20,
+    3,
+    [
+     8,
+     -6,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    17,
+    0
+   ],
+   "tape": "07600feaa0a8b4355c6e84c3b89424f68384b3e9358ef9234cc48b2c7943baa5",
+   "id": "c4cca3a709b3fa415188"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "level": 6,
+   "params": [
+    22,
+    8,
+    [
+     7,
+     -3,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    8,
+    0
+   ],
+   "tape": "4882a5ede38829fd7bc3dddade071dd4556d17b46cb4c3ba31dda0f5eda3764d",
+   "id": "78efced40df5a7ba8449"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    15,
+    6,
+    2,
+    3,
+    4
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "3696fb8e5938168748564f547f085dc76279c0d0c078ba77d2d400358811bd05",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "013f8e3cda4d9cfd43bf"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    21,
+    6,
+    3,
+    3,
+    1
+   ],
+   "init": [
+    0,
+    14,
+    0
+   ],
+   "tape": "d31ff2a2657bb9458f966fab1a50940e68f51f7581432128a00a101b1d16f583",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "id": "1bcec490d0eb2de46b44"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "level": 6,
+   "params": [
+    16,
+    5,
+    [
+     6,
+     -7,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    15,
+    0
+   ],
+   "tape": "f6fb9cf401ee99306c37d68e92fc9b31688ac6d4e3c7cfceb57df88b79f81b05",
+   "id": "3a0d5429f4198e178503"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    14,
+    5,
+    2,
+    2,
+    4
+   ],
+   "init": [
+    0,
+    7,
+    0
+   ],
+   "tape": "9213d253afe1c13d0bc4eaa3a9693aa8df0125b248d83de3d7e268fa689de219",
+   "permutation": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "id": "7468430e045d5c8ae5f2"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    35,
+    2,
+    3,
+    3,
+    7
+   ],
+   "init": [
+    0,
+    33,
+    0
+   ],
+   "tape": "4b4ea5ccc376bb698bf1c02ff08d56d5b65a2d43e85c07a168eae6650302b091",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "id": "b30e4e85c85c3533dd56"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "level": 6,
+   "params": [
+    36,
+    5,
+    [
+     2,
+     -7,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    32,
+    0
+   ],
+   "tape": "0e2725faccd6cebaef443e6751095d99b741348bc28209b409a27a1bf8d81a6e",
+   "id": "d31419af454ed4b9fad7"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    22,
+    2,
+    2,
+    4,
+    1
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "cbe86c37ab8e9ef4d9036d916bca5945ded09e9cde615213bdb077b08c3d3fd1",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "id": "f956ab8974febfeb9872"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    36,
+    5,
+    3,
+    3,
+    3
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "14d6711051de6b8788d1691f08ca6d0545cd6649a188fd41b597f154c4a360b5",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "emissions": [
+    1,
+    4,
+    0,
+    3,
+    2
+   ],
+   "id": "ceae387a6379a0a38cfa"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "level": 6,
+   "params": [
+    30,
+    7,
+    [
+     5,
+     -8,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "0848ce062f288314315cb8f033c2b77c27cde467d29617a7320b90fdb675d1fa",
+   "id": "e6610501e64445ff29b9"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    34,
+    3,
+    3,
+    2,
+    7
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "f54458238b8383b39aec4f287711e469e64d7e6b2fdd9c25fd37c791f707cf77",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "emissions": [
+    1,
+    3,
+    4,
+    0,
+    2
+   ],
+   "id": "a0881919c02567bd15e0"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "level": 8,
+   "params": [
+    30,
+    5,
+    [
+     3,
+     -2,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "bceaa3f10f3086f6b530b812d4beb4ca178e46bf4a81e2a9f8b9b80f8ccbde83",
+   "mealy": [
+    [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ],
+   "id": "08bc6c8b909edda4617a"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "level": 7,
+   "params": [
+    22,
+    6,
+    [
+     4,
+     -6,
+     -7,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    2,
+    0
+   ],
+   "tape": "2be17346aa54922d2eeb35c355b91949e2abbcedfaa0603c4988910f2d228db2",
+   "id": "32ea9823bd17d1516fde"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    12,
+    5,
+    2,
+    1,
+    3
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "a9b307d83a6b4ccdb22f2414387025c33200a4d67f198e836826f66a133d5d0a",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "id": "52e2c649c502f8b3941f"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "level": 7,
+   "params": [
+    39,
+    1,
+    [
+     5,
+     -4,
+     -6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "fcdda659a090b62793a899650bbc636dd51215aaa2743fde183cd46962c6c568",
+   "id": "d252781f470c32262715"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "level": 8,
+   "params": [
+    28,
+    5,
+    [
+     2,
+     -6,
+     1,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "3d7fc2374108c4f8dc824a6f68f0be53743e8220225c53597cf49b486649fe97",
+   "mealy": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ],
+   "id": "64a1985b787afcd31747"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "level": 7,
+   "params": [
+    20,
+    6,
+    [
+     5,
+     -7,
+     5,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    17,
+    0
+   ],
+   "tape": "df70fdefbfdec4e66bc20cd5092972727060d4bd807db3ff5cbbc774eac9cc07",
+   "id": "171b2e6af4e608d16ae2"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    18,
+    6,
+    2,
+    4,
+    6
+   ],
+   "init": [
+    6,
+    0,
+    0
+   ],
+   "tape": "abd074f2ba6fc6774ad3fee835ab6af071001afdefd5a88b15cf15472d069e61",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "id": "48cd791bd001badafda8"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    15,
+    7,
+    2,
+    1,
+    4
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "f27f63d91f559b75e8bc1ead984d9203bc123fe371c81a8cd89ed23a699ea20e",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "id": "8f32e7bafd618728f7e6"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "level": 8,
+   "params": [
+    24,
+    6,
+    [
+     8,
+     -7,
+     -4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "e6d30b52a25f2374394e92e0499ae3d018443ae2927a54726d83a6340e618858",
+   "mealy": [
+    [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "id": "395c8b3063b609fa780d"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    30,
+    7,
+    3,
+    4,
+    1
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "d3fbe5939a6e3563be5f7356c42c908e41c7a25ca91770ab6f1477f5ef955edc",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "id": "f2b08b890fcba3d445de"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "level": 7,
+   "params": [
+    32,
+    3,
+    [
+     8,
+     -8,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    25,
+    0
+   ],
+   "tape": "a22d63095634fa8805e3994dcbc6242253eac85a3c603f3eac3e73b0e288d560",
+   "id": "2eaf49a1ae7a9566525f"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "level": 7,
+   "params": [
+    19,
+    8,
+    [
+     3,
+     -8,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "be966c6ea6df9b382a8ce86860ca1f082e629ed467f0efcec24da67055ce91d9",
+   "id": "0f1fa6c9d751ff97fd99"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "level": 7,
+   "params": [
+    11,
+    5,
+    [
+     4,
+     -7,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "c5b3d0b3dddf90e2095624d8a401773caf01d3df586b598cda223d7eb351a579",
+   "id": "cfd74c95f10d0f163317"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "level": 7,
+   "params": [
+    31,
+    7,
+    [
+     8,
+     -4,
+     -2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    15,
+    0
+   ],
+   "tape": "84a920b2a1cfc6b508a24c44f549c756887a758cf6415c1ca12233e51480485a",
+   "id": "4a4fe4623cb47e7d6678"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "level": 7,
+   "params": [
+    11,
+    1,
+    [
+     8,
+     -7,
+     -8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    8,
+    0
+   ],
+   "tape": "e45c957d02e12ccc41eb703486149a01bf1c5d3d10f70a517f7ea38fd6990da6",
+   "id": "639fce0fa777d707202c"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "level": 6,
+   "params": [
+    38,
+    6,
+    [
+     4,
+     -6,
+     -2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    32,
+    0
+   ],
+   "tape": "5bf064fdffb3304dd2f1db225485e0663bd8bbf1373071403c88d628e32a10c2",
+   "id": "13811e028fc919071cbd"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    26,
+    5,
+    3,
+    2,
+    2
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "f3b5e5a3a5d632e5e5b5794e206b521c4a428735417214a8c485dcbd72bc698f",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "id": "81101785960798263186"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "level": 6,
+   "params": [
+    27,
+    7,
+    [
+     2,
+     -2,
+     -1,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "4f94127486ffaa6ba04fa121b63aed994bb87d80d1bd78d3186842ca7d33ae34",
+   "id": "88dff4b3d7472d6ce7c4"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "level": 6,
+   "params": [
+    15,
+    5,
+    [
+     8,
+     -5,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "a4492723ec17f6a136ee502d3a10dbdfbc453299b7ec660df318314854ab2555",
+   "id": "48731d9d7dedcf1d2938"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "level": 7,
+   "params": [
+    25,
+    8,
+    [
+     5,
+     -6,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "cf1d3a9a8bad68f33f838ca35be33d2b427bd69c91fdf0862e7726c2ed40ed05",
+   "id": "075a10320fd7935eee7b"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "level": 7,
+   "params": [
+    27,
+    5,
+    [
+     6,
+     -4,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "10153f728ba339764b50a6a621c750c7ff1419c9054cb0c096f6e0bd3e6aba21",
+   "id": "e06313078d69371c85c8"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    29,
+    7,
+    2,
+    3,
+    7
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "4639fec62860d9b02528db30d7dbf869f2f4cf50b7359aedbd71ae19a9a51857",
+   "permutation": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "emissions": [
+    4,
+    0,
+    3,
+    2,
+    1
+   ],
+   "id": "636eca3151a57961e904"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    16,
+    3,
+    2,
+    4,
+    8
+   ],
+   "init": [
+    0,
+    15,
+    0
+   ],
+   "tape": "58e47643f52667ad349f05d61bdd911c294a4b96b59999ea6811f38dd30c56bc",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "id": "3d19f71b9833493d40a5"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "level": 6,
+   "params": [
+    19,
+    8,
+    [
+     4,
+     -5,
+     1,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    4,
+    0
+   ],
+   "tape": "2e8c209817b8bee0f05896b3824eaf04b6c58e484af8814731c65b3f686806fc",
+   "id": "ccaa56c7c6856f97081c"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    17,
+    6,
+    2,
+    3,
+    1
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "328b761522380a96427d28e99ed4f9cbe2f7b52839694f870e9f881e96e26c04",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "id": "b85dff92359207f21c4a"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "level": 7,
+   "params": [
+    20,
+    7,
+    [
+     1,
+     -5,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    19,
+    0
+   ],
+   "tape": "ce62c86d965b4b7591438c1f9971ffcdce4f60a3348c41faec44bf8f9fa72cb4",
+   "id": "96765db91c8ac7ddc07e"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    24,
+    7,
+    2,
+    4,
+    2
+   ],
+   "init": [
+    0,
+    16,
+    0
+   ],
+   "tape": "f2c5cedc2b6b92b96a8ce7f840cae7b6c1cf8c83f871813659e3e4d9dfda97c0",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "id": "15e759cba4073777a895"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    28,
+    5,
+    3,
+    3,
+    2
+   ],
+   "init": [
+    0,
+    17,
+    0
+   ],
+   "tape": "c819dcefc0c649093aca75db6e943ae5d6e06c91289593a47b06e33e3c4f9e29",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "id": "016f21b0189f194cd6c6"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "level": 6,
+   "params": [
+    11,
+    1,
+    [
+     4,
+     -1,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    7,
+    0
+   ],
+   "tape": "37a22869ac0490a0e99acd4140ad466e00a20f05bb31f21c399e0103e9b1d607",
+   "id": "228594c4fff0fa34c6ca"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "level": 6,
+   "params": [
+    29,
+    5,
+    [
+     7,
+     -2,
+     6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    4,
+    0
+   ],
+   "tape": "5b22ec8a4cde8127cd259083f1df3ce8cea4dfcda2d4c72eec9c6a58e4942b07",
+   "id": "d399053e37e95958884c"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "level": 7,
+   "params": [
+    23,
+    4,
+    [
+     5,
+     -5,
+     5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "4efcca3a9f5de4917265475d3d953ed3862a264fd9cb659f0927d7fc522e8dd2",
+   "id": "40b09a51083685407797"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "level": 6,
+   "params": [
+    32,
+    7,
+    [
+     3,
+     -6,
+     -8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    27,
+    0
+   ],
+   "tape": "4fce48c3fe6a02c4df769af0c0462ea60d7a49f81e4a7267574a0b4e078f1c3a",
+   "id": "92ea349ec7e61e4bcec2"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "level": 7,
+   "params": [
+    37,
+    8,
+    [
+     6,
+     -6,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    34,
+    0
+   ],
+   "tape": "409a99c25fa6b855f754a775cb6c0122d5db1cab434be1d8e0a9dce6690a77c6",
+   "id": "f3d9ea3f0bd8af21a0ad"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    18,
+    4,
+    2,
+    2,
+    6
+   ],
+   "init": [
+    6,
+    0,
+    0
+   ],
+   "tape": "9787704517e0dca5c1fa1c315ef5add92f13d92d2d29cf5888ab5b49b6625607",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "id": "3967d5ddf25d76869fdc"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    12,
+    3,
+    3,
+    4,
+    6
+   ],
+   "init": [
+    1,
+    2,
+    0
+   ],
+   "tape": "78a556cc5d4bad5235c4b9a6525c0501f51b9df07b158b6c583e6e46b61f1aab",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "id": "b3be78fbd60aa5b84d11"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "level": 6,
+   "params": [
+    21,
+    6,
+    [
+     4,
+     -4,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "9c7051f01e04f0e0e967dd7396e84cb710a7d95cfcacd2253e1530e1a9cc2394",
+   "id": "85ab93b2f2b9a80aa686"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "level": 7,
+   "params": [
+    10,
+    1,
+    [
+     6,
+     -5,
+     1,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    4,
+    0
+   ],
+   "tape": "15663c597b358e9d99408be87369bc06959f5ef54530bae2d454dd5245d0de5c",
+   "id": "71af5ba914519dd04040"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    29,
+    2,
+    2,
+    1,
+    4
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "e4d5de5484e5d6941a72c25e55480211aa2c5201ca85eac0a2744d9373dce92c",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "emissions": [
+    2,
+    1,
+    4,
+    3,
+    0
+   ],
+   "id": "eafec1e0f8537d3aac34"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    14,
+    2,
+    3,
+    3,
+    8
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "9490c09baa976ba24dabb34e6abbda07b470113fcb5946d4a7543803ed20d138",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emissions": [
+    0,
+    4,
+    2,
+    3,
+    1
+   ],
+   "id": "84ba1e341d831f0147d8"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "level": 6,
+   "params": [
+    24,
+    7,
+    [
+     1,
+     -2,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    20,
+    0
+   ],
+   "tape": "831ca27476f619de71c1dec6de5be5f1074108ddb02c035033d211d3f55d01c6",
+   "id": "aec5d7e4694a7e28d2b1"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "level": 6,
+   "params": [
+    36,
+    3,
+    [
+     2,
+     -7,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    34,
+    0
+   ],
+   "tape": "528700b2d3bdce78b5ad749c81de73f88c416e632f9eb519602d470dafdb1786",
+   "id": "ba978b512826b1a7b85d"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    18,
+    6,
+    2,
+    3,
+    2
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "12dd3b9af27a9fad2805856d7e95e250891f39fa83a31e455282371cd2738eca",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "id": "a5f9b991d351261e72aa"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    26,
+    3,
+    3,
+    3,
+    2
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "180100a487ac9709d186a2eaf859bc960f26049b0855fdfe2371f458bd5cc309",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "emissions": [
+    4,
+    2,
+    0,
+    3,
+    1
+   ],
+   "id": "31b408db163c7858d03b"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    11,
+    4,
+    2,
+    4,
+    7
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "8a7d01475a8d79227c0c010f64f20de68f9f6696ed3d8c35797421d227914563",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "emissions": [
+    1,
+    2,
+    3,
+    4,
+    0
+   ],
+   "id": "27187ae9398c33c666dc"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "level": 7,
+   "params": [
+    27,
+    1,
+    [
+     1,
+     -7,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    24,
+    0
+   ],
+   "tape": "5698ccc5d8a709ac60e84beb3ec397d4eea3aa4b1802ae8a153e131b12062cbb",
+   "id": "8be3d9fd55718150cae3"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    18,
+    3,
+    2,
+    3,
+    3
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "efe7889e8b0fbdbfd1dc746695f7a00afd72e4cd8b2ef0cacf5e9ac4328c8ec1",
+   "permutation": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "id": "4dcfd8bef7669ae81dc4"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    17,
+    3,
+    3,
+    2,
+    8
+   ],
+   "init": [
+    0,
+    16,
+    0
+   ],
+   "tape": "276db874116dd9116dd8577e1cc4b7ea8b792bc74f42461ed3776106001dac45",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "id": "fdc8aa0a84d03ba39061"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "level": 7,
+   "params": [
+    12,
+    2,
+    [
+     7,
+     -8,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    8,
+    0
+   ],
+   "tape": "4ec511d960a58ba87e9fa4f3a7b1d0f1d3133323be357faceb2ceffb608d780c",
+   "id": "0b599dc4f44039748910"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    14,
+    2,
+    2,
+    2,
+    2
+   ],
+   "init": [
+    0,
+    8,
+    0
+   ],
+   "tape": "46dfee83814a9e4d4ee4a5a540e68e4b024dd4cb2d321f711ab090de2c4cb3ed",
+   "permutation": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "id": "62f2b69f90d3863e6c87"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "level": 7,
+   "params": [
+    17,
+    7,
+    [
+     8,
+     -6,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "21dd31c20bf02a7dc2c3f592f6227f89004a1fb61374bc851d0299ef57cfc0ae",
+   "id": "cb8a8824eb5758fbec69"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    23,
+    5,
+    3,
+    1,
+    1
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "c0efbdd82d6c9cafcc5ab72eaeb89c4c65c98de47f0e80918c5145d38cd8de7e",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "id": "10385fa7f10334ca8442"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    31,
+    3,
+    2,
+    3,
+    2
+   ],
+   "init": [
+    0,
+    12,
+    0
+   ],
+   "tape": "bc8b2f124ae9aa37b032a24861be5c76914d646bf1df257ca2cf732c13a7579a",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "id": "165144e3f5f59f579b6b"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "level": 7,
+   "params": [
+    11,
+    5,
+    [
+     7,
+     -3,
+     -4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    4,
+    0
+   ],
+   "tape": "982d553ed6e48030136625c97e980490cd89d36024b2e31225d655dada59db86",
+   "id": "80529a828ff527b1dc6a"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "level": 6,
+   "params": [
+    24,
+    4,
+    [
+     7,
+     -8,
+     -7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    16,
+    0
+   ],
+   "tape": "5a5663d245341be4f0af86e7a207d60b2cb972907ba1c4c419a1af3751fa6f77",
+   "id": "dfda2b3face3471eb174"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "level": 7,
+   "params": [
+    33,
+    6,
+    [
+     6,
+     -3,
+     8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    14,
+    0
+   ],
+   "tape": "82ac49a4b3994a23ec3f794fb7a804add2116435a85f66d82b2c0fad573cb01c",
+   "id": "59d17a5037c045c700f9"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    15,
+    2,
+    2,
+    1,
+    5
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "8ce44fca4b1e0ad4d95133ae61ac79c736fb5feadecd78129d98eb0f3f251d93",
+   "permutation": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "emissions": [
+    4,
+    3,
+    1,
+    2,
+    0
+   ],
+   "id": "dfd3aef90587bb71d981"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "level": 7,
+   "params": [
+    20,
+    1,
+    [
+     5,
+     -2,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    4,
+    0
+   ],
+   "tape": "e020355b7b65691f2adb9016303121b6edba089f2061942ec155a00574bd2cce",
+   "id": "2fc3a4b16ff4be46ebf5"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    19,
+    3,
+    2,
+    4,
+    2
+   ],
+   "init": [
+    0,
+    12,
+    0
+   ],
+   "tape": "cba55b977654e67d6b9d1886e7f3403ec2960855cd237df10e90dcadb2011675",
+   "permutation": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "id": "043afeca212a39f8e9a2"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    22,
+    6,
+    3,
+    4,
+    8
+   ],
+   "init": [
+    8,
+    0,
+    0
+   ],
+   "tape": "d10e54a3d4045c85db30a86d21fee0b1dd5a1f74d574fb02b6588242d84bb257",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "id": "3fc3c7a741499d961e79"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    17,
+    5,
+    3,
+    1,
+    5
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "3c1dd0078866bace2cde43421b5f73febef35320abc6c9f3d0b9d3f4fd60a6af",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "id": "f7cf60c2eebf89be4a13"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    30,
+    3,
+    3,
+    1,
+    7
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "63d43030a86a2e63328b271dde89e5fb9e3730bd00e09afdfafa3ea9e519d614",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "id": "a1df859b3b22e49a2d5e"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    12,
+    6,
+    3,
+    1,
+    3
+   ],
+   "init": [
+    0,
+    7,
+    0
+   ],
+   "tape": "d73ca608a45ee839bb54a79287529a783805c6d80ec92a3d7c813f084050a272",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "id": "b334f5bfd8364ba69c41"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "level": 7,
+   "params": [
+    18,
+    4,
+    [
+     2,
+     -4,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    4,
+    0
+   ],
+   "tape": "6358cd31b0fc74bc876aea81add82d1f43798649022e6f5249562faee4910689",
+   "id": "b01146abeda1aef94e2b"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    32,
+    5,
+    3,
+    2,
+    6
+   ],
+   "init": [
+    0,
+    22,
+    0
+   ],
+   "tape": "579102ad077e18fccd9dcc48067d8535f265d4dc825d72f7b0d6c499485d8064",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "id": "b9cee929836b04ede509"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "level": 8,
+   "params": [
+    17,
+    3,
+    [
+     8,
+     -6,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "84d6c705f8b29941945e2c45c3cfc3c9b6e2ca5945aa76dc3380fa9ee5a86bad",
+   "mealy": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "id": "9411f5f326ec30c2d38e"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "level": 7,
+   "params": [
+    31,
+    8,
+    [
+     3,
+     -6,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "08ed2cb1d9ab0fbb789eca853d9602e4419005876c7a16cdbebb5f60fa3520ea",
+   "id": "4f0de16c5559ea227ef3"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    25,
+    4,
+    2,
+    2,
+    1
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "f9230e11c85cafa0cc4fdebfdb148243e1fd61e9b5269ba0c7a335515c4f5369",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "id": "a5093399adcafe9230e3"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "level": 7,
+   "params": [
+    29,
+    4,
+    [
+     4,
+     -5,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    14,
+    0
+   ],
+   "tape": "33ce0e70eaf34348f3d87f9c47f56c2a792d7622ce35020a4f636a8440e5c605",
+   "id": "4ff681475b6b8acf464f"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "level": 7,
+   "params": [
+    28,
+    1,
+    [
+     2,
+     -1,
+     -7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    21,
+    0
+   ],
+   "tape": "2a79eedf4f2154ced1e9bb682f930c108c1e2b9e4028fec7db0a13eac7f415a7",
+   "id": "950084c943aef179ec71"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "level": 6,
+   "params": [
+    25,
+    6,
+    [
+     8,
+     -5,
+     -4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    17,
+    0
+   ],
+   "tape": "6f6fb00391573f03cc21489b8e15ce4612240c7b406f23fdfdd3e7f97e9620dc",
+   "id": "86b22ef6728c976b33e0"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "level": 6,
+   "params": [
+    27,
+    7,
+    [
+     5,
+     -8,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "be3cbe02f3a5cee65198ead9deae50dec8506628fd99b43f74df67227c97ce2b",
+   "id": "05247023111142fd5ade"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "level": 8,
+   "params": [
+    24,
+    7,
+    [
+     3,
+     -2,
+     7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "c871537aa4ba279dbcd7dd1174c5f99f7760b39000f2c24c8539d7fbb890256d",
+   "mealy": [
+    [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "id": "49b98430641befbedabb"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "level": 6,
+   "params": [
+    35,
+    2,
+    [
+     7,
+     -2,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    11,
+    0
+   ],
+   "tape": "49d44e1a0a6a99ce3351a297114386d67246385df07695702ffc1f80617f4c0a",
+   "id": "42ebb1c4a5c3beab7bd3"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "level": 6,
+   "params": [
+    12,
+    3,
+    [
+     2,
+     -6,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    7,
+    0
+   ],
+   "tape": "b3306d2d1500ab73d8f7d357847e607099f9f2f1b7044723f345d7a6b58d134b",
+   "id": "2c8c03c8a1eedc326666"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "level": 6,
+   "params": [
+    25,
+    3,
+    [
+     8,
+     -3,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    22,
+    0
+   ],
+   "tape": "42a80a2c5a204a1ebcf33d7471847e423d663d69cd1e627de40ac8f25e7572a4",
+   "id": "63d949c781bd4f9c36bc"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "level": 6,
+   "params": [
+    10,
+    4,
+    [
+     4,
+     -6,
+     6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "758d6aab7d3256383aaca5ffffc5af20651ac7b66215516907190f6885b1cbd2",
+   "id": "0e48e73095e9e7fae7c6"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "level": 6,
+   "params": [
+    26,
+    1,
+    [
+     7,
+     -7,
+     -1,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "8566515f1b3b9b634e6428169458d080f7e3eb81cc1b5a2530b24c64f88c16d3",
+   "id": "cbd8c28bac168071e0f0"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    14,
+    2,
+    2,
+    2,
+    8
+   ],
+   "init": [
+    0,
+    7,
+    0
+   ],
+   "tape": "52bbfe4e6e3b55545b528099a480e0c06a0554ee10ae182cdbb97a56e67ea5f6",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "id": "1ee19b9f4120f8ed4140"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "level": 6,
+   "params": [
+    35,
+    6,
+    [
+     5,
+     -8,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "7e7865a13c42357472d2e9d5627ccc686306c66889852a78a8f9492acb5234b6",
+   "id": "9a6b1b3c3ba9fc0b8d42"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    12,
+    3,
+    2,
+    4,
+    2
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "d0973f0cc6f34a5adfbda56b61a5da2767a99ba6b9491e9f9fd8e0ba52a3b87f",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "id": "a0286234e9e38b4f3a91"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "level": 6,
+   "params": [
+    10,
+    1,
+    [
+     3,
+     -4,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    7,
+    0
+   ],
+   "tape": "2950da12a8a1502a912341994862169f5ffd8c76049b466f25d7a905317c7020",
+   "id": "e7095b1b66d60f0f6627"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "level": 7,
+   "params": [
+    35,
+    3,
+    [
+     8,
+     -8,
+     6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    20,
+    0
+   ],
+   "tape": "f73269e6d7f100c9955ed40b8f94aba5c8caa4e7485a71a51422ecd4ef619372",
+   "id": "1907eb46e1f7a6aea78a"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    13,
+    3,
+    2,
+    4,
+    4
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "2a7f63182fd2a2fda8d0afc8fe7d6a14665d4fbe1108a33ab34dd13eaa381dec",
+   "permutation": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "id": "88b2d567532a130c9d34"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "level": 6,
+   "params": [
+    24,
+    5,
+    [
+     2,
+     -6,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "e7fbe460a2f9829c8c5eaa33cea589ff42b4b5506b1784a8f9d16c2cdbb49fd0",
+   "id": "53dc2a18eaf45de578ff"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    33,
+    4,
+    3,
+    4,
+    5
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "86f80b030c95a623f566f7a76916cd33fd7af97cf33ea8147c215f3f74bec7c4",
+   "permutation": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "emissions": [
+    4,
+    3,
+    0,
+    2,
+    1
+   ],
+   "id": "49f71d348e43204470f0"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    27,
+    5,
+    2,
+    4,
+    8
+   ],
+   "init": [
+    0,
+    17,
+    0
+   ],
+   "tape": "dd109cabfe3e4695677fdacfbe12826c9c31c3ec8377c2c3ae81ac1f88e5916d",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "id": "2f09404ac71f077f6980"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    36,
+    4,
+    2,
+    2,
+    7
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "12e8b9b20a71e9bbbeafe432992d87b223dd847c4729303438d2d3cd4563b037",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "emissions": [
+    4,
+    0,
+    3,
+    1,
+    2
+   ],
+   "id": "b73d5840f4581e47ea95"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    23,
+    3,
+    3,
+    4,
+    4
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "d9c041de56593c21f8bf318ade507612fb51a3d4c66675a467522100a428bf73",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "emissions": [
+    2,
+    1,
+    3,
+    0,
+    4
+   ],
+   "id": "12707624db27147831f5"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "level": 7,
+   "params": [
+    28,
+    8,
+    [
+     7,
+     -7,
+     1,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "df7dbee0ba8709f36429eb8771a1c3492420a87fab45889375bfff2d7bdc296a",
+   "id": "e88227b70d6cc4e50d20"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "level": 6,
+   "params": [
+    10,
+    1,
+    [
+     1,
+     -7,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "e3b8c932899b316a65ecb32d0a64868c3ff6ea8ba1b221ffcc4dab9e139f4394",
+   "id": "dd02d425653f1642d8c2"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "level": 6,
+   "params": [
+    38,
+    4,
+    [
+     1,
+     -8,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "f9e0a2c4465e96b3d1b2523e2efdee2aeeed17a876fbfba629d15837e982e7ee",
+   "id": "ee4fe793a757e119d53e"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    33,
+    7,
+    2,
+    3,
+    2
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "9028b512ac26e67db2d7f81926b9c009db5cdf6bd3d190957090c129f9e7a990",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "id": "4eefab23cf15e2ec83d7"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "level": 7,
+   "params": [
+    19,
+    4,
+    [
+     6,
+     -8,
+     8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "f79f2f4801eafdb81289332822e282184fd1c1df9ecba986282a699b7d42fe92",
+   "id": "d788b0d87d6ecda4cafb"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "level": 7,
+   "params": [
+    15,
+    5,
+    [
+     8,
+     -3,
+     1,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "0447c361488932e83eb4e26c4674e2de0709327f3fc6771366b06d1c3798a8ec",
+   "id": "7737ea99210d6a47acdb"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "level": 6,
+   "params": [
+    38,
+    7,
+    [
+     7,
+     -2,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    6,
+    0
+   ],
+   "tape": "73b7c3daa2b79f718b0a0fcae203c0332da975c4eacaaca19bd24a74250bc1a8",
+   "id": "ca7794aefa725052149e"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    13,
+    6,
+    2,
+    2,
+    1
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "8e0ed7a49160ec830383eacf010947cee98bed9ea5c6195dfe88e27d5156234e",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "id": "d611bdd600f961524af3"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    23,
+    3,
+    2,
+    4,
+    3
+   ],
+   "init": [
+    0,
+    19,
+    0
+   ],
+   "tape": "3a96972b5302d4273ec8e5e64aeb6672727f7e27272ab3c3a3d694a72ae35023",
+   "permutation": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "id": "2242f510ee79a65f1576"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    31,
+    4,
+    2,
+    3,
+    3
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "4e72c3d707c46f0d5b0e3952598985a71f2a896e8987c4e19dac8eaba715aa65",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "id": "87593a2b0186df0e05c5"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "level": 7,
+   "params": [
+    12,
+    1,
+    [
+     1,
+     -8,
+     -1,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "5775f6c435bfd73e60b79ea5458500e3ce66f7ecd5af9d30bead0d1639b6caca",
+   "id": "3269597202de2e28dc7e"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "level": 7,
+   "params": [
+    11,
+    5,
+    [
+     6,
+     -4,
+     1,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    9,
+    0
+   ],
+   "tape": "7e1914405ea846b4b229e2bbd88ef92dbfc382d8a6b38a6fc3783ea1751e0713",
+   "id": "79793eff372edf0014c4"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    17,
+    5,
+    3,
+    2,
+    2
+   ],
+   "init": [
+    0,
+    13,
+    0
+   ],
+   "tape": "9ce8df89ba4328c8fc35f48edda9bc166fb4e44e1b28067b967d7ef59daa714d",
+   "permutation": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "id": "f9fa6562d3a49ccd29d2"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    34,
+    2,
+    3,
+    1,
+    8
+   ],
+   "init": [
+    0,
+    25,
+    0
+   ],
+   "tape": "3761aa10c7af351643169d07423c881fd2675860bbf47a472cc96e2a7837ee90",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "d8b7355e9f38894daac8"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    21,
+    5,
+    3,
+    2,
+    5
+   ],
+   "init": [
+    1,
+    1,
+    0
+   ],
+   "tape": "01d0d0ac25c1dce50afb508672b2c35883ebd23eff0596b382f0a1c83175ccda",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "id": "3dc8fa28e634168e0f98"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    25,
+    4,
+    3,
+    3,
+    6
+   ],
+   "init": [
+    0,
+    4,
+    0
+   ],
+   "tape": "463ed918d1a3b385ce6a69e53664e0f6f66f1fdf9822148e52679131249ee954",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "id": "1a1591f501c9387b1096"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "level": 7,
+   "params": [
+    12,
+    4,
+    [
+     5,
+     -2,
+     -4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "6a087966a4922bdf6addb3f6aeba30c8039d8782c57fa8d2069bbe61cfbf4564",
+   "id": "597b78127a70af53c500"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    31,
+    2,
+    3,
+    1,
+    2
+   ],
+   "init": [
+    0,
+    25,
+    0
+   ],
+   "tape": "2032b608800363aec41eb96ab721e304a41b8f4b6e55030aa45bef2513e05c0e",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "id": "d650c05aef359f806381"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "level": 6,
+   "params": [
+    20,
+    8,
+    [
+     2,
+     -8,
+     7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    12,
+    0
+   ],
+   "tape": "b1eeabe5c314d08cd689cda6a9ea0f1e1bcc8ac92887564a1cb07d13ca4a3ba5",
+   "id": "caa5713a71c9d30b53ea"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    15,
+    2,
+    2,
+    3,
+    8
+   ],
+   "init": [
+    0,
+    9,
+    0
+   ],
+   "tape": "2d81f0c5c7e1bc622217134b9d03b0bb8387581575bfb6de2db70966fbd0904e",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "id": "0c9f7de5375f0283cde6"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "level": 6,
+   "params": [
+    39,
+    3,
+    [
+     6,
+     -7,
+     7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    31,
+    0
+   ],
+   "tape": "5b24e3a8f7e5434fc101d0340db8d704f164c032ba68de2f24f534476d1b85b7",
+   "id": "e69c087555d72ce2b13b"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "level": 7,
+   "params": [
+    28,
+    1,
+    [
+     7,
+     -1,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "bff016c019b9fbb50e743a11ec731e2e027168985ee6d172e294c58d3fe2ad76",
+   "id": "3affe698eb437e13c9e7"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "level": 7,
+   "params": [
+    18,
+    1,
+    [
+     1,
+     -4,
+     8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    9,
+    0
+   ],
+   "tape": "c5d52fea99601e4eadc9a8bcf98d9055409bf0dcf3c89c4224f8a0fcb5dead38",
+   "id": "95b79c73680afd95ca45"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    16,
+    2,
+    2,
+    4,
+    2
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "49a7591cd0564e35d26476a4b93deace22fbbc697e6eed544eb0737e22f1267a",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "id": "9a18cdc7281ea63abd7d"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "level": 6,
+   "params": [
+    16,
+    5,
+    [
+     2,
+     -4,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "758cdd3b0afa350d180427dd3786f010c6bbc30cfb0bf7c65bcc2db598ab2887",
+   "id": "79e3e774753c53cf1e91"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    31,
+    2,
+    2,
+    1,
+    2
+   ],
+   "init": [
+    0,
+    23,
+    0
+   ],
+   "tape": "7123348083a245a7ed612eb0ccd1691f1a04e5c5557b9652070baa0e3e1547e7",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "3eb9ba998a31e57cb2a8"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    18,
+    5,
+    3,
+    4,
+    6
+   ],
+   "init": [
+    0,
+    12,
+    0
+   ],
+   "tape": "0b69e9cd016559fbbc50359ffb54daf493274f308fab66106302d9edf3e96a62",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "id": "f19d53a5d98e403ec11e"
+  },
+  {
+   "family": "reflect",
+   "permutation": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "level": 7,
+   "params": [
+    15,
+    4,
+    [
+     5,
+     -1,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "4adaf7b2181af850112d9ea790ba36ae3aaad81d857872c92c6df2b582fa5fe0",
+   "id": "46d49f2d596d92ad0c0a"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    27,
+    7,
+    3,
+    4,
+    8
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "0c6138c6c10038e84d086d13965ca1a163e149fe4113ad9161b34fdee03e3315",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "emissions": [
+    1,
+    3,
+    2,
+    0,
+    4
+   ],
+   "id": "7993926300d4122fed2b"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "level": 6,
+   "params": [
+    15,
+    4,
+    [
+     3,
+     -1,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "17619f1c38fe497313d5ab2e65cafdf8ac1c26d8814cf08b19d6ff6c93172954",
+   "id": "cb17e017ef8c6fe0cf78"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    22,
+    3,
+    2,
+    2,
+    6
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "615c002a718dc0c8db3cc6a0226707597aea11684f4d43043ddaf053cfebc39c",
+   "permutation": [
+    0,
+    2,
+    1,
+    3
+   ],
+   "id": "7ceaf263b2d3421bd595"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "level": 7,
+   "params": [
+    28,
+    7,
+    [
+     8,
+     -8,
+     2,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    26,
+    0
+   ],
+   "tape": "f21c030d2ab153f341b5b207973e14c1bf152b549ba54c82eab835f9c6b86fe4",
+   "id": "0dbcb594934652272d5f"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "level": 7,
+   "params": [
+    13,
+    4,
+    [
+     8,
+     -6,
+     7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    8,
+    0
+   ],
+   "tape": "827b719eded0cfa2fe035bf21c797afb1566977633b2a6513a4feb28a712d31c",
+   "id": "d1e6ae98d29b3ee8d9fe"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "level": 7,
+   "params": [
+    14,
+    1,
+    [
+     1,
+     -8,
+     -6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    3,
+    0
+   ],
+   "tape": "09f49165b3a02b11959b5639ebfc158e780fbdab03c71f935e89f2d7aa99637e",
+   "id": "93ee4d8701c49ecc19a7"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "level": 8,
+   "params": [
+    9,
+    1,
+    [
+     8,
+     -7,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "ff0bf4b4b182c392ca3c2ffc3407a488a0aae48c2cb115d5520e8b7cf64b7673",
+   "mealy": [
+    [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ],
+   "id": "2a9dbc8d91aafd4b5486"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "level": 6,
+   "params": [
+    38,
+    4,
+    [
+     7,
+     -6,
+     5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    31,
+    0
+   ],
+   "tape": "846a1d5aed031064ff18d897c5ed9f8b8044d86acfcad7bd10823777b6af21d6",
+   "id": "4e04869e81dea530f1a2"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    23,
+    2,
+    2,
+    3,
+    3
+   ],
+   "init": [
+    0,
+    19,
+    0
+   ],
+   "tape": "4ac9847ebe709ed9d5c38021d163c0b4e691e394caf81a22a544c5ebb42bd7d4",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "id": "056c4258a60e467c400a"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    31,
+    6,
+    2,
+    2,
+    3
+   ],
+   "init": [
+    0,
+    20,
+    0
+   ],
+   "tape": "0de8ab9c95282a65c5c6c78057930b3cd7ec6016b3e04ea11a3d9aeacbc333fc",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "id": "d4feb1e24fbe0fb52cf5"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "level": 6,
+   "params": [
+    17,
+    3,
+    [
+     5,
+     -6,
+     6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "57fd9c41e01ecf3e43961a825887991369a13d588deddad3541a0278ea066f97",
+   "id": "4f6fb1b6b275f1d8754f"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "level": 7,
+   "params": [
+    18,
+    8,
+    [
+     2,
+     -3,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    14,
+    0
+   ],
+   "tape": "b61f97c74c9857633d0f9388eb5ef8ec453d8d219d079d090fa90787ab45509b",
+   "id": "7494ff5444f2ac51199d"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    32,
+    7,
+    3,
+    1,
+    8
+   ],
+   "init": [
+    0,
+    24,
+    0
+   ],
+   "tape": "c8e24567d757b6cece600ff9ce86b10ec8c48fe9ebe95e0fb33114856ecb3ff9",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "id": "58a8e10d62b35dc6d351"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "level": 7,
+   "params": [
+    38,
+    6,
+    [
+     8,
+     -2,
+     1,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    1,
+    0
+   ],
+   "tape": "5676b077300f110826ffcaa304401ce2e6173add23d688f0a89efc763eac0422",
+   "id": "beba642c99f8691b1d10"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    28,
+    4,
+    3,
+    4,
+    1
+   ],
+   "init": [
+    0,
+    25,
+    0
+   ],
+   "tape": "95c01f1f7e7b7a0e4976efa9943737c4a6bde3eeaf7c36f0d79f6916e78df9c5",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "id": "3023b786b818781cd2d6"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "level": 8,
+   "params": [
+    13,
+    3,
+    [
+     4,
+     -4,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "fbb1feadad680e12aba6a95c2cd2326a7f36ee6ab1e88d5ff4b3633a5be82b4a",
+   "mealy": [
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "id": "726d67b6706519b61960"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    11,
+    4,
+    2,
+    1,
+    8
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "ce3611011d7ee7da99bc70d720f2da08771fb2abea433e8b1efd8fd42f0ce627",
+   "permutation": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "id": "c797e8250112982951fd"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "level": 6,
+   "params": [
+    10,
+    4,
+    [
+     5,
+     -5,
+     1,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    3,
+    0
+   ],
+   "tape": "400f9de5e8fd706ed3858e9b9a680ba257ff40730d8f5124e59e19e9a43fa988",
+   "id": "ea9255a0394de78ec28f"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    14,
+    3,
+    2,
+    1,
+    2
+   ],
+   "init": [
+    2,
+    0,
+    0
+   ],
+   "tape": "6da7b93bb64fccffc0326c18146d75eb5686d8f2ac49176c113ed45b2c89b83b",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "id": "9142af26f95c65c18608"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    31,
+    3,
+    3,
+    4,
+    8
+   ],
+   "init": [
+    0,
+    22,
+    0
+   ],
+   "tape": "e336448521398ca26db5be913c2fc85e7ae6053ae402ce39cf46f87877c7315c",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "id": "8d5179451ffa7da490e1"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "level": 7,
+   "params": [
+    19,
+    4,
+    [
+     4,
+     -4,
+     8,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    16,
+    0
+   ],
+   "tape": "1a0952ac2580d740a53be8192c39c290dc2d2131acc8e86656a61ce668e6e2ba",
+   "id": "7e62afcdecf52c01f1b0"
+  },
+  {
+   "family": "small_fsm",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "level": 8,
+   "params": [
+    22,
+    1,
+    [
+     2,
+     -4,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "9ed1a2bf47871f2520faf9b43a71334b01614def3b561e699078ecbeaa495fa9",
+   "mealy": [
+    [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   ],
+   "id": "5fe050d501566bf3e03d"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    28,
+    3,
+    2,
+    2,
+    8
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "c80ab13bd58f8c5a7e67d6ceb85139b82de1f97ea4a6558bca0852c9698c0698",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "emissions": [
+    0,
+    2,
+    4,
+    3,
+    1
+   ],
+   "id": "55a5b7dd22f9feaf62bf"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    18,
+    6,
+    2,
+    4,
+    1
+   ],
+   "init": [
+    0,
+    11,
+    0
+   ],
+   "tape": "6fe0d586b9b2040eec03211bf415e41f281f5aa4869d690a3b23064f493f70af",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "id": "fba496d669ebcd7d1da4"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "level": 6,
+   "params": [
+    21,
+    6,
+    [
+     2,
+     -4,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    2,
+    0
+   ],
+   "tape": "4a16a3624267dbc2540ff95e77b6e12df4f26b166c41b8623dc33a380514e109",
+   "id": "4ad625dad21f8f52f5a2"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    26,
+    2,
+    3,
+    1,
+    4
+   ],
+   "init": [
+    0,
+    25,
+    0
+   ],
+   "tape": "4e8e60bb574a7f6cb3ea24650150f2e0f1c166d3772e5ac2d02d9bef160b31b3",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "id": "a2778eab0cb69bb8275a"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    21,
+    2,
+    2,
+    4,
+    7
+   ],
+   "init": [
+    0,
+    12,
+    0
+   ],
+   "tape": "6d39fb3626a23fcc83afa20cf9d646200869b50f095c3dc58aa7d2049fd6ec69",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "id": "a2b86877d3fa96e32e28"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "level": 7,
+   "params": [
+    26,
+    6,
+    [
+     8,
+     -1,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "303c782adccff43f5383803f6f72366c3d0ac068cdc692df312cb969c299911a",
+   "id": "ded3c013f4ca49659637"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    11,
+    5,
+    2,
+    4,
+    1
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "b267c0a69a7b4af8f497f77bf95e427c894d5a32eabf638d0726ff0ee5e92530",
+   "permutation": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "emissions": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "id": "ce9fceddf2dea2c4be2a"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    34,
+    5,
+    3,
+    4,
+    4
+   ],
+   "init": [
+    4,
+    0,
+    0
+   ],
+   "tape": "7d7f477f6425547fdf0ec1e9c168623697cf9047bda22f87a6d6f99077794eea",
+   "permutation": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "id": "006d424e449eeb611470"
+  },
+  {
+   "family": "random_window",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "level": 6,
+   "params": [
+    35,
+    6,
+    [
+     7,
+     -1,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    17,
+    0
+   ],
+   "tape": "c83a928d583118dd8a092f847959d1c6e66c226276ec8fcd4b8a962e9be0d60a",
+   "id": "689161cd9ca7c8954a9d"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "level": 6,
+   "params": [
+    19,
+    4,
+    [
+     2,
+     -3,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    17,
+    0
+   ],
+   "tape": "5e4d32f514561ba334eeaa96bfab294fe8077234ab0e89d0902fec14b5309ee9",
+   "id": "873d271ed742bfc2e910"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "level": 7,
+   "params": [
+    10,
+    4,
+    [
+     8,
+     -2,
+     -4,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    8,
+    0
+   ],
+   "tape": "d7cb776ed3f013c69d950585c64af85a387c914ae5694021df34fd4cbf2e139e",
+   "id": "7eabc1278144050a6123"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "level": 6,
+   "params": [
+    29,
+    1,
+    [
+     4,
+     -6,
+     -6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    19,
+    0
+   ],
+   "tape": "097753298d8230c60723ab29588a1fb529eda9ddadc5dcb30c6e385abac9ede8",
+   "id": "d343acf193c37599c66e"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "level": 7,
+   "params": [
+    20,
+    5,
+    [
+     3,
+     -6,
+     8,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    17,
+    0
+   ],
+   "tape": "611c7460f8e3276f314da49824d401622fb8acfe1a86a130d49029f03d58a527",
+   "id": "76198370c48fff6ffeee"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    33,
+    6,
+    3,
+    2,
+    7
+   ],
+   "init": [
+    7,
+    0,
+    0
+   ],
+   "tape": "4d2eb6179c907d40186cfc490c42e59ffb94975ef3ec5aef02894d24a94e8f6b",
+   "permutation": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "id": "7a11b492a6e91b478123"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    34,
+    2,
+    3,
+    4,
+    5
+   ],
+   "init": [
+    0,
+    15,
+    0
+   ],
+   "tape": "02fb90b110d99db2067ff660d172254dbd7bcf6790d1a3167830ecb4a8fbc544",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "id": "40f7d5dc4ae1031fb819"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    15,
+    2,
+    3,
+    3,
+    8
+   ],
+   "init": [
+    0,
+    9,
+    0
+   ],
+   "tape": "a20ce16f4742ba0098b52f28ad7f4d0d99b3805b958bf7e856fcb710d57749eb",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "id": "df693bbe121b55fbcfb6"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "level": 6,
+   "params": [
+    9,
+    3,
+    [
+     4,
+     -3,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "7309272594e212571055fc28ad48321999b679adbe8a5fc84e500e1f976c11e2",
+   "id": "1da28b1d1d9af710fbb1"
+  },
+  {
+   "family": "random_pulse",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "level": 6,
+   "params": [
+    12,
+    1,
+    [
+     6,
+     -2,
+     -3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "43d9962adeba01d55022d1c22bb3fca555bbca49c42cd9df3f583ddb4534da27",
+   "id": "9ae85a721bdbd45e84a0"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    28,
+    7,
+    3,
+    2,
+    5
+   ],
+   "init": [
+    5,
+    0,
+    0
+   ],
+   "tape": "18854402bc93de2917ae0fc9cdf4ed1a4621a932d70859dd9a1046496a26e9b1",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "id": "9befe6ff44ef1693d8b6"
+  },
+  {
+   "level": 10,
+   "family": "alternate_bounds",
+   "params": [
+    24,
+    3,
+    3,
+    3,
+    2
+   ],
+   "init": [
+    0,
+    23,
+    0
+   ],
+   "tape": "86876fe082d6676caf461e487bd796a82f5bc66c39f38e1cad445ac0d678aff1",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "id": "cdef501a2b6104bdc548"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "level": 7,
+   "params": [
+    25,
+    6,
+    [
+     7,
+     -3,
+     -6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    7,
+    0
+   ],
+   "tape": "bdf3461202009d4278190ba99d8e360e0ed4481ae7d51c2e19b669311bd79154",
+   "id": "10170819a19c5b440a66"
+  },
+  {
+   "level": 9,
+   "family": "affine_mix",
+   "params": [
+    35,
+    4,
+    2,
+    2,
+    3
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "7b558dd5c08fc53313c4bd088a638fcf18708ac2547e4fad826d84e27d67c596",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "id": "1e4df26078bcb18dcebd"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "level": 6,
+   "params": [
+    11,
+    4,
+    [
+     8,
+     -1,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    9,
+    0
+   ],
+   "tape": "df959e1c41bfce5bd9cc45c6f3dccfa9b841d4eaa51a1bcea57650dc0b916aba",
+   "id": "f93415486d3441e2814c"
+  },
+  {
+   "level": 9,
+   "family": "stack",
+   "params": [
+    18,
+    5,
+    3,
+    3,
+    6
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "74a5f37bb138e99ac552a02e0c67c540107cd1b09373fab8f89f49a75c19b6fb",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "emissions": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "id": "d3b67fc86064cccbcd24"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "level": 6,
+   "params": [
+    20,
+    2,
+    [
+     8,
+     -1,
+     6,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    6,
+    0
+   ],
+   "tape": "5d7943fe997084aa4f9ffec9d79960993e1d68a4a5bb1f8cd4562721878168a1",
+   "id": "c502bfc0f99c58350649"
+  },
+  {
+   "family": "timer",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "level": 7,
+   "params": [
+    32,
+    1,
+    [
+     6,
+     -7,
+     -1,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    1,
+    0
+   ],
+   "tape": "11db84cdcac76885fe2338f72734f90c6e5bc69723b3fa6fe126b51d882b8a6d",
+   "id": "922ca4d64c24a4efcc3c"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    30,
+    6,
+    3,
+    1,
+    6
+   ],
+   "init": [
+    0,
+    23,
+    0
+   ],
+   "tape": "8bdd53a5e6d06fd8e97296bffe1b4fbffe2281be70d6b22a96478fc0d6850847",
+   "permutation": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "id": "b9283170e8b4d340bbdf"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    23,
+    6,
+    3,
+    2,
+    8
+   ],
+   "init": [
+    0,
+    9,
+    0
+   ],
+   "tape": "0f9f7dade654b4dd49e6ea936a8edfd35cb447444cf8602a6832c31490062ec5",
+   "permutation": [
+    3,
+    2,
+    0,
+    1
+   ],
+   "id": "43670d1cd1769113af14"
+  },
+  {
+   "family": "double",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "level": 7,
+   "params": [
+    33,
+    2,
+    [
+     5,
+     -3,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    14,
+    0
+   ],
+   "tape": "68cf38d1d3e7e957a7cee7e09a67ac82deac5e71540ca1e47ddf599971e92028",
+   "id": "1063f3333bd744c25aa9"
+  },
+  {
+   "family": "hysteresis",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "level": 7,
+   "params": [
+    30,
+    3,
+    [
+     2,
+     -5,
+     4,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    5,
+    0
+   ],
+   "tape": "d3a7cc369ae5e9fa1bee249c4ea01fee6dac5146e0881dc6065c7306b6c62547",
+   "id": "618316b4f27631d748e4"
+  },
+  {
+   "family": "random_ceiling",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "level": 6,
+   "params": [
+    12,
+    5,
+    [
+     1,
+     -5,
+     3,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    3,
+    0
+   ],
+   "tape": "0475942e7de2535f6c570e2e71ec71d4aeb17922900c475546a9fb9fe5f368ea",
+   "id": "f3f34acb1dd78425c48d"
+  },
+  {
+   "level": 10,
+   "family": "delay_window",
+   "params": [
+    24,
+    4,
+    2,
+    1,
+    3
+   ],
+   "init": [
+    0,
+    18,
+    0
+   ],
+   "tape": "aad0959c0d0839397a508406df00b92b3985145e6b2b00d7c5926c6b3e4f0a4b",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "id": "e2eaee7058ca7ff2258c"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    32,
+    2,
+    2,
+    2,
+    1
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "9e272b5a2ac3e02263f138a8a143a4e5471ce33f043802a8b7b29bef62475435",
+   "permutation": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "id": "55d575122db2bd8194b7"
+  },
+  {
+   "level": 9,
+   "family": "periodic_reset",
+   "params": [
+    19,
+    3,
+    2,
+    2,
+    2
+   ],
+   "init": [
+    2,
+    0,
+    0
+   ],
+   "tape": "f1fc7cdc7ccd5e0c986bdcdf29765ee73795bf2a10ca58dbd05d668fd5d61187",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "id": "334628b00d07285f2e31"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    18,
+    7,
+    2,
+    1,
+    3
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "16a1c1f0dab2205e557ee7300f2979525751e58a7a2351725459846875319afa",
+   "permutation": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "id": "7ec2f8142f04ef790a57"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    15,
+    5,
+    2,
+    2,
+    2
+   ],
+   "init": [
+    0,
+    10,
+    0
+   ],
+   "tape": "be42165edea13f2f5d39830cbb6b2ee7b92f28ff71396bec226d1bd332f60bfe",
+   "permutation": [
+    0,
+    2,
+    3,
+    1
+   ],
+   "id": "0f331e48f42d69385a3c"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    21,
+    6,
+    2,
+    2,
+    7
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "23c0142a70757d7a89bf8099dcc2b6e5a210a2668293f2f15a05d6f8423a5759",
+   "permutation": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "id": "ce80103b7f773089e950"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "level": 6,
+   "params": [
+    23,
+    1,
+    [
+     7,
+     -1,
+     -7,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    15,
+    0
+   ],
+   "tape": "0d3966a3e485845f6e5f4de0dc249f8b4d4a277718655f4599841e6cf5ca1609",
+   "id": "d704db5b47a1103b11b0"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "level": 6,
+   "params": [
+    24,
+    4,
+    [
+     4,
+     -3,
+     0,
+     null
+    ]
+   ],
+   "init": [
+    1,
+    0,
+    0
+   ],
+   "tape": "97e557f742fac7359c07c0082fd5b47ece3e94ecd44cec169a23685f6e9f07f5",
+   "id": "58a50835e7aa87cb529f"
+  },
+  {
+   "family": "random_floor",
+   "permutation": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "level": 6,
+   "params": [
+    24,
+    4,
+    [
+     7,
+     -5,
+     -5,
+     null
+    ]
+   ],
+   "init": [
+    0,
+    14,
+    0
+   ],
+   "tape": "7200ccae53e54bf6af79af8dc59abdb8224c95f264688bf6389f305fb75303d7",
+   "id": "2b5f1e54541732e3a496"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    33,
+    4,
+    2,
+    1,
+    8
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "ae09e0de49356f4294f5cda56c1da986c70a8435986825896bb39f5e8f52e431",
+   "permutation": [
+    3,
+    1,
+    2,
+    0
+   ],
+   "id": "8289087803460914f920"
+  },
+  {
+   "level": 9,
+   "family": "conditional_read",
+   "params": [
+    33,
+    4,
+    3,
+    1,
+    6
+   ],
+   "init": [
+    0,
+    18,
+    0
+   ],
+   "tape": "87c612bf1482c68722c169fd50e0bdc8b451795e42aa839960e3019668d52e5a",
+   "permutation": [
+    2,
+    0,
+    1,
+    3
+   ],
+   "id": "9701f7fb704629efee79"
+  },
+  {
+   "level": 10,
+   "family": "two_rates",
+   "params": [
+    12,
+    5,
+    3,
+    3,
+    5
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "1578a38f5a7379063d8a9ced215e09b1e43b56547b9c22ee7ed55f143c6bec45",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "id": "ff01316549537d3b67e6"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    23,
+    7,
+    3,
+    2,
+    2
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "c0ea8000b0a73df316f88ef94ac29300dffa7bb91572469f5222bb31db931f90",
+   "permutation": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "id": "ca30fa6e3d1c0fd883a7"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    11,
+    2,
+    2,
+    4,
+    2
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "3b61762d2dd05cdefdf867042b9bce30eb2f8181121dee7094cadf5bf74d69ed",
+   "permutation": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "id": "6f8f45287da34c164605"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    15,
+    3,
+    2,
+    1,
+    6
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "8d0f989fd5cbc966b97e550b8d7efb8577ae8c3e9ebb19fd5b7b43f2c63aeaba",
+   "permutation": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "id": "9a4ddbddf00d00b80f35"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    31,
+    7,
+    2,
+    1,
+    1
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "3f2c96dfbe5bc5a13e158b24004b34e10f36915678ebd5e8000947cfcfa1cde0",
+   "permutation": [
+    1,
+    0,
+    2,
+    3
+   ],
+   "id": "dbfd4b6b88fa13145693"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    36,
+    4,
+    3,
+    3,
+    4
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "bc69f30a06213137ada2bb6f58b391fb9df379bb05c9568097547ae128c5d598",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "id": "8dcb8057c1b5eb6dc695"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    20,
+    6,
+    3,
+    3,
+    8
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "e0024b9ffb46c69559c09db1440509cefbe0977386072ff5e979be80bea267cb",
+   "permutation": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "id": "a507a661277fce542f31"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    32,
+    2,
+    2,
+    1,
+    3
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "91801fdcb3b0d3bb9d8eda445f55b3d16e37374279a6d1c3f1352ff6977c160d",
+   "permutation": [
+    2,
+    1,
+    3,
+    0
+   ],
+   "id": "a60e0b90c05b873d4ebe"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    17,
+    4,
+    2,
+    3,
+    3
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "6f22f9e7f00d1e85930906dc03e12bc6eeaf6793b41dbacb1355dbfb569d48c8",
+   "permutation": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "id": "225f2c98f984fb6e740d"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    22,
+    2,
+    2,
+    2,
+    6
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "930f2b8f0a890ece66754dee62f7a18c4927389dae53f583b791fa7b22f57b09",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "id": "9ebd89151864ec91f7f3"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    33,
+    2,
+    2,
+    1,
+    7
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "b701d3e79c95cbfbe07ce8e0f68911980e529624d1b7cc8775dd390ec9b414b4",
+   "permutation": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "id": "64e11da76ffe30a36742"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    29,
+    2,
+    2,
+    4,
+    4
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "7275f160edec55aa0e2e78800e20d43fc8af39060577c75496a3ca9b940694c6",
+   "permutation": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "id": "e4b4b8cad82f1bf456d6"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    29,
+    3,
+    2,
+    4,
+    3
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "671869ba8b265ab8884aad1dd75492b831874569c9b480f891982ccee47e5ca8",
+   "permutation": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "id": "6ffbca3183d1bbbed0a3"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    28,
+    5,
+    3,
+    4,
+    8
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "cce3578bddc2f3122bb326e5dd8d1d908c79b3e3156056e66c0079db2822c65e",
+   "permutation": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "id": "3f2cc2b187909651243b"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    12,
+    7,
+    3,
+    3,
+    5
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "b2480c6fbf087ec1c68ff95843f0f7174fb281ec6cf7f36001a85e503e1f2a21",
+   "permutation": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "id": "9a9cf98a0650eb41e2fd"
+  },
+  {
+   "level": 10,
+   "family": "cooldown_latch",
+   "params": [
+    18,
+    3,
+    3,
+    2,
+    7
+   ],
+   "init": [
+    0,
+    0,
+    0
+   ],
+   "tape": "7565403f783aeb15c39b19d979a57984451d80953c4f7fac5a5876ad3861b105",
+   "permutation": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "id": "0fc97b6d2402ee41ca6a"
+  }
+ ]
+}

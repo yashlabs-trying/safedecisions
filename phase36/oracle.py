@@ -38,7 +38,7 @@ def decode36(desc,init):
         return (istart,0),step
     return decode34(tuple(desc) if isinstance(desc,list) else desc,init)
 
-def is_equiv36(world,desc,truth,tapes,max_pairs=50000):
+def is_equiv36(world,desc,truth,tapes,max_pairs=50000,tickfn=None):
     try: mem,step=decode36(desc,world['init'][0])
     except Exception: return False,False
     for tape,yy in zip(tapes,truth):
@@ -53,7 +53,7 @@ def is_equiv36(world,desc,truth,tapes,max_pairs=50000):
     while q:
         real,mm=q.popleft()
         for a in range(4):
-            rn=worlds.tick(world,real,a); z=step(mm,a)
+            rn=(tickfn or worlds.tick)(world,real,a); z=step(mm,a)
             if z is None: return False,False
             nm,out=z
             if out!=rn[0] or not (isinstance(out,int) and 0<=out<2**53): return False,False

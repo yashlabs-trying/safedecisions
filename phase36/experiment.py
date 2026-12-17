@@ -25,8 +25,17 @@ def _traj_bad(preds,truth,h=80):
 def _job(args):
     world,subset,manifest_hash,impl_hash,config_hash=args
     try:
-        tapes=worlds.W.tapes(world); truth=[worlds.trace(world,t) for t in tapes]
-        envA,resA,cpuA=run_baseline_active(world)
+        from phase32.experiment import _late_pair_tick
+        tickfn=_late_pair_tick if world.get('phase32_control') else None
+        tapes=worlds.W.tapes(world)
+        if tickfn is None: truth=[worlds.trace(world,t) for t in tapes]
+        else:
+            truth=[]
+            for t in tapes:
+                z=tuple(world['init']); ys=[]
+                for a in t: z=tickfn(world,z,a); ys.append(z[0])
+                truth.append(ys)
+        envA,resA,cpuA=run_baseline_active(world,tickfn=tickfn)
         rows={}
         for arm in ('A','D'):
             t0=time.process_time()
@@ -34,13 +43,13 @@ def _job(args):
                 orig=E34.build_pool
                 def patched(tree,**kw): return build_pool36(tree)
                 E34.build_pool=patched
-                try: r=run_selector(world,'repeated',baseline=(envA,resA,cpuA))
+                try: r=run_selector(world,'repeated',tickfn=tickfn,baseline=(envA,resA,cpuA))
                 finally: E34.build_pool=orig
             else:
-                r=run_selector(world,'repeated',baseline=(envA,resA,cpuA))
+                r=run_selector(world,'repeated',tickfn=tickfn,baseline=(envA,resA,cpuA))
             sel=r['selected']; preds=r['preds']; pool=r['pool']; tree=r['tree']
             correct=False; unres=False
-            if sel is not None: correct,unres=is_equiv36(world,sel[2],truth,tapes)
+            if sel is not None: correct,unres=is_equiv36(world,sel[2],truth,tapes,tickfn=tickfn)
             cpu=cpuA+r['stats']['cpu_s']
             rows[arm]={'world_id':world['id'],'family':world['family'],'subset':subset,'arm':arm,'manifest_hash':manifest_hash,'impl_hash':impl_hash,'config_hash':config_hash,
                        'status':'PROVISIONAL' if sel else 'UNKNOWN','selected_descriptor':sel[2] if sel else None,'selected_correct':bool(correct),'selected_unresolved':bool(unres),

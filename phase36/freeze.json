@@ -2,7 +2,7 @@
   "phase": 36,
   "base_commit": "3436eed",
   "branch": "research/phase36-rule-discovery-expansion",
-  "frozen_commit": "pending",
+  "frozen_commit": "868c6ab",
   "fresh_seeds": [
     "phase36-fresh-mixed-v1",
     "phase36-fresh-mixed-v2",
@@ -89,5 +89,10 @@
     "phase36/rules.py": "cf604581e668dfe5ebca944c310fa8f99c7ae1c466e2927ac2b5be46a273f13f",
     "phase36/transfer.py": "207e853135914e75a121fcea13522cef355a4db1aa92686c39c0e2086717cce3"
   },
-  "note": "Frozen before fresh generation; Phase34 selector/prediction/action budget/evaluator unchanged; new candidate pool builder only."
+  "note": "Frozen before fresh generation; Phase34 selector/prediction/action budget/evaluator unchanged; new candidate pool builder only.",
+  "post_freeze_fixes": [
+    "oracle.is_equiv36 tickfn and experiment late-control tickfn plumbing",
+    "diagBC/analyze reporting scripts"
+  ],
+  "core_rules_hashes_valid": false
 }
