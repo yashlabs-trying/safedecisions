@@ -1,0 +1,267 @@
+{
+ "initial_grid_objects": {},
+ "first_exploration_transition": {
+  "step": 1,
+  "agent_action": "left",
+  "runner_text": "left",
+  "stacked_frames": 8,
+  "first_vs_last_grid_equal": true,
+  "changed_cells": [
+   [
+    7,
+    3,
+    "<empty>",
+    "blue"
+   ],
+   [
+    7,
+    4,
+    "blue",
+    "<empty>"
+   ],
+   [
+    8,
+    3,
+    "<empty>",
+    "blue"
+   ],
+   [
+    8,
+    4,
+    "blue",
+    "<empty>"
+   ]
+  ],
+  "before_hash": "15101c801856e3fed7e08bd1244a8b099a1216269c5164b1de0358547615ec89",
+  "after_hash": "2f77baaf3198afebef79cf915727dcd72c77d7eecf80403f2fd7e4ffbe45b38a",
+  "selective_rule_matches": true
+ },
+ "first_witness": {
+  "evidence_index": 0,
+  "frame_step": 1,
+  "public_world_action": "left",
+  "row": 7,
+  "col": 6,
+  "predicted_color": "red",
+  "observed_color": "<empty>",
+  "candidate_rule": "left:move(0, -1)/stay;right:move(0, 1)/stay;up:move(-2, 0)/stay;down:move(2, 0)/stay;click/identity/None/()",
+  "predicted_grid_changed_cells_vs_observed": [
+   [
+    7,
+    6,
+    "<empty>",
+    "red"
+   ],
+   [
+    7,
+    7,
+    "red",
+    "<empty>"
+   ],
+   [
+    8,
+    6,
+    "<empty>",
+    "red"
+   ],
+   [
+    8,
+    7,
+    "red",
+    "<empty>"
+   ]
+  ]
+ },
+ "candidate_counts": {
+  "nominal_without_cap": 512,
+  "nominal_survivors": 0,
+  "nominal_eliminations": 512,
+  "cap_MAX_CANDIDATES": 256,
+  "capped_candidate_list": 256,
+  "capped_eliminations": 256,
+  "capped_survivors": 0,
+  "first_failure_index_distribution": {
+   "0": 256
+  },
+  "per_evidence": [
+   {
+    "evidence_index": 0,
+    "action": "left",
+    "candidates_entering": 256,
+    "candidates_surviving": 0,
+    "reason": "all candidates move red/static object incorrectly"
+   },
+   {
+    "evidence_index": 1,
+    "action": "right",
+    "candidates_entering": 0,
+    "candidates_surviving": 0,
+    "reason": "no candidates left from evidence index0"
+   },
+   {
+    "evidence_index": 2,
+    "action": "up",
+    "candidates_entering": 0,
+    "candidates_surviving": 0,
+    "reason": "no candidates left from evidence index0"
+   },
+   {
+    "evidence_index": 3,
+    "action": "down",
+    "candidates_entering": 0,
+    "candidates_surviving": 0,
+    "reason": "no candidates left from evidence index0"
+   },
+   {
+    "evidence_index": 4,
+    "action": "click(3,7)",
+    "candidates_entering": 0,
+    "candidates_surviving": 0,
+    "reason": "no candidates left from evidence index0"
+   },
+   {
+    "evidence_index": 5,
+    "action": "click(8,2)",
+    "candidates_entering": 0,
+    "candidates_surviving": 0,
+    "reason": "no candidates left from evidence index0"
+   },
+   {
+    "evidence_index": 6,
+    "action": "left",
+    "candidates_entering": 0,
+    "candidates_surviving": 0,
+    "reason": "no candidates left from evidence index0"
+   },
+   {
+    "evidence_index": 7,
+    "action": "right",
+    "candidates_entering": 0,
+    "candidates_surviving": 0,
+    "reason": "no candidates left from evidence index0"
+   },
+   {
+    "evidence_index": 8,
+    "action": "up",
+    "candidates_entering": 0,
+    "candidates_surviving": 0,
+    "reason": "no candidates left from evidence index0"
+   },
+   {
+    "evidence_index": 9,
+    "action": "down",
+    "candidates_entering": 0,
+    "candidates_surviving": 0,
+    "reason": "no candidates left from evidence index0"
+   }
+  ],
+  "meaning_of_256": "256 = candidates retained in learner.candidates after product-generation cap MAX_CANDIDATES=256 (nominal product 512 truncated); all 256 were actually evaluated on evidence in fit(); none survived."
+ },
+ "selective_diagnostic": {
+  "rule": "selective_color=blue;deltas={'down': (1, 0), 'left': (0, -1), 'right': (0, 1), 'up': (-1, 0)};boundary=stay;click=identity",
+  "step_matches_visible": [
+   {
+    "frame": 0,
+    "matches": true
+   },
+   {
+    "frame": 1,
+    "visible_cells": 256,
+    "matches": true,
+    "mismatches": []
+   },
+   {
+    "frame": 2,
+    "visible_cells": 256,
+    "matches": true,
+    "mismatches": []
+   },
+   {
+    "frame": 3,
+    "visible_cells": 256,
+    "matches": true,
+    "mismatches": []
+   },
+   {
+    "frame": 4,
+    "visible_cells": 256,
+    "matches": true,
+    "mismatches": []
+   },
+   {
+    "frame": 5,
+    "visible_cells": 256,
+    "matches": true,
+    "mismatches": []
+   },
+   {
+    "frame": 6,
+    "visible_cells": 256,
+    "matches": true,
+    "mismatches": []
+   },
+   {
+    "frame": 7,
+    "visible_cells": 256,
+    "matches": true,
+    "mismatches": []
+   },
+   {
+    "frame": 8,
+    "visible_cells": 244,
+    "matches": true,
+    "mismatches": []
+   },
+   {
+    "frame": 9,
+    "visible_cells": 244,
+    "matches": true,
+    "mismatches": []
+   },
+   {
+    "frame": 10,
+    "visible_cells": 244,
+    "matches": true,
+    "mismatches": []
+   },
+   {
+    "frame": 11,
+    "visible_cells": 244,
+    "matches": true,
+    "mismatches": []
+   }
+  ],
+  "predicted_choice": 1,
+  "predicted_choice_matching": [
+   1
+  ],
+  "mask_bbox": [
+   6,
+   9,
+   5,
+   7
+  ],
+  "final_predicted_grid_objects": {
+   "blue": [
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "red": [
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ]
+   ]
+  }
+ }
+}
