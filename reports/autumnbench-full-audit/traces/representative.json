@@ -1,0 +1,452 @@
+{
+ "schema": "autumnbench_full_audit_representative_traces_v1",
+ "supported_success_official60": {
+  "occurred": false,
+  "note": "No official scored success (full or partial) among60 public tasks; synthetic protocol qualification has automatic-learner prediction success and planning/CD submission paths14/14 (raw/synthetic_protocol_qualification.json)."
+ },
+ "scored_wrong_answer_mfp": {
+  "occurred": true,
+  "task_id": "6AM85",
+  "trace": {
+   "task": {
+    "task_id": "6AM85",
+    "program": "ADA85",
+    "world": "ADA85",
+    "family": "masked_frame_prediction",
+    "manifest_index": 9,
+    "outcome": "submitted_negative",
+    "reward": -1.0,
+    "scored": true,
+    "official_reward_csv": -1.0,
+    "submission": "choose_option_1",
+    "reason": "unique_choice",
+    "family_gap": null,
+    "first_decisive_event": "submitted_identity_rule",
+    "primary_cause": "two zero-movement/identity-ish candidates matched exploration and selected wrong choice (copy/last-visible control fails; no dynamics learned)",
+    "confidence": "high",
+    "mfp_candidates": 2,
+    "mfp_survivors": 2,
+    "mfp_eliminations": 0,
+    "mfp_prediction_status": "SELECTED",
+    "mfp_prediction_reason": null,
+    "wall_s": 0.6139,
+    "cpu_s": 0.61,
+    "peak_rss_bytes_macos": 149438464,
+    "startup_s": 0.5812,
+    "exploration_s": 0.025,
+    "test_inference_s": 0.0076,
+    "trace_dir": "/Users/harshvardhansinghshekhawat/autumnbench-audit-verifier/reports/autumnbench-full-audit/raw/full_public_v2/task_6AM85_masked_frame_prediction_t0"
+   },
+   "files": {
+    "prediction_record.json": {
+     "task_id": "ADA85",
+     "family": "masked_frame_prediction",
+     "n_frames": 43,
+     "n_actions": 42,
+     "typed_actions": [
+      "noop",
+      "click 0 10",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "click 0 0",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "click 0 10",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "click 0 0",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "noop"
+     ],
+     "candidate_count": 2,
+     "survivors": 2,
+     "eliminations": 0,
+     "prediction": {
+      "status": "SELECTED",
+      "choice": 1,
+      "competing_explanations": [
+       {
+        "candidate": "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/identity/None/()",
+        "matching_choices": [
+         1
+        ],
+        "predicted_hash": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+       },
+       {
+        "candidate": "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/map_default/None/()",
+        "matching_choices": [
+         1
+        ],
+        "predicted_hash": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+       }
+      ],
+      "eliminated": []
+     },
+     "available_choices": [
+      "step",
+      "rewind",
+      "choose_option_0",
+      "choose_option_1",
+      "choose_option_2",
+      "choose_option_3",
+      "choose_option_4",
+      "choose_option_5"
+     ],
+     "recorded_epoch": 1797517002.211686
+    },
+    "adapter_outcome.json": {
+     "status": "submitted",
+     "family_gap": null,
+     "submission": "choose_option_1",
+     "reason": "unique_choice",
+     "evidence": {
+      "status": "SELECTED",
+      "choice": 1,
+      "competing_explanations": [
+       {
+        "candidate": "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/identity/None/()",
+        "matching_choices": [
+         1
+        ],
+        "predicted_hash": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+       },
+       {
+        "candidate": "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/map_default/None/()",
+        "matching_choices": [
+         1
+        ],
+        "predicted_hash": "49381cbcfc7a80c06355929e8b95737a93a075d4329b6b973528990c3ad5fd2f"
+       }
+      ],
+      "eliminated": []
+     },
+     "reward": -1.0,
+     "scored": true,
+     "episode_success": false,
+     "num_steps": 54,
+     "explore_actions": 11,
+     "mfp_steps": 42,
+     "mfp_frames": 43,
+     "resets": 0,
+     "phase_changes": 0,
+     "submissions": 1,
+     "elapsed": 0.03262686729431152
+    }
+   }
+  },
+  "note": "Automatic learner selected identity/no-movement candidate family; both surviving candidates predicted identical choice1; official MFP reward -1 (copy/last-visible-like control wrong)."
+ },
+ "scored_zero_planning": {
+  "occurred": true,
+  "task_id": "2MF5W",
+  "trace": {
+   "task": {
+    "task_id": "2MF5W",
+    "program": "QQM74",
+    "world": "QQM74",
+    "family": "planning",
+    "manifest_index": 1,
+    "outcome": "submitted_zero",
+    "reward": 0.0,
+    "scored": true,
+    "official_reward_csv": 0.0,
+    "submission": "quit",
+    "reason": "no_planning_solver_quit_zero",
+    "family_gap": "planning_no_learned_solver_minimal_protocol_policy",
+    "first_decisive_event": "planning_test_phase_reached",
+    "primary_cause": "no learned planning solver; minimal legal noop+quit policy yields official zero",
+    "confidence": "high",
+    "mfp_candidates": null,
+    "mfp_survivors": null,
+    "mfp_eliminations": null,
+    "mfp_prediction_status": null,
+    "mfp_prediction_reason": null,
+    "wall_s": 0.6035,
+    "cpu_s": 0.5992,
+    "peak_rss_bytes_macos": 149012480,
+    "startup_s": 0.5808,
+    "exploration_s": 0.0182,
+    "test_inference_s": 0.0043,
+    "trace_dir": "/Users/harshvardhansinghshekhawat/autumnbench-audit-verifier/reports/autumnbench-full-audit/raw/full_public_v2/task_2MF5W_planning_t0"
+   },
+   "files": {
+    "adapter_outcome.json": {
+     "status": "submitted",
+     "family_gap": "planning_no_learned_solver_minimal_protocol_policy",
+     "submission": "quit",
+     "reason": "no_planning_solver_quit_zero",
+     "reward": 0.0,
+     "scored": true,
+     "episode_success": false,
+     "num_steps": 13,
+     "explore_actions": 12,
+     "mfp_steps": 0,
+     "mfp_frames": 0,
+     "resets": 0,
+     "phase_changes": 1,
+     "submissions": 1,
+     "elapsed": 0.022639751434326172
+    }
+   }
+  },
+  "note": "No planning solver; protocol legal noop then quit; official reward0."
+ },
+ "scored_negative_change_detection": {
+  "occurred": true,
+  "task_id": "2RQQE",
+  "trace": {
+   "task": {
+    "task_id": "2RQQE",
+    "program": "DQ8GC",
+    "world": "DQ8GC",
+    "family": "change_detection",
+    "manifest_index": 2,
+    "outcome": "submitted_negative",
+    "reward": -1.0,
+    "scored": true,
+    "official_reward_csv": -1.0,
+    "submission": "Submit choice",
+    "reason": "naive_frame0_after_wait",
+    "family_gap": "change_detection_no_learned_solver_minimal_protocol_policy",
+    "first_decisive_event": "change_detection_test_phase_reached",
+    "primary_cause": "no learned CD solver; naive wait3+I found change+choose_frame_0+Submit scored -1",
+    "confidence": "high",
+    "mfp_candidates": null,
+    "mfp_survivors": null,
+    "mfp_eliminations": null,
+    "mfp_prediction_status": null,
+    "mfp_prediction_reason": null,
+    "wall_s": 0.6528,
+    "cpu_s": 0.6312,
+    "peak_rss_bytes_macos": 149012480,
+    "startup_s": 0.5994,
+    "exploration_s": 0.045,
+    "test_inference_s": 0.0083,
+    "trace_dir": "/Users/harshvardhansinghshekhawat/autumnbench-audit-verifier/reports/autumnbench-full-audit/raw/full_public_v2/task_2RQQE_change_detection_t0"
+   },
+   "files": {
+    "adapter_outcome.json": {
+     "status": "submitted",
+     "family_gap": "change_detection_no_learned_solver_minimal_protocol_policy",
+     "submission": "Submit choice",
+     "reason": "naive_frame0_after_wait",
+     "reward": -1.0,
+     "scored": true,
+     "episode_success": false,
+     "num_steps": 17,
+     "explore_actions": 14,
+     "mfp_steps": 0,
+     "mfp_frames": 0,
+     "resets": 0,
+     "phase_changes": 1,
+     "submissions": 1,
+     "elapsed": 0.05337882041931152
+    }
+   }
+  },
+  "note": "No CD solver; naive wait3 noop -> I found the change! -> choose_frame_0 -> Submit choice; official reward -1."
+ },
+ "partial_credit": {
+  "occurred": false,
+  "note": "No partial-credit reward occurred in public60."
+ },
+ "abstention_unknown": {
+  "occurred": true,
+  "task_id": "2ARJ7",
+  "trace": {
+   "task": {
+    "task_id": "2ARJ7",
+    "program": "7WWW9",
+    "world": "7WWW9",
+    "family": "masked_frame_prediction",
+    "manifest_index": 0,
+    "outcome": "unknown_no_submission",
+    "reward": null,
+    "scored": false,
+    "official_reward_csv": 0.0,
+    "submission": null,
+    "reason": "learner_returned_UNKNOWN",
+    "family_gap": "mfp_grid_learner_cannot_represent_world",
+    "first_decisive_event": "exploration_fit_eliminated_all_256",
+    "primary_cause": "all capped/generated movement+click rules contradicted by exploration transitions (multi-object/static or complex dynamics; pilot replay supports static-object shift mismatch)",
+    "confidence": "medium (exact evidence index not instrumented per task)",
+    "mfp_candidates": 256,
+    "mfp_survivors": 0,
+    "mfp_eliminations": 256,
+    "mfp_prediction_status": "UNKNOWN",
+    "mfp_prediction_reason": "no_candidate_fits_unmasked_final",
+    "wall_s": 0.6549,
+    "cpu_s": 0.651,
+    "peak_rss_bytes_macos": 149012480,
+    "startup_s": 0.5804,
+    "exploration_s": 0.0482,
+    "test_inference_s": 0.0261,
+    "trace_dir": "/Users/harshvardhansinghshekhawat/autumnbench-audit-verifier/reports/autumnbench-full-audit/raw/full_public_v2/task_2ARJ7_masked_frame_prediction_t0"
+   },
+   "files": {
+    "prediction_record.json": {
+     "task_id": "7WWW9",
+     "family": "masked_frame_prediction",
+     "n_frames": 12,
+     "n_actions": 11,
+     "typed_actions": [
+      "noop",
+      "noop",
+      "noop",
+      "noop",
+      "right",
+      "noop",
+      "noop",
+      "noop",
+      "up",
+      "noop",
+      "noop"
+     ],
+     "candidate_count": 256,
+     "survivors": 0,
+     "eliminations": 256,
+     "prediction": {
+      "status": "UNKNOWN",
+      "reason": "no_candidate_fits_unmasked_final",
+      "competing_explanations": [],
+      "eliminated": [],
+      "predicted_choices": []
+     },
+     "available_choices": [
+      "step",
+      "rewind",
+      "choose_option_0",
+      "choose_option_1",
+      "choose_option_2",
+      "choose_option_3",
+      "choose_option_4",
+      "choose_option_5"
+     ],
+     "recorded_epoch": 1797516996.41671
+    },
+    "adapter_outcome.json": {
+     "status": "UNKNOWN",
+     "family_gap": "mfp_grid_learner_cannot_represent_world",
+     "submission": null,
+     "reason": "learner_returned_UNKNOWN",
+     "evidence": {
+      "task_id": "7WWW9",
+      "family": "masked_frame_prediction",
+      "n_frames": 12,
+      "n_actions": 11,
+      "typed_actions": [
+       "noop",
+       "noop",
+       "noop",
+       "noop",
+       "right",
+       "noop",
+       "noop",
+       "noop",
+       "up",
+       "noop",
+       "noop"
+      ],
+      "candidate_count": 256,
+      "survivors": 0,
+      "eliminations": 256,
+      "prediction": {
+       "status": "UNKNOWN",
+       "reason": "no_candidate_fits_unmasked_final",
+       "competing_explanations": [],
+       "eliminated": [],
+       "predicted_choices": []
+      },
+      "available_choices": [
+       "step",
+       "rewind",
+       "choose_option_0",
+       "choose_option_1",
+       "choose_option_2",
+       "choose_option_3",
+       "choose_option_4",
+       "choose_option_5"
+      ],
+      "recorded_epoch": 1797516996.41671
+     }
+    }
+   }
+  },
+  "note": "Exposed pilot: learner UNKNOWN at masked prediction (256 candidates/0 survivors); no submission; unscored."
+ },
+ "runtime_failure": {
+  "v2_occurred": false,
+  "v2_attempts_failures": 0,
+  "v2_timeouts": 0,
+  "note": "Repaired v2 had zero timeouts/crashes/infrastructure failures; all60 completed in isolated runner subprocesses. Systematic v1 failure preserved: relative task/output paths bound to official runner cwd made all60 rows infrastructure_failure before outcomes; 79.8s run preserved as run v1; corrected absolute paths gave new run ID full_public_v2.",
+  "v1_example_task": {
+   "task_id": "2ARJ7",
+   "program": "7WWW9",
+   "family": "masked_frame_prediction",
+   "manifest_index": 0,
+   "trial": 0,
+   "manifest_hash": "d3895f6ae8f59d3ecea7226b5a37679bccc80d4e8172a5dfdacb96ad4c335f52",
+   "impl_hash": "b6989d953c14d08ce665a91d34828039eaa09651ccaea74a4c5ea2c46f10f43e",
+   "config_hash": "792c7929e77fccdf55f756dc62d0c305ce6c90ee8ec0547ec97e039b09af6019",
+   "status": "infrastructure_failure",
+   "category": "infrastructure_failure",
+   "reward": null,
+   "scored": false,
+   "official_reward_csv": null,
+   "rc": 0,
+   "timed_out": false,
+   "error": null,
+   "wall_s": 0.6052,
+   "cpu_s": 0.6005,
+   "peak_rss_kb": 150831104,
+   "outcome": null,
+   "adapter_event_count": 0,
+   "events_epochs": [],
+   "task_dir": "reports/autumnbench-full-audit/raw/full_public_v1/task_2ARJ7_masked_frame_prediction_t0",
+   "cmd": [
+    "/Users/harshvardhansinghshekhawat/autumnbench-pilot/venv/bin/python",
+    "-m",
+    "python_examples.autumnbench.run_no_server",
+    "agent=autumn_full_audit_adapter",
+    "envs=[7WWW9]",
+    "task_name=mfp",
+    "data_dir=/Users/harshvardhansinghshekhawat/autumnbench-pilot/python_examples/autumnbench/example_benchmark",
+    "output_csv=reports/autumnbench-full-audit/raw/full_public_v1/task_2ARJ7_masked_frame_prediction_t0/results.csv",
+    "logging_path=reports/autumnbench-full-audit/raw/full_public_v1/task_2ARJ7_masked_frame_prediction_t0/logs",
+    "max_interaction_steps=200",
+    "render_mode=text",
+    "seed=0",
+    "hydra.run.dir=reports/autumnbench-full-audit/raw/full_public_v1/task_2ARJ7_masked_frame_prediction_t0/hydra_run"
+   ]
+  }
+ }
+}
