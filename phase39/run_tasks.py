@@ -41,9 +41,9 @@ def classify(rc,timed_out,outcome,reward,results_exists):
         return 'submitted_negative',True,reward
     return 'unsupported_interface',False,None
 def run_one(task,trial,outdir,manifest_hash,ih,ch,timeout):
-    tdir=outdir/f"task_{task['task_id']}_{task['family']}_t{trial}"; tdir.mkdir(parents=True,exist_ok=True); (tdir/'logs').mkdir(exist_ok=True)
+    outdir=Path(outdir).resolve(); tdir=(outdir/f"task_{task['task_id']}_{task['family']}_t{trial}").resolve(); tdir.mkdir(parents=True,exist_ok=True); (tdir/'logs').mkdir(exist_ok=True)
     launch=time.time(); env=os.environ.copy(); env.update({'PHASE39_TASK_DIR':str(tdir),'AUTUMN_TASK_START_EPOCH':str(launch),'PYTHONPATH':f"{WORK}:{BENCH}"})
-    cmd=[str(PY),'-m','python_examples.autumnbench.run_no_server','agent=autumn_full_audit_adapter',f"envs=[{task['program']}]",f"task_name={task['family'].replace('masked_frame_prediction','mfp').replace('change_detection','cd')}",f"data_dir={DATA}",f"output_csv={tdir/'results.csv'}",f"logging_path={tdir/'logs'}",'max_interaction_steps=200','render_mode=text','seed=0',f'hydra.run.dir={tdir/"hydra_run"}']
+    cmd=[str(PY),'-m','python_examples.autumnbench.run_no_server','agent=autumn_full_audit_adapter',f"envs=[{task['program']}]",f"task_name={task['family'].replace('masked_frame_prediction','mfp').replace('change_detection','cd')}",f"data_dir={DATA}",f"output_csv={(tdir/'results.csv').resolve()}",f"logging_path={(tdir/'logs').resolve()}",'max_interaction_steps=200','render_mode=text','seed=0',f'hydra.run.dir={(tdir/"hydra_run").resolve()}']
     before_cpu=resource.getrusage(resource.RUSAGE_CHILDREN); rc=None; timed=False; err=None; stdout=stderr=''
     try:
         proc=subprocess.run(cmd,cwd=str(BENCH),env=env,capture_output=True,text=True,timeout=timeout)
@@ -80,7 +80,7 @@ def run_one(task,trial,outdir,manifest_hash,ih,ch,timeout):
     return payload,{'task_id':task['task_id'],'trial':trial,'attempt':0,'rc':rc,'timed_out':timed,'error':err,'wall_s':payload['wall_s'],'cpu_s':payload['cpu_s'],'peak_rss_kb':peak}
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument('--out',type=Path,required=True); ap.add_argument('--timeout',type=float,default=120.0); ap.add_argument('--limit',type=int); ap.add_argument('--only',default=''); args=ap.parse_args()
-    out=args.out; out.mkdir(parents=True,exist_ok=True); db=out/'run.sqlite3'; con=_init(db); tasks,man=load_manifest(); mh=sha(man); ih=impl_hashes(); ihh=sha(ih); cfg=config(); ch=sha(cfg)
+    out=args.out.resolve(); out.mkdir(parents=True,exist_ok=True); db=out/'run.sqlite3'; con=_init(db); tasks,man=load_manifest(); mh=sha(man); ih=impl_hashes(); ihh=sha(ih); cfg=config(); ch=sha(cfg)
     for k,v in [('manifest_hash',mh),('impl_hash',ihh),('impl_hashes',ih),('config_hash',ch),('config',cfg),('available_tasks',60),('expected_full_tasks',129),('unavailable_tasks_not_public',69),('official_commit',OFFICIAL_COMMIT),('manifest_source',str(MANIFEST))]: con.execute('INSERT OR REPLACE INTO meta VALUES(?,?)',(k,json.dumps(v,sort_keys=True)))
     con.commit()
     valid={(tid,tr) for tid,tr,m,im,cf,status in con.execute('SELECT task_id,trial,manifest_hash,impl_hash,config_hash,status FROM tasks') if m==mh and im==ihh and cf==ch and status not in ('timeout','crash','infrastructure_failure')}

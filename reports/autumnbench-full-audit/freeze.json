@@ -87,5 +87,9 @@
     "isolation": "one fresh official runner subprocess and agent state per task"
   },
   "setup_start_epoch": 1797516767.9537325,
-  "note": "Frozen before opening any AutumnBench task; pilot2ARJ7 exposed and included; hidden answer/.sexp accessed only by official environment/scorer, never adapter/learner."
+  "note": "Frozen before opening any AutumnBench task; pilot2ARJ7 exposed and included; hidden answer/.sexp accessed only by official environment/scorer, never adapter/learner.",
+  "run_id_failed_v1": "full_public_v1",
+  "v1_bug": "relative PHASE39_TASK_DIR/output/log paths resolved against official runner cwd; all60 rows infrastructure_failure before outcomes read; preserved as failed run",
+  "run_id_repaired": "full_public_v2",
+  "repaired_change": "runner absolute path resolution only; adapter frozen unchanged"
 }
