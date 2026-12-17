@@ -128,6 +128,7 @@ class Phase37GridAdapterServicer:
                     else: chosen=GridAction.click(0,0)
                 else:
                     self._save_unresolved('no_click_action_available',{'available':names}); raise Phase37Unknown('no_click_action_available')
+            ga=chosen
         self.pending_action=ga; self.plan_i+=1
         runner_text=ga.to_runner(self.current_grid)
         self.explore_actions+=1; self._log('interactive_action',internal_kind=ga.kind,row=ga.row,col=ga.col,runner_text=runner_text,grid_size=[self.current_grid.height,self.current_grid.width],available_actions=names)
