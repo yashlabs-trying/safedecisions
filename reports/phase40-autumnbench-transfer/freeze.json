@@ -1,0 +1,40 @@
+{
+ "phase": 40,
+ "title": "autumnbench-masked-transfer",
+ "branch": "research/phase40-autumnbench-masked-transfer",
+ "base_results_commit": "d36593c",
+ "phase39_frozen_commit": "154b145",
+ "official_runner_commit": "d0d4e9251151778415cc5195c5dfb8296a5ded24",
+ "manifest": "python_examples/autumnbench/example_benchmark/manifest_public.json",
+ "public_mfp_tasks": 20,
+ "pilot_task": "2ARJ7",
+ "arms": {
+  "A": "frozen Phase39 full_adapter / Phase37 GridLearner fixed 10-action plan",
+  "B": "Phase39 Arm C interface bridge fitter/answer policy on identical fixed plan; official runner evaluates submissions (replay-on-identical-trace)",
+  "C": "Phase39 Arm C bridge + legal timing/click probes; max exploration actions 100 including reset/actions"
+ },
+ "max_explore_actions": 100,
+ "max_probes": 3,
+ "max_interaction_steps": 200,
+ "per_task_timeout_s": 180,
+ "seed": 0,
+ "render_mode": "text",
+ "stack_frames": "official default true",
+ "cpu_only": true,
+ "llm_calls": 0,
+ "primary_metric": "official raw point, correct/wrong/abstain, non-pilot correct worlds",
+ "freeze_before_full_run": true,
+ "files_sha256": {
+  "phase40/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "phase40/c_bridge.py": "b3f6ebb9aa38da75bbdaec85f01a7662da14ed2dd41798b740ccbb7964f0a3d5",
+  "phase40/adapter.py": "34d50e53bf4ef03a7206bce721e647ebce487de3c3177cf76c1b61ec288af65f",
+  "phase40/run_tasks.py": "dd9e89794fc8156999f4de47e6da2b6eb8ded6e8c99224270ec269a5d6259447",
+  "phase40/qualify_synthetic.py": "addc6838ee4c85bffa6fd8dd13649c1af1a6d523f1991911dcd17b27a69b91a2",
+  "phase39/full_adapter.py": "1733ff28697e4128ec6d00ecba4f8c2f3b6abc8faf83cec3933138c51b961f1d",
+  "phase37/grid.py": "81b005533968a8f4658e5207480e5815f0a4c139ad4a67190e0e6b922acf77fd",
+  "phase37/learner.py": "9681260f96175f7357188d74c8407542a3cae9144d231588157bb6591d147a7d"
+ },
+ "synthetic_qualification_sha256": "3317b37154199712f193566092eea9a4bf12dd25b22d240fbb5aceda57d6ff19",
+ "bridge_note": "Interface translation adds multi-cell rigid components, global/cell click map scope and marker/timer triggers in new phase40/c_bridge.py; frozen phase39 hashes unchanged. Click-object selection/spawn mechanics remain unsupported and should abstain; any new mechanism follow-up gets a separate run ID.",
+ "official_controller_hook": "autumnbench-pilot evaluation_controller.py adds autumn_phase40_adapter registration only; runner commit unchanged."
+}
