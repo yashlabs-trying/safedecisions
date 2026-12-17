@@ -1,0 +1,252 @@
+{
+ "note": "Representative sealed end2end rows; replay with phase39.experiment.run_arm(arm,world=mode,\"end2end\") after reconstructing world via phase39.toy.generate(fixture,1,seed_offset=seed)[0]. Raw evaluation includes all rows. end2end trace_hash is None because frozen code only populated it in identical mode; replay deterministically by world ID and arm.",
+ "traces": [
+  {
+   "world_id": "timer_9500",
+   "fixture": "timer",
+   "seed": 9500,
+   "arm": "C_coins",
+   "mode": "end2end",
+   "actions_used": 20,
+   "probes": [
+    {
+     "kind": "delayed_push",
+     "actions": 8,
+     "distinct_before": 2,
+     "survivors_after": 4
+    }
+   ],
+   "candidates": 84,
+   "survivors": 4,
+   "paired_success": true,
+   "paired_metrics": {
+    "exact": true,
+    "answered_steps": 20,
+    "wrong_steps": 0,
+    "coverage": 1.0,
+    "error": 0.0,
+    "pred_unique": true,
+    "emitted": 20
+   },
+   "timing_correct": true,
+   "delay_truth_tick": 5,
+   "delay_pred_tick": 5,
+   "false_causal_claim": false,
+   "first_correct_actions": 20,
+   "survivor_descriptions": [
+    "A[C_coins] ctrl=('id', 0) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('id', 1) click=False/{} trig=timer target=2 delay=0 timer=5 sw=None/None",
+    "A[C_coins] ctrl=('id', 0) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'purple') click=False/{} trig=timer target=2 delay=0 timer=5 sw=None/None",
+    "A[C_coins] ctrl=('color', 'blue') deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('id', 1) click=False/{} trig=timer target=2 delay=0 timer=5 sw=None/None",
+    "A[C_coins] ctrl=('color', 'blue') deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'purple') click=False/{} trig=timer target=2 delay=0 timer=5 sw=None/None"
+   ]
+  },
+  {
+   "world_id": "timer_9500",
+   "fixture": "timer",
+   "seed": 9500,
+   "arm": "A_autumnsynth",
+   "mode": "end2end",
+   "actions_used": 12,
+   "probes": [],
+   "candidates": 84,
+   "survivors": 8,
+   "paired_success": false,
+   "paired_metrics": {
+    "exact": false,
+    "answered_steps": 8,
+    "wrong_steps": 0,
+    "coverage": 0.4,
+    "error": 0.0,
+    "pred_unique": false,
+    "emitted": 8
+   },
+   "timing_correct": false,
+   "delay_truth_tick": 5,
+   "delay_pred_tick": null,
+   "false_causal_claim": false,
+   "first_correct_actions": null,
+   "survivor_descriptions": [
+    "A[A_autumnsynth] ctrl=('id', 0) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('id', 1) click=False/{} trig=timer target=2 delay=0 timer=5 sw=None/None",
+    "A[A_autumnsynth] ctrl=('id', 0) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('id', 1) click=False/{} trig=switch target=2 delay=4 timer=0 sw=(3, 3)/('color', 'purple')",
+    "A[A_autumnsynth] ctrl=('id', 0) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'purple') click=False/{} trig=timer target=2 delay=0 timer=5 sw=None/None",
+    "A[A_autumnsynth] ctrl=('id', 0) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'purple') click=False/{} trig=switch target=2 delay=4 timer=0 sw=(3, 3)/('color', 'purple')"
+   ]
+  },
+  {
+   "world_id": "composition_9800",
+   "fixture": "composition",
+   "seed": 9800,
+   "arm": "C_coins",
+   "mode": "end2end",
+   "actions_used": 20,
+   "probes": [
+    {
+     "kind": "delayed_push",
+     "actions": 8,
+     "distinct_before": 2,
+     "survivors_after": 4
+    }
+   ],
+   "candidates": 72,
+   "survivors": 4,
+   "paired_success": true,
+   "paired_metrics": {
+    "exact": true,
+    "answered_steps": 20,
+    "wrong_steps": 0,
+    "coverage": 1.0,
+    "error": 0.0,
+    "pred_unique": true,
+    "emitted": 20
+   },
+   "timing_correct": true,
+   "delay_truth_tick": 3,
+   "delay_pred_tick": 3,
+   "false_causal_claim": null,
+   "first_correct_actions": 20,
+   "survivor_descriptions": [
+    "A[C_coins] ctrl=('id', 1) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('id', 2) click=True/{'off': 'on', 'on': 'off'} trig=switch target=3 delay=2 timer=0 sw=(3, 3)/('color', 'red')",
+    "A[C_coins] ctrl=('id', 1) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'red') click=True/{'off': 'on', 'on': 'off'} trig=switch target=3 delay=2 timer=0 sw=(3, 3)/('color', 'red')",
+    "A[C_coins] ctrl=('color', 'blue') deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('id', 2) click=True/{'off': 'on', 'on': 'off'} trig=switch target=3 delay=2 timer=0 sw=(3, 3)/('color', 'red')",
+    "A[C_coins] ctrl=('color', 'blue') deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'red') click=True/{'off': 'on', 'on': 'off'} trig=switch target=3 delay=2 timer=0 sw=(3, 3)/('color', 'red')"
+   ]
+  },
+  {
+   "world_id": "composition_9800",
+   "fixture": "composition",
+   "seed": 9800,
+   "arm": "A_autumnsynth",
+   "mode": "end2end",
+   "actions_used": 12,
+   "probes": [],
+   "candidates": 144,
+   "survivors": 8,
+   "paired_success": false,
+   "paired_metrics": {
+    "exact": false,
+    "answered_steps": 12,
+    "wrong_steps": 0,
+    "coverage": 0.6,
+    "error": 0.0,
+    "pred_unique": false,
+    "emitted": 12
+   },
+   "timing_correct": true,
+   "delay_truth_tick": 3,
+   "delay_pred_tick": 3,
+   "false_causal_claim": null,
+   "first_correct_actions": null,
+   "survivor_descriptions": [
+    "A[A_autumnsynth] ctrl=('id', 1) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('id', 2) click=True/{'off': 'on', 'on': 'off'} trig=timer target=3 delay=0 timer=3 sw=None/None",
+    "A[A_autumnsynth] ctrl=('id', 1) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('id', 2) click=True/{'off': 'on', 'on': 'off'} trig=switch target=3 delay=2 timer=0 sw=(3, 3)/('color', 'red')",
+    "A[A_autumnsynth] ctrl=('id', 1) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'red') click=True/{'off': 'on', 'on': 'off'} trig=timer target=3 delay=0 timer=3 sw=None/None",
+    "A[A_autumnsynth] ctrl=('id', 1) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'red') click=True/{'off': 'on', 'on': 'off'} trig=switch target=3 delay=2 timer=0 sw=(3, 3)/('color', 'red')"
+   ]
+  },
+  {
+   "world_id": "stochastic_9902",
+   "fixture": "stochastic",
+   "seed": 9902,
+   "arm": "C_coins",
+   "mode": "end2end",
+   "actions_used": 20,
+   "probes": [
+    {
+     "kind": "delayed_push",
+     "actions": 8,
+     "distinct_before": 2,
+     "survivors_after": 4
+    }
+   ],
+   "candidates": 72,
+   "survivors": 4,
+   "paired_success": true,
+   "paired_metrics": {
+    "exact": true,
+    "answered_steps": 20,
+    "wrong_steps": 0,
+    "coverage": 1.0,
+    "error": 0.0,
+    "pred_unique": true,
+    "emitted": 20
+   },
+   "timing_correct": true,
+   "delay_truth_tick": 3,
+   "delay_pred_tick": 3,
+   "false_causal_claim": true,
+   "first_correct_actions": 20,
+   "survivor_descriptions": [
+    "A[C_coins] ctrl=('id', 1) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('id', 2) click=True/{'off': 'on', 'on': 'off'} trig=switch target=3 delay=2 timer=0 sw=(3, 3)/('color', 'purple')",
+    "A[C_coins] ctrl=('id', 1) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'purple') click=True/{'off': 'on', 'on': 'off'} trig=switch target=3 delay=2 timer=0 sw=(3, 3)/('color', 'purple')",
+    "A[C_coins] ctrl=('color', 'cyan') deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('id', 2) click=True/{'off': 'on', 'on': 'off'} trig=switch target=3 delay=2 timer=0 sw=(3, 3)/('color', 'purple')",
+    "A[C_coins] ctrl=('color', 'cyan') deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'purple') click=True/{'off': 'on', 'on': 'off'} trig=switch target=3 delay=2 timer=0 sw=(3, 3)/('color', 'purple')"
+   ]
+  },
+  {
+   "world_id": "stochastic_9900",
+   "fixture": "stochastic",
+   "seed": 9900,
+   "arm": "B_relational",
+   "mode": "end2end",
+   "actions_used": 23,
+   "probes": [
+    {
+     "kind": "no_contact_wait",
+     "actions": 11,
+     "distinct_before": 2,
+     "survivors_after": 4
+    }
+   ],
+   "candidates": 144,
+   "survivors": 4,
+   "paired_success": true,
+   "paired_metrics": {
+    "exact": true,
+    "answered_steps": 20,
+    "wrong_steps": 0,
+    "coverage": 1.0,
+    "error": 0.0,
+    "pred_unique": true,
+    "emitted": 20
+   },
+   "timing_correct": true,
+   "delay_truth_tick": 2,
+   "delay_pred_tick": 2,
+   "false_causal_claim": true,
+   "first_correct_actions": 23,
+   "survivor_descriptions": [
+    "A[B_relational] ctrl=('id', 1) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('id', 2) click=True/{'off': 'on'} trig=switch target=3 delay=1 timer=0 sw=(3, 3)/('color', 'red')",
+    "A[B_relational] ctrl=('id', 1) deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'red') click=True/{'off': 'on'} trig=switch target=3 delay=1 timer=0 sw=(3, 3)/('color', 'red')",
+    "A[B_relational] ctrl=('color', 'teal') deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('id', 2) click=True/{'off': 'on'} trig=switch target=3 delay=1 timer=0 sw=(3, 3)/('color', 'red')",
+    "A[B_relational] ctrl=('color', 'teal') deltas={'right': (0, 1), 'left': (0, -1), 'up': (-1, 0), 'down': (1, 0)} push=('color', 'red') click=True/{'off': 'on'} trig=switch target=3 delay=1 timer=0 sw=(3, 3)/('color', 'red')"
+   ]
+  },
+  {
+   "world_id": "stochastic_9901",
+   "fixture": "stochastic",
+   "seed": 9901,
+   "arm": "C_coins",
+   "mode": "end2end",
+   "actions_used": 12,
+   "probes": [],
+   "candidates": 144,
+   "survivors": 0,
+   "paired_success": false,
+   "paired_metrics": {
+    "exact": false,
+    "answered_steps": 0,
+    "wrong_steps": 0,
+    "coverage": 0.0,
+    "error": null,
+    "pred_unique": false,
+    "emitted": 0
+   },
+   "timing_correct": false,
+   "delay_truth_tick": 3,
+   "delay_pred_tick": null,
+   "false_causal_claim": false,
+   "first_correct_actions": null,
+   "survivor_descriptions": []
+  }
+ ]
+}

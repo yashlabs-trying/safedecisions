@@ -1,54 +1,67 @@
 {
-  "phase": 39,
-  "title": "object-interaction-discovery",
-  "base_commit": "e590b5e",
-  "branch": "research/phase39-object-interaction-discovery",
-  "frozen_commit": "pending",
-  "phase37_frozen_commit": "f41ff6a",
-  "phase38_audit_commit": "bf53f4c",
-  "development_set": {
-    "fixtures": "all except composition",
-    "worlds_per_fixture": 2,
-    "seed_offset_base": 1000,
-    "worlds": 18
-  },
-  "sealed_set": {
-    "fixtures": "all10 incl composition held out of dev",
-    "worlds_per_fixture": 4,
-    "plus_extra_composition": 4,
-    "seed_offset_base": 9000,
-    "worlds": 40
-  },
-  "arms": [
-    "baseline Phase37 GridLearner",
-    "A_autumnsynth",
-    "B_relational",
-    "C_coins",
-    "Hybrid frozen (C timing probes + relational/common fit)"
-  ],
-  "ablation": "B_relational generic greedy probe policy (removes C timing-focused probe selection)",
-  "budget": 100,
-  "primary_metric": "paired intervention success: unique exact prediction of both positive and negative intervention grid trajectories (horizon10)",
-  "secondary": [
-    "false causal claims on timer/stochastic",
-    "exact80",
-    "coverage",
-    "error emitted",
-    "immediate false changed cells",
-    "timing correct",
-    "transfer sealed incl composition",
-    "actions to first correct hypothesis"
-  ],
-  "files_sha256": {
-    "phase39/__init__.py": "9dbd61e8cf008780804bb3d1ea3bff7bf278d6d2d2152bc2d15d950b7b259bb6",
-    "phase39/toy.py": "458a5ed5521464b1ee2a2920ab4c274d653d9b55f59eb1814fc4eac6417d1a47",
-    "phase39/learn.py": "664dc92a30c3ff9b98d74d3152602c50f81729ce6afca8f39fa8a312febe4799",
-    "phase39/experiment.py": "7b65c60449008e0d8695742a844ea57c089a13b02951b5b6de760a2e78db4e95",
-    "phase37/grid.py": "81b005533968a8f4658e5207480e5815f0a4c139ad4a67190e0e6b922acf77fd",
-    "phase37/learner.py": "9681260f96175f7357188d74c8407542a3cae9144d231588157bb6591d147a7d"
-  },
-  "python": "3.12.15",
-  "machine": "macOS-26.6.2-arm64-arm-64bit",
-  "setup_start_epoch": 1797511274.0,
-  "note": "Frozen after dev qualification before inspecting sealed outcomes; Phase38 offline diagnostic rule excluded; no upstream code copied; license info in SOURCE_INVENTORY.md."
+ "phase": 39,
+ "title": "object-interaction-discovery",
+ "base_commit": "e590b5e",
+ "branch": "research/phase39-object-interaction-discovery",
+ "frozen_commit": "154b145",
+ "phase37_frozen_commit": "f41ff6a",
+ "phase38_audit_commit": "bf53f4c",
+ "development_set": {
+  "fixtures": "all except composition",
+  "worlds_per_fixture": 2,
+  "seed_offset_base": 1000,
+  "worlds": 18
+ },
+ "sealed_set": {
+  "fixtures": "all10 incl composition held out of dev",
+  "worlds_per_fixture": 4,
+  "plus_extra_composition": 4,
+  "seed_offset_base": 9000,
+  "worlds": 44,
+  "manifest_note": "Original manifest string said worlds 40; build_split actually generates 10 fixtures x4 =40 plus 4 extra composition worlds =44. Sealed run used that frozen build_split and n=44."
+ },
+ "arms": [
+  "baseline Phase37 GridLearner",
+  "A_autumnsynth",
+  "B_relational",
+  "C_coins",
+  "Hybrid frozen (C timing probes + relational/common fit)"
+ ],
+ "ablation": "B_relational generic greedy probe policy (removes C timing-focused probe selection)",
+ "budget": 100,
+ "primary_metric": "paired intervention success: unique exact prediction of both positive and negative intervention grid trajectories (horizon10)",
+ "secondary": [
+  "false causal claims on timer/stochastic",
+  "exact80",
+  "coverage",
+  "error emitted",
+  "immediate false changed cells",
+  "timing correct",
+  "transfer sealed incl composition",
+  "actions to first correct hypothesis"
+ ],
+ "files_sha256": {
+  "phase39/__init__.py": "9dbd61e8cf008780804bb3d1ea3bff7bf278d6d2d2152bc2d15d950b7b259bb6",
+  "phase39/toy.py": "458a5ed5521464b1ee2a2920ab4c274d653d9b55f59eb1814fc4eac6417d1a47",
+  "phase39/learn.py": "664dc92a30c3ff9b98d74d3152602c50f81729ce6afca8f39fa8a312febe4799",
+  "phase39/experiment.py": "7b65c60449008e0d8695742a844ea57c089a13b02951b5b6de760a2e78db4e95",
+  "phase37/grid.py": "81b005533968a8f4658e5207480e5815f0a4c139ad4a67190e0e6b922acf77fd",
+  "phase37/learner.py": "9681260f96175f7357188d74c8407542a3cae9144d231588157bb6591d147a7d"
+ },
+ "python": "3.12.15",
+ "machine": "macOS-26.6.2-arm64-arm-64bit",
+ "setup_start_epoch": 1797511274.0,
+ "note": "Frozen after dev qualification before inspecting sealed outcomes; Phase38 offline diagnostic rule excluded; no upstream code copied; license info in SOURCE_INVENTORY.md.",
+ "evaluation": {
+  "executed_after_freeze": true,
+  "sealed_command": "PYTHONPATH=. /Users/harshvardhansinghshekhawat/spatial-ir-research/.venv/bin/python phase39/experiment.py --split sealed --out reports/phase39-object-interaction-discovery/raw/sealed",
+  "sealed_n": 44,
+  "sealed_json_sha256": "9bd9c7756dc20854b48e2944c36ab4337c5a8ee66f20700635b857e2caf7579d",
+  "sealed_summary_sha256": "f2f138777b640bb73fea87bf39811518c47c74811a59083ef00c69f3a58b81d0",
+  "dev_json_sha256": "9833c0a53d686694464a2cce9b3c472195638d7ea35b49f3944bc0acc0271ca8",
+  "analysis_sha256": "0d3a509b1b1758d6c0183551ab77d1cc4b7f0470160c2b37e9583a9c4dc0de90",
+  "traces_sha256": "36f48b8fc35e3b7838e41c862b5f90669fa58198ba50a3feca3b3de0fdad60ec",
+  "learner_changed_after_freeze": false,
+  "post_freeze_work": "analysis/report only; no learner or split code changes"
+ }
 }
