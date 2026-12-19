@@ -41,7 +41,7 @@ class Planner:
                 elif u>=100: s.conv[int(u)-100,k]=True
         s.atoms={}
         s.cellclick={c for c,t in m.trees.items() if t.used&{'ck','scc','ecl'}}
-        s.arrows_matter=any(any(u.startswith('A:') or u in('lr','ud') or u.startswith('la') for u in t.used) for t in list(m.trees.values())+[q[4] for q in m.cre])
+        s.arrows_matter=any(any(u.startswith('A:') or u in('lr','ud','sna') or u.startswith(('la','md','mv')) for u in t.used) for t in list(m.trees.values())+[q[4] for q in m.cre])
     def ok(s,g): return not (g!=s.goal)[s.mask].any()
     def h(s,g): return float(_h(g,s.goal,s.mask,s.conv))
     def actions(s,st):
@@ -71,7 +71,7 @@ class Planner:
             f=np.argwhere(g==0)
             if len(f): y,x=f[s.r.randint(len(f))]; cl.add((int(x),int(y)))
         return A+[('click',x,y) for x,y in cl]
-    def key(s,st): G=st.G; return hash((st.g.tobytes(),G['ls'],G['la'],G['lr'],G['ud'],G['par'],G['lc']))
+    def key(s,st): G=st.G; return hash((st.g.tobytes(),G['ls'],G['la'],G['lr'],G['ud'],G['par'],G['lc'],G['md'],G['mv'],G['lb']))
     def search(s,st,maxd,tlim,nodes=10**9):
         t0=time.time(); h0=s.h(st.g); best=(h0,0,[]); Q=[(h0,0,0,st,None)]; seen={s.key(st):1}; cnt=0; par={}
         s.exp=0
