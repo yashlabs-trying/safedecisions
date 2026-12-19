@@ -5,7 +5,7 @@ def job(q):
     w,t,seed,es,mi,ms=q
     try:
         if t=='cd':
-            from cd import CDSolver; s=CDSolver(seed=es,K=min(52,(ms-8)//9))
+            from cd import CDSolver; CDSolver.MAXS=ms; s=CDSolver(seed=es,K=min(52,(ms-8)//9))
         elif t=='mfp':
             from mfp import MFPSolver; s=MFPSolver(seed=es,K=min(270,mi-1))
         else:

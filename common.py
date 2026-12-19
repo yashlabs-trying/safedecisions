@@ -38,7 +38,11 @@ class Explorer:
         while s.burst:
             k=s.burst.pop(0)
             if k in o: s.n[k]+=1; s.last=k; return o[k]
-        def sc(k): return (s.n[k]+1)/(1+min(s.eff[k],4)*.5)/(1.0 if k!='noop' else .6)
+        AR=('left','right','up','down'); an=sum(s.n[k] for k in AR); ae=sum(s.eff[k] for k in AR)
+        en=s.n['click:empty']+s.n['click:emptytop']; ee=s.eff['click:empty']+s.eff['click:emptytop']
+        def sc(k):   # whole input families that never did anything get dropped quickly
+            dead=(k in AR and an>=6 and ae==0) or (k.startswith('click:empty') and en>=5 and ee==0)
+            return (s.n[k]+1)/(1+min(s.eff[k],4)*.5)/(1.0 if k!='noop' else .6)*(4 if dead else 1)
         k=min(o,key=sc); s.n[k]+=1; s.last=k
         if k.startswith('click:') and 'empty' not in k and s.r.random()<.5:
             s.burst=[s.r.choice(['click:empty','click:emptytop'])]*s.r.choice([1,2,3])

@@ -1,6 +1,7 @@
 from common import *
 class CDSolver:
-    WAIT=.25
+    MAXS=501
+    WAIT=.12
     """Record own experiment in the normal world, re-run it in the test world, report first divergence."""
     def __init__(s,K=50,seed=1): s.K=K;s.ex=Explorer(seed);s.rec=[];s.ph='i';s.k=0;s.info={};s.q=None
     def act(s,obs):
@@ -23,7 +24,7 @@ class CDSolver:
                 s.recent=[];  # distinct own actions, most recent first: re-probed to confirm before reporting
                 for a,_ in s.rec[s.i:0:-1]:
                     if a!='noop' and a not in s.recent: s.recent.append(a)
-                s.recent=s.recent[:8] or ['noop']; s.need=max(3,int(s.WAIT*s.i)); s.c=1; return s.recent[0]
+                s.recent=s.recent[:8] or ['noop']; s.need=max(3,min(int(s.WAIT*s.i),s.MAXS-s.K-s.i-6)); s.c=1; return s.recent[0]
             s.i+=1
             if s.i>=len(s.rec): s.info['none']=True; return 'quit'
             return s.rec[s.i][0]
