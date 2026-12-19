@@ -2,7 +2,7 @@
 import sys,os,json,time,tempfile
 # Interpreter prints live rule conditions to fd 1: send fd 1 to /dev/null, keep our prints on a dup.
 sys.stdout.flush(); _o=os.dup(1); _n=os.open(os.devnull,os.O_WRONLY); os.dup2(_n,1); sys.stdout=os.fdopen(_o,'w',buffering=1); _e=os.dup(2); os.dup2(_n,2); sys.stderr=os.fdopen(_e,'w',buffering=1)
-R='/home/claude/ab/MARAProtocol'
+R=os.path.abspath(os.environ.get('MARA_ROOT',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','MARAProtocol')))
 sys.path.insert(0,R)
 _c=os.getcwd(); os.chdir(tempfile.mkdtemp())   # official code drops log files in cwd
 import logging; logging.disable(logging.CRITICAL)
