@@ -1,11 +1,15 @@
 import sys,json,time,argparse,numpy as np
 from split import DEV,HOLD
 import harness
+V=__import__('os').environ.get('CDV','2')
 def job(q):
     w,t,seed,es,mi,ms=q
     try:
         if t=='cd':
-            from cd import CDSolver; CDSolver.MAXS=ms; s=CDSolver(seed=es,K=min(52,(ms-8)//9))
+            from cd import CDSolver
+            if V=='2':
+                from cd2 import CD2; CDSolver.MAXS=ms; s=CD2(seed=es)
+            else:  CDSolver.MAXS=ms; s=CDSolver(seed=es,K=min(52,(ms-8)//9))
         elif t=='mfp':
             from mfp import MFPSolver; s=MFPSolver(seed=es,K=min(270,mi-1))
         else:
