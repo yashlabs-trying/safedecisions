@@ -1,0 +1,308 @@
+{
+ "schema": "phase49_analysis_v1",
+ "summary": {
+  "phase48": {
+   "goals": 2,
+   "raw": 2.0,
+   "median_actions": 20.0,
+   "median_wall": 0.7005,
+   "p95_wall": 2.0661,
+   "sum_wall": 20.62
+  },
+  "phase49": {
+   "goals": 2,
+   "raw": 2.0,
+   "median_actions": 20.0,
+   "median_wall": 0.7103,
+   "p95_wall": 2.0859,
+   "sum_wall": 20.85
+  }
+ },
+ "attempts": {
+  "v1": "online refit + plateau fallback; 15 rows before timeout, 3 task timeouts, only BY4YK solved; preserved raw/planning_v1",
+  "v2": "reduced fallback budget/attempt cap; 17 zero +2 timeouts, DAFD7 regressed to 0/20 actions broken by online refit/plateau forcing; preserved raw/planning_v2 and attempts/adapter_v2_online_plateau.py",
+  "final_v3": "reverted to validated Phase48 greedy+DAFD7 fallback unchanged; 2/20 retained"
+ },
+ "failure_groups": {
+  "empty_model": [
+   "2MF5W",
+   "C5ADN",
+   "J8BRV",
+   "X388P",
+   "X53FB",
+   "XMNH7",
+   "Y59YE",
+   "YXXD3"
+  ],
+  "zero_action_immediate_quit": [
+   "59P4Q",
+   "MCS9F",
+   "Q42JF",
+   "QCP42",
+   "XKZMV",
+   "YRBTZ"
+  ],
+  "centroid_no_mismatch_progress": [
+   "6ZTQ9",
+   "ABJQM"
+  ],
+  "model_loop_no_goal": [
+   "PQF7W",
+   "TSERE"
+  ]
+ },
+ "rows": [
+  {
+   "task_id": "2MF5W",
+   "program": "QQM74",
+   "manifest_index": 1,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 12,
+   "phase49_wall_s": 0.5776,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_2MF5W_planning_t0"
+  },
+  {
+   "task_id": "59P4Q",
+   "program": "ADA85",
+   "manifest_index": 7,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 0,
+   "phase49_wall_s": 0.8295,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_59P4Q_planning_t0"
+  },
+  {
+   "task_id": "6ZTQ9",
+   "program": "AW9WD",
+   "manifest_index": 11,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 20,
+   "phase49_wall_s": 0.7659,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_6ZTQ9_planning_t0"
+  },
+  {
+   "task_id": "ABJQM",
+   "program": "NRDF6",
+   "manifest_index": 17,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 20,
+   "phase49_wall_s": 1.1376,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_ABJQM_planning_t0"
+  },
+  {
+   "task_id": "BY4YK",
+   "program": "7WWW9",
+   "manifest_index": 20,
+   "phase48_reward": 1.0,
+   "phase49_reward": 1.0,
+   "phase48_category": "full_credit",
+   "phase49_category": "full_credit",
+   "phase49_actions": 2,
+   "phase49_wall_s": 0.607,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_BY4YK_planning_t0"
+  },
+  {
+   "task_id": "C5ADN",
+   "program": "S2KT7",
+   "manifest_index": 21,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 20,
+   "phase49_wall_s": 0.5946,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_C5ADN_planning_t0"
+  },
+  {
+   "task_id": "DAFD7",
+   "program": "QFSVC",
+   "manifest_index": 25,
+   "phase48_reward": 1.0,
+   "phase49_reward": 1.0,
+   "phase48_category": "full_credit",
+   "phase49_category": "full_credit",
+   "phase49_actions": 25,
+   "phase49_wall_s": 2.0859,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_DAFD7_planning_t0"
+  },
+  {
+   "task_id": "J8BRV",
+   "program": "27VWC",
+   "manifest_index": 30,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 20,
+   "phase49_wall_s": 0.6373,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_J8BRV_planning_t0"
+  },
+  {
+   "task_id": "MCS9F",
+   "program": "VQJH6",
+   "manifest_index": 33,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 0,
+   "phase49_wall_s": 0.5981,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_MCS9F_planning_t0"
+  },
+  {
+   "task_id": "PQF7W",
+   "program": "E3V6M",
+   "manifest_index": 39,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 80,
+   "phase49_wall_s": 0.8613,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_PQF7W_planning_t0"
+  },
+  {
+   "task_id": "Q42JF",
+   "program": "83WKQ",
+   "manifest_index": 40,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 0,
+   "phase49_wall_s": 0.57,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_Q42JF_planning_t0"
+  },
+  {
+   "task_id": "QCP42",
+   "program": "DGG2C",
+   "manifest_index": 41,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 0,
+   "phase49_wall_s": 0.7204,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_QCP42_planning_t0"
+  },
+  {
+   "task_id": "TSERE",
+   "program": "DQ8GC",
+   "manifest_index": 46,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 24,
+   "phase49_wall_s": 5.6728,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_TSERE_planning_t0"
+  },
+  {
+   "task_id": "X388P",
+   "program": "7XF97",
+   "manifest_index": 49,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 20,
+   "phase49_wall_s": 0.7425,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_X388P_planning_t0"
+  },
+  {
+   "task_id": "X53FB",
+   "program": "BT3GB",
+   "manifest_index": 50,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 23,
+   "phase49_wall_s": 0.6267,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_X53FB_planning_t0"
+  },
+  {
+   "task_id": "XKZMV",
+   "program": "F5W3N",
+   "manifest_index": 51,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 0,
+   "phase49_wall_s": 0.7002,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_XKZMV_planning_t0"
+  },
+  {
+   "task_id": "XMNH7",
+   "program": "VA6FQ",
+   "manifest_index": 52,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 20,
+   "phase49_wall_s": 1.0985,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_XMNH7_planning_t0"
+  },
+  {
+   "task_id": "Y59YE",
+   "program": "N2NTD",
+   "manifest_index": 53,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 20,
+   "phase49_wall_s": 0.7691,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_Y59YE_planning_t0"
+  },
+  {
+   "task_id": "YRBTZ",
+   "program": "EAHCW",
+   "manifest_index": 56,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 0,
+   "phase49_wall_s": 0.5708,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_YRBTZ_planning_t0"
+  },
+  {
+   "task_id": "YXXD3",
+   "program": "NTQ4Y",
+   "manifest_index": 58,
+   "phase48_reward": 0.0,
+   "phase49_reward": 0.0,
+   "phase48_category": "submitted_zero",
+   "phase49_category": "submitted_zero",
+   "phase49_actions": 20,
+   "phase49_wall_s": 0.684,
+   "trace_dir": "/Users/harshvardhansinghshekhawat/phase49-all-planning-worlds/reports/phase49-all-planning-worlds/raw/planning_final_v3/arm_P49/task_YXXD3_planning_t0"
+  }
+ ],
+ "milestone": {
+  "retained": true,
+  "gained": 0,
+  "lost": 0
+ },
+ "blockers": [
+  "12/18 failures have empty exploration/contact model survivor pool after fixed evidence; no fallback rule can predict them",
+  "online refit on planning evidence altered rule pools and broke DAFD7 contact selection/fallback; not retained",
+  "plateau fallback on every heuristic action caused timeouts/action loops (XKZMV 424 actions, Y59YE 292 actions) without goals",
+  "zero-action tasks quit because no model action and fallback search found no path within limits",
+  "BY4YK/DAFD7 retained; no general fix transferred to additional world"
+ ]
+}
