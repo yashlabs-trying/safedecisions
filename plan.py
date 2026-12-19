@@ -37,7 +37,8 @@ class Planner:
         s.conv=np.zeros((m.K,m.K),np.bool_)
         for k,t in m.trees.items():
             for u in t.cls:
-                if u>=100: s.conv[int(u)-100,k]=True
+                if u>=1000: s.conv[(int(u)-1000)//100,k]=True
+                elif u>=100: s.conv[int(u)-100,k]=True
         s.atoms={}
         s.cellclick={c for c,t in m.trees.items() if t.used&{'ck','scc','ecl'}}
         s.arrows_matter=any(any(u.startswith('A:') or u in('lr','ud') or u.startswith('la') for u in t.used) for t in list(m.trees.values())+[q[4] for q in m.cre])

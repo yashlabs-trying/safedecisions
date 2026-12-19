@@ -62,6 +62,7 @@ class Tree:
 def code(u,pal=None):
     if u==41: return 'stay'
     if u==99: return 'vanish'
+    if u>=1000: return code((u-1000)%100)+'+'+code(100+(u-1000)//100,pal)
     if u>=100: return 'become '+(pal[u-100] if pal else str(u-100))
     return f'move({(u-1)//9-4},{(u-1)%9-4})'
 PW=0.5
@@ -350,6 +351,15 @@ class Memory:
             q=L==l
             if q.sum()<=6 and (same[q]>=.8*cnt).all() and nb_<9: nb_+=1; B[q]=nb_
         world.BTN[0]=B; world.BTN[1]=nb_
+        cv=np.zeros((K,K),np.bool_); world.CONV[0]=cv.copy()
+        for e in E:
+            for (_,g),(_,h) in zip(e,e[1:]):
+                q=(g!=h)&(g!=0)&(h!=0)
+                if not q.any(): continue
+                z=np.zeros_like(g,dtype=np.int16); U_,_c=world._match(g,h,K,z,z,world.CONV[0])
+                r=U_>=100
+                if r.any(): cv[g[r],U_[r]-100]=True
+        world.CONV[0]=cv
         s.automaton(E)
         # what earlier episodes revealed beneath objects of the start layout
         n=E[0][0][1].shape[0]; s.hid=np.zeros((n,n),np.int8); s.h0=E[0][0][1]; seen=np.zeros((n,n),bool)

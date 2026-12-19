@@ -111,8 +111,9 @@ class State:
         for f in('g','age','scl','srec','vx','vy','under','acc','scc','acl'): setattr(o,f,getattr(s,f).copy())
         return o
 @nb.njit(cache=True)
-def _match(g,h,K,pvx,pvy):
-    """Explain frame h from g. U[y,x]=update code per non-bg cell; C = cells of h left unexplained (created)."""
+def _match(g,h,K,pvx,pvy,conv):
+    """Explain frame h from g. U[y,x]=update code per non-bg cell; C = cells of h left unexplained (created).
+    codes: 1..81 move (41 stay), 99 vanish, 100+c recolour, 1000+100c+m move m and recolour to c"""
     n=g.shape[0]; U=np.zeros((n,n),np.int16); claim=np.zeros((n,n),np.int8); done=np.zeros((n,n),np.int8)
     L,k=label(g,True)
     DS=[(0,0)]
@@ -124,11 +125,42 @@ def _match(g,h,K,pvx,pvy):
     for y in range(n):
         for x in range(n):
             if L[y,x]: cells[L[y,x]].append((y,x))
-    # rigid component shifts, smallest displacement first
-    for (dx,dy) in DS:
+    for ph in range(3):
+      if ph==1:
+        # per-cell explanations for what rigid motion did not cover
+        for y in range(n):
+            for x in range(n):
+                if g[y,x] and not done[y,x] and h[y,x]==g[y,x] and not claim[y,x]:
+                    done[y,x]=1; claim[y,x]=1; U[y,x]=41
+        for (dx,dy) in DS[1:5]+[(-1,-1),(1,-1),(-1,1),(1,1)]:
+            for y in range(n):
+                for x in range(n):
+                    if g[y,x] and not done[y,x]:
+                        u=y+dy; v=x+dx
+                        if 0<=u<n and 0<=v<n and h[u,v]==g[y,x] and not claim[u,v]:
+                            done[y,x]=1; claim[u,v]=1; U[y,x]=(dx+4)*9+(dy+4)+1
+        for (dx,dy) in [(0,1),(0,-1),(-1,0),(1,0),(-1,1),(1,1),(-1,-1),(1,-1)]:
+            for y in range(n):
+                for x in range(n):
+                    if g[y,x] and not done[y,x] and h[y,x]!=g[y,x]:
+                        u=y+dy; v=x+dx
+                        if 0<=u<n and 0<=v<n and h[u,v]!=0 and not claim[u,v] and h[u,v]!=g[u,v] and conv[g[y,x],h[u,v]]:
+                            done[y,x]=1; claim[u,v]=1; U[y,x]=1000+100*h[u,v]+(dx+4)*9+(dy+4)+1
+        for (dx,dy) in [(0,-2),(0,2),(-2,0),(2,0)]:
+            for y in range(n):
+                for x in range(n):
+                    if g[y,x] and not done[y,x]:
+                        u=y+dy; v=x+dx
+                        if 0<=u<n and 0<=v<n and h[u,v]==g[y,x] and not claim[u,v]:
+                            done[y,x]=1; claim[u,v]=1; U[y,x]=(dx+4)*9+(dy+4)+1
+        continue
+      for (dx,dy) in DS:
+        near=abs(dx)<=1 and abs(dy)<=1
         for l in range(1,k+1):
             cl=cells[l]
             if done[cl[1][0],cl[1][1]]: continue
+            if ph==0 and len(cl)==2 and not near: continue
+            if ph==2 and len(cl)!=2: continue
             c=g[cl[1][0],cl[1][1]]; ok=True; inside=0
             for i in range(1,len(cl)):
                 u=cl[i][0]+dy; v=cl[i][1]+dx
@@ -147,18 +179,6 @@ def _match(g,h,K,pvx,pvy):
                 y,x=cl[i]; u=y+dy; v=x+dx; done[y,x]=1
                 U[y,x]=(dx+4)*9+(dy+4)+1
                 if 0<=u<n and 0<=v<n: claim[u,v]=1
-    # per-cell: stay
-    for y in range(n):
-        for x in range(n):
-            if g[y,x] and not done[y,x] and h[y,x]==g[y,x] and not claim[y,x]:
-                done[y,x]=1; claim[y,x]=1; U[y,x]=41
-    for (dx,dy) in DS[1:13]:
-        for y in range(n):
-            for x in range(n):
-                if g[y,x] and not done[y,x]:
-                    u=y+dy; v=x+dx
-                    if 0<=u<n and 0<=v<n and h[u,v]==g[y,x] and not claim[u,v]:
-                        done[y,x]=1; claim[u,v]=1; U[y,x]=(dx+4)*9+(dy+4)+1
     cov=claim.copy()
     for y in range(n):
         for x in range(n):
@@ -171,7 +191,11 @@ def _match(g,h,K,pvx,pvy):
         for x in range(n):
             if h[y,x]!=0 and not claim[y,x]: C[y,x]=h[y,x]
     return U,C
-def match(s,h): return _match(s.g,h,s.K,s.vx,s.vy)
+CONV=[None]   # colour pairs seen to turn into each other in place
+def match(s,h):
+    c=CONV[0]
+    if c is None or c.shape[0]<s.K: c=np.zeros((s.K,s.K),np.bool_)
+    return _match(s.g,h,s.K,s.vx,s.vy,c)
 @nb.njit(cache=True)
 def _apply(g,age,scl,srec,vx,vy,under,U,C,ckx,cky):
     n=g.shape[0]; z=lambda: np.zeros((n,n),np.int16)
@@ -189,7 +213,8 @@ def _apply(g,age,scl,srec,vx,vy,under,U,C,ckx,cky):
                 if u==99: 
                     if ph==0 and under[y,x] and G[y,x]==0: G[y,x]=under[y,x]
                     continue
-                if u>=100: mv=False; dx=0; dy=0; c=np.int8(u-100)
+                if u>=1000: c=np.int8((u-1000)//100); m_=(u-1000)%100; dx=(m_-1)//9-4; dy=(m_-1)%9-4; mv=True
+                elif u>=100: mv=False; dx=0; dy=0; c=np.int8(u-100)
                 else: dx=(u-1)//9-4; dy=(u-1)%9-4; mv=(dx!=0 or dy!=0); c=g[y,x]
                 if mv!=(ph==1): continue
                 a=y+dy; b=x+dx
