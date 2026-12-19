@@ -36,6 +36,12 @@ class Tree:
             s.nodes[me]=(None,0,0,c); return me
         build(np.arange(len(y)),0); s.used={s.names[n[0][0]] for n in s.nodes if n[0]}
         return s
+    def bits(s):
+        b=0.0; nf=math.log2(max(2,len(s.names)))+1
+        for t,l,r,c in s.nodes:
+            if t is None: b+=float(ent(c))+ (0 if len(s.nodes)==1 and (c>0).sum()<2 else 1)
+            else: b+=s.lam*(nf+s.costs[t[0]])
+        return b
     def apply(s,get,m):
         """leaf index for m rows; get(name)->int or (m,) array"""
         out=np.zeros(m,np.int32); st=[(0,np.arange(m))]
@@ -58,6 +64,7 @@ def code(u,pal=None):
     if u==99: return 'vanish'
     if u>=100: return 'become '+(pal[u-100] if pal else str(u-100))
     return f'move({(u-1)//9-4},{(u-1)%9-4})'
+PW=0.5
 class Model:
     mix={}
     def __init__(s,K,lam=.7): s.K=K; s.lam=lam; s.F=featlist(K); s.names=[f[0] for f in s.F]; s.kinds=[f[1] for f in s.F]; s.costs=[f[2] for f in s.F]
@@ -73,7 +80,7 @@ class Model:
         if len(busy)>nb_: busy=list(r.choice(busy,nb_,replace=False))
         if len(idle)>ni: idle=list(r.choice(idle,ni,replace=False))
         sel=[(i,wb) for i in busy]+[(i,wi) for i in idle]
-        X={c:[] for c in rows}; Y={c:[] for c in rows}; W={c:[] for c in rows}; rg={c:[0,0] for c in rows}
+        X={c:[] for c in rows}; Y={c:[] for c in rows}; W={c:[] for c in rows}; Z={c:[] for c in rows}; rg={c:[0,0] for c in rows}
         s.F1=[]; 
         for i,w in sel:
             st,a,U,C=trs[i]; f=Feats(st,a); g=st.g; ys,xs=np.nonzero(g)
@@ -81,24 +88,44 @@ class Model:
             for nm in s.names:
                 v=f.val(nm); cols.append(np.full(len(ys),v,np.int16) if np.ndim(v)==0 else v[ys,xs])
             M=np.stack(cols,1) if len(ys) else np.zeros((0,len(s.names)),np.int16)
-            cc=g[ys,xs]; uu=U[ys,xs]; ll=L[ys,xs]; ww=w/np.sqrt(sz[ys,xs])/np.sqrt(sz[ys,xs])
+            cc=g[ys,xs]; uu=U[ys,xs]; ll=L[ys,xs]; ww=np.full(len(ys),float(w)); zz=sz[ys,xs]
             for c in np.unique(cc):
-                q=cc==c; X[c].append(M[q]); Y[c].append(uu[q]); W[c].append(ww[q])
+                q=cc==c; X[c].append(M[q]); Y[c].append(uu[q]); W[c].append(ww[q]); Z[c].append(zz[q])
                 for l in np.unique(ll[q]):
                     u=uu[ll==l]
                     if len(u)>1 and (u!=41).any(): rg[c][0]+=1; rg[c][1]+=int((u==u[0]).all())
+        D={}
         for c in rows:
             if not X[c]: continue
-            x=np.concatenate(X[c]); y=np.concatenate(Y[c]); w=np.concatenate(W[c])
+            x=np.concatenate(X[c]); y=np.concatenate(Y[c]); w=np.concatenate(W[c]); z=np.concatenate(Z[c]).astype(float)
+            w=w/(z if rg[c][0]==0 or rg[c][1]>=.97*rg[c][0] else z**PW)
             x,inv=np.unique(np.column_stack([x,y]),axis=0,return_inverse=True); w=np.bincount(inv.ravel(),w); y=x[:,-1]; x=x[:,:-1]
             if len(y)>maxrows:
                 ch=y!=41; p=np.where(ch,1.0,maxrows*.6/max(1,(~ch).sum())); p*=min(1,maxrows/p.sum()) if p.sum()>maxrows*1.3 else 1
                 k=r.rand(len(y))<np.minimum(p,1); x,y,w=x[k],y[k],(w/np.minimum(p,1))[k]
             s.rigid[c]=rg[c][0]>0 and rg[c][1]>=.97*rg[c][0]; co=list(s.costs)
             if rg[c][0]:   # independent particles vs rigid bodies need different locality
-                bad=('fr','adj','liq','ck','scc') if s.rigid[c] else ('cfr','cadj','cib','touch','cck','csz')
+                bad=('fr','adj','liq','ck','scc','selc') if s.rigid[c] else ('cfr','cadj','cib','touch','cck','csz','sel','sel1')
                 co=[q+(3 if nm.split(':')[0] in bad else 0) for nm,q in zip(s.names,co)]
-            s.trees[c]=Tree(s.names,s.kinds,co,s.lam).fit(x,y,w)
+            s.trees[c]=Tree(s.names,s.kinds,co,s.lam).fit(x,y,w); D[c]=(x,y,w)
+        # one shared rule for several colours when that is the shorter description
+        s.pool=False; ds=[c for c in D if len(s.trees[c].cls)>1]
+        if len(ds)>1:
+            x=np.concatenate([np.column_stack([D[c][0]]+[np.full(len(D[c][1]),int(c==k),np.int16) for k in ds]) for c in ds]); y=np.concatenate([np.where(D[c][1]==100+c,41,D[c][1]) for c in ds]); w=np.concatenate([D[c][2] for c in ds])
+            # 'stay' on a cell that was just repainted with its own colour is the same event as 'become own colour'
+            own=np.concatenate([np.full(len(D[c][1]),c) for c in ds]); rec=np.unique(y[y>=100])
+            best=None
+            for paint in (False,True):
+                yy=y.copy()
+                if paint:
+                    ik=s.names.index('ck'); q=(x[:,ik]==1)&(y==41)&np.isin(own+100,rec); yy[q]=own[q]+100
+                    if not q.any(): continue
+                t=Tree(s.names+[f'SC:{k}' for k in ds],s.kinds+['b']*len(ds),s.costs+[.5]*len(ds),s.lam).fit(x,yy,w); b=t.bits()
+                if best is None or b<best[0]: best=(b,t)
+            s.poolbits=(best[0],sum(s.trees[c].bits() for c in ds))
+            if best[0]<s.poolbits[1]:
+                s.pool=True
+                for c in ds: s.trees[c]=best[1]
         s.fit_creation([trs[i] for i,_ in sel],[w for _,w in sel]); return s
     def anchors(s,f,typ):
         """anchor cells [(y,x)] for an anchor type"""

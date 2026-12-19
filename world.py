@@ -299,6 +299,10 @@ class Feats:
         if h in('age','scl','scc','srec','vx','vy'): return getattr(st,h)
         if h=='acc': return st.acc[int(p[1])]
         if h=='acl': return st.acl[int(p[1])]
+        if h=='sel': m=st.scl.min(); return ((st.scl==m)&(st.scl<CAP)&(g!=0)).astype(np.int16)
+        if h=='selc': m=st.scc.min(); return ((st.scc==m)&(st.scc<CAP)&(g!=0)).astype(np.int16)
+        if h=='sel1': return ((st.scl==G['sck'])&(st.scl<CAP)&(g!=0)).astype(np.int16)
+        if h=='SC': return (g==int(p[1])).astype(np.int16)
         if h=='ecl': return (st.scc<CAP).astype(np.int16)
         if h=='ecc': return (st.scl<CAP).astype(np.int16)
         if h=='un': return (st.under==int(p[1])).astype(np.int16)
@@ -321,12 +325,12 @@ def featlist(K):
     F+=[(f'touch:{c}','b',.3) for c in range(1,K)]
     for c in range(1,K): F+=[(f'ndx:{c}','n',2),(f'ndy:{c}','n',2),(f'nds:{c}','n',2)]
     F+=[(f'liq:{i}','b',.3) for i in range(4)]
-    F+=[(f'la:{i}','b',1) for i in range(4)]+[(f'lc:{c}','b',1) for c in range(K)]+[(f'ln:{c}','b',1) for c in range(1,K)]+[(f'ls:{c}','b',.5) for c in range(1,K)]+[('lr','e',1),('ud','e',1),('pa','b',1.5)]
+    F+=[(f'la:{i}','b',1) for i in range(-1,4)]+[(f'lc:{c}','b',1) for c in range(K)]+[(f'ln:{c}','b',1) for c in [-1]+list(range(1,K))]+[(f'ls:{c}','b',.5) for c in [-1]+list(range(1,K))]+[('lr','e',1),('ud','e',1),('pa','b',1.5)]
     F+=[(f'par:{c}','b',1.5) for c in range(K)]+[(f'nc:{c}','n',3) for c in range(K)]+[(f'n:{c}','n',3) for c in range(1,K)]
     F+=[('vx','e',.5),('vy','e',.5),('age','n',2),('scl','n',2),('scc','n',1.5),('srec','n',2),('sna','n',3),('sck','n',3)]
     F+=[(f'tm:{k}','e',2) for k in range(2,11)]+[('t','n',4),('x','n',3),('y','n',3),('csz','n',2)]
     F+=[(f'un:{c}','b',1) for c in range(1,K)]+[(f'acc:{c}','n',2.5) for c in range(1,K)]
-    F+=[(f'acl:{c}','n',2) for c in range(1,K)]+[('ecl','b',.3),('ecc','b',.5)]
+    F+=[(f'acl:{c}','n',2) for c in range(1,K)]+[('ecl','b',.3),('ecc','b',.5),('sel','b',.3),('sel1','b',.3),('selc','b',.3)]
     nb_=BTN[1]; F+=[(f'lb:{i}','b',.3) for i in range(nb_+1)]+[(f'CB:{i}','b',.3) for i in range(1,nb_+1)]+[(f'rb:{i}:{j}','b',1) for i in range(1,nb_+1) for j in range(1,nb_+1) if i!=j]
     return F
 

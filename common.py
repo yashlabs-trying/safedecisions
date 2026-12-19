@@ -2,7 +2,8 @@ import re,json,collections
 G=re.compile(r'\[\[.*?\]\]',re.S)
 def frames(obs): return [tuple(tuple(r) for r in json.loads(g)) for g in G.findall(obs)]
 def bgcolor(g):
-    c=collections.Counter(x for r in g for x in r); return c.most_common(1)[0][0]
+    c=collections.Counter(x for r in g for x in r); n=sum(c.values())
+    return 'black' if c['black']>=.05*n else c.most_common(1)[0][0]   # black is Autumn's default background
 def comps(g,bg):
     n=len(g);seen=set();out=[]
     for y in range(n):
