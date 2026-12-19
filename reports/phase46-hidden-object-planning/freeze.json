@@ -1,0 +1,21 @@
+{
+ "phase": 46,
+ "branch": "research/phase46-hidden-object-planning",
+ "base_commit": "f7b2be4",
+ "runner_commit": "d0d4e9251151778415cc5195c5dfb8296a5ded24",
+ "arms": {
+  "A": "Phase45 contact greedy ref",
+  "B": "track+greedy",
+  "C": "lookahead depth5 nodes1500",
+  "D": "track+lookahead"
+ },
+ "files_sha256": {
+  "phase46/adapter.py": "2d320bc1f991620c25d6d2db068f9aef44eb6872a9209a0e7f21e6cd9270f4c8",
+  "phase46/hidden.py": "eed9345dbde025323d3e526d88fc76babdfa75403ba0e05d16296e4bed517d75",
+  "phase46/run_tasks.py": "270abdc92019160071e069aff921c85aabb8c07176ad1ce2b09fb0469f066775"
+ },
+ "analysis_sha256": "2980103e5d1e6b07ef698effa41b293be0ca98425a5e249ca7332a141db53020",
+ "fresh_sha256": "e58bc0b74b4c340cfd11f284b727046d7bce462ed4a7f16389514cfe65e56cce",
+ "final_sha256": "855048f4eb103bf8419a76d5536dfb74fc6c03435164df60826b833c782005a7",
+ "result": "A1 B1 C0 D0; BY4YK retained A/B lost C/D; no added goal"
+}
