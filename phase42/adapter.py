@@ -132,7 +132,7 @@ class Phase42AdapterServicer(Phase40AdapterServicer):
                 self.cd_obs.append(cur)
         # action space phases
         if any(n.startswith('choose_frame_') for n in names) or 'Submit choice' in names:
-            if self.cd_submit_frame is not None and any(n==f'choose_frame_{self.cd_submit_frame}' for n in names):
+            if self.cd_stage!='choose' and self.cd_submit_frame is not None and any(n==f'choose_frame_{self.cd_submit_frame}' for n in names):
                 action=f'choose_frame_{self.cd_submit_frame}'; self.cd_stage='choose'
                 self._log42('cd_choose_frame',frame=self.cd_submit_frame,first_change=self.cd_first_change,confirmed=self.cd_confirmed)
                 return agent_pb2.ActResponse(action=env_pb2.Action(text_data=action))
