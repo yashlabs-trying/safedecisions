@@ -321,6 +321,7 @@ class Feats:
             if h=='ndx': return np.clip(X,-5,5)*(X!=99)+9*(X==99)
             if h=='ndy': return np.clip(Y,-5,5)*(Y!=99)+9*(Y==99)
             return np.minimum(12,abs(X)+abs(Y))
+        if h=='rel': a_=s.val('ndx:'+p[1]); b_=s.val('ndy:'+p[1]); return np.where((abs(a_)<5)&(abs(b_)<5),(a_+9)*20+b_+9,0).astype(np.int16)
         if h in('ck','cck','ccl'):
             o=np.zeros((n,n),np.int16)
             if ck and 0<=x<n and 0<=y<n:
@@ -362,7 +363,7 @@ def featlist(K):
     F+=[(f'par:{c}','b',1.5) for c in range(K)]+[(f'nc:{c}','n',3) for c in range(K)]+[(f'n:{c}','n',3) for c in range(1,K)]
     F+=[('vx','e',.5),('vy','e',.5),('age','n',2),('scl','n',2),('scc','n',1.5),('srec','n',2),('sna','n',3),('sck','n',3)]
     F+=[(f'tm:{k}','e',2) for k in range(2,11)]+[('t','n',4),('x','n',3),('y','n',3),('csz','n',2)]
-    F+=[(f'un:{c}','b',1) for c in range(1,K)]+[(f'acc:{c}','n',2.5) for c in range(1,K)]
+    F+=[(f'un:{c}','b',1) for c in range(1,K)]+[(f'rel:{c}','e',2) for c in range(1,K)]+[(f'acc:{c}','n',2.5) for c in range(1,K)]
     F+=[(f'acl:{c}','n',2) for c in range(1,K)]+[('ecl','b',.3),('ecc','b',.5),('sel','b',.3),('sel1','b',.3),('selc','b',.3)]
     if AUTO['on']:   # a verified mode automaton replaces its cruder proxies
         F=[(n,k,c+(1.5 if n.split(':')[0] in('la','lc','ln','ls','lr','ud','nc','par','t') else 0)) for n,k,c in F]+[(f'md:{c}','b',.2) for c in range(1,K)]

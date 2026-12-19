@@ -1,6 +1,7 @@
 """MDL decision-tree learner for particle updates and for object creation."""
 import numpy as np, math
 from world import *
+from world import _sig
 def ent(c):
     t=c.sum(-1,keepdims=True); 
     with np.errstate(divide='ignore',invalid='ignore'): p=np.where(c>0,c*np.log2(np.where(t>0,t,1)/np.where(c>0,c,1)),0)
@@ -67,7 +68,7 @@ def code(u,pal=None):
     return f'move({(u-1)//9-4},{(u-1)%9-4})'
 PW=0.5
 class Model:
-    mix={}
+    mix={}; cases={}
     def __init__(s,K,lam=.7): s.K=K; s.lam=lam; s.F=featlist(K); s.names=[f[0] for f in s.F]; s.kinds=[f[1] for f in s.F]; s.costs=[f[2] for f in s.F]
     def fit(s,trs,maxrows=6000,seed=0):
         """trs: list of (state, action, U, C)"""
@@ -110,7 +111,7 @@ class Model:
                 co=[q+(3 if nm.split(':')[0] in bad else 0) for nm,q in zip(s.names,co)]
             s.trees[c]=Tree(s.names,s.kinds,co,s.lam).fit(x,y,w); D[c]=(x,y,w)
         # one shared rule for several colours when that is the shorter description
-        s.pool=False; ds=[c for c in D if len(s.trees[c].cls)>1]
+        s.sel_=sel; s.pool=False; ds=[c for c in D if len(s.trees[c].cls)>1]
         if len(ds)>1:
             x=np.concatenate([np.column_stack([D[c][0]]+[np.full(len(D[c][1]),int(c==k),np.int16) for k in ds]) for c in ds]); y=np.concatenate([np.where(D[c][1]==100+c,41,D[c][1]) for c in ds]); w=np.concatenate([D[c][2] for c in ds])
             # 'stay' on a cell that was just repainted with its own colour is the same event as 'become own colour'
@@ -127,7 +128,30 @@ class Model:
             if best[0]<s.poolbits[1]:
                 s.pool=True
                 for c in ds: s.trees[c]=best[1]
-        s.fit_creation([trs[i] for i,_ in sel],[w for _,w in sel]); return s
+        s.fit_creation([trs[i] for i,_ in sel],[w for _,w in sel]); s.fit_cases(trs); return s
+    def ctx(s,st,a,f):
+        """exact local situation of every component: 2-cell surroundings, action, click, modes"""
+        L,k=f.lab(); c,H=_sig(st.g,L,k); G=st.G; l0=int(L[a[2],a[1]]) if a[0]=='click' and 0<=a[1]<st.n and 0<=a[2]<st.n else 0
+        z=(a[0],G['md'],G['mv'],G['lb'],G['lr'],G['ud'])
+        return L,[(l,(int(c[l]),int(H[l]),l==l0 and l0>0)+z) for l in range(1,k+1) if H[l]>=0]
+    def fit_cases(s,trs):
+        """one-shot memory: where the rules mispredict but the exact situation always ended the same way"""
+        s.cases={}; D={}; W=set(); skip=set()
+        for c,t in s.trees.items():
+            if len(t.cls)==1: skip.add(c)
+        for st,a,U,C in trs:
+            if a[0]=='noop': continue   # autonomous events are timer driven, not situational
+            f=Feats(st,a); L,K_=s.ctx(st,a,f); Q=None
+            if len(K_)>25: continue
+            for l,k in K_:
+                if k[0] in skip: continue
+                q=L==l; u=np.unique(U[q]); 
+                if len(u)!=1 or u[0]==0: D.setdefault(k,set()).add(-1); continue
+                D.setdefault(k,set()).add(int(u[0]))
+                if Q is None: Q=s.predU(st,a)
+                p=np.unique(Q[q])
+                if len(p)!=1 or p[0]!=u[0]: W.add(k)
+        s.cases={k:next(iter(D[k])) for k in W if len(D[k])==1 and -1 not in D[k]}
     def anchors(s,f,typ):
         """anchor cells [(y,x)] for an anchor type"""
         g=f.s.g; n=f.s.n
@@ -206,6 +230,11 @@ class Model:
                     q=np.nonzero(lf==i)[0]; p=P[i]
                     if rng is None or p.max()>.995: U[ys[q],xs[q]]=t.cls[p.argmax()]
                     else: U[ys[q],xs[q]]=t.cls[rng.choice(len(p),len(q),p=p/p.sum())]
+        if s.cases and not s.mix and a[0]!='noop':
+            L,K_=s.ctx(st,a,f)
+            for l,k in K_:
+                o=s.cases.get(k)
+                if o is not None: U[L==l]=o
         for c,typ,dx,dy,t in s.cre:
             for (u,v) in s.anchors(f,typ):
                 y=u+dy; x=v+dx
