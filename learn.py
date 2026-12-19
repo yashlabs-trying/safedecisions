@@ -265,6 +265,44 @@ class Model:
 class Memory:
     def start(s,g,K): return State(g,K,s.hid if (g==s.h0).all() else None)
     def __init__(s,bg=None): s.pal=[bg] if bg else []; s.eps=[]
+    def automaton(s,E):
+        """Clicks paint a colour that depends on a hidden mode; buttons/arrows move the mode.
+        The painted colour reveals the mode, so transitions can be read off directly."""
+        import world,collections
+        A=world.AUTO; A.update(on=False,s0=-1,T={},d={}); B=world.BTN[0]; seqs=[]
+        for e in E:
+            q=[]
+            for (_,g),(a,h) in zip(e,e[1:]):
+                k,x,y=pact(a)
+                if k=='click' and 0<=x<len(g) and 0<=y<len(g):
+                    if B[y,x]: q.append(('e','b%d'%B[y,x]))
+                    elif h[y,x]!=g[y,x] and h[y,x]: q.append(('o',int(h[y,x])))
+                elif k in ARR: q.append(('e',k))
+            seqs.append(q)
+        first=collections.Counter(next((v for t,v in q if t=='o'),None) if q and [t for t,_ in q].index('o')==0 else None for q in seqs if any(t=='o' for t,_ in q))
+        first.pop(None,None); outs={v for q in seqs for t,v in q if t=='o'}
+        if len(outs)<2: return
+        s0=first.most_common(1)[0][0] if first else -1
+        for ps in range(4):
+            V=collections.defaultdict(collections.Counter); ok=bad=0
+            for q in seqs:
+                cur=s0
+                for i,(t,v) in enumerate(q):
+                    if t=='o':
+                        if cur is not None: ok+=cur==v; bad+=cur!=v
+                        cur=v
+                    else:
+                        nx=q[i+1] if i+1<len(q) else None
+                        if cur is not None and nx and nx[0]=='o': V[(cur,v)][nx[1]]+=1
+                        cur=A['T'].get((cur,v)) if cur is not None else None
+            A['T']={k:c.most_common(1)[0][0] for k,c in V.items()}
+        # unseen (mode,event): generalise as 'always goes to k' or 'changes nothing', whichever fits the seen rows
+        by=collections.defaultdict(list)
+        for (m,e),n in A['T'].items(): by[e].append((m,n))
+        for e,r in by.items():
+            k,v=collections.Counter(n for _,n in r).most_common(1)[0]
+            if v>sum(m==n for m,n in r) or (v==len(r) and v>1): A['d'][e]=k
+        A['s0']=s0; A['on']=ok>=3 and ok>=4*bad; s.auto=(ok,bad,A['on'])
     def enc(s,g):
         for r in g:
             for c in r:
@@ -290,6 +328,7 @@ class Memory:
             q=L==l
             if q.sum()<=6 and (same[q]>=.8*cnt).all() and nb_<9: nb_+=1; B[q]=nb_
         world.BTN[0]=B; world.BTN[1]=nb_
+        s.automaton(E)
         # what earlier episodes revealed beneath objects of the start layout
         n=E[0][0][1].shape[0]; s.hid=np.zeros((n,n),np.int8); s.h0=E[0][0][1]; seen=np.zeros((n,n),bool)
         for e in E:
