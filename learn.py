@@ -1,0 +1,280 @@
+"""MDL decision-tree learner for particle updates and for object creation."""
+import numpy as np, math
+from world import *
+def ent(c):
+    t=c.sum(-1,keepdims=True); 
+    with np.errstate(divide='ignore',invalid='ignore'): p=np.where(c>0,c*np.log2(np.where(t>0,t,1)/np.where(c>0,c,1)),0)
+    return p.sum(-1)
+class Tree:
+    """Binary tests (name,op,value). Split only when bits saved > description cost."""
+    def __init__(s,names,kinds,costs,lam=1.0,maxd=9): s.names=names;s.kinds=kinds;s.costs=costs;s.lam=lam;s.maxd=maxd
+    def expand(s,X):
+        T=[];cols=[];cs=[]
+        for j in range(X.shape[1]):
+            v=X[:,j]; u=np.unique(v)
+            if len(u)<2: continue
+            if s.kinds[j]=='b': T.append((j,0,u[-1])); cols.append(v==u[-1]); cs.append(s.costs[j]); continue
+            if len(u)>40: u=np.unique(np.concatenate([u[:15],np.quantile(u,np.linspace(0,1,25)).astype(int)]))
+            for q in u: T.append((j,0,q)); cols.append(v==q); cs.append(s.costs[j]+(.5 if s.kinds[j]=='n' else 0))
+            if s.kinds[j]=='n' and len(u)>2:
+                for q in u[:-1]: T.append((j,1,q)); cols.append(v<=q); cs.append(s.costs[j])
+        if not T: return T,np.zeros((len(X),0),np.float32),np.zeros(0)
+        return T,np.stack(cols,1).astype(np.float32),np.array(cs)
+    def fit(s,X,y,w):
+        s.cls=np.unique(y); yi=np.searchsorted(s.cls,y); Y=np.zeros((len(y),len(s.cls)),np.float32); Y[np.arange(len(y)),yi]=w
+        s.T,B,cs=s.expand(X); s.nodes=[]
+        pen=s.lam*(math.log2(max(2,len(set(t[0] for t in s.T))))+1)+cs
+        def build(idx,d):
+            c=Y[idx].sum(0); me=len(s.nodes); s.nodes.append(None); H=ent(c)
+            if d<s.maxd and H>1e-6 and B.shape[1]:
+                b=B[idx]; one=b.T@Y[idx]; gain=H-ent(one)-ent(c-one)-pen
+                k=int(gain.argmax())
+                if gain[k]>0:
+                    m=b[:,k]>0
+                    if m.any() and not m.all():
+                        l=build(idx[m],d+1); r=build(idx[~m],d+1); s.nodes[me]=(s.T[k],l,r,c); return me
+            s.nodes[me]=(None,0,0,c); return me
+        build(np.arange(len(y)),0); s.used={s.names[n[0][0]] for n in s.nodes if n[0]}
+        return s
+    def apply(s,get,m):
+        """leaf index for m rows; get(name)->int or (m,) array"""
+        out=np.zeros(m,np.int32); st=[(0,np.arange(m))]
+        while st:
+            i,ix=st.pop(); t=s.nodes[i][0]
+            if t is None: out[ix]=i; continue
+            v=get(s.names[t[0]])
+            if np.ndim(v)==0: st.append((s.nodes[i][1] if (v==t[2] if t[1]==0 else v<=t[2]) else s.nodes[i][2],ix)); continue
+            q=(v[ix]==t[2]) if t[1]==0 else (v[ix]<=t[2]); a=ix[q]; b=ix[~q]
+            if len(a): st.append((s.nodes[i][1],a))
+            if len(b): st.append((s.nodes[i][2],b))
+        return out
+    def dist(s,i): c=s.nodes[i][3]; return c/c.sum()
+    def show(s,i=0,ind='',f=str):
+        t,l,r,c=s.nodes[i]
+        if t is None: return ind+', '.join(f'{f(int(s.cls[j]))}:{c[j]:.1f}' for j in np.argsort(-c) if c[j]>0)[:150]+'\n'
+        return ind+f"if {s.names[t[0]]}{'==' if t[1]==0 else '<='}{t[2]}:\n"+s.show(l,ind+'  ',f)+ind+'else:\n'+s.show(r,ind+'  ',f)
+def code(u,pal=None):
+    if u==41: return 'stay'
+    if u==99: return 'vanish'
+    if u>=100: return 'become '+(pal[u-100] if pal else str(u-100))
+    return f'move({(u-1)//9-4},{(u-1)%9-4})'
+class Model:
+    mix={}
+    def __init__(s,K,lam=.7): s.K=K; s.lam=lam; s.F=featlist(K); s.names=[f[0] for f in s.F]; s.kinds=[f[1] for f in s.F]; s.costs=[f[2] for f in s.F]
+    def fit(s,trs,maxrows=6000,seed=0):
+        """trs: list of (state, action, U, C)"""
+        K=s.K; r=np.random.RandomState(seed); s.trees={}; s.rigid={}; s.cre=[]
+        rows={c:[] for c in range(1,K)}; crn=[]
+        # choose rows: every transition where something happens or an action was taken; thin out idle static ones
+        act=np.array([int(((U!=41)&(U!=0)).any() or C.any()) for _,_,U,C in trs]); keep=[]
+        idle=[i for i in range(len(trs)) if not act[i] and trs[i][1][0]=='noop']; busy=[i for i in range(len(trs)) if act[i] or trs[i][1][0]!='noop']
+        nb_=1200; ni=300
+        wb=max(1,len(busy)/nb_); wi=max(1,len(idle)/ni)
+        if len(busy)>nb_: busy=list(r.choice(busy,nb_,replace=False))
+        if len(idle)>ni: idle=list(r.choice(idle,ni,replace=False))
+        sel=[(i,wb) for i in busy]+[(i,wi) for i in idle]
+        X={c:[] for c in rows}; Y={c:[] for c in rows}; W={c:[] for c in rows}; rg={c:[0,0] for c in rows}
+        s.F1=[]; 
+        for i,w in sel:
+            st,a,U,C=trs[i]; f=Feats(st,a); g=st.g; ys,xs=np.nonzero(g)
+            L,m=f.lab(); sz=f.val('csz'); cols=[]
+            for nm in s.names:
+                v=f.val(nm); cols.append(np.full(len(ys),v,np.int16) if np.ndim(v)==0 else v[ys,xs])
+            M=np.stack(cols,1) if len(ys) else np.zeros((0,len(s.names)),np.int16)
+            cc=g[ys,xs]; uu=U[ys,xs]; ll=L[ys,xs]; ww=w/np.sqrt(sz[ys,xs])/np.sqrt(sz[ys,xs])
+            for c in np.unique(cc):
+                q=cc==c; X[c].append(M[q]); Y[c].append(uu[q]); W[c].append(ww[q])
+                for l in np.unique(ll[q]):
+                    u=uu[ll==l]
+                    if len(u)>1 and (u!=41).any(): rg[c][0]+=1; rg[c][1]+=int((u==u[0]).all())
+        for c in rows:
+            if not X[c]: continue
+            x=np.concatenate(X[c]); y=np.concatenate(Y[c]); w=np.concatenate(W[c])
+            x,inv=np.unique(np.column_stack([x,y]),axis=0,return_inverse=True); w=np.bincount(inv.ravel(),w); y=x[:,-1]; x=x[:,:-1]
+            if len(y)>maxrows:
+                ch=y!=41; p=np.where(ch,1.0,maxrows*.6/max(1,(~ch).sum())); p*=min(1,maxrows/p.sum()) if p.sum()>maxrows*1.3 else 1
+                k=r.rand(len(y))<np.minimum(p,1); x,y,w=x[k],y[k],(w/np.minimum(p,1))[k]
+            s.rigid[c]=rg[c][0]>0 and rg[c][1]>=.97*rg[c][0]; co=list(s.costs)
+            if rg[c][0]:   # independent particles vs rigid bodies need different locality
+                bad=('fr','adj','liq','ck','scc') if s.rigid[c] else ('cfr','cadj','cib','touch','cck','csz')
+                co=[q+(3 if nm.split(':')[0] in bad else 0) for nm,q in zip(s.names,co)]
+            s.trees[c]=Tree(s.names,s.kinds,co,s.lam).fit(x,y,w)
+        s.fit_creation([trs[i] for i,_ in sel],[w for _,w in sel]); return s
+    def anchors(s,f,typ):
+        """anchor cells [(y,x)] for an anchor type"""
+        g=f.s.g; n=f.s.n
+        if typ=='click': return [(f.a[2],f.a[1])] if f.a[0]=='click' and 0<=f.a[1]<n and 0<=f.a[2]<n else []
+        if typ=='abs': return [(0,0)]
+        L,m=f.lab(); c=int(typ[4:]); out=[]; seen=set()
+        ys,xs=np.nonzero(g==c)
+        for y,x in zip(ys,xs):
+            if L[y,x] not in seen: seen.add(L[y,x]); out.append((int(y),int(x)))
+        return out
+    def fit_creation(s,trs,ws):
+        K=s.K; FE=[]; cnt={}
+        pr={'click':0,'abs':6}
+        ev=[]
+        for j,(st,a,U,C) in enumerate(trs):
+            f=Feats(st,a); FE.append(f)
+            ys,xs=np.nonzero(C)
+            if len(ys)==0: continue
+            for typ in ['click','abs']+[f'obj:{k}' for k in range(1,K)]:
+                an=s.anchors(f,typ)
+                if len(an)>12: continue
+                for y,x in zip(ys,xs):
+                    if st.under[y,x]==C[y,x]: continue
+                    for (u,v) in an:
+                        if typ!='abs' and abs(y-u)+abs(x-v)>8: continue
+                        cnt.setdefault((int(C[y,x]),typ,int(x-v),int(y-u)),set()).add((j,int(y),int(x)))
+        left=set().union(*cnt.values()) if cnt else set(); total=len(left)
+        names=['TF']+[f'T:{k}' for k in range(1,K)]+s.names; kinds=['b']*K+s.kinds; costs=[0]*K+s.costs
+        tried=0
+        while left and tried<40:
+            (c,typ,dx,dy),sup=max(cnt.items(),key=lambda kv:(len(kv[1]&left)*(1.0 if kv[0][1]=='click' else .9 if kv[0][1][0]=='o' else .7)-.1*(abs(kv[0][2])+abs(kv[0][3]) if kv[0][1]!='abs' else 0)))
+            del cnt[(c,typ,dx,dy)]; tried+=1
+            if len(sup&left)<1: break
+            X=[];y=[];w=[]
+            for j,f in enumerate(FE):
+                for (u,v) in s.anchors(f,typ):
+                    q=s.row(f,u,v,dx,dy,names)
+                    if q is None: continue
+                    X.append(q); y.append(int((j,u+dy,v+dx) in sup)); w.append(ws[j])
+            X=np.array(X,np.int16); y=np.array(y); w=np.array(w,float)
+            if y.sum()==0: continue
+            t=Tree(names,kinds,costs,s.lam).fit(X,y,w)
+            if len(t.cls)<2: ok=True
+            else:
+                li=t.apply(lambda nm:X[:,names.index(nm)],len(y)); pp=np.array([t.dist(i)[1] for i in li]); ok=(y*w*(pp>.35)).sum()>=.5*(y*w).sum() or (y*w).sum()>=3 and pp.max()>.2
+            if ok:
+                s.cre.append((c,typ,dx,dy,t)); left-=sup
+            elif len(sup)<=1: left-=sup
+            if not cnt: break
+        s.unexpl=len(left)/max(1,total)
+    def row(s,f,u,v,dx,dy,names):
+        n=f.s.n; y=u+dy; x=v+dx
+        if not(0<=y<n and 0<=x<n): return None
+        k=int(f.s.g[y,x]); o=[int(k==0)]+[int(k==j) for j in range(1,s.K)]
+        for nm in names[s.K:]:
+            q=f.val(nm); o.append(q if np.ndim(q)==0 else int(q[u,v]))
+        return o
+    def step(s,st,a,rng=None):
+        """rng None: most likely outcome; else sample."""
+        f=Feats(st,a); g=st.g; n=st.n; U=np.zeros((n,n),np.int16); C=np.zeros((n,n),np.int8); s.lp=0.0
+        for c in s.trees:
+            ys,xs=np.nonzero(g==c)
+            if len(ys)==0: continue
+            t=s.trees[c]
+            if t.nodes[0][0] is None and len(t.cls)==1: U[ys,xs]=t.cls[0]; continue
+            if c in s.mix and rng is not None:
+                s.wander(c,f,ys,xs,U,rng); continue
+            lf=t.apply(lambda nm:(lambda v:v if np.ndim(v)==0 else v[ys,xs])(f.val(nm)),len(ys))
+            P={i:t.dist(i) for i in set(lf.tolist())}
+            if s.rigid.get(c):
+                l=f.lab()[0][ys,xs]
+                for z in np.unique(l):
+                    q=np.nonzero(l==z)[0]; p=sum(P[lf[i]] for i in q)/len(q); U[ys[q],xs[q]]=t.cls[s.pick(p,rng)]
+            else:
+                for i in P:
+                    q=np.nonzero(lf==i)[0]; p=P[i]
+                    if rng is None or p.max()>.995: U[ys[q],xs[q]]=t.cls[p.argmax()]
+                    else: U[ys[q],xs[q]]=t.cls[rng.choice(len(p),len(q),p=p/p.sum())]
+        for c,typ,dx,dy,t in s.cre:
+            for (u,v) in s.anchors(f,typ):
+                y=u+dy; x=v+dx
+                if not(0<=y<n and 0<=x<n): continue
+                k=int(g[y,x])
+                def get(nm):
+                    if nm=='TF': return int(k==0)
+                    if nm.startswith('T:'): return int(k==int(nm[2:]))
+                    q=f.val(nm); return q if np.ndim(q)==0 else int(q[u,v])
+                i=0
+                while t.nodes[i][0] is not None:
+                    q=t.nodes[i][0]; v_=get(t.names[q[0]]); i=t.nodes[i][1] if (v_==q[2] if q[1]==0 else v_<=q[2]) else t.nodes[i][2]
+                p=t.dist(i); p=p[list(t.cls).index(1)] if 1 in t.cls else 0
+                if (p>.5 if rng is None else rng.random()<p): C[y,x]=c
+        return advance(st,a,U,C)
+    def wander(s,c,f,ys,xs,U,rng):
+        """colour whose motion proved random in the test trajectory: uniform over the observed move set"""
+        l=f.lab()[0][ys,xs]; n=f.s.n
+        for z in np.unique(l):
+            q=np.nonzero(l==z)[0]; D=[(u,k) for u,k in s.mix[c].items()]; D=[(u,k) for u,k in D if all(0<=ys[i]+(u-1)%9-4<n and 0<=xs[i]+(u-1)//9-4<n for i in q)] or [(41,1.)]
+            p=np.array([k for _,k in D]); U[ys[q],xs[q]]=D[rng.choice(len(D),p=p/p.sum())][0]
+    def adapt(s,T):
+        """T: unmasked transitions of the test trajectory. If a colour's moves contradict the learned rule
+        repeatedly, switch it to a symmetric random walk over the kinds of move seen."""
+        s.mix={}; miss={}; seen={}; mv={}
+        for st,a,U,C in T:
+            p=State.copy(st); f=Feats(st,a); ys,xs=np.nonzero(st.g)
+            q=s.predU(st,a)
+            L=f.lab()[0]
+            for l in np.unique(L[L>0]):
+                y,x=np.argwhere(L==l)[0]; c=int(st.g[y,x]); u=int(U[y,x]); w=int(q[y,x])
+                if u==41 and w==41: continue
+                if u>=99 or w>=99: continue
+                seen[c]=seen.get(c,0)+1; miss[c]=miss.get(c,0)+(u!=w); mv.setdefault(c,[]).append(u)
+        for c in seen:
+            if miss[c]>=2 and miss[c]>=.25*seen[c]:
+                unit=[(dx+4)*9+dy+5 for dx,dy in D4]; ds=set(mv[c]); m={}
+                if len(ds&set(unit))>=2: 
+                    for u in unit: m[u]=1.0
+                for u in mv[c]: m[u]=m.get(u,0)+(1.0 if u not in unit or len(ds&set(unit))<2 else 0)
+                if 41 in ds: m[41]=mv[c].count(41)/len(mv[c])*4
+                s.mix[c]=m
+    def predU(s,st,a):
+        f=Feats(st,a); g=st.g; U=np.zeros_like(g,dtype=np.int16)
+        for c,t in s.trees.items():
+            ys,xs=np.nonzero(g==c)
+            if len(ys)==0: continue
+            lf=t.apply(lambda nm:(lambda v:v if np.ndim(v)==0 else v[ys,xs])(f.val(nm)),len(ys)); U[ys,xs]=[t.cls[t.dist(i).argmax()] for i in lf]
+        return U
+    def pick(s,p,rng):
+        if rng is None or p.max()>.995: return int(p.argmax())
+        return int(rng.choice(len(p),p=p/p.sum()))
+    def describe(s,pal):
+        o=''
+        for c,t in s.trees.items(): o+=f'[{pal[c]}] rigid={s.rigid[c]}\n'+t.show(f=lambda u:code(u,pal))
+        for c,typ,dx,dy,t in s.cre: o+=f'CREATE {pal[c]} at {typ}+({dx},{dy})\n'+t.show(f=str)
+        return o
+class Memory:
+    def start(s,g,K): return State(g,K,s.hid if (g==s.h0).all() else None)
+    def __init__(s,bg=None): s.pal=[bg] if bg else []; s.eps=[]
+    def enc(s,g):
+        for r in g:
+            for c in r:
+                if c not in s.pal: s.pal.append(c)
+        ix={c:i for i,c in enumerate(s.pal)}; return np.array([[ix[c] for c in r] for r in g],np.int8)
+    def build(s,eps,K=None):
+        """eps: list of episodes [(None,g0),(a1,g1),...] in colour names"""
+        E=[[(a,s.enc(g)) for a,g in e] for e in eps]; K=K or len(s.pal); T=[]; s.last=None
+        import world
+        world.STATIC.clear(); tot={}; ok={}
+        for e in E:
+            h0=e[0][1]
+            for _,h in e[::5]:
+                for c in np.unique(h0):
+                    q=h0==c; tot[c]=tot.get(c,0)+1; ok[c]=ok.get(c,0)+((h[q]==c).mean()>.5 and (h==c).sum()<=q.sum())
+        world.STATIC.update(int(c) for c in tot if c and ok[c]>=.9*tot[c])
+        h0=E[0][0][1]; same=np.zeros(h0.shape); cnt=0
+        for e in E:
+            if (e[0][1]!=h0).any(): continue
+            for _,h in e[::3]: same+=(h==h0); cnt+=1
+        L,k=label(h0,True); B=np.zeros(h0.shape,np.int16); nb_=0
+        for l in range(1,k+1):
+            q=L==l
+            if q.sum()<=6 and (same[q]>=.8*cnt).all() and nb_<9: nb_+=1; B[q]=nb_
+        world.BTN[0]=B; world.BTN[1]=nb_
+        # what earlier episodes revealed beneath objects of the start layout
+        n=E[0][0][1].shape[0]; s.hid=np.zeros((n,n),np.int8); s.h0=E[0][0][1]; seen=np.zeros((n,n),bool)
+        for e in E:
+            if (e[0][1]!=s.h0).any(): continue
+            left=np.zeros((n,n),bool); prev=e[0][1]; bg=np.zeros((n,n),bool)
+            for _,h in e[1:]:
+                d=(h!=s.h0)&(s.h0!=0)&~left&~seen; left|=d
+                new=d&(h!=0); s.hid[new]=h[new]; seen|=d
+        for c in world.STATIC: s.hid[s.h0==c]=0
+        for e in E:
+            st=s.start(e[0][1],K)
+            for a,h in e[1:]:
+                pa=pact(a); U,C=match(st,h); T.append((st,pa,U,C)); st=advance(st,pa,U,C,h)
+            s.last=st
+        return T
