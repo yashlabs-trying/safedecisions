@@ -1,0 +1,22 @@
+{
+ "task": "X53FB",
+ "program": "BT3GB",
+ "tick2_state": "after left: row0 [gold,gold,gray,gray,gray,empty...], row1 [gold,gold...], mismatch 9 (11->9 as intended regression)",
+ "goal_mismatch_by_branch": {
+  "left": 7,
+  "right": 11,
+  "noop": 9,
+  "down": 10,
+  "click_0_0": 5,
+  "click_1_0": 5
+ },
+ "click0_0_effect": "immediately converts all 4 gold cells to gray (gold4,gray3 -> gold0,gray7), mismatch9->5; repeat click toggles back",
+ "click_left_left": "state gray5 mismatch3 at cells (15,0..2) missing lightblue; gold0 gray5",
+ "down_after_gray5": "first down changes gray(1,1)->lightblue, mismatch3->4; repeated down no further change",
+ "decision_at_tick2": "Phase51/48 greedy/local model moves all predict mismatch9 (no strict improvement) then centroid selects left; legal click on mismatched occupied (0,0)/(1,0) available; model predicts no effect because local/exploration rules contain no click conversion",
+ "causal_question": {
+  "action_dependent": "yes: click0 0 vs noop/left differs immediately; noop/left stay/no progress; click toggles entire gold color class",
+  "goal_relevance": "yes immediate mismatch drop 9->5 and route to near-goal state mismatch3; remaining obstacle spawning three lightblue at bottom"
+ },
+ "live_revision": "none frozen: no click-conversion learner/planner rule was integrated; no official run claimed; baseline remains 2/20 verified Phase48/49"
+}
