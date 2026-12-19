@@ -9,7 +9,7 @@
 | BY4YK and DAFD7 retained | 2/2 | **2/2** |
 | Previously unsolved worlds gained | 0/18 | **0/18** |
 | Median real planning actions | 20 | **20** |
-| Median / p95 task wall | 0.701 / 2.066 s | **0.687 / 1.31 s** |
+| Median / p95 task wall | 0.701 / 2.066 s | **0.710 / 2.086 s** |
 | Total wall (20 tasks) | 20.62 s | **20.85 s** |
 
 Gained IDs: none; lost IDs: none. BY4YK (2 actions) and DAFD7 (25 actions, 0 fallback contradictions) retained. All other 18 remain `submitted_zero`/quit with 0. Final valid run: `raw/planning_final_v3` with exact Phase48 configuration (`phase49/adapter.py` delegates to `Phase48AdapterServicer`). Per-task rows in `per_task.json`/`failure_matrix.csv`; raw and trace links included.
