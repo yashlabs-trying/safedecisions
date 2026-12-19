@@ -39,7 +39,7 @@ class Tree:
                             cq=Y[idx[q]].sum(0); hq=ent(cq); o_=b[q].T@Y[idx[q]]; g2=hq-ent(o_)-ent(cq-o_)-pen; t-=hq-max(0.0,float(g2.max()))
                         return t
                     cand=[int(j) for j in np.argsort(cs+(-1e-3*gain/max(H,1)))[:400] if 0<one[j].sum()<c.sum()][:60]
-                    g0=two(k); bj,bg=k,g0+4
+                    g0=two(k); bj,bg=k,g0+20
                     for j in cand:
                         z=two(j)
                         if z>bg: bj,bg=j,z
