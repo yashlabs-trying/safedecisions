@@ -1,0 +1,242 @@
+{
+ "schema": "phase42_analysis_v1",
+ "baseline_db": "raw/full_public_baseline",
+ "v1_valid_run": "raw/full_public_v3",
+ "controls": {
+  "cd_always_abstain": "raw/control_cd_abstain_v3",
+  "cd_first_mismatch": "raw/control_cd_first_mismatch_v3"
+ },
+ "scorecards": {
+  "baseline": {
+   "planning": {
+    "n": 20,
+    "raw": 0,
+    "cats": {
+     "submitted_zero": 20
+    },
+    "rewards": {
+     "0.0": 20
+    },
+    "wall_sum": 12.75,
+    "wall_med": 0.589,
+    "wall_p95": 0.963,
+    "wall_max": 0.963,
+    "cpu_sum": 12.66,
+    "peak_rss_kb_max": 150519808,
+    "submissions": {
+     "('quit', 'no_planning_solver_quit_zero')": 20
+    }
+   },
+   "change_detection": {
+    "n": 20,
+    "raw": -20.0,
+    "cats": {
+     "submitted_negative": 20
+    },
+    "rewards": {
+     "-1.0": 20
+    },
+    "wall_sum": 12.74,
+    "wall_med": 0.588,
+    "wall_p95": 0.965,
+    "wall_max": 0.965,
+    "cpu_sum": 12.65,
+    "peak_rss_kb_max": 150519808,
+    "submissions": {
+     "('Submit choice', 'naive_frame0_after_wait')": 20
+    }
+   },
+   "masked_frame_prediction": {
+    "n": 20,
+    "raw": -1.0,
+    "cats": {
+     "unknown_no_submission": 19,
+     "submitted_negative": 1
+    },
+    "rewards": {
+     "None": 19,
+     "-1.0": 1
+    },
+    "wall_sum": 12.78,
+    "wall_med": 0.607,
+    "wall_p95": 0.946,
+    "wall_max": 0.946,
+    "cpu_sum": 12.69,
+    "peak_rss_kb_max": 150519808,
+    "submissions": {
+     "(None, 'learner_returned_UNKNOWN')": 19,
+     "('choose_option_1', 'unique_choice')": 1
+    }
+   }
+  },
+  "V1": {
+   "planning": {
+    "n": 20,
+    "raw": 0,
+    "cats": {
+     "submitted_zero": 20
+    },
+    "rewards": {
+     "0.0": 20
+    },
+    "wall_sum": 13.83,
+    "wall_med": 0.667,
+    "wall_p95": 1.051,
+    "wall_max": 1.051,
+    "cpu_sum": 13.74,
+    "peak_rss_kb_max": 151027712,
+    "submissions": {
+     "('quit', 'planning_no_supported_path')": 20
+    }
+   },
+   "change_detection": {
+    "n": 20,
+    "raw": -4.0,
+    "cats": {
+     "submitted_zero": 16,
+     "submitted_negative": 4
+    },
+    "rewards": {
+     "0.0": 16,
+     "-1.0": 4
+    },
+    "wall_sum": 13.98,
+    "wall_med": 0.683,
+    "wall_p95": 1.055,
+    "wall_max": 1.055,
+    "cpu_sum": 13.89,
+    "peak_rss_kb_max": 151027712,
+    "submissions": {
+     "('quit', 'cd_no_change_observed')": 16,
+     "('Submit choice', 'cd_detected_frame_10')": 1,
+     "('Submit choice', 'cd_detected_frame_1')": 2,
+     "('Submit choice', 'cd_detected_frame_3')": 1
+    }
+   },
+   "masked_frame_prediction": {
+    "n": 20,
+    "raw": -1.0,
+    "cats": {
+     "unknown_no_submission": 19,
+     "submitted_negative": 1
+    },
+    "rewards": {
+     "None": 19,
+     "-1.0": 1
+    },
+    "wall_sum": 13.93,
+    "wall_med": 0.672,
+    "wall_p95": 0.964,
+    "wall_max": 0.964,
+    "cpu_sum": 13.83,
+    "peak_rss_kb_max": 151027712,
+    "submissions": {
+     "(None, 'learner_returned_UNKNOWN')": 19,
+     "('choose_option_1', 'unique_choice')": 1
+    }
+   }
+  },
+  "abstain": {
+   "planning": {
+    "n": 0,
+    "raw": 0
+   },
+   "change_detection": {
+    "n": 20,
+    "raw": 0,
+    "cats": {
+     "submitted_zero": 20
+    },
+    "rewards": {
+     "0.0": 20
+    },
+    "wall_sum": 14.82,
+    "wall_med": 0.716,
+    "wall_p95": 1.044,
+    "wall_max": 1.044,
+    "cpu_sum": 14.71,
+    "peak_rss_kb_max": 150634496,
+    "submissions": {
+     "('quit', 'cd_always_abstain')": 20
+    }
+   },
+   "masked_frame_prediction": {
+    "n": 0,
+    "raw": 0
+   }
+  },
+  "first_mismatch": {
+   "planning": {
+    "n": 0,
+    "raw": 0
+   },
+   "change_detection": {
+    "n": 20,
+    "raw": -4.0,
+    "cats": {
+     "submitted_zero": 16,
+     "submitted_negative": 4
+    },
+    "rewards": {
+     "0.0": 16,
+     "-1.0": 4
+    },
+    "wall_sum": 15.33,
+    "wall_med": 0.739,
+    "wall_p95": 1.144,
+    "wall_max": 1.144,
+    "cpu_sum": 15.23,
+    "peak_rss_kb_max": 150863872,
+    "submissions": {
+     "('quit', 'cd_no_change_observed')": 16,
+     "('Submit choice', 'cd_detected_frame_10')": 1,
+     "('Submit choice', 'cd_detected_frame_1')": 2,
+     "('Submit choice', 'cd_detected_frame_3')": 1
+    }
+   },
+   "masked_frame_prediction": {
+    "n": 0,
+    "raw": 0
+   }
+  }
+ },
+ "totals": {
+  "baseline": {
+   "raw": -21.0,
+   "wall_sum": 38.26
+  },
+  "V1": {
+   "raw": -5.0,
+   "wall_sum": 41.74
+  },
+  "abstain": {
+   "raw": 0,
+   "wall_sum": 14.82
+  },
+  "first_mismatch": {
+   "raw": -4.0,
+   "wall_sum": 15.33
+  }
+ },
+ "baseline_reproduced": {
+  "total_raw": -21.0,
+  "planning": 0,
+  "cd": -20.0,
+  "mfp": -1.0
+ },
+ "mfp_identical_per_task": true,
+ "new_scored_positive_points": 0,
+ "penalty_avoided_vs_baseline": 16,
+ "v1_cd_vs_abstain_cd": -4.0,
+ "v1_cd_vs_first_mismatch_delta": 0.0,
+ "invalid_runs_preserved": [
+  "raw/full_public_v1",
+  "raw/full_public_v2"
+ ],
+ "limitations": [
+  "Greedy one-step planner diagnostic and fresh local planning controls not executed within timebox",
+  "Runtime stage start env model search not separately timed; wall/cpu and planning nodes stored in task records",
+  "Planning reached no public goal",
+  "V1 CD detector false-positive on 4 normal noop tests; abstain control scores 0 CD"
+ ]
+}

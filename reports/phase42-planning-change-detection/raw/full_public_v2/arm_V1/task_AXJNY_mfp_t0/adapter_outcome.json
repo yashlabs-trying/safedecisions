@@ -1,0 +1,95 @@
+{
+ "status": "UNKNOWN",
+ "family_gap": "mfp_grid_learner_cannot_represent_world",
+ "submission": null,
+ "reason": "learner_returned_UNKNOWN",
+ "evidence": {
+  "task_id": "NTQ4Y",
+  "family": "masked_frame_prediction",
+  "n_frames": 23,
+  "n_actions": 22,
+  "typed_actions": [
+   "noop",
+   "noop",
+   "noop",
+   "noop",
+   "noop",
+   "click 11 0",
+   "noop",
+   "click 5 0",
+   "click 7 14",
+   "noop",
+   "click 8 14",
+   "noop",
+   "click 8 0",
+   "noop",
+   "click 7 10",
+   "noop",
+   "noop",
+   "click 7 10",
+   "noop",
+   "noop",
+   "noop",
+   "noop"
+  ],
+  "candidate_count": 4,
+  "survivors": 3,
+  "eliminations": 1,
+  "prediction": {
+   "status": "UNKNOWN",
+   "reason": "no_candidate_fits_unmasked_final",
+   "competing_explanations": [
+    "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/map_default/None/(('<empty>', 'purple'),)",
+    "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/constant/purple/()",
+    "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/conditional_empty/purple/()"
+   ],
+   "eliminated": [
+    {
+     "candidate": "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/map_default/None/(('<empty>', 'purple'),)",
+     "reason": "unmasked_mismatch",
+     "witness": [
+      10,
+      7,
+      "purple",
+      "<empty>"
+     ],
+     "predicted_grid_hash": "50864bca650a61a965667ca0f8fcb020cf47758de208c31c982d5a343c230360"
+    },
+    {
+     "candidate": "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/constant/purple/()",
+     "reason": "unmasked_mismatch",
+     "witness": [
+      0,
+      5,
+      "purple",
+      "orange"
+     ],
+     "predicted_grid_hash": "6df6e4f5e6b69525be902a1105d973ae8bf2a1834e59beb2f3c6aeb430f86188"
+    },
+    {
+     "candidate": "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/conditional_empty/purple/()",
+     "reason": "unmasked_mismatch",
+     "witness": [
+      10,
+      7,
+      "purple",
+      "<empty>"
+     ],
+     "predicted_grid_hash": "50864bca650a61a965667ca0f8fcb020cf47758de208c31c982d5a343c230360"
+    }
+   ],
+   "predicted_choices": []
+  },
+  "available_choices": [
+   "step",
+   "rewind",
+   "choose_option_0",
+   "choose_option_1",
+   "choose_option_2",
+   "choose_option_3",
+   "choose_option_4",
+   "choose_option_5"
+  ],
+  "recorded_epoch": 1797663260.185262
+ }
+}

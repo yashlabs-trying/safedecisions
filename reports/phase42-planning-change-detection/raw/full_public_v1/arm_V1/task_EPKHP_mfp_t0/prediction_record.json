@@ -1,0 +1,94 @@
+{
+ "task_id": "NRDF6",
+ "family": "masked_frame_prediction",
+ "n_frames": 40,
+ "n_actions": 39,
+ "typed_actions": [
+  "noop",
+  "click 0 0",
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "click 0 0",
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "click 6 0",
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "click 6 0",
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "noop",
+  "click 3 0",
+  "noop",
+  "noop",
+  "click 2 0",
+  "noop",
+  "noop",
+  "noop",
+  "noop"
+ ],
+ "candidate_count": 2,
+ "survivors": 2,
+ "eliminations": 0,
+ "prediction": {
+  "status": "UNKNOWN",
+  "reason": "no_candidate_fits_unmasked_final",
+  "competing_explanations": [
+   "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/identity/None/()",
+   "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/map_default/None/()"
+  ],
+  "eliminated": [
+   {
+    "candidate": "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/identity/None/()",
+    "reason": "unmasked_mismatch",
+    "witness": [
+     0,
+     1,
+     "brown",
+     "<empty>"
+    ],
+    "predicted_grid_hash": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd"
+   },
+   {
+    "candidate": "left:move(0, 0)/stay;right:move(0, 0)/stay;up:move(0, 0)/stay;down:move(0, 0)/stay;click/map_default/None/()",
+    "reason": "unmasked_mismatch",
+    "witness": [
+     0,
+     1,
+     "brown",
+     "<empty>"
+    ],
+    "predicted_grid_hash": "6896cd0621b7b15c9d8cf304845075d024f7a85cf4fbb29f39c4c74e570961dd"
+   }
+  ],
+  "predicted_choices": []
+ },
+ "available_choices": [
+  "step",
+  "rewind",
+  "choose_option_0",
+  "choose_option_1",
+  "choose_option_2",
+  "choose_option_3",
+  "choose_option_4",
+  "choose_option_5"
+ ],
+ "recorded_epoch": 1797663061.597284
+}
