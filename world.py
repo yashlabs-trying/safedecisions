@@ -100,15 +100,15 @@ def auto_next(m,e,A=None):
     return A['T'].get((m,e),A['d'].get(e,m))
 STATIC=set()   # colours never seen to move or change (candidate buttons)
 class State:
-    __slots__=('g','n','age','scl','srec','vx','vy','under','t','G','K','acc','scc','acl')
+    __slots__=('g','n','age','scl','srec','vx','vy','under','t','G','K','acc','scc','acl','lvx','lvy')
     def __init__(s,g,K,under=None):
         s.acc=np.zeros((K,)+g.shape,np.int16); s.acl=s.acc.copy()
         s.g=g; n=s.n=g.shape[0]; z=lambda v:np.full((n,n),v,np.int16)
-        s.age=z(0); s.scl=z(CAP); s.srec=z(CAP); s.scc=z(CAP); s.vx=z(0); s.vy=z(0); s.under=np.zeros((n,n),np.int8) if under is None else under.copy(); s.t=0; s.K=K
+        s.age=z(0); s.scl=z(CAP); s.srec=z(CAP); s.scc=z(CAP); s.lvx=z(0); s.lvy=z(0); s.vx=z(0); s.vy=z(0); s.under=np.zeros((n,n),np.int8) if under is None else under.copy(); s.t=0; s.K=K
         s.G=dict(la=-1,lc=-1,pa=0,lr=0,ud=0,sna=CAP,sck=CAP,par=(0,)*K,nc=(0,)*K,pc=-1,ln=-1,ls=-1,md=AUTO['s0'],mv=AUTOV['s0'],lb=0,bt=(-1,)*10)
     def copy(s):
         o=State.__new__(State); o.n=s.n;o.t=s.t;o.K=s.K;o.G=s.G
-        for f in('g','age','scl','srec','vx','vy','under','acc','scc','acl'): setattr(o,f,getattr(s,f).copy())
+        for f in('g','age','scl','srec','vx','vy','under','acc','scc','acl','lvx','lvy'): setattr(o,f,getattr(s,f).copy())
         return o
 @nb.njit(cache=True)
 def _match(g,h,K,pvx,pvy,conv):
@@ -244,6 +244,16 @@ def _acc(acc,g,h,vx,vy,srec,age,scl,ckr):
             for k in range(1,K): o[k,y,x]=min(200,acc[k,a,b]+pres[k])
     return o
 @nb.njit(cache=True)
+def _lv(lx,ly,h,vx,vy,age):
+    """last non-zero displacement, carried along"""
+    n=h.shape[0]; X=np.zeros((n,n),np.int16); Y=np.zeros((n,n),np.int16)
+    for y in range(n):
+        for x in range(n):
+            if h[y,x]==0 or age[y,x]==0: continue
+            if vx[y,x] or vy[y,x]: X[y,x]=vx[y,x]; Y[y,x]=vy[y,x]
+            else: X[y,x]=lx[y,x]; Y[y,x]=ly[y,x]
+    return X,Y
+@nb.njit(cache=True)
 def _scc(scc,g,h,vx,vy,age,cx,cy):
     n=g.shape[0]; o=np.full((n,n),200,np.int16)
     for y in range(n):
@@ -260,6 +270,7 @@ def advance(s,a,U,C,force=None):
         bad=o.g!=force
         if bad.any(): o.g=np.where(bad,force,o.g); o.under[bad]=0
     o.acc=_acc(s.acc,s.g,o.g,o.vx,o.vy,o.srec,o.age,o.scl,False); o.acl=_acc(s.acl,s.g,o.g,o.vx,o.vy,o.srec,o.age,o.scl,True)
+    o.lvx,o.lvy=_lv(s.lvx,s.lvy,o.g,o.vx,o.vy,o.age)
     o.scc=_scc(s.scc,s.g,o.g,o.vx,o.vy,o.age,x if k=='click' else -1,y)
     G=dict(s.G); G['sna']=min(CAP,G['sna']+1); G['sck']=min(CAP,G['sck']+1)
     if k!='noop':
@@ -330,7 +341,7 @@ class Feats:
                     L=s.lab()[0] if h=='cck' else label(g,False)[0]
                     if L[y,x]: o=(L==L[y,x]).astype(np.int16)
             return o
-        if h in('age','scl','scc','srec','vx','vy'): return getattr(st,h)
+        if h in('age','scl','scc','srec','vx','vy','lvx','lvy'): return getattr(st,h)
         if h=='acc': return st.acc[int(p[1])]
         if h=='acl': return st.acl[int(p[1])]
         if h=='sel': m=st.scl.min(); return ((st.scl==m)&(st.scl<CAP)&(g!=0)).astype(np.int16)
@@ -361,9 +372,9 @@ def featlist(K):
     F+=[(f'liq:{i}','b',.3) for i in range(4)]
     F+=[(f'la:{i}','b',1) for i in range(-1,4)]+[(f'lc:{c}','b',1) for c in range(K)]+[(f'ln:{c}','b',1) for c in [-1]+list(range(1,K))]+[(f'ls:{c}','b',.5) for c in [-1]+list(range(1,K))]+[('lr','e',.7),('ud','e',.7),('pa','b',1.5)]
     F+=[(f'par:{c}','b',1.5) for c in range(K)]+[(f'nc:{c}','n',3) for c in range(K)]+[(f'n:{c}','n',3) for c in range(1,K)]
-    F+=[('vx','e',.5),('vy','e',.5),('age','n',2),('scl','n',2),('scc','n',1.5),('srec','n',2),('sna','n',3),('sck','n',3)]
+    F+=[('vx','e',.5),('vy','e',.5),('lvx','e',.7),('lvy','e',.7),('age','n',2),('scl','n',2),('scc','n',1.5),('srec','n',2),('sna','n',3),('sck','n',3)]
     F+=[(f'tm:{k}','e',2) for k in range(2,11)]+[('t','n',4),('x','n',3),('y','n',3),('csz','n',2)]
-    F+=[(f'un:{c}','b',1) for c in range(1,K)]+[(f'rel:{c}','e',2) for c in range(1,K)]+[(f'acc:{c}','n',2.5) for c in range(1,K)]
+    F+=[(f'un:{c}','b',1) for c in range(1,K)]+[(f'rel:{c}','e',2.5) for c in range(1,K)]+[(f'acc:{c}','n',2.5) for c in range(1,K)]
     F+=[(f'acl:{c}','n',2) for c in range(1,K)]+[('ecl','b',.3),('ecc','b',.5),('sel','b',.3),('sel1','b',.3),('selc','b',.3)]
     if AUTO['on']:   # a verified mode automaton replaces its cruder proxies
         F=[(n,k,c+(1.5 if n.split(':')[0] in('la','lc','ln','ls','lr','ud','nc','par','t') else 0)) for n,k,c in F]+[(f'md:{c}','b',.2) for c in range(1,K)]

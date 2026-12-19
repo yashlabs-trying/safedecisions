@@ -14,7 +14,7 @@ def ev(q):
         i+=8
     return w,np.mean(ok),np.mean([o for o,c in zip(ok,ch) if c]),np.mean(r),t1-t0
 import learn,os
-learn.PW=float(os.environ.get('PW','0'))
+learn.LOOK=os.environ.get('LOOK','0')=='1'
 if __name__=='__main__':
     from multiprocessing import Pool
     for lam in map(float,sys.argv[1].split(',')):

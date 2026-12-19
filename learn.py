@@ -30,6 +30,20 @@ class Tree:
             if d<s.maxd and H>1e-6 and B.shape[1]:
                 b=B[idx]; one=b.T@Y[idx]; gain=H-ent(one)-ent(c-one)-pen
                 k=int(gain.argmax())
+                if LOOK and H>25 and len(idx)<9000 and gain[k]<.6*H and d<6:
+                    # two-step lookahead for interactions no single test reveals
+                    def two(j):
+                        m=b[:,j]>0; t=H-pen[j]
+                        for q in (m,~m):
+                            if not q.any(): return -1.0
+                            cq=Y[idx[q]].sum(0); hq=ent(cq); o_=b[q].T@Y[idx[q]]; g2=hq-ent(o_)-ent(cq-o_)-pen; t-=hq-max(0.0,float(g2.max()))
+                        return t
+                    cand=[int(j) for j in np.argsort(cs+(-1e-3*gain/max(H,1)))[:400] if 0<one[j].sum()<c.sum()][:60]
+                    g0=two(k); bj,bg=k,g0+4
+                    for j in cand:
+                        z=two(j)
+                        if z>bg: bj,bg=j,z
+                    if bj!=k: k=bj; gain[k]=max(gain[k],bg)
                 if gain[k]>0:
                     m=b[:,k]>0
                     if m.any() and not m.all():
@@ -67,6 +81,7 @@ def code(u,pal=None):
     if u>=100: return 'become '+(pal[u-100] if pal else str(u-100))
     return f'move({(u-1)//9-4},{(u-1)%9-4})'
 PW=0.5
+LOOK=False
 class Model:
     mix={}; cases={}
     def __init__(s,K,lam=.7): s.K=K; s.lam=lam; s.F=featlist(K); s.names=[f[0] for f in s.F]; s.kinds=[f[1] for f in s.F]; s.costs=[f[2] for f in s.F]
