@@ -3,7 +3,7 @@ from collect import Col
 from common import *
 from learn import *
 class MFPSolver:
-    def __init__(s,K=270,seed=0,rs=60,N=100,thr=.5,fitseed=0): s.c=Col(K,seed,rs); s.ph='i'; s.obs=[]; s.info={}; s.N=N; s.thr=thr; s.i=0
+    def __init__(s,K=270,seed=0,rs=60,N=100,thr=.45,fitseed=0): s.c=Col(K,seed,rs); s.ph='i'; s.obs=[]; s.info={}; s.N=N; s.thr=thr; s.i=0
     def abst(s): s.ph='a'; return 'step'
     def act(s,o):
         if s.ph=='a': return None   # abstain: official loop just idles on 'step' for 0 reward
@@ -51,6 +51,7 @@ class MFPSolver:
         for p,w in zip(P,W):
             h=np.array([(cut(c)!=p.g[mask]).sum() for c in C]); S+=w*np.exp(-1.2*h)
         s.ham=[min((cut(c)!=p.g[mask]).sum() for p in P) for c in C]
+        s.sb={b:[float(sum(w*np.exp(-b*(cut(c)!=p.g[mask]).sum()) for p,w in zip(P,W))) for c in C] for b in (.8,1.2,2.,3.)}
         S=S+.004; pr=S/S.sum(); b=int(pr.argmax()); s.pr=pr
-        s.info=dict(p=[round(float(x),2) for x in pr],ham=[int(h) for h in s.ham],T=len(s.obs),pick=b,mix=list(m.mix))
+        s.info=dict(p=[round(float(x),2) for x in pr],ham=[int(h) for h in s.ham],T=len(s.obs),pick=b,mix=list(m.mix),sb=s.sb)
         return b if pr[b]>=s.thr else None

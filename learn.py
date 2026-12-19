@@ -279,6 +279,28 @@ class Memory:
                     elif h[y,x]!=g[y,x] and h[y,x]: q.append(('o',int(h[y,x])))
                 elif k in ARR: q.append(('e',k))
             seqs.append(q)
+        s._auto(A,seqs,'auto')
+        # motion-revealed mode: the colour that most often moves by itself during noops
+        cnt=collections.Counter(); st0=[]
+        for e in E:
+            q=[]; st=State(e[0][1],len(s.pal)); pv=None
+            for a,h in e[1:]:
+                k,x,y=pact(a); U,C=match(st,h)
+                if k=='noop':
+                    L=U[(U!=41)&(U!=0)&(U<99)]; cs=st.g[(U!=41)&(U!=0)&(U<99)]
+                    for c in np.unique(cs):
+                        u,n=np.unique(L[cs==c],return_counts=True); cnt[int(c)]+=1; q.append(('o',int(u[n.argmax()]),int(c)))
+                elif k=='click':
+                    if 0<=x<len(h) and 0<=y<len(h) and B[y,x]: q.append(('e','b%d'%B[y,x]))
+                else: q.append(('e',k))
+                n_=State.__new__(State); n_.g=h; n_.K=st.K; n_.n=st.n; n_.vx=np.zeros_like(st.vx); n_.vy=n_.vx; st=n_
+            st0.append(q)
+        V=world.AUTOV; V.update(on=False,s0=-1,T={},d={},outs=[])
+        if cnt:
+            c=cnt.most_common(1)[0][0]; s._auto(V,[[z[:2] for z in q if z[0]=='e' or z[2]==c] for q in st0],'autov')
+            if V['on']: V['outs']=sorted({n for n in V['T'].values()}|{V['s0']}-{-1}); V['on']=len(V['outs'])>1
+    def _auto(s,A,seqs,nm):
+        import collections
         first=collections.Counter(next((v for t,v in q if t=='o'),None) if q and [t for t,_ in q].index('o')==0 else None for q in seqs if any(t=='o' for t,_ in q))
         first.pop(None,None); outs={v for q in seqs for t,v in q if t=='o'}
         if len(outs)<2: return
@@ -302,7 +324,7 @@ class Memory:
         for e,r in by.items():
             k,v=collections.Counter(n for _,n in r).most_common(1)[0]
             if v>sum(m==n for m,n in r) or (v==len(r) and v>1): A['d'][e]=k
-        A['s0']=s0; A['on']=ok>=3 and ok>=4*bad; s.auto=(ok,bad,A['on'])
+        A['s0']=s0; A['on']=ok>=3 and ok>=4*bad; setattr(s,nm,(ok,bad,A['on']))
     def enc(s,g):
         for r in g:
             for c in r:

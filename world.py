@@ -93,9 +93,11 @@ def shift(a,dx,dy,fill):
 CAP=200
 BTN=[None,0]   # map cell->button id (small components of the start layout that never change), count
 AUTO=dict(on=False,s0=-1,T={},d={})   # learned latent paint-mode automaton
-def auto_next(m,e):
-    if not AUTO['on']: return m
-    return AUTO['T'].get((m,e),AUTO['d'].get(e,m))
+AUTOV=dict(on=False,s0=-1,T={},d={},outs=[])   # same, mode revealed by the direction of self-motion
+def auto_next(m,e,A=None):
+    A=A or AUTO
+    if not A['on']: return m
+    return A['T'].get((m,e),A['d'].get(e,m))
 STATIC=set()   # colours never seen to move or change (candidate buttons)
 class State:
     __slots__=('g','n','age','scl','srec','vx','vy','under','t','G','K','acc','scc','acl')
@@ -103,7 +105,7 @@ class State:
         s.acc=np.zeros((K,)+g.shape,np.int16); s.acl=s.acc.copy()
         s.g=g; n=s.n=g.shape[0]; z=lambda v:np.full((n,n),v,np.int16)
         s.age=z(0); s.scl=z(CAP); s.srec=z(CAP); s.scc=z(CAP); s.vx=z(0); s.vy=z(0); s.under=np.zeros((n,n),np.int8) if under is None else under.copy(); s.t=0; s.K=K
-        s.G=dict(la=-1,lc=-1,pa=0,lr=0,ud=0,sna=CAP,sck=CAP,par=(0,)*K,nc=(0,)*K,pc=-1,ln=-1,ls=-1,md=AUTO['s0'],lb=0,bt=(-1,)*10)
+        s.G=dict(la=-1,lc=-1,pa=0,lr=0,ud=0,sna=CAP,sck=CAP,par=(0,)*K,nc=(0,)*K,pc=-1,ln=-1,ls=-1,md=AUTO['s0'],mv=AUTOV['s0'],lb=0,bt=(-1,)*10)
     def copy(s):
         o=State.__new__(State); o.n=s.n;o.t=s.t;o.K=s.K;o.G=s.G
         for f in('g','age','scl','srec','vx','vy','under','acc','scc','acl'): setattr(o,f,getattr(s,f).copy())
@@ -242,11 +244,11 @@ def advance(s,a,U,C,force=None):
             G['pc']=G['lc'] if G['lc']!=c else G['pc']; G['lc']=c; G['pa']^=1; G['sck']=0
             if c: G['ln']=c
             b=int(BTN[0][y,x]) if BTN[0] is not None and BTN[0].shape==s.g.shape and 0<=x<s.n and 0<=y<s.n else 0
-            if b: G['lb']=b; G['md']=auto_next(G['md'],'b%d'%b); bt=list(G['bt']); bt[b]=s.t; G['bt']=tuple(bt)
+            if b: G['lb']=b; G['md']=auto_next(G['md'],'b%d'%b); G['mv']=auto_next(G['mv'],'b%d'%b,AUTOV); bt=list(G['bt']); bt[b]=s.t; G['bt']=tuple(bt)
             if c in STATIC: G['ls']=c
             p=list(G['par']); p[c]^=1; G['par']=tuple(p); q=list(G['nc']); q[c]=min(30,q[c]+1); G['nc']=tuple(q)
         else:
-            i=ARR.index(k); G['la']=i; G['md']=auto_next(G['md'],k)
+            i=ARR.index(k); G['la']=i; G['md']=auto_next(G['md'],k); G['mv']=auto_next(G['mv'],k,AUTOV)
             if i<2: G['lr']=max(-1,min(1,G['lr']+(1 if i else -1)))
             else: G['ud']=max(-1,min(1,G['ud']+(1 if i==3 else -1)))
     o.G=G; return o
@@ -271,6 +273,7 @@ class Feats:
         if h=='lc': return int(G['lc']==int(p[1]))
         if h=='ln': return int(G['ln']==int(p[1]))
         if h=='ls': return int(G['ls']==int(p[1]))
+        if h=='mv': return int(G['mv']==int(p[1]))
         if h=='md': return int(G['md']==int(p[1]))
         if h=='lb': return int(G['lb']==int(p[1]))
         if h=='rb': return int(G['bt'][int(p[1])]>G['bt'][int(p[2])])
@@ -330,7 +333,7 @@ def featlist(K):
     F+=[(f'touch:{c}','b',.3) for c in range(1,K)]
     for c in range(1,K): F+=[(f'ndx:{c}','n',2),(f'ndy:{c}','n',2),(f'nds:{c}','n',2)]
     F+=[(f'liq:{i}','b',.3) for i in range(4)]
-    F+=[(f'la:{i}','b',1) for i in range(-1,4)]+[(f'lc:{c}','b',1) for c in range(K)]+[(f'ln:{c}','b',1) for c in [-1]+list(range(1,K))]+[(f'ls:{c}','b',.5) for c in [-1]+list(range(1,K))]+[('lr','e',1),('ud','e',1),('pa','b',1.5)]
+    F+=[(f'la:{i}','b',1) for i in range(-1,4)]+[(f'lc:{c}','b',1) for c in range(K)]+[(f'ln:{c}','b',1) for c in [-1]+list(range(1,K))]+[(f'ls:{c}','b',.5) for c in [-1]+list(range(1,K))]+[('lr','e',.7),('ud','e',.7),('pa','b',1.5)]
     F+=[(f'par:{c}','b',1.5) for c in range(K)]+[(f'nc:{c}','n',3) for c in range(K)]+[(f'n:{c}','n',3) for c in range(1,K)]
     F+=[('vx','e',.5),('vy','e',.5),('age','n',2),('scl','n',2),('scc','n',1.5),('srec','n',2),('sna','n',3),('sck','n',3)]
     F+=[(f'tm:{k}','e',2) for k in range(2,11)]+[('t','n',4),('x','n',3),('y','n',3),('csz','n',2)]
@@ -338,6 +341,7 @@ def featlist(K):
     F+=[(f'acl:{c}','n',2) for c in range(1,K)]+[('ecl','b',.3),('ecc','b',.5),('sel','b',.3),('sel1','b',.3),('selc','b',.3)]
     if AUTO['on']:   # a verified mode automaton replaces its cruder proxies
         F=[(n,k,c+(1.5 if n.split(':')[0] in('la','lc','ln','ls','lr','ud','nc','par','t') else 0)) for n,k,c in F]+[(f'md:{c}','b',.2) for c in range(1,K)]
+    if AUTOV['on']: F+=[(f'mv:{u}','b',1.2) for u in AUTOV['outs']]
     nb_=BTN[1]; F+=[(f'lb:{i}','b',.3) for i in range(nb_+1)]+[(f'CB:{i}','b',.3) for i in range(1,nb_+1)]+[(f'rb:{i}:{j}','b',1) for i in range(1,nb_+1) for j in range(1,nb_+1) if i!=j]
     return F
 
