@@ -185,7 +185,7 @@ class Phase42AdapterServicer(Phase40AdapterServicer):
                 r=self._planning_act(text,names)
                 if r is not None: return r
         if self.task_name in ('cd','change_detection') or ('changed version' in text) or ('test phase' in text and '"render"' not in text and '[[' in text) or any(n.startswith('choose_frame_') for n in names) or ('I found the change!' in names) or self.phase=='cd_test':
-            if self.task_name in ('cd','change_detection') and self.phase!='cd_test' and ('changed version' in text or 'test phase' in text or 'Here is the initial frame' in text):
+            if self.task_name in ('cd','change_detection') and self.phase!='cd_test' and ('changed version' in text or 'Here is the initial frame' in text or 'You are now in the test phase' in text):
                 return self._cd_act(text,names)
             if self.phase=='cd_test':
                 return self._cd_act(text,names)

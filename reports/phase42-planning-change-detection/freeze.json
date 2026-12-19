@@ -22,5 +22,11 @@
   "phase39/full_adapter.py": "1733ff28697e4128ec6d00ecba4f8c2f3b6abc8faf83cec3933138c51b961f1d"
  },
  "v1_policy": "v1",
- "smoke_v1": "/tmp/p42smoke (not scored; 4 tasks completed, planner0, CD0)"
+ "smoke_v1": "/tmp/p42smoke (not scored; 4 tasks completed, planner0, CD0)",
+ "v1_run_status": "preserved full_public_v1 invalid for CD: V1 routed interactive CD to test detector due substring \"test phase\" in interactive instructions; CD detector never saw actual changed test phase. Baseline valid.",
+ "repair_v2": "Restrict CD test entry to explicit changed-version/You-are-now-in-test-phase markers; new run ID full_public_v2. Planning and MFP unchanged.",
+ "v2_files_sha256": {
+  "phase42/adapter.py": "9a28175d55dd0c260a9db71877dc748c3ad62c478ae6cdec5b5ec819165a3522",
+  "phase42/run_tasks.py": "200de5bb28a8eba25ef0045593efc39d1b0cd4e23af052b16553b0e3fb54cc09"
+ }
 }
