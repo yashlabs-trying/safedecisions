@@ -1,0 +1,26 @@
+{
+ "phase": 42,
+ "title": "planning-change-detection-v1",
+ "branch": "research/phase42-planning-change-detection-v1",
+ "base_commit": "e32a99f",
+ "official_runner_commit": "d0d4e9251151778415cc5195c5dfb8296a5ded24",
+ "public_manifest_tasks": 60,
+ "project_action_ceiling": 100,
+ "interactive_exploration_actions": 10,
+ "planning_test_cap": 70,
+ "cd_noop_cap": 15,
+ "policies": {
+  "baseline": "frozen Phase39 full_adapter / Phase37 GridLearner; fixed 10-planning noop+quit, CD wait3+I found+frame0+Submit, MFP frozen baseline",
+  "V1": "MFP frozen baseline; planning model-BFS depth3/nodes400 then conservative centroid heuristic + one-action replan; CD noop probe first-change + one-noop confirmation then frame=first-change submit, else quit0"
+ },
+ "freeze_before_full_scored_runs": true,
+ "files_sha256": {
+  "phase42/adapter.py": "62808d3b4687af2a98a040b47bd3c16d2d2c5b51f66b816b5408ac30db357bcd",
+  "phase42/run_tasks.py": "200de5bb28a8eba25ef0045593efc39d1b0cd4e23af052b16553b0e3fb54cc09",
+  "phase40/adapter.py": "f9daf6e541d11f4b9a7a704c2b9cd90dbb8f7ede8260985638508b131beb6ddc",
+  "phase40/c_bridge.py": "b3f6ebb9aa38da75bbdaec85f01a7662da14ed2dd41798b740ccbb7964f0a3d5",
+  "phase39/full_adapter.py": "1733ff28697e4128ec6d00ecba4f8c2f3b6abc8faf83cec3933138c51b961f1d"
+ },
+ "v1_policy": "v1",
+ "smoke_v1": "/tmp/p42smoke (not scored; 4 tasks completed, planner0, CD0)"
+}
