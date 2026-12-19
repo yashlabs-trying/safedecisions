@@ -15,11 +15,25 @@ Settings match the SafeDecisions audit: 200 interaction steps, 501 total, stacke
 
 Target was 48/60 (80%). **Not reached.**
 
+## First contact with new worlds (solver frozen at 9a1f858, tasks registered in 8e9bde5 before running)
+7 worlds from `Autumn.cpp/tests` that are < 0.7 similar to all 20 public worlds, never opened by the developer. 15 tasks, 3 exploration seeds, env seed 0.
+
+| | mean raw | random agent |
+|---|---:|---:|
+| Change detection | 2.99/5 | not run (abstaining = 0) |
+| Masked frame | 3.67/5 | about -3.6/5 |
+| Planning | 4.00/5 | 1.4/5 |
+| **Total** | **10.66/15 (71%)**, per seed 10.09 / 10.91 / 10.98 | |
+
+Limits: only 15 tasks; built by our script (`fresh_build.py`), not by the benchmark authors, so difficulty is not comparable to the official
+60. A random agent always solves the `lights` plan and solves `egg` 40% of the time. `paint` may resemble public world EAHCW (without it: 75%).
+`sokoban` does not run in the official interpreter; `sokoban_ii` crashes it intermittently (3 of 45 rows, scored 0).
+
 ## Read before quoting these numbers
 1. **Not a clean held-out score.** 10 worlds were sealed at first (`split.py`). The first run on them scored **10.04/30 (33%)** with an
    early version at 300 interaction steps (`results/hold1*.jsonl`). They were then used for tuning through observations and scores, and the
    MFP confidence cutoff was chosen using answer keys for all 20 worlds. The source rules of the 10 dev worlds were read while
-   designing features; those of the other 10 were not. Expect a lower score than 62.9% on unseen worlds.
+   designing features; those of the other 10 were not. Official unseen tasks may score lower than 62.9%.
 2. **Repeatable worlds help a lot.** Exploration and test share a seed. CD replays the agent's own recorded episode and reports the first
    difference. 8 of 12 planning wins (seed 0) replay a state already visited during exploration rather than planning with the model.
    Stress test with different seeds in the two CD phases: 13.75/20, 2 wrong (`crossseed.py`).
