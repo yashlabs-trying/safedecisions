@@ -10,13 +10,13 @@
 ## Implemented fix and results
 | Arm | Goals /20 | BY4YK retained? | Selected DAFD7 solved? | New / lost goals | Median actions | Median / p95 whole-task wall |
 |---|---:|---|---|---|---:|---|
-| Frozen Phase43 greedy | 1 | yes | no | — | 21 | 0.722 / 1.154 s |
-| Greedy + click-dispatch fix | 1 | yes | no | 0 / 0 | 21 | 0.722 / 1.154 s (overall ~same) |
+| Frozen Phase43 greedy | 1 | yes | no | — | 21 | 0.658 / 1.058 s |
+| Greedy + click-dispatch fix | 1 | yes | no | 0 / 0 | 30 | 0.644 / 1.053 s |
 | Fix + two-step lookahead | not tested | — | — | — | — | — |
 
 - **Fix:** Phase44 adapter restores legal click emission during interactive exploration (Phase40 `_emit` had replaced any click whose numeric text was absent from range-form action names with `noop`). Regression `phase44/test_regression.py`: 3/3 cases—range click emitted unchanged, pending click preserved, fixed-vs-selected local blocked prediction identical. Fresh local controls plus DAFD7 replay confirm dispatcher repair; **public goals gained 0/lost 0**, so the one-fix success criterion (BY4YK + ≥1 new goal) is **not met**.
 - **Two-step lookahead:** not run because no selection-supported mismatch existed to motivate it. Click fix emitted real clicks during exploration on all tasks but changed no official planning goal.
-- **Timing/cost:** frozen and fixed runs each 20/20 completed, 0 timeouts; median planning actions21, whole-task median ~0.72 s dominated by runner startup/environment init; planning search/fitting sub-ms per action; no node limit/time contract changed. Per-task rewards/actions/walls in `per_task.json`, summary in `analysis.json`, 19 non-selected tasks all remain zero; selected DAFD7 development case separately: frozen0 -> fixed0.
+- **Timing/cost:** frozen and fixed runs each 20/20 completed, 0 timeouts; median planning actions 21 frozen vs 30 fixed, whole-task median ~0.65 s dominated by runner startup/environment init; planning search/fitting sub-ms per action; no node limit/time contract changed. Per-task rewards/actions/walls in `per_task.json`, summary in `analysis.json`, 19 non-selected tasks all remain zero; selected DAFD7 development case separately: frozen0 -> fixed0.
 
 ## Artifacts
 `replay_DAFD7.json`, `local_controls.json` (Phase43 known/learned controls), `regression.json`, `per_task.json`, `analysis.json`, `raw/frozen_greedy`, `raw/fix_greedy`, `phase44/adapter.py`, `phase44/test_regression.py`, `phase44/run_tasks.py`, `freeze.json`.
