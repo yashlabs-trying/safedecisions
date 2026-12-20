@@ -60,3 +60,5 @@ Limits: only 15 tasks; built by our script (`fresh_build.py`), not by the benchm
     python3 full.py results/run.jsonl 0 0 200 501 cd,mfp,planning   # env seed, explore seed, interaction, total; resumable
     python3 summ.py results/run.jsonl
 `dev_tools/` holds tuning and diagnostic scripts; some read answer keys or source rules and are not used by the solver. Run them with `PYTHONPATH=.`
+
+World programs in `fresh/programs` come from BasisResearch/Autumn.cpp (MIT, see `fresh/LICENSE-Autumn.cpp`); the `*_wrong_program` files are modified versions.

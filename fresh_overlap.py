@@ -1,6 +1,6 @@
 """Blind overlap check: prints names and similarity only, never contents."""
 import re,glob,os,difflib
-B=os.environ.get('AB','/home/claude/ab'); P=B+'/MARAProtocol/python_examples/autumnbench/example_benchmark/programs/'
+B=os.environ.get('AB',os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); P=B+'/MARAProtocol/python_examples/autumnbench/example_benchmark/programs/'
 def tok(f):
     s=re.sub(r';[^\n]*','',open(f).read()); return re.findall(r'[()]|"[^"]*"|[^\s()]+',s)
 pub={os.path.basename(f)[:-5]:tok(f) for f in glob.glob(P+'*.sexp') if 'wrong' not in f}
