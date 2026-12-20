@@ -1,0 +1,982 @@
+{
+ "adapter": "phase57.adapter AutumnEnv",
+ "world": "7WWW9",
+ "seed": 1,
+ "parser": "phase57.adapter.parse_action",
+ "max_new_tokens": 5,
+ "scripted_solvability": {
+  "world": "7WWW9",
+  "task": "planning",
+  "prefix_actions": [
+   "go-to-test",
+   "right",
+   "down"
+  ],
+  "reward": 1.0,
+  "terminal": true,
+  "steps": 3,
+  "within_12_turns": true,
+  "trace": [
+   {
+    "raw": "g",
+    "parsed": "go-to-test",
+    "reward": 0.0,
+    "terminal": false
+   },
+   {
+    "raw": "r",
+    "parsed": "right",
+    "reward": 0.0,
+    "terminal": false
+   },
+   {
+    "raw": "d",
+    "parsed": "down",
+    "reward": 1.0,
+    "terminal": true
+   }
+  ],
+  "actions": [
+   "g",
+   "r",
+   "d"
+  ]
+ },
+ "max_action_token_length": 2,
+ "action_token_lengths": {
+  "l": 1,
+  "r": 1,
+  "u": 1,
+  "d": 1,
+  "n": 1,
+  "g": 1,
+  "q": 1,
+  "caa": 1,
+  "caf": 1,
+  "cap": 1,
+  "cau": 2,
+  "cfa": 2,
+  "cff": 1,
+  "cfp": 2,
+  "cfu": 2,
+  "cpa": 2,
+  "cpf": 1,
+  "cpp": 1,
+  "cpu": 1,
+  "cua": 2,
+  "cuf": 2,
+  "cup": 1,
+  "cuu": 2
+ },
+ "token_limit_ok": true,
+ "signal": {
+  "groups": 16,
+  "samples_per_group": 4,
+  "total_generations": 64,
+  "mixed_reward_groups": 1,
+  "all_equal_groups": 15,
+  "mean_reward": 0.015625,
+  "valid_action_rate": 0.171875,
+  "nonzero_reward_fraction": 0.015625,
+  "real_actions_attempted": 11,
+  "wall_s": 19.02
+ },
+ "groups": [
+  {
+   "group": 0,
+   "state": "after_goto_right",
+   "prefix": [
+    "go-to-test",
+    "right"
+   ],
+   "needed": "d",
+   "samples": [
+    {
+     "raw": "c<4>b<",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "click c0b0",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "click c14,a",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "click c2r9",
+     "parsed": "right",
+     "valid": true,
+     "error": null,
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.243
+  },
+  {
+   "group": 1,
+   "state": "after_goto_down",
+   "prefix": [
+    "go-to-test",
+    "down"
+   ],
+   "needed": "r",
+   "samples": [
+    {
+     "raw": "g<c03<",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "click c1b1",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "g c001",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "g<cross-1",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.142
+  },
+  {
+   "group": 2,
+   "state": "after_goto_right",
+   "prefix": [
+    "go-to-test",
+    "right"
+   ],
+   "needed": "d",
+   "samples": [
+    {
+     "raw": "c<a:0>b",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "g q c<col",
+     "parsed": "quit",
+     "valid": true,
+     "error": null,
+     "reward": 0.0,
+     "terminal": true,
+     "needed_action": "d"
+    },
+    {
+     "raw": "click c0,a0",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "c10,0",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.141
+  },
+  {
+   "group": 3,
+   "state": "after_goto_down",
+   "prefix": [
+    "go-to-test",
+    "down"
+   ],
+   "needed": "r",
+   "samples": [
+    {
+     "raw": "g c10,",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "c<a:0>b",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "g<cross><5",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "g c01:b",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.143
+  },
+  {
+   "group": 4,
+   "state": "after_goto_right",
+   "prefix": [
+    "go-to-test",
+    "right"
+   ],
+   "needed": "d",
+   "samples": [
+    {
+     "raw": "c<101",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "c01,r1",
+     "parsed": "right",
+     "valid": true,
+     "error": null,
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "click c01b",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "click c3b",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.143
+  },
+  {
+   "group": 5,
+   "state": "after_goto_down",
+   "prefix": [
+    "go-to-test",
+    "down"
+   ],
+   "needed": "r",
+   "samples": [
+    {
+     "raw": "click c0,a0",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "c01_n",
+     "parsed": "noop",
+     "valid": true,
+     "error": null,
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "g c10 b",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "c<3,1",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.143
+  },
+  {
+   "group": 6,
+   "state": "after_goto_right",
+   "prefix": [
+    "go-to-test",
+    "right"
+   ],
+   "needed": "d",
+   "samples": [
+    {
+     "raw": "click c3.a.b",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "click c01b",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "c01_r1",
+     "parsed": "right",
+     "valid": true,
+     "error": null,
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "c<3,4",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.146
+  },
+  {
+   "group": 7,
+   "state": "after_goto_down",
+   "prefix": [
+    "go-to-test",
+    "down"
+   ],
+   "needed": "r",
+   "samples": [
+    {
+     "raw": "c11=0",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "c0030",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "g<crossbar><",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "click c0b0",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.144
+  },
+  {
+   "group": 8,
+   "state": "after_goto_right",
+   "prefix": [
+    "go-to-test",
+    "right"
+   ],
+   "needed": "d",
+   "samples": [
+    {
+     "raw": "c<3,4",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "click c01b",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "click c0,a0",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "c01,d3",
+     "parsed": "down",
+     "valid": true,
+     "error": null,
+     "reward": 1.0,
+     "terminal": true,
+     "needed_action": "d"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "mixed": true,
+   "all_equal": false,
+   "gen_seconds": 1.144
+  },
+  {
+   "group": 9,
+   "state": "after_goto_down",
+   "prefix": [
+    "go-to-test",
+    "down"
+   ],
+   "needed": "r",
+   "samples": [
+    {
+     "raw": "```python\nl=",
+     "parsed": "left",
+     "valid": true,
+     "error": null,
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "g c0b1",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "click c3,b4",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "click c0,b0",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.145
+  },
+  {
+   "group": 10,
+   "state": "after_goto_right",
+   "prefix": [
+    "go-to-test",
+    "right"
+   ],
+   "needed": "d",
+   "samples": [
+    {
+     "raw": "click c118",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "click c01b",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "c0459",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "g<c10>c",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.144
+  },
+  {
+   "group": 11,
+   "state": "after_goto_down",
+   "prefix": [
+    "go-to-test",
+    "down"
+   ],
+   "needed": "r",
+   "samples": [
+    {
+     "raw": "click c0,b0",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "click c00 b",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "click b4,c3",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "g q c<0",
+     "parsed": "quit",
+     "valid": true,
+     "error": null,
+     "reward": 0.0,
+     "terminal": true,
+     "needed_action": "r"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.145
+  },
+  {
+   "group": 12,
+   "state": "after_goto_right",
+   "prefix": [
+    "go-to-test",
+    "right"
+   ],
+   "needed": "d",
+   "samples": [
+    {
+     "raw": "click c1b2",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "g<cab>9",
+     "parsed": "click 0 1",
+     "valid": true,
+     "error": null,
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "c<1>b",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "c12_u",
+     "parsed": "up",
+     "valid": true,
+     "error": null,
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.144
+  },
+  {
+   "group": 13,
+   "state": "after_goto_down",
+   "prefix": [
+    "go-to-test",
+    "down"
+   ],
+   "needed": "r",
+   "samples": [
+    {
+     "raw": "click c01b",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "click c1,a2",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "g c00 b",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "q<c14>b",
+     "parsed": "quit",
+     "valid": true,
+     "error": null,
+     "reward": 0.0,
+     "terminal": true,
+     "needed_action": "r"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.146
+  },
+  {
+   "group": 14,
+   "state": "after_goto_right",
+   "prefix": [
+    "go-to-test",
+    "right"
+   ],
+   "needed": "d",
+   "samples": [
+    {
+     "raw": "c<3>1",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "c<1,1",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "click c3b2",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    },
+    {
+     "raw": "c10,a0",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "d"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.145
+  },
+  {
+   "group": 15,
+   "state": "after_goto_down",
+   "prefix": [
+    "go-to-test",
+    "down"
+   ],
+   "needed": "r",
+   "samples": [
+    {
+     "raw": "click c0,b0",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "g.click(\"a4",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "click c0,a0",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    },
+    {
+     "raw": "c<2,a>",
+     "parsed": null,
+     "valid": false,
+     "error": "no_legal_token",
+     "reward": 0.0,
+     "terminal": false,
+     "needed_action": "r"
+    }
+   ],
+   "rewards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mixed": false,
+   "all_equal": true,
+   "gen_seconds": 1.147
+  }
+ ]
+}
