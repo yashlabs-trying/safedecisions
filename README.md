@@ -240,3 +240,25 @@ reports/phase1/      Phase 1 reports and raw measurements
 
 MIT. Upstream research repositories were inspected read-only and remain under their
 own licenses; they are not vendored into this repository.
+
+---
+
+## Latest experiment results (Phase 56–58): Qwen2.5-0.5B + CheapRL / SafeDecisions
+
+This repository now includes the full AutumnBench planning work and the first real Qwen training pilot.
+
+### AutumnBench planning, latest frozen results
+- Planning: **2/20 public tasks** (`BY4YK`, `DAFD7`) with the validated greedy + DAFD7 hidden-contact fallback solver.
+- Masked-frame prediction (frozen): **−1/20** (19 abstentions, 1 wrong).
+- Change detection (frozen Phase 42 V1): **−4/20** (16 abstentions/zero, 4 wrong); always-abstain control is **0/20** and is better than V1.
+- Combined latest frozen-family estimate: **−3/60 raw** (original audit baseline was −21/60). Full 129-task suite is unavailable: 69 tasks are not publicly accessible.
+- Target 80% on public 60 is **48 raw points**; current system is far from it. See `reports/phase30..phase55` for every planning, confusion, Click/contact, hidden-state, and simulator audit.
+
+### Qwen/CheapRL experiment (Phase 56–58)
+- Model pinned: `Qwen/Qwen2.5-0.5B-Instruct` revision `7ae557604adf67be50417f59c2c2f167def9a775`; local Apple M5 16GB, MPS, torch 2.16/transformers 5.27/TRL 1.20.
+- Starting Qwen on official Autumn planning pilot: **0/3** goals (`reports/phase56-qwen-cheaprl-comparison/baseline_A.json`).
+- Existing Phase 33 CheapRL real-model LoRA GRPO reference on its code-option benchmark: **10/30 → 4/30** after 2 updates (negative; `phase33-simtransfer/cheaprl/results/real_training.json`).
+- Shared official-Autumn adapter implemented (`phase57/adapter.py`): scripted compact plan `g,r,d` parses and reaches official goal in **3 turns**; compact action codes are ≤2 tokens, including all boundary clicks (`phase58/grammar.py`).
+- Phase 57 unconstrained 16×4 signal: only **11/64 valid actions**, 1/64 success, **1/16 mixed-reward groups** (15/16 zero variance).
+- Phase 58 trie-constrained generation: **64/64 valid actions (100%)**, but **0/64 official successes** (ordinary: 1/64 among 11 valid; uniform legal control: 1/64). All 16 constrained groups had equal rewards, so no nonzero GRPO advantage batch existed and no TRL-vs-CheapRL update/checkpoint comparison is claimed.
+- Status: grammar/interface fix proven; Qwen learning on official Autumn remains **unproven**. Detailed audit and next experiment: `reports/phase56-qwen-cheaprl-comparison/`, `reports/phase57-autumn-shared-adapter/`, `reports/phase58-legal-action-rl/`.
